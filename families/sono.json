@@ -1,0 +1,976 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2020 The Sono Project Authors (https://github.com/sursly/sono)",
+  "designer": "Tyler Finck",
+  "family": "Sono",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "path": "fonts/otf/Sono-Bold.otf",
+      "postscript": [
+        "Sono-Bold"
+      ],
+      "sha256": "ea9bbb627c933aa5e7e49b4badc6dc1ca5353534d3dc9cc5d760cd902c6c7c8c",
+      "size": 66844,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "path": "fonts/otf/Sono-ExtraBold.otf",
+      "postscript": [
+        "Sono-ExtraBold"
+      ],
+      "sha256": "a0777a56db66b8e051eddf5458b7931eb7ef3637a2a43bcd457dc29b4ac727dc",
+      "size": 57728,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "path": "fonts/otf/Sono-ExtraLight.otf",
+      "postscript": [
+        "Sono-ExtraLight"
+      ],
+      "sha256": "0ebc29e66d411c5ce8fc4ba2082f19b13f8bdf2a473a32c6b88cd5e25501a13a",
+      "size": 57660,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "path": "fonts/otf/Sono-Light.otf",
+      "postscript": [
+        "Sono-Light"
+      ],
+      "sha256": "a08f5c33a47efb9dfe7550e7632463ad3e565a45b0403b0bbef78e783bc005d2",
+      "size": 66572,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "path": "fonts/otf/Sono-Medium.otf",
+      "postscript": [
+        "Sono-Medium"
+      ],
+      "sha256": "89b5604ca96a1c89a318222fdbec2bd6bf3e291367d78b05cad71fb5e7110128",
+      "size": 61072,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "path": "fonts/otf/Sono-Regular.otf",
+      "postscript": [
+        "Sono-Regular"
+      ],
+      "sha256": "699fbd36d9e70da117b274b0564fe5bec44c7e369514d6382499c0144f2ede14",
+      "size": 65248,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "path": "fonts/otf/Sono-SemiBold.otf",
+      "postscript": [
+        "Sono-SemiBold"
+      ],
+      "sha256": "d1059287109575c6dd57884a395f34f9755d11e7251f09470444995d00b7484e",
+      "size": 63952,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "path": "fonts/ttf/Sono-Bold.ttf",
+      "postscript": [
+        "Sono-Bold"
+      ],
+      "sha256": "59eed36b644f0b8a58f5f0e7c8d5c1003fbe283b97730c7e96eff1c6f9c83084",
+      "size": 102772,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "path": "fonts/ttf/Sono-ExtraBold.ttf",
+      "postscript": [
+        "Sono-ExtraBold"
+      ],
+      "sha256": "d2bd8bbb7a05dd7f345fc20da8415489d917f6f8d2d52818858f9117b4ffa473",
+      "size": 102792,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "path": "fonts/ttf/Sono-ExtraLight.ttf",
+      "postscript": [
+        "Sono-ExtraLight"
+      ],
+      "sha256": "c0a56a2af91cd1abf5cdf673f3495e8d120b6550fc7c657a595fc3e9df576f43",
+      "size": 104808,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "path": "fonts/ttf/Sono-Light.ttf",
+      "postscript": [
+        "Sono-Light"
+      ],
+      "sha256": "7a539b318300ecbbb0417af9aaf0c80e7c421a1c6a134230179bad0cd98885ec",
+      "size": 104252,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "path": "fonts/ttf/Sono-Medium.ttf",
+      "postscript": [
+        "Sono-Medium"
+      ],
+      "sha256": "86eb42f80030f022e010ada7faaea1a06bc53bc0d8c9843f1e258f0a69865fc6",
+      "size": 103740,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "path": "fonts/ttf/Sono-Regular.ttf",
+      "postscript": [
+        "Sono-Regular"
+      ],
+      "sha256": "4d04282e9a4a7909b83296afaeeb731de223c357b7368f890053ac6d56fbf08c",
+      "size": 102340,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "path": "fonts/ttf/Sono-SemiBold.ttf",
+      "postscript": [
+        "Sono-SemiBold"
+      ],
+      "sha256": "dcca7d6d2dd56f3218910192ecfea75a265b1fe35b046efa51679bfa428b526b",
+      "size": 103336,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [
+        {
+          "max": 800,
+          "min": 200,
+          "tag": "wght"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "MONO"
+        }
+      ],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "MONO": 1,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "MONO": 1,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "MONO": 1,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "MONO": 1,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "MONO": 1,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "MONO": 1,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "MONO": 1,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        }
+      ],
+      "path": "fonts/variable/Sono[MONO,wght].ttf",
+      "postscript": [
+        "Sono-ExtraLight",
+        "Sono-ExtraLight",
+        "Sono-Light",
+        "Sono-Regular",
+        "Sono-Medium",
+        "Sono-SemiBold",
+        "Sono-Bold",
+        "Sono-ExtraBold"
+      ],
+      "sha256": "247ca641ca7066e3addc8081d89613c06a79e4276cd4f2164d07a6493530010f",
+      "size": 154620,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v1/otf/Sono-Bold.otf",
+      "postscript": [
+        "Sono-Bold"
+      ],
+      "sha256": "47021f0da74adec4274b549b21994ce06dce5d4331c1251c610ef8872f0a8acf",
+      "size": 65776,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v1/otf/Sono-ExtraBold.otf",
+      "postscript": [
+        "Sono-ExtraBold"
+      ],
+      "sha256": "935687a98bf51505fd1e61cf6f84acc0c2a67608f986908ee7644ab288d8c54b",
+      "size": 56284,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v1/otf/Sono-ExtraLight.otf",
+      "postscript": [
+        "Sono-ExtraLight"
+      ],
+      "sha256": "e6a033d2c23585a021f357f4cda92e0ee1b45930d6251b1d3549d720ad687bdf",
+      "size": 57572,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v1/otf/Sono-Light.otf",
+      "postscript": [
+        "Sono-Light"
+      ],
+      "sha256": "3d9387903714b70e523bf08a727d84d6df60a9bbbee28128c2bb798b516fdb1a",
+      "size": 66248,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v1/otf/Sono-Medium.otf",
+      "postscript": [
+        "Sono-Medium"
+      ],
+      "sha256": "be7378599020f950e3ab4d8f61701d8d3ab6d6e3ecb92cd85839ef4b171dc697",
+      "size": 60896,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v1/otf/Sono-Regular.otf",
+      "postscript": [
+        "Sono-Regular"
+      ],
+      "sha256": "c6c30373a985a426e33de3dfb88ba2518b23e2326de57f0563623c32bd858cb1",
+      "size": 64248,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v1/otf/Sono-SemiBold.otf",
+      "postscript": [
+        "Sono-SemiBold"
+      ],
+      "sha256": "c18f0771e4bf96eb76a3fb0625b108a0e0bc17f877be94597c0e20cfac6b63f9",
+      "size": 62936,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v1/ttf/Sono-Bold.ttf",
+      "postscript": [
+        "Sono-Bold"
+      ],
+      "sha256": "4fc614ff8f2382dfa73ebfb5e6f69f7fe1c63ec0ccc01ca58a49701dc8874bf1",
+      "size": 104444,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v1/ttf/Sono-ExtraBold.ttf",
+      "postscript": [
+        "Sono-ExtraBold"
+      ],
+      "sha256": "f140d10b42306b3cbc2a7131eefda2a630a2051764ee10d84c2901f1b9a6d0fe",
+      "size": 104860,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v1/ttf/Sono-ExtraLight.ttf",
+      "postscript": [
+        "Sono-ExtraLight"
+      ],
+      "sha256": "33f1c7f7813df7c19cb680ea7e65cc983a1ce5da48e823a1013e837b48f2867b",
+      "size": 104524,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v1/ttf/Sono-Light.ttf",
+      "postscript": [
+        "Sono-Light"
+      ],
+      "sha256": "1fedd3af1bdbb0535e829c556973a8ba1f351331726f088a1d706a7df222c6ca",
+      "size": 104312,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v1/ttf/Sono-Medium.ttf",
+      "postscript": [
+        "Sono-Medium"
+      ],
+      "sha256": "bac89c8d0f16ff3f8a449d2070f187c594ff72f194aa7827d2e6809169e3d344",
+      "size": 105056,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v1/ttf/Sono-Regular.ttf",
+      "postscript": [
+        "Sono-Regular"
+      ],
+      "sha256": "559b81f832fb04611cc360c77f633b00f031c0d393621cdd4d61e0536aec54a2",
+      "size": 103440,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v1/ttf/Sono-SemiBold.ttf",
+      "postscript": [
+        "Sono-SemiBold"
+      ],
+      "sha256": "ba2f6c3d0c608abfae35828d9437b08d54310e470a63136289fcfa66fc4e994b",
+      "size": 104952,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [
+        {
+          "max": 800,
+          "min": 200,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        }
+      ],
+      "path": "old/v1/variable/sono[wght].ttf",
+      "postscript": [
+        "Sono-ExtraLight",
+        "SonoRoman-ExtraLight",
+        "SonoRoman-Light",
+        "SonoRoman-Regular",
+        "SonoRoman-Medium",
+        "SonoRoman-SemiBold",
+        "SonoRoman-Bold",
+        "SonoRoman-ExtraBold"
+      ],
+      "sha256": "f5006ca6b7456fa0fc76d2d1b359705d87a58423d5eb0c28260ce9beabbb827a",
+      "size": 123800,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/otf/Sono-Bold.otf",
+      "postscript": [
+        "Sono-Bold"
+      ],
+      "sha256": "af0ff3a28c604434951359ae88529c7b1597ac28a23d2b3f1485cc964d239615",
+      "size": 74868,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/otf/Sono-ExtraBold.otf",
+      "postscript": [
+        "Sono-ExtraBold"
+      ],
+      "sha256": "b3c927da2a560324e6820b8e8bcd27fb050f757a9eb97eac813375f849b7f235",
+      "size": 75960,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/otf/Sono-ExtraLight.otf",
+      "postscript": [
+        "Sono-ExtraLight"
+      ],
+      "sha256": "d3c26551f39045399d30da4008498c823c7a431c412c7a828368238fab1d0cf8",
+      "size": 68580,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/otf/Sono-Light.otf",
+      "postscript": [
+        "Sono-Light"
+      ],
+      "sha256": "0fa574f87a983bec4b0cb2eae2cacbdb862333a00aa361bb9ff01ebf80ae118f",
+      "size": 71916,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/otf/Sono-Medium.otf",
+      "postscript": [
+        "Sono-Medium"
+      ],
+      "sha256": "a04c5deb307235ae10559a118f98a591fb6f6eea0e49a4d221ab4db68f0fd9d5",
+      "size": 72172,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/otf/Sono-Regular.otf",
+      "postscript": [
+        "Sono-Regular"
+      ],
+      "sha256": "d5e5f55ad0b4b38f9781ac4ede4b1191636e7498431b250f68c00aa75ad6ac17",
+      "size": 72528,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/otf/Sono-SansBold.otf",
+      "postscript": [
+        "Sono-SansBold"
+      ],
+      "sha256": "2dcf57e62613ed96dd7f2f0f58346d5b8bcefffb11cbadceb3ad32f635336907",
+      "size": 77288,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/otf/Sono-SansExtraBold.otf",
+      "postscript": [
+        "Sono-SansExtraBold"
+      ],
+      "sha256": "aa7d840465ddaa3ba825ebf302eada5378861bfd4aca4fc7b94d316d9f4b1329",
+      "size": 78064,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/otf/Sono-SansExtraLight.otf",
+      "postscript": [
+        "Sono-SansExtraLight"
+      ],
+      "sha256": "18aabf5548116ce1e5181565f4d174fa35c49f4d25691641e7149fbac266f8d2",
+      "size": 72128,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/otf/Sono-SansLight.otf",
+      "postscript": [
+        "Sono-SansLight"
+      ],
+      "sha256": "42a6a907f86bbc8aee13cac97f44321e8a19c9b75afd788c0eceead36078db9a",
+      "size": 75124,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/otf/Sono-SansMedium.otf",
+      "postscript": [
+        "Sono-SansMedium"
+      ],
+      "sha256": "d2240516d10aee064fb3b661aee154d05ee3c9c3e50d12d83935db46e178e525",
+      "size": 74796,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/otf/Sono-SansRegular.otf",
+      "postscript": [
+        "Sono-SansRegular"
+      ],
+      "sha256": "11f4c323388caf577612df12e944cd5e1449b9c1fcdf3042b5be52b4df027c46",
+      "size": 75880,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/otf/Sono-SansSemiBold.otf",
+      "postscript": [
+        "Sono-SansSemiBold"
+      ],
+      "sha256": "4a2389bb10692bec3c96fe8f5eed16433f8452e120883a5927ee9df85a6a6266",
+      "size": 75808,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/otf/Sono-SemiBold.otf",
+      "postscript": [
+        "Sono-SemiBold"
+      ],
+      "sha256": "c8be549d20b33b1673a9bd349b2cf8374442eb49a9742b6e521a8ac109e19a2d",
+      "size": 73184,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/ttf/Sono-Bold.ttf",
+      "postscript": [
+        "Sono-Bold"
+      ],
+      "sha256": "0f6c593de86d0341f14eb925b6b780e139bda29074109ef48a8fb25c39c319e5",
+      "size": 108624,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/ttf/Sono-ExtraBold.ttf",
+      "postscript": [
+        "Sono-ExtraBold"
+      ],
+      "sha256": "897bae4a04ef39652e98bda15930b5ee448bf952d638e231613c2cf239f564bd",
+      "size": 108348,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/ttf/Sono-ExtraLight.ttf",
+      "postscript": [
+        "Sono-ExtraLight"
+      ],
+      "sha256": "5e7444e9702b22c8bd9219d47c132f54d8e115797799435475d316415132b6a1",
+      "size": 109660,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/ttf/Sono-Light.ttf",
+      "postscript": [
+        "Sono-Light"
+      ],
+      "sha256": "0a8759c0d4ae25626a31f7a6c2443237cd0e50070583d6293d9de1776b68ab16",
+      "size": 109364,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/ttf/Sono-Medium.ttf",
+      "postscript": [
+        "Sono-Medium"
+      ],
+      "sha256": "59b4a59c166cb0030a62db05a04656f73e2331d137130cc43be79c035510e860",
+      "size": 109796,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/ttf/Sono-Regular.ttf",
+      "postscript": [
+        "Sono-Regular"
+      ],
+      "sha256": "e67814593745fd132fc4e5d094ab8c93cb5218bd776d406be7cdf30ef4c28a41",
+      "size": 107688,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/ttf/Sono-SansBold.ttf",
+      "postscript": [
+        "Sono-SansBold"
+      ],
+      "sha256": "87552e5c545806e05937b571634ae0a81bd79df24f6427355d915f255d67dd6f",
+      "size": 111576,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/ttf/Sono-SansExtraBold.ttf",
+      "postscript": [
+        "Sono-SansExtraBold"
+      ],
+      "sha256": "f66fecb95e849d17b258382aa6cbeccdaae9517b6bde1ce6dbb87badad7e3a03",
+      "size": 110112,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/ttf/Sono-SansExtraLight.ttf",
+      "postscript": [
+        "Sono-SansExtraLight"
+      ],
+      "sha256": "45f4d2eaf5be25be68fcb1c560a801ac3cd7319e52fd377d1c7e4fc0644ada6a",
+      "size": 112012,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/ttf/Sono-SansLight.ttf",
+      "postscript": [
+        "Sono-SansLight"
+      ],
+      "sha256": "c95b7ea9db0c113fccfcde51dd744526427728b487be05b6ad5dd4e54cdc97fa",
+      "size": 111432,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/ttf/Sono-SansMedium.ttf",
+      "postscript": [
+        "Sono-SansMedium"
+      ],
+      "sha256": "d7236f3f3b8c91426eceaac41acc86730dd96f734ad13f2b3df430b48952173f",
+      "size": 112660,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/ttf/Sono-SansRegular.ttf",
+      "postscript": [
+        "Sono-SansRegular"
+      ],
+      "sha256": "19924b0543dbb3d165295da37782acbe6c28cf9be49e92393217690049c9623e",
+      "size": 110128,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/ttf/Sono-SansSemiBold.ttf",
+      "postscript": [
+        "Sono-SansSemiBold"
+      ],
+      "sha256": "208e49330da16248a992a57a13380bd15857e9c9c3a7e5db1edd214d58811f9b",
+      "size": 111768,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+      "fstype": 0,
+      "path": "old/v2/ttf/Sono-SemiBold.ttf",
+      "postscript": [
+        "Sono-SemiBold"
+      ],
+      "sha256": "9438151b6a2bbd8fdbf04f61e6f56937e565737024464d9cc759ba4dd39594b3",
+      "size": 108660,
+      "style": "normal",
+      "weight": 600
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "19d06d19f1720e1873105ce859318099f1a5322361007ce8f5a2b48463c33ad7",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "fe7a9517c026fd2a4d7b9cee300d03a5e8cd013379b27b553176294b13284a93",
+      "size": 362
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "sono",
+  "upstream": {
+    "allowlist": "sursly-sono",
+    "commit": "839434e359f1699359241ec50591326293ebe1d0",
+    "kind": "git",
+    "tag": "v2.112",
+    "url": "https://github.com/sursly/sono"
+  },
+  "version": "2.112"
+}

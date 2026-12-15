@@ -1,0 +1,88 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2023 The Borel Project Authors (https://github.com/RosaWagner/Borel)",
+  "designer": "Rosalie Wagner",
+  "family": "Borel Guides Blue",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,23,28-3b,3f,41-4d,61-6e,a0",
+      "fstype": 0,
+      "path": "BorelGuides/fonts/ttf/BorelGuidesBlue-Bold.ttf",
+      "postscript": [
+        "BorelGuidesBlue-Bold"
+      ],
+      "sha256": "928a6cc11ca62cf2a8114334de1174c5594b2f1217fc75e7384b781e6326c4ad",
+      "size": 48116,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,23,28-3b,3f,41-4d,61-6e,a0",
+      "fstype": 0,
+      "path": "BorelGuides/fonts/ttf/BorelGuidesBlue-Light.ttf",
+      "postscript": [
+        "BorelGuidesBlue-Light"
+      ],
+      "sha256": "b2cb64a6035677df97e1a5de5c4b65c131d953c39477dfcadd0917caf422f038",
+      "size": 48136,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,23,28-3b,3f,41-4d,61-6e,a0",
+      "fstype": 0,
+      "path": "BorelGuides/fonts/ttf/BorelGuidesBlue-Regular.ttf",
+      "postscript": [
+        "BorelGuidesBlue-Regular"
+      ],
+      "sha256": "85d414c6c790f3992e6490d9f42be9d3857e8770ac10bf4782896d7dcea01da7",
+      "size": 48140,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "a44737231b1272dda0ff794086a02be2967de9a83db7eeb0265007c9667cbd12",
+      "size": 4383
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "e0cc0e7e4768fa274ef5a37b462ffd62f4d9deb06217054c0b012ab41d847aa7",
+      "size": 472
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "borel-guides-blue",
+  "upstream": {
+    "allowlist": "rosawagner-borel",
+    "commit": "68b8266ec6b70c4753b46753c8b103d2ee50b7c8",
+    "kind": "git",
+    "tag": "v1.008",
+    "url": "https://github.com/RosaWagner/Borel"
+  },
+  "version": "1.000"
+}

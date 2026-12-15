@@ -1,0 +1,88 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2021 The Clairvo Project Authors (https://github.com/TiroTypeworks/Clairvo)",
+  "designer": "John Hudson",
+  "family": "Clairvo",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,30-39,25cc",
+      "fstype": 0,
+      "path": "fonts/OTF/Clairvo-Regular.otf",
+      "postscript": [
+        "Clairvo-Regular"
+      ],
+      "sha256": "8b7e816a48f35ead5943978e2c6391a843a0802d2061e0dbbe4e374e792b62de",
+      "size": 5160,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,30-39,25cc",
+      "fstype": 0,
+      "path": "fonts/TTF/Clairvo-Regular.ttf",
+      "postscript": [
+        "Clairvo-Regular"
+      ],
+      "sha256": "bb231c1579abaa1667ba368e55a4daddd243a815a6b261821d335fe89f30bfed",
+      "size": 5132,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,30-39,25cc",
+      "fstype": 0,
+      "path": "source/Clairvo-Regular.input.ttf",
+      "postscript": [
+        "Clairvo-Regular"
+      ],
+      "sha256": "a9d76b91b614d2b30808731a028b8ccf79777e30e908794193d29b7aa4aec6d5",
+      "size": 7116,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "336c6a25afd535f9019824e419f5b507d31360a2fb1c87c6e1a663dc74c3b248",
+      "size": 4389
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "112386799d1aee663fed03767d754b8c5101f6baf2861b7566b7a82ca01a4840",
+      "size": 500
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "clairvo",
+  "upstream": {
+    "allowlist": "tirotypeworks-clairvo",
+    "commit": "e867009ad56f428430785f93038b46836821b705",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/TiroTypeworks/Clairvo"
+  },
+  "version": "1.01"
+}

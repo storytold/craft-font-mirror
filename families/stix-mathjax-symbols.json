@@ -1,0 +1,84 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2001-2011 by the STI Pub Companies, consisting of the American Chemical Society, the American Institute of Physics, the American Mathematical Society, the American Physical Society, Elsevier, Inc., and The Institute of Electrical and Electronic Engineers, Inc.  Portions copyright (c) 1998-2003 by MicroPress, Inc.  Portions copyright (c) 1990 by Elsevier, Inc.  All rights reserved.\nCopyright (c) 2013 The MathJax Consortium",
+  "designer": "MicroPress Inc., with final additions and corrections provided by Coen Hoffman, Elsevier (retired)",
+  "family": "STIX MathJax Symbols",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,a0,2302,2310,2319,2329-232a,2336,233d,233f,23af,27c8-27c9,2980,29b6-29b8,29c0-29c1,29c4-29c7,effd-efff",
+      "fstype": 0,
+      "path": "archive/STIXv1.1.1/Fonts/STIX-MathJax/otf/STIXMathJax_Symbols-Bold.otf",
+      "postscript": [
+        "STIXMathJax_Symbols-Bold"
+      ],
+      "sha256": "a67cc0a8a2f024608e09a70d6a73d13f56c75dace5939c68dd009b66301ef57b",
+      "size": 13844,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20,a0,2300,2302,2305-2306,230c-2313,2315-231a,231c-231f,2329-232a,232c-232e,2332,2336,233d,233f-2340,2353,2370,237c,2393-2394,23af,23b6,23ce,23e2-23e7,27c0-27c9,27cb-27cd,27d0-27e7,27ea-27ed,2980-2996,2999-29ea,29ec-29f4,29f6-29f7,29fa-29ff,e09a-e09b,e0bf-e0d6,effd-efff",
+      "fstype": 0,
+      "path": "archive/STIXv1.1.1/Fonts/STIX-MathJax/otf/STIXMathJax_Symbols-Regular.otf",
+      "postscript": [
+        "STIXMathJax_Symbols-Regular"
+      ],
+      "sha256": "c71ee7155d4494536ff52c2c4eb749081f0dadd39bbaf0bc06431523660c10c7",
+      "size": 32224,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "archive/STIXv1.1.1/Fonts/STIX-MathJax/OFL.txt",
+      "sha256": "b09d41d953cf61743516ca10c4805a434ef7b739c7643b648bd998bb67c4fc01",
+      "size": 5121
+    },
+    "name_table": {
+      "id13": "As a condition for receiving these fonts at no charge, each person downloading the fonts must agree to some simple license terms. The license is based on the SIL Open Font License <http://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL>. The SIL License is a free and open source license specifically designed for fonts and related software. The basic terms are that the recipient will not remove the copyright and trademark statements from the fonts and that, if the person decides to create a derivative work based on the STIX Fonts but incorporating some changes or enhancements, the derivative work (\"Modified Version\") will carry a different name. The copyright and trademark restrictions are part of the agreement between the STI Pub companies and the typeface designer. The \"renaming\" restriction results from the desire of the STI Pub companies to assure that the STIX Fonts will continue to function in a predictable fashion for all that use them. No copy of one or more of the individual Font typefaces that form the STIX Fonts(TM) set may be sold by itself, but other than this one restriction, licensees are free to sell the fonts either separately or as part of a package that combines other software or fonts with this font set.",
+      "id14": "http://www.stixfonts.org/user_license.html"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "4d458695d7166bc7100bfa3d7936390504304eff7e4defa3d98452d77a6677cb",
+      "size": 484
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "72370ec269d5a7941ab4d45b3057599db771d119e3546ee516ddee8c3bff4204",
+      "size": 42578
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "STIX MathJax",
+    "TM Math"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "stix-mathjax-symbols",
+  "upstream": {
+    "allowlist": "stipub-stixfonts",
+    "commit": "744a22a4dd626cd14d75728aef34fc8ad7c85db0",
+    "kind": "git",
+    "tag": "v2.13b171",
+    "url": "https://github.com/stipub/stixfonts"
+  },
+  "version": "1.1.1"
+}

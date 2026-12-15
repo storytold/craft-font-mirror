@@ -1,0 +1,188 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright (c) 2020 by Tyler Finck. All rights reserved.",
+  "designer": "Tyler Finck",
+  "family": "Sono Variable",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 800,
+          "min": 200,
+          "tag": "wght"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "mono"
+        }
+      ],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2116,2122,215b-215e,2190-2199,2205,2212,2215,221a,221e,2248,2260,2264-2265,25ca",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "mono": 1,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "mono": 1,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "mono": 1,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "mono": 1,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "mono": 1,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "mono": 1,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "mono": 1,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "mono": 0,
+            "wght": 200
+          },
+          "name": "Sans ExtraLight"
+        },
+        {
+          "coordinates": {
+            "mono": 0,
+            "wght": 300
+          },
+          "name": "Sans Light"
+        },
+        {
+          "coordinates": {
+            "mono": 0,
+            "wght": 400
+          },
+          "name": "Sans Regular"
+        },
+        {
+          "coordinates": {
+            "mono": 0,
+            "wght": 500
+          },
+          "name": "Sans Medium"
+        },
+        {
+          "coordinates": {
+            "mono": 0,
+            "wght": 600
+          },
+          "name": "Sans SemiBold"
+        },
+        {
+          "coordinates": {
+            "mono": 0,
+            "wght": 700
+          },
+          "name": "Sans Bold"
+        },
+        {
+          "coordinates": {
+            "mono": 0,
+            "wght": 800
+          },
+          "name": "Sans ExtraBold"
+        }
+      ],
+      "path": "old/v2/variable/Sono-Variable.ttf",
+      "postscript": [
+        "SonoVariable-Regular",
+        "SonoVariable-ExtraLight",
+        "SonoVariable-Light",
+        "SonoVariable-Regular",
+        "SonoVariable-Medium",
+        "SonoVariable-SemiBold",
+        "SonoVariable-Bold",
+        "SonoVariable-ExtraBold",
+        "SonoVariable-SansExtraLight",
+        "SonoVariable-SansLight",
+        "SonoVariable-SansRegular",
+        "SonoVariable-SansMedium",
+        "SonoVariable-SansSemiBold",
+        "SonoVariable-SansBold",
+        "SonoVariable-SansExtraBold"
+      ],
+      "sha256": "f12752d1d372b42e2349c5d57439707339545f1deb889d675eb8d0a2389daaba",
+      "size": 334556,
+      "style": "normal",
+      "weight": 200
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "19d06d19f1720e1873105ce859318099f1a5322361007ce8f5a2b48463c33ad7",
+      "size": 4377
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "fe7a9517c026fd2a4d7b9cee300d03a5e8cd013379b27b553176294b13284a93",
+      "size": 362
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "sono-variable",
+  "upstream": {
+    "allowlist": "sursly-sono",
+    "commit": "839434e359f1699359241ec50591326293ebe1d0",
+    "kind": "git",
+    "tag": "v2.112",
+    "url": "https://github.com/sursly/sono"
+  },
+  "version": "2.111;FEAKit 1.0"
+}

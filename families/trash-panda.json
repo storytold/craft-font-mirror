@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Trash Panda",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,24,2c-2e,30-3b,3d,41-5a,61-7a,20ac",
+      "fstype": 8,
+      "path": "fonts/TrashPanda-Italic.ttf",
+      "postscript": [
+        "TrashPanda-Italic"
+      ],
+      "sha256": "a06c05cacf32d3c84456d924913c763d9e91400be204941281694f3ce7718523",
+      "size": 5176,
+      "style": "italic",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "1dd91f676b048087bd3b2e54081cb1cba1f2bbddd28e22cdc1d2075dbe060bba",
+      "size": 4451
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "trash-panda",
+  "upstream": {
+    "allowlist": "thundernixon-trash-panda",
+    "commit": "f8a1cde891a51bdd0e3ca3f56f04d655ad5fe1fa",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/thundernixon/trash-panda"
+  },
+  "version": "1.000"
+}

@@ -1,0 +1,63 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2022 The Maple Mono Project Authors (https://github.com/subframe7536/maple-font)",
+  "designer": "",
+  "family": "Maple Mono NF Base Propo",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "23fb-23fe,2665,26a1,2b58,e000-e00a,e0a0-e0a3,e0b0-e0c8,e0ca,e0cc-e0d2,e0d4,e0d6-e0d7,e200-e2a9,e300-e3e3,e5fa-e6b7,e700-e8e3,ea60-ea88,ea8a-ea8c,ea8f-eac7,eac9,eacc-eafa,eafc-eb09,eb0b-eb4e,eb50-ec1e,ed00-edff,ee0c-efce,f000-f381,f400-f533,f0001-f0387,f0389-f043c,f043e-f0508,f050a-f05fb,f05fd-f0764,f0767-f08cf,f08d1-f0b38,f0b3a-f0c9d,f0ca0-f1087,f1089-f108b,f108d-f1090,f1092-f13a5,f13a7-f189f,f18a1-f18ef,f18f1-f1af0",
+      "fstype": 0,
+      "path": "source/MapleMono-NF-Base-Propo.ttf",
+      "postscript": [
+        "Maple-Mono-NF-Base-Propo-Regular"
+      ],
+      "sha256": "a7867ab1da869572ca509e86287045e27304fb26250246f8f26bfe9170d4e0ed",
+      "size": 1950492,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "eb2d28d2e565a0757e3d64e34ebb452e75a0cad87c0ab3faf4e08ba7596de902",
+      "size": 4394
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "20b57e30f55f3f816e8637c230a7f01f4f893c068c5ac7040c3ed98a8f931f27",
+      "size": 32
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "maple-mono-nf-base-propo",
+  "upstream": {
+    "allowlist": "subframe7536-maple-font",
+    "commit": "4d847729cbfc5b5d8cbae5795fd2348c70112648",
+    "kind": "git",
+    "tag": "v7.9",
+    "url": "https://github.com/subframe7536/maple-font"
+  },
+  "version": "7.400;Nerd Fonts 7.4-16"
+}

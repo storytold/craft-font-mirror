@@ -1,0 +1,62 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2019 The Cherry Bomb Project Authors (https://github.com/satsuyako/CherryBomb)",
+  "designer": "satsuyako",
+  "family": "Cherry Bomb One",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335,1e80-1e85,1e9e,1ea0-1ef9,2010,2013-2015,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2267,226a-226b,27e8-27e9,3000-3002,300c-300f,3014-3015,301c,3041-3096,3099-30ff,fb01-fb02,fe11-fe12,fe19,fe35-fe44,fe47-fe48,ff01,ff03-ff06,ff08-ff0b,ff10-ff3a,ff3c,ff3e-ff5d,ffe5",
+      "fstype": 0,
+      "path": "fonts/ttf/CherryBombOne-Regular.ttf",
+      "postscript": [
+        "CherryBombOne-Regular"
+      ],
+      "sha256": "fa4c1be5f5f7aba2e4e2d1236eba4e89449a4230666a384c711681aaceebce99",
+      "size": 166308,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "0e04cbdaa14fc3e98b6ad1c9156b04d952cbdd0d31845766bae4cb543a71bcba",
+      "size": 4485
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "65c0727d842b13e87452aebf16c41afe05f0a152c40cf948472a1fe5b548710a",
+      "size": 503
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "cherry-bomb-one",
+  "upstream": {
+    "allowlist": "satsuyako-cherrybomb",
+    "commit": "b773690ac0e64d627b95c2d8092eef3ca7d0a460",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/satsuyako/CherryBomb"
+  },
+  "version": "4.101"
+}

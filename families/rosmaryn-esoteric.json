@@ -1,0 +1,88 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2026 Rosmaryn (https://rosmaryn.app/)",
+  "designer": "Rosmaryn",
+  "family": "Rosmaryn Esoteric",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,2220,25a1,25b3,2609-260d,2630-2637,263d,263f-2640,2642-2653,268a-268f,26b3-26bc,2bd3,4dc0-4dff,e000,1f728,1f774",
+      "fstype": 0,
+      "path": "fonts/ttf/RosmarynEsoteric-Bold.ttf",
+      "postscript": [
+        "RosmarynEsoteric-Bold"
+      ],
+      "sha256": "f42195d788b644e68d4713ae8f5a4fed3deab6b92ba0f00ecb9b486a3248ffae",
+      "size": 22856,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20,2220,25a1,25b3,2609-260d,2630-2637,263d,263f-2640,2642-2653,268a-268f,26b3-26bc,2bd3,4dc0-4dff,e000,1f728,1f774",
+      "fstype": 0,
+      "path": "fonts/ttf/RosmarynEsoteric-Light.ttf",
+      "postscript": [
+        "RosmarynEsoteric-Light"
+      ],
+      "sha256": "a5cc7b5eb8a2f07901e76032ce3d90ac009ed697959ed219babeb2ad1563d9d9",
+      "size": 23300,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20,2220,25a1,25b3,2609-260d,2630-2637,263d,263f-2640,2642-2653,268a-268f,26b3-26bc,2bd3,4dc0-4dff,e000,1f728,1f774",
+      "fstype": 0,
+      "path": "fonts/ttf/RosmarynEsoteric-Regular.ttf",
+      "postscript": [
+        "RosmarynEsoteric-Regular"
+      ],
+      "sha256": "91e0680d4501b00d24713e2a0c673e151ac40d3a7ba72915ddd45736e6ef9212",
+      "size": 23020,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "c72e1a5f076c7e1824a8628d1757e8847347e5f91eb78d6ddc63a27f33d12309",
+      "size": 4352
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "e8cef8451223be31fa0dfedd534eac6ba42b6003da4ae35d50e069d24bccf2a0",
+      "size": 421
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "rosmaryn-esoteric",
+  "upstream": {
+    "allowlist": "rosmaryn-dev-rosmaryn-esoteric-font",
+    "commit": "befeb754194f78680e5151517b5a5f3d983c98eb",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Rosmaryn-Dev/rosmaryn-esoteric-font"
+  },
+  "version": "0.100"
+}

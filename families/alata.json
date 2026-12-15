@@ -1,0 +1,75 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2019 The Alata Project Authors (https://github.com/SorkinType/Alata)",
+  "designer": "Spyros Zevelakis, Eben Sorkin",
+  "family": "Alata",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-ac,ae-148,14a-17e,181,186,189-18a,18e-18f,192,197-199,19c,19f-1a1,1a9,1af-1b1,1b3-1b4,1b7,1c4-1f1,1f3-1f5,1f8-21b,21e-21f,226-233,237,245,253-254,256-257,259,265,268,26a,26f,275,283,28a,28c,292,298,2b9-2bc,2be-2bf,2c6-2cc,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-329,32d-332,335,394,39c,3a9,3b4,3bc,3c0,3c9,e3f,1e00-1e97,1e9e,1ea0-1ef9,2000-200d,2010-2015,2018-201e,2020-2022,2026,202f-2030,2032-2033,2039-203a,203c,2044,2052,205f,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9-20ae,20b1-20b2,20b4-20b5,20b9-20ba,20bc-20bd,2105,2113,2116-2117,2120,2122,2126,212e,2150-2156,2158-215e,2190-2193,2196-2199,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,25cc,25fc,27e8-27e9,a78b-a78d,a7ae,f6c3,fb00-fb04",
+      "fstype": 0,
+      "path": "fonts/otf/Alata-Regular.otf",
+      "postscript": [
+        "Alata-Regular"
+      ],
+      "sha256": "35b21b1bf2dccbb956fd64a13dd3d94f430d0bdad80b313a91662bccb5709091",
+      "size": 298884,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-ac,ae-148,14a-17e,181,186,189-18a,18e-18f,192,197-199,19c,19f-1a1,1a9,1af-1b1,1b3-1b4,1b7,1c4-1f1,1f3-1f5,1f8-21b,21e-21f,226-233,237,245,253-254,256-257,259,265,268,26a,26f,275,283,28a,28c,292,298,2b9-2bc,2be-2bf,2c6-2cc,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-329,32d-332,335,394,39c,3a9,3b4,3bc,3c0,3c9,e3f,1e00-1e97,1e9e,1ea0-1ef9,2000-200d,2010-2015,2018-201e,2020-2022,2026,202f-2030,2032-2033,2039-203a,203c,2044,2052,205f,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9-20ae,20b1-20b2,20b4-20b5,20b9-20ba,20bc-20bd,2105,2113,2116-2117,2120,2122,2126,212e,2150-2156,2158-215e,2190-2193,2196-2199,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,25cc,25fc,27e8-27e9,a78b-a78d,a7ae,f6c3,fb00-fb04",
+      "fstype": 0,
+      "path": "fonts/ttf/Alata-Regular.ttf",
+      "postscript": [
+        "Alata-Regular"
+      ],
+      "sha256": "7b71432a5e2e2409a3583553bc5ce703209a8bce9b2f136ca257ac4c2d3addc4",
+      "size": 349132,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "6393456381841a474e780d67a4aa0e4921e128c0c739feba18e95af778ab4af0",
+      "size": 4382
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "38e97bc2e91ced3ce0ca64b0f8721e233a15595bd48fcb417e780f010de2649b",
+      "size": 592
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "alata",
+  "upstream": {
+    "allowlist": "sorkintype-alata",
+    "commit": "3b051d2a6181deba154717cfd6be409effe32ffa",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/SorkinType/Alata"
+  },
+  "version": "1.005"
+}

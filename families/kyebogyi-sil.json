@@ -1,0 +1,67 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2005 Derived from Kyebogyi SIL by ttfbuilder v0.27",
+  "designer": "",
+  "family": "Kyebogyi SIL",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ff,106-107,10c-10d,111,11e-11f,130-131,141-142,152-153,15e-161,178,17d-17e,192,2c6-2c7,2d8-2dd,3a9,3c0,200b,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,20ac,2122,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,a900-a92f,fb01-fb02",
+      "fstype": 4,
+      "path": "srcs/Kyebogyi_SIL.ttf",
+      "postscript": [
+        "KyebogyiSIL-Regular"
+      ],
+      "sha256": "226249ec9104c34554cc71cf6aeb004df5a9784a0835b594c20a7ea745380a29",
+      "size": 47752,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "9d002d740330800971f238e76be3d97f145130ba30aba204b648964b8ceb8082",
+      "size": 4394
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "853f0af3a39c7d6a07c249fc9cad18542673dea2848e2d898a68ffe6adcf3b1f",
+      "size": 25
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Kyebogyi"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "srcs/Kyebogyi_SIL.ttf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "kyebogyi-sil",
+  "upstream": {
+    "allowlist": "silnrsi-font-kyebogyi",
+    "commit": "ca9d7c5f35434d83bc07bbffd3fede5d85de5a35",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/silnrsi/font-kyebogyi"
+  },
+  "version": "1.00"
+}

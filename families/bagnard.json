@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "SIL Open Font License (OFL)",
+  "designer": "",
+  "family": "Bagnard",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,24,26,28-29,2c-3b,3f-5a,60-7a,a8,ab,b4,b8,bb,c0-cf,d1-d6,d9-dd,e0-ef,f1-f6,f9-fd,ff,131,152-153,178,2c6,2da,2dc,2018-2019,201c-201d,20ac",
+      "fstype": 4,
+      "path": "Bagnard.otf",
+      "postscript": [
+        "Bagnard"
+      ],
+      "sha256": "95491593a08fc09359be2cd9d94a8964782223dbd4058ed45e31e0d48c86ae20",
+      "size": 12928,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "6ce1d6e3d6bc669a2c6c83613d39fffa4556c006701654763a124a3d80ec09f1",
+      "size": 4364
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "Bagnard.otf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "bagnard",
+  "upstream": {
+    "allowlist": "sebsan-bagnard",
+    "commit": "31415d5e03d2088941fecae2c4ea9f2e6ca0446a",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/sebsan/Bagnard"
+  },
+  "version": "1.000"
+}

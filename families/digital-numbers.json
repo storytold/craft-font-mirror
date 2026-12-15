@@ -1,0 +1,68 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2015, Stephan Ahlf (https://github.com/s-a/digital-numbers-font stephan.ahlf@googlemail.com)",
+  "designer": "",
+  "family": "Digital Numbers",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0-ff",
+      "fstype": 0,
+      "path": "demo/fonts/sa-digital-number.ttf",
+      "postscript": [
+        "DigitalNumbers-Regular"
+      ],
+      "sha256": "452944839d0b205464982afa2bed81903476893803218a7585a1847c7f7f4dc2",
+      "size": 22204,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0-ff",
+      "fstype": 0,
+      "path": "dist/DigitalNumbers-Regular.ttf",
+      "postscript": [
+        "DigitalNumbers-Regular"
+      ],
+      "sha256": "de9e0cfb83bc10ac6fad876f35d8f381a3ff07f5ca9925919e9d32f980bc9d49",
+      "size": 20984,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "cdf5fc4014abe91588666a9592ec86200e5a4d743b4b6e05d28d47e850bbe5fa",
+      "size": 4503
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "digital-numbers",
+  "upstream": {
+    "allowlist": "s-a-digital-numbers-font",
+    "commit": "fc06b5e4d2ae12020ac8cb927c88b4dd8b579bea",
+    "kind": "git",
+    "tag": "001.102",
+    "url": "https://github.com/s-a/digital-numbers-font"
+  },
+  "version": "001.102"
+}

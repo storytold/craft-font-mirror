@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "SIL Open Font License (OFL)",
+  "designer": "",
+  "family": "Cotham Sans",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,26,28-29,2c-3b,3f-5d,5f-7e,a8,ab,b4,b8,bb,2c6,2dc,2013-2014,2018-2019,201c-201d,2026,2039-203a,2044,fb01-fb02",
+      "fstype": 4,
+      "path": "CothamSans.otf",
+      "postscript": [
+        "CothamSans"
+      ],
+      "sha256": "030d4479b82e497de5d99a5aedda286a90dd5fe5ebe4d297df47fd35ea8acb27",
+      "size": 9764,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "6ce1d6e3d6bc669a2c6c83613d39fffa4556c006701654763a124a3d80ec09f1",
+      "size": 4364
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "CothamSans.otf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "cotham-sans",
+  "upstream": {
+    "allowlist": "sebsan-cotham",
+    "commit": "eca5c6d0cdaea789e06a3118147c0ecbabe20e94",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/sebsan/Cotham"
+  },
+  "version": "1.000"
+}

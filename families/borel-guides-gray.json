@@ -1,0 +1,88 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2023 The Borel Project Authors (https://github.com/RosaWagner/Borel)",
+  "designer": "Rosalie Wagner",
+  "family": "Borel Guides Gray",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,23,28-3b,3f,41-4d,61-6e,a0",
+      "fstype": 0,
+      "path": "BorelGuides/fonts/ttf/BorelGuidesGray-Bold.ttf",
+      "postscript": [
+        "BorelGuidesGray-Bold"
+      ],
+      "sha256": "68be506fd24deba22e236d901330dbb4ca180d79b1f8eb444bc65c7727804e7c",
+      "size": 48116,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,23,28-3b,3f,41-4d,61-6e,a0",
+      "fstype": 0,
+      "path": "BorelGuides/fonts/ttf/BorelGuidesGray-Light.ttf",
+      "postscript": [
+        "BorelGuidesGray-Light"
+      ],
+      "sha256": "8df826fcb9f76c8ffef2ffa679a7c3b458fe7c65e39ec4446b01161f2a80ec4a",
+      "size": 48136,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,23,28-3b,3f,41-4d,61-6e,a0",
+      "fstype": 0,
+      "path": "BorelGuides/fonts/ttf/BorelGuidesGray-Regular.ttf",
+      "postscript": [
+        "BorelGuidesGray-Regular"
+      ],
+      "sha256": "d9a766936cbdb6580d0d4a50d5791ac8e6b2d069b9f1c05aff1eaf1f9ab62954",
+      "size": 48140,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "a44737231b1272dda0ff794086a02be2967de9a83db7eeb0265007c9667cbd12",
+      "size": 4383
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "e0cc0e7e4768fa274ef5a37b462ffd62f4d9deb06217054c0b012ab41d847aa7",
+      "size": 472
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "borel-guides-gray",
+  "upstream": {
+    "allowlist": "rosawagner-borel",
+    "commit": "68b8266ec6b70c4753b46753c8b103d2ee50b7c8",
+    "kind": "git",
+    "tag": "v1.008",
+    "url": "https://github.com/RosaWagner/Borel"
+  },
+  "version": "1.000"
+}

@@ -1,0 +1,70 @@
+{
+  "categories": [],
+  "copyright": "©2003 Rasmus Andersson",
+  "designer": "",
+  "family": "Hovden Stitch",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-60,7b-7e,a0,a6,ab,ad,b4,bb,c4-c6,c9,d6-d8,dc,df,f7,2c6,2dc-2dd,2010,2013,2022,2039-203a,2044,2212,f000",
+      "fstype": 1,
+      "path": "font-files/HOVDSRG_.TTF",
+      "postscript": [
+        "HovdenStitch"
+      ],
+      "sha256": "ebce1afe3a1aa64d9c74b5616580fb70feab1beb257a9dbcbc490cdc6a997d20",
+      "size": 85264,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-60,7b-7e,a0,a6,ab,ad,b4,bb,c4-c6,c9,d6-d8,dc,df,f7,2c6,2dc-2dd,2013,2022,2039-203a,2044,f000",
+      "copyright": "(C)2003 Rasmus Andersson",
+      "fstype": 8,
+      "path": "font-files/HovdenStitch-Regular.otf",
+      "postscript": [
+        "HovdenStitch-Regular"
+      ],
+      "sha256": "f4a7bb04dc3f323dd0a7002d3aaf4b876ecea45a025dc626bc1b4ce3c0e36246",
+      "size": 29816,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "a27a04f487059649d1cfe392c5f134166700536e41923d523c117837ee56d443",
+      "size": 4357
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fsType differs across the family: {1, 8}; font-files/HOVDSRG_.TTF: fsType 1",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "hovden-stitch",
+  "upstream": {
+    "allowlist": "rsms-hovden-stitch",
+    "commit": "cadfbf97cc1e28b4515ea1e377ff9eda779ff9d2",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/rsms/hovden-stitch"
+  },
+  "version": "Macromedia Fontographer 4.1.5 03‐08‐25"
+}

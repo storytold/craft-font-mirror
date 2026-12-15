@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "SIL Open Font License (OFL)",
+  "designer": "Sebastien Sanfilippo",
+  "family": "Reglo",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-23,26-5a,5c,5e-7a,a1,a8,b4,b7,bf-c0,c2,c8-cb,cf,e0-e2,e8-eb,2c6,2013-2014,2018-2019,201c-201d,2022,2026",
+      "fstype": 4,
+      "path": "Reglo-Bold.otf",
+      "postscript": [
+        "Reglo-Bold"
+      ],
+      "sha256": "fda8d03eb72a3e201580c0160cd2b4626d8c11d94b8f403ba56f3a25115e158e",
+      "size": 9692,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "6ce1d6e3d6bc669a2c6c83613d39fffa4556c006701654763a124a3d80ec09f1",
+      "size": 4364
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "Reglo-Bold.otf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "reglo",
+  "upstream": {
+    "allowlist": "sebsan-reglo",
+    "commit": "3b465388f0b45930e5217edc1fc82c5b6514e80c",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/sebsan/Reglo"
+  },
+  "version": "1.000;PS 001.000;hotconv 1.0.70;makeotf.lib2.5.58329"
+}

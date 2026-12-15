@@ -1,0 +1,58 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "Esa Juhana Lahikainen",
+  "family": "Tie",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,28-29,2c-2e,30-3b,3f,41-5a,61-7a,c4-c5,d6,e4-e5,f6",
+      "fstype": 8,
+      "path": "fonts/Tie-Regular.otf",
+      "postscript": [
+        "Tie-Regular"
+      ],
+      "sha256": "1f4fe3c018e670165260f26248e352847eea558e9eb2d699b310b33c6dac0a76",
+      "size": 7664,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "5537d4d10b76b81b6e8dfd8b644480a4b1efa332fbb0cdb61126c5be781ef7b4",
+      "size": 6554
+    },
+    "name_table": {
+      "id13": "CC0"
+    },
+    "spdx": "CC0-1.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "tie",
+  "upstream": {
+    "allowlist": "thevangelist-tie",
+    "commit": "581a9eda5cbcf661c0975bb099877e5f57fba851",
+    "kind": "git",
+    "tag": "v1.0",
+    "url": "https://github.com/thevangelist/tie"
+  },
+  "version": "1.000;PS 001.000;hotconv 1.0.88;makeotf.lib2.5.64775"
+}

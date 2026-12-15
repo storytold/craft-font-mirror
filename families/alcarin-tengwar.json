@@ -1,0 +1,134 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "Toshi Omagari",
+  "family": "Alcarin Tengwar",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,b7,10fb,200c-200d,204a,2058,205d,25cc,2e2c-2e2d,2e31,e000-e02e,e030-e032,e034,e036-e037,e039-e03d,e040-e05d,e05f-e07d,e082-e087,e090-e095,e100-e109",
+      "fstype": 8,
+      "path": "Fonts Static/AlcarinTengwar-Bold.otf",
+      "postscript": [
+        "AlcarinTengwar-Bold"
+      ],
+      "sha256": "18e07e4aaf416052dde12fc1966f83a37b6e7f093f825b01e3b49b60a5740901",
+      "size": 63632,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,b7,10fb,200c-200d,204a,2058,205d,25cc,2e2c-2e2d,2e31,e000-e02e,e030-e032,e034,e036-e037,e039-e03d,e040-e05d,e05f-e07d,e082-e087,e090-e095,e100-e109",
+      "fstype": 8,
+      "path": "Fonts Static/AlcarinTengwar-Bold.ttf",
+      "postscript": [
+        "AlcarinTengwar-Bold"
+      ],
+      "sha256": "119888490a9ceef4ba373c899eb360b33cf76e7b1712d98428a7f7e292251dc0",
+      "size": 117796,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,b7,10fb,200c-200d,204a,2058,205d,25cc,2e2c-2e2d,2e31,e000-e02e,e030-e032,e034,e036-e037,e039-e03d,e040-e05d,e05f-e07d,e082-e087,e090-e095,e100-e109",
+      "fstype": 8,
+      "path": "Fonts Static/AlcarinTengwar-Regular.otf",
+      "postscript": [
+        "AlcarinTengwar-Regular"
+      ],
+      "sha256": "13d6647bd076371e97190913ff2e4dbea77740bbee9a71070a4c2ce1f5fd35d2",
+      "size": 62308,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,b7,10fb,200c-200d,204a,2058,205d,25cc,2e2c-2e2d,2e31,e000-e02e,e030-e032,e034,e036-e037,e039-e03d,e040-e05d,e05f-e07d,e082-e087,e090-e095,e100-e109",
+      "fstype": 8,
+      "path": "Fonts Static/AlcarinTengwar-Regular.ttf",
+      "postscript": [
+        "AlcarinTengwar-Regular"
+      ],
+      "sha256": "0ff2b1049661933f1122fa075ccf22bc03ff90f06bbdef6d29b36e2499106b34",
+      "size": 119104,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,a0,b7,10fb,200c-200d,204a,2058,205d,25cc,2e2c-2e2d,2e31,e000-e02e,e030-e032,e034,e036-e037,e039-e03d,e040-e05d,e05f-e07d,e082-e087,e090-e095,e100-e109",
+      "fstype": 8,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "Fonts Variable/AlcarinTengwarVF.ttf",
+      "postscript": [
+        "AlcarinTengwar-Regular",
+        "AlcarinTengwar-Regular",
+        "AlcarinTengwar-Bold"
+      ],
+      "sha256": "04f655546d8d12193e0742ec68372df5a83818c09da4b91ca6b3b570363b16ae",
+      "size": 124464,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "3fbe094dd76d6c04725d941a157695bc1892a84f7f53f34c9659fb43198a1086",
+      "size": 4511
+    },
+    "name_table": {
+      "id13": "Open Font License 1.1",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Alcarin"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "alcarin-tengwar",
+  "upstream": {
+    "allowlist": "tosche-alcarin-tengwar",
+    "commit": "a4530d430ea01871b0b0a54d1de218d2ffde0ea5",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Tosche/Alcarin-Tengwar"
+  },
+  "version": "0.83 2 Jul 2023\n- Added hwesta_tinco ligature.\n\n0.82 2 Jul 2023\n- Added missing bottom anchor to silme_harma.\n\n0.81 2 Jul 2023\n- Added secondary bottom anchor to Lambe and Alda to avoid second bottom diacritic to crash.\n- Renamed calma_thuule ligature to harma_tinco; the former was seemingly a misinterpretation.\n\n0.80 : 2 Jul 2023\n- Aligned the macron height in Silme and Aare (was previously higher).\n- Added top and bottom anchors to pusta, double pusta, and triple pusta, allowing them to carry diacritics.\n\n0.70 : 8 Apr 2022\n- Kerned /carrier/tehta/carrier/tehta combinations.\n- Added silme_harma-teng ligature for Old English.\n- Added discretionary ligature support by zerowidthjoiner in addition to the existing dlig feature.\n- Added vowel carrier as below combining mark when followed by zerowidthjoiner.\n- Added Unicode code points to the double acute marks above and below.\n\n0.68 : 7 Jan 2022\n- Set the existing letters to lowercase in anticipation of adding capitals.\n\n0.67 : 6 Jan 2022\n- Set the numerals to RTL (edit: this turned out to have no effect)\n- Set the Rumilian numerals to bidirectional (I don't know if it's exclusively RTL or LTR)\n- Set all diacritics to bidirectional (technically I could have set to RTL to only those used in the numerals, but I wanted to avoid making pockets of exceptions)\n\n0.66 : 5 Jan 2022\n- Hook-shaped tehtar are slightly enlarged for legibility.\n- Silme and reverse silme are slightly thickened for legibility.\n- Numerals with overscores can now be input by typing macron-teng (u+E050) after.\n- Minor glyphs’ codepoints have been fixed (there were typos in the codepoints). Since they go beyond the designated Tengwar table of ConScript’s unofficial Unicode registory, any characters beyond E07F are subject to yet another migration.\n\n0.65 : Jan 2022\n- Added Latin from Noto Serif to make the font appear on macOS.\n\n0.61 : 4 Jan 2022\n- Added Unicode-standard dot punctuations for three-dots and four-dots (⁝ ⁘).\n- silme and reversed silme spaced a little wider.\n- U and O tehta (the hook-shaped diacritics) and acutes have been slightly enlarged.\n\n0.6 : 4 Jan 2022\n- Initial public release."
+}

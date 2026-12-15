@@ -1,0 +1,111 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2001-2010 by the STI Pub Companies, consisting of the American Chemical Society, the American Institute of Physics, the American Mathematical Society, the American Physical Society, Elsevier, Inc., and The Institute of Electrical and Electronic Engineers, Inc. Portions copyright (c) 1998-2003 by MicroPress, Inc. Portions copyright (c) 1990 by Elsevier, Inc. All rights reserved.",
+  "designer": "MicroPress Inc., with final additions and corrections provided by Coen Hoffman, Elsevier (retired)",
+  "family": "STIXIntegralsUp",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,a0,222b-2233,2a0c-2a1c",
+      "fstype": 0,
+      "path": "archive/STIXv1.0.0/Fonts/STIXIntUpBol.otf",
+      "postscript": [
+        "STIXIntegralsUp-Bold"
+      ],
+      "sha256": "8207390ae8ca90db3d3410f9668c9d0b9e6b38c8e36386fe5f5549b8f732df9e",
+      "size": 16924,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20,a0,222b-2233,2a0b-2a1c",
+      "fstype": 0,
+      "path": "archive/STIXv1.0.0/Fonts/STIXIntUpReg.otf",
+      "postscript": [
+        "STIXIntegralsUp-Regular"
+      ],
+      "sha256": "cceab9a94d1e21d7caaeed6dbe9892542f285b2236ab40a16844391b3a1df40f",
+      "size": 16976,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,a0,222b-2233,2a0c-2a1c",
+      "copyright": "Copyright (c) 2001-2011 by the STI Pub Companies, consisting of the American Chemical Society, the American Institute of Physics, the American Mathematical Society, the American Physical Society, Elsevier, Inc., and The Institute of Electrical and Electronic Engineers, Inc. Portions copyright (c) 1998-2003 by MicroPress, Inc. Portions copyright (c) 1990 by Elsevier, Inc. All rights reserved.",
+      "fstype": 0,
+      "path": "archive/STIXv1.1.0/Fonts/STIX-General/STIXIntegralsUp-Bold.otf",
+      "postscript": [
+        "STIXIntegralsUp-Bold"
+      ],
+      "sha256": "835a0736be951f58d6496ea601b72436fa54c2394835c68430ffa9cb60585486",
+      "size": 16576,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20,a0,222b-2233,2a0b-2a1c",
+      "copyright": "Copyright (c) 2001-2011 by the STI Pub Companies, consisting of the American Chemical Society, the American Institute of Physics, the American Mathematical Society, the American Physical Society, Elsevier, Inc., and The Institute of Electrical and Electronic Engineers, Inc. Portions copyright (c) 1998-2003 by MicroPress, Inc. Portions copyright (c) 1990 by Elsevier, Inc. All rights reserved.",
+      "fstype": 0,
+      "path": "archive/STIXv1.1.0/Fonts/STIX-General/STIXIntegralsUp-Regular.otf",
+      "postscript": [
+        "STIXIntegralsUp-Regular"
+      ],
+      "sha256": "ba1b5dc603956384a8e33141efe684a468c78f8371ce059e4c4ba96247171df5",
+      "size": 16856,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "0c8825913b60d858aacdb33c4ca6660a7d64b0d6464702efbb19313f5765861a",
+      "size": 4519
+    },
+    "name_table": {
+      "id13": "As a condition for receiving these fonts at no charge, each person downloading the fonts must agree to some simple license terms. The license is based on the SIL Open Font License <http://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL>. The SIL License is a free and open source license specifically designed for fonts and related software. The basic terms are that the recipient will not remove the copyright and trademark statements from the fonts and that, if the person decides to create a derivative work based on the STIX Fonts but incorporating some changes or enhancements, the derivative work (\"Modified Version\") will carry a different name. The copyright and trademark restrictions are part of the agreement between the STI Pub companies and the typeface designer. The \"renaming\" restriction results from the desire of the STI Pub companies to assure that the STIX Fonts will continue to function in a predictable fashion for all that use them. No copy of one or more of the individual Font typefaces that form the STIX Fonts(TM) set may be sold by itself, but other than this one restriction, licensees are free to sell the fonts either separately or as part of a package that combines other software or fonts with this font set.",
+      "id14": "http://www.stixfonts.org/user_license.html"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "4d458695d7166bc7100bfa3d7936390504304eff7e4defa3d98452d77a6677cb",
+      "size": 484
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "72370ec269d5a7941ab4d45b3057599db771d119e3546ee516ddee8c3bff4204",
+      "size": 42578
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "TM Math"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "stixintegralsup",
+  "upstream": {
+    "allowlist": "stipub-stixfonts",
+    "commit": "744a22a4dd626cd14d75728aef34fc8ad7c85db0",
+    "kind": "git",
+    "tag": "v2.13b171",
+    "url": "https://github.com/stipub/stixfonts"
+  },
+  "version": "1.0.0"
+}

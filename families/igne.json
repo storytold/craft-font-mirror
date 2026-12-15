@@ -1,0 +1,77 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2026 The Igne Project Authors (https://github.com/serkankosemek-maker/igne)",
+  "designer": "Serkan KÖSEMEK",
+  "family": "Igne",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2010-2011,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,20ba,2122,2190-2193,2212",
+      "fstype": 0,
+      "path": "fonts/ttf/Igne-Bold.ttf",
+      "postscript": [
+        "Igne-Bold"
+      ],
+      "sha256": "066cee39c56459fc2693430b127d82c0636badd9434265b2096235b71cb921dc",
+      "size": 227676,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2010-2011,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,20ba,2122,2190-2193,2212",
+      "fstype": 0,
+      "path": "fonts/ttf/Igne-Regular.ttf",
+      "postscript": [
+        "Igne-Regular"
+      ],
+      "sha256": "2100d4146995fd7074ba102164dfadbb3ba4382098518a6633e676a4a1533b05",
+      "size": 232792,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "6a1630213c37140a24c1a57d50bd95cbcf1c3d625c520b68e44cbfdf91cb52be",
+      "size": 4389
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "44c74c647732539f07471b1675af57abe146b1df2a5775deea1df42e13a20da1",
+      "size": 84
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "igne",
+  "upstream": {
+    "allowlist": "serkankosemek-maker-igne",
+    "commit": "b0203431e5b0a9fe4f79d4c9fb9eafad558efcba",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/serkankosemek-maker/igne"
+  },
+  "version": "1.000"
+}

@@ -1,0 +1,123 @@
+{
+  "categories": [],
+  "copyright": "(c) 2020 Karsten Schmidt",
+  "designer": "Karsten Schmidt",
+  "family": "thi.ng",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "2e,3a,41-5a",
+      "fstype": 0,
+      "path": "font/thing-regular-0.0.1.otf",
+      "postscript": [
+        "thi.ngRegular"
+      ],
+      "sha256": "d2e2fcc5057aa32133e81b76050c653ca2fdf06077d131a9eb11d0da895aa3ba",
+      "size": 3628,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "2e,3a,41-5a",
+      "fstype": 0,
+      "path": "font/thing-regular-0.0.2.otf",
+      "postscript": [
+        "thi.ngRegular"
+      ],
+      "sha256": "b387ddb0c632c6d28dced2217957f5cc036cfeb37ced1c8e1f2ed526c2d2ce0c",
+      "size": 3660,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20,28-29,2d-31,3a,3d,41-5b,5d,5f,61-7a",
+      "fstype": 0,
+      "path": "font/thing-regular-0.0.3.otf",
+      "postscript": [
+        "thi.ngRegular"
+      ],
+      "sha256": "4442e087a203622485bc8dc28d3c0a45d860b40fa4a628885792a6ec2dc8f29a",
+      "size": 6380,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20,28-29,2d-31,3a,3d,41-5b,5d,5f,61-7a",
+      "fstype": 0,
+      "path": "font/thing-regular-0.0.4.otf",
+      "postscript": [
+        "thi.ngRegular"
+      ],
+      "sha256": "633b0fc0a7767c2fa762c8116ee572b0d6f07f0c330020c7ff36218d10f06766",
+      "size": 6284,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-23,28-29,2c-3b,3d,41-5b,5d,5f,61-7a",
+      "fstype": 0,
+      "path": "font/thing-regular-0.0.5.otf",
+      "postscript": [
+        "thi.ngRegular"
+      ],
+      "sha256": "c82aa1a82bdafbbe3a5ae92f73a91d6ae9044c7831d14ae952fe9a9e0c2593e3",
+      "size": 7400,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-23,28-29,2c-3e,41-5b,5d,5f,61-7a",
+      "fstype": 0,
+      "path": "font/thing-regular-0.0.6.otf",
+      "postscript": [
+        "thi.ngRegular"
+      ],
+      "sha256": "2ebd78ad0e9cdfc3d1c51a581e66bbf1cbcec1c808cfdb9bb7563dcc1048c78f",
+      "size": 5512,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "size": 11357
+    },
+    "name_table": {
+      "id13": "SIL Open Font License 1.1",
+      "id14": "https://opensource.org/licenses/OFL-1.1"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "font/thing-regular-0.0.1.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; font/thing-regular-0.0.2.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; font/thing-regular-0.0.3.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; font/thing-regular-0.0.4.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; font/thing-regular-0.0.5.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; font/thing-regular-0.0.6.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "thi-ng",
+  "upstream": {
+    "allowlist": "thi-ng-font",
+    "commit": "c1bb6c7013e2fffe11a02e3ec2b1b130dabfc485",
+    "kind": "git",
+    "tag": "0.0.6",
+    "url": "https://github.com/thi-ng/font"
+  },
+  "version": "0.0.1"
+}

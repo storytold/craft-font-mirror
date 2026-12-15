@@ -1,0 +1,67 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2020 by Steve Gigou. All rights reserved.",
+  "designer": "Steve Gigou",
+  "family": "NF Pixels",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7d,a1-a3,a5,a7-a9,ab,ae,b0-b4,b7-bb,bf-cf,d1-dd,df-ef,f1-fd,ff,131,152-153,160-161,178,17e,2c6,2dc,300-303,308,327,2013-2014,2018-201a,201c-201e,2022,2026,2030,2039-203a,20ac,2122,2212,2260",
+      "fstype": 8,
+      "path": "fonts/otf/NFPixels-Regular.otf",
+      "postscript": [
+        "NFPixels-Regular"
+      ],
+      "sha256": "2c00c840fd8eb3dcfc9fd40314d5c4a247c56442da2d079dbf530714ff1de5ce",
+      "size": 15124,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7d,a1-a3,a5,a7-a9,ab,ae,b0-b4,b7-bb,bf-cf,d1-dd,df-ef,f1-fd,ff,131,152-153,160-161,178,17e,2c6,2dc,300-303,308,327,2013-2014,2018-201a,201c-201e,2022,2026,2030,2039-203a,20ac,2122,2212,2260",
+      "fstype": 8,
+      "path": "fonts/ttf/NFPixels-Regular.ttf",
+      "postscript": [
+        "NFPixels-Regular"
+      ],
+      "sha256": "f1e3825b698ba0c31147feef4271614057b4a4c0c66eca95bec8bd4a4e933208",
+      "size": 31328,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "44e95c1fe8b67c743f885a498f863d2b751ffac8e5a2f95b3d60faa83304e461",
+      "size": 4350
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "nf-pixels",
+  "upstream": {
+    "allowlist": "sgigou-nf-pixels",
+    "commit": "a221dc3e562d3687f0b43f869f8586a22af78f97",
+    "kind": "git",
+    "tag": "v0.001",
+    "url": "https://github.com/sgigou/NF-Pixels"
+  },
+  "version": "0.001;hotconv 1.0.109;makeotfexe 2.5.65596"
+}

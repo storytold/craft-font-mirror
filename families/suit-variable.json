@@ -1,0 +1,131 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2022 Sun.",
+  "designer": "Sun; Korean Glyphs from Source Han Sans (Sandoll Communications; Soo-young Jang, Joo-yeon Kang)",
+  "family": "SUIT Variable",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,a0,a5,a9,ad-ae,b0-b3,b6-b7,b9,d7,f7,2015,2018-2019,201c-201d,2025-2026,2032-2033,203b,2074,2081-2084,20a9,20ac,2103,2109,2122,2190-2199,2219,2248,2295-2297,2460-246e,24c3,24d8,25a0-25a1,25a3,25b2-25b3,25b6-25b7,25bc-25bd,25c0-25c1,25c6-25c8,25cb,25ce-25d1,2605-2606,260e-260f,261c-261f,2660-2661,2663,2665,2669-266a,266c,26a0,2713,3008-3011,3014-3015,3131-3163,321c,327c,33a1,33a5,ac00-d7a3,ffe6",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Heavy"
+        }
+      ],
+      "path": "fonts/variable/ttf/SUIT-Variable.ttf",
+      "postscript": [
+        "SUITVariable-Thin",
+        "SUITVariable-Thin",
+        "SUITVariable-ExtraLight",
+        "SUITVariable-Light",
+        "SUITVariable-Regular",
+        "SUITVariable-Medium",
+        "SUITVariable-SemiBold",
+        "SUITVariable-Bold",
+        "SUITVariable-ExtraBold",
+        "SUITVariable-Heavy"
+      ],
+      "sha256": "12e1fea375d27869a686d7432c1e6a38154d394994f5d82ace24f36a7db68333",
+      "size": 1585020,
+      "style": "normal",
+      "weight": 100
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "30d101ee3c35ef629d622d933d261a27b2f60223e0a3b0f36791e569c2b9daa9",
+      "size": 4380
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Hang",
+  "reserved_names": [
+    "SUIT"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/variable/ttf/SUIT-Variable.ttf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "suit-variable",
+  "upstream": {
+    "allowlist": "sun-typeface-suit",
+    "commit": "55118d981336d8fce005eb62888c12c0568ef7b0",
+    "kind": "git",
+    "tag": "v2.0.5",
+    "url": "https://github.com/sun-typeface/SUIT"
+  },
+  "version": "2.040;Glyphs 3.2.3 (3260)"
+}

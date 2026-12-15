@@ -1,0 +1,75 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2025 The BBH Project Authors (https://github.com/Studio-DRAMA/BBH)",
+  "designer": "Studio Drama",
+  "family": "BBH Hegarty",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,a2-a3,a5,a9,ae,b0,b7,d7,f7,2000-200b,2013-2014,2018-201a,201c-201e,2022,2026,2028-2029,202f,205f,20ac,2122,2212",
+      "fstype": 0,
+      "path": "fonts/otf/BBHHegarty-Regular.otf",
+      "postscript": [
+        "BBHHegarty-Regular"
+      ],
+      "sha256": "569ebefbbac88adfcc3f4a52554d33ec08200fb53525f082e637ff77c4811c8d",
+      "size": 25992,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,a2-a3,a5,a9,ae,b0,b7,d7,f7,2000-200b,2013-2014,2018-201a,201c-201e,2022,2026,2028-2029,202f,205f,20ac,2122,2212",
+      "fstype": 0,
+      "path": "fonts/ttf/BBHHegarty-Regular.ttf",
+      "postscript": [
+        "BBHHegarty-Regular"
+      ],
+      "sha256": "34ce60212aa1d835bf44fd61c9fc24092c9e34c1182dd91f2cbf41f69999af21",
+      "size": 28752,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "cd339cc044b8865bb5d6ceac6b65cee6ab527b14be47414d2ed2bcfae2472d70",
+      "size": 4396
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "30fae4014e249126a40bc01aaaa8aad443d200472de9e897affe7c9a4cefc764",
+      "size": 471
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "bbh-hegarty",
+  "upstream": {
+    "allowlist": "studio-drama-bbh",
+    "commit": "5d71932f5bc0e05f0f133c83179f8bd289fc767f",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Studio-DRAMA/BBH"
+  },
+  "version": "1.000"
+}

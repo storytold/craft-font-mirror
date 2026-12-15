@@ -1,0 +1,97 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2001-2011 by the STI Pub Companies, consisting of the American Chemical Society, the American Institute of Physics, the American Mathematical Society, the American Physical Society, Elsevier, Inc., and The Institute of Electrical and Electronic Engineers, Inc.  Portions copyright (c) 1998-2003 by MicroPress, Inc.  Portions copyright (c) 1990 by Elsevier, Inc.  All rights reserved.\nCopyright (c) 2013 The MathJax Consortium",
+  "designer": "MicroPress Inc., with final additions and corrections provided by Coen Hoffman, Elsevier (retired)",
+  "family": "STIX MathJax Shapes",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,a0,2423,25b7,25c1,25ec,e000-e001,e0b0-e0b2,e10e-e10f,e28f-e290,effd-efff",
+      "fstype": 0,
+      "path": "archive/STIXv1.1.1/Fonts/STIX-MathJax/otf/STIXMathJax_Shapes-Bold.otf",
+      "postscript": [
+        "STIXMathJax_Shapes-Bold"
+      ],
+      "sha256": "36f3452b3bd27bfeac4d44e120fd1ac6cfefe42b77067f3725255e8cd63ee83e",
+      "size": 12704,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20,a0,2423,effd-efff",
+      "fstype": 0,
+      "path": "archive/STIXv1.1.1/Fonts/STIX-MathJax/otf/STIXMathJax_Shapes-BoldItalic.otf",
+      "postscript": [
+        "STIXMathJax_Shapes-BoldItalic"
+      ],
+      "sha256": "9b33a53a941fbf386e94971994a9c73a9c5d7194d886d0ce88fe16c7f3126e27",
+      "size": 12204,
+      "style": "italic",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20,a0,2423,2500,2502,2506,2508,250a,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a2-25b1,25b4-25b5,25b7,25ba-25bb,25be-25bf,25c1,25c4-25c9,25cb-25ee,25f0-25ff,2605-2606,2609,260c,260e,2612,2621,2639-2644,2646-2649,2664-2667,2669-266b,267e,2680-2689,26a0,26a5,26aa-26ac,26b2,26e2,2b12-2b4c,2b50-2b54,e000-e002,e099,e0a7-e0b2,e0d7,e0e3,e0e5-e0eb,e0ed-e0ef,e0f1,e104,e10c-e111,e116-e119,e28f-e291,e3c7-e3c8,effd-efff",
+      "fstype": 0,
+      "path": "archive/STIXv1.1.1/Fonts/STIX-MathJax/otf/STIXMathJax_Shapes-Regular.otf",
+      "postscript": [
+        "STIXMathJax_Shapes-Regular"
+      ],
+      "sha256": "9ce50c6879e3ec054d85c3b6ad656df3477e8f42d19115238e707ce68479fd21",
+      "size": 45464,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "archive/STIXv1.1.1/Fonts/STIX-MathJax/OFL.txt",
+      "sha256": "b09d41d953cf61743516ca10c4805a434ef7b739c7643b648bd998bb67c4fc01",
+      "size": 5121
+    },
+    "name_table": {
+      "id13": "As a condition for receiving these fonts at no charge, each person downloading the fonts must agree to some simple license terms. The license is based on the SIL Open Font License <http://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL>. The SIL License is a free and open source license specifically designed for fonts and related software. The basic terms are that the recipient will not remove the copyright and trademark statements from the fonts and that, if the person decides to create a derivative work based on the STIX Fonts but incorporating some changes or enhancements, the derivative work (\"Modified Version\") will carry a different name. The copyright and trademark restrictions are part of the agreement between the STI Pub companies and the typeface designer. The \"renaming\" restriction results from the desire of the STI Pub companies to assure that the STIX Fonts will continue to function in a predictable fashion for all that use them. No copy of one or more of the individual Font typefaces that form the STIX Fonts(TM) set may be sold by itself, but other than this one restriction, licensees are free to sell the fonts either separately or as part of a package that combines other software or fonts with this font set.",
+      "id14": "http://www.stixfonts.org/user_license.html"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "4d458695d7166bc7100bfa3d7936390504304eff7e4defa3d98452d77a6677cb",
+      "size": 484
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "72370ec269d5a7941ab4d45b3057599db771d119e3546ee516ddee8c3bff4204",
+      "size": 42578
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "STIX MathJax",
+    "TM Math"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "stix-mathjax-shapes",
+  "upstream": {
+    "allowlist": "stipub-stixfonts",
+    "commit": "744a22a4dd626cd14d75728aef34fc8ad7c85db0",
+    "kind": "git",
+    "tag": "v2.13b171",
+    "url": "https://github.com/stipub/stixfonts"
+  },
+  "version": "1.1.1"
+}

@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "WOFF Test TTF",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,46,50",
+      "fstype": 4,
+      "path": "testdata/woff2_decoder/roundtrip-hmtx-lsb-001.ttf",
+      "postscript": [
+        "WOFFTestTTF-Regular"
+      ],
+      "sha256": "dce1cef405e00a13be7444b9cfa1742663590fb3e21025ff7581c124318a635a",
+      "size": 3616,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.md",
+      "sha256": "375ceacf38f92020f8896427fbb3e7259c72add31218107c78c692b43ade4f2f",
+      "size": 1075
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "testdata/woff2_decoder/roundtrip-hmtx-lsb-001.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "woff-test-ttf",
+  "upstream": {
+    "allowlist": "tdewolff-font",
+    "commit": "88a7f6b5691888bf23e957963fc9e49ff39dc16d",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/tdewolff/font"
+  },
+  "version": "001.000 2010"
+}

@@ -1,0 +1,77 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Hundar",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-a2,a7-a8,af,b1,b4,b7-b8,bf,17f,192,2c6-2c7,2d0,2d8-2da,2dc,374-375,37e,387,2013-2015,2018-2019,201c-201d,20ab,20b9,2212,2265,fb00-fb04",
+      "fstype": 4,
+      "path": "fonts/otf/Hundar.otf",
+      "postscript": [
+        "Hundar-Regular"
+      ],
+      "sha256": "6bb4ef767251f4e0b0bb58b81e9aad544a6aeb976d7896902601f25aa8745792",
+      "size": 24576,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-a2,a7-a8,af,b1,b4,b7-b8,bf,17f,192,2c6-2c7,2d0,2d8-2da,2dc,374-375,37e,387,2013-2015,2018-2019,201c-201d,20ab,20b9,2212,2265,fb00-fb04",
+      "fstype": 4,
+      "path": "fonts/ttf/Hundar.ttf",
+      "postscript": [
+        "Hundar-Regular"
+      ],
+      "sha256": "0ddf72acf3b5a9d594902750b11b4b7a15607cfcb93fab744f2561349d39970a",
+      "size": 63728,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "2067c8ff92f4508600f9a4f98b1801a6ae34e820d118aeb4080707b167ba41cd",
+      "size": 4409
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "30fae4014e249126a40bc01aaaa8aad443d200472de9e897affe7c9a4cefc764",
+      "size": 471
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/otf/Hundar.otf: fsType 4; fonts/ttf/Hundar.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "hundar",
+  "upstream": {
+    "allowlist": "the-epl-type-foundry-hundar",
+    "commit": "47d897fbed8f756350bfa4fd85dd08eaf0f3da6c",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/The-EPL-Type-Foundry/Hundar"
+  },
+  "version": "0.001"
+}

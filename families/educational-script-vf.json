@@ -1,0 +1,180 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Educational Script VF",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 300,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20,61-63,65-69,6e-6f,72-75,77",
+      "fstype": 8,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "fonts/variable_ttf/EducationalScriptVF-Italic-VF.ttf",
+      "postscript": [
+        "EducationalScriptVF-LightItalic"
+      ],
+      "sha256": "0c57206e0f61917f4dfa2b1ba951921d17489895774ea0eb65d372bbb728bbe6",
+      "size": 8056,
+      "style": "italic",
+      "weight": 300
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 300,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20,61-63,65-69,6e-6f,72-75,77",
+      "fstype": 8,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "img/EducationalScriptVF-Italic-VF-2018-10-24.ttf",
+      "postscript": [
+        "EducationalScriptVF-LightItalic"
+      ],
+      "sha256": "8e7e3f94727d5d5e43c0006cc3d60d6bdf5bd0e66e048f68be8a97a796776628",
+      "size": 8056,
+      "style": "italic",
+      "weight": 300
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 300,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20,61-63,65-69,6e-6f,72-75,77",
+      "fstype": 8,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "img/EducationalScriptVF-Italic-VF-2master.ttf",
+      "postscript": [
+        "EducationalScriptVF-LightItalic"
+      ],
+      "sha256": "3a89dde27b2378e665bd15078a4325a348e8a8690a14274dcddfad4bd0e6770f",
+      "size": 8056,
+      "style": "italic",
+      "weight": 300
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "ad52023c31eaa52e6212e717c93d1c4ef99e9fcd77effbe215362f4089ccaa6c",
+      "size": 4409
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Encode Sans"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "educational-script-vf",
+  "upstream": {
+    "allowlist": "thundernixon-educational-cursive",
+    "commit": "fb383c1cce029df9fd24b58f08f1b5d2c1ff8444",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/thundernixon/educational-cursive"
+  },
+  "version": "1.000"
+}

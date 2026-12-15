@@ -1,0 +1,135 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2023 The Borel Project Authors (https://github.com/RosaWagner/Borel)",
+  "designer": "Rosalie Wagner",
+  "family": "Borel Guides",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,23,28-3b,3f,41-4d,61-6e,a0",
+      "fstype": 0,
+      "path": "BorelGuides/fonts/ttf/BorelGuides-Bold.ttf",
+      "postscript": [
+        "BorelGuides-Bold"
+      ],
+      "sha256": "b82871e36ebf6362bd51f3e1620cd946f04e6f0a28d170a3e54edd5ed470e3d4",
+      "size": 48080,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,23,28-3b,3f,41-4d,61-6e,a0",
+      "fstype": 0,
+      "path": "BorelGuides/fonts/ttf/BorelGuides-Light.ttf",
+      "postscript": [
+        "BorelGuides-Light"
+      ],
+      "sha256": "c3d73fd6d8f352032d7137a2bd07f1a9272acaedc3c2f42a2fa403366c231702",
+      "size": 48100,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,23,28-3b,3f,41-4d,61-6e,a0",
+      "fstype": 0,
+      "path": "BorelGuides/fonts/ttf/BorelGuides-Regular.ttf",
+      "postscript": [
+        "BorelGuides-Regular"
+      ],
+      "sha256": "69a4c50656261943b2a767759a3bca84406dcf25d52bffcf2d798016c0c604bf",
+      "size": 48104,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 700,
+          "min": 300,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-21,23,28-3b,3f,41-4d,61-6e,a0",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "BorelGuides/fonts/variable/BorelGuides[wdth,wght].ttf",
+      "postscript": [
+        "BorelGuides-Light"
+      ],
+      "sha256": "4a3203daaac7bd0ffcb56638bb7531b8e49c5a9736bd60053a750f197aeb4b8f",
+      "size": 15764,
+      "style": "normal",
+      "weight": 300
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "a44737231b1272dda0ff794086a02be2967de9a83db7eeb0265007c9667cbd12",
+      "size": 4383
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "e0cc0e7e4768fa274ef5a37b462ffd62f4d9deb06217054c0b012ab41d847aa7",
+      "size": 472
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "borel-guides",
+  "upstream": {
+    "allowlist": "rosawagner-borel",
+    "commit": "68b8266ec6b70c4753b46753c8b103d2ee50b7c8",
+    "kind": "git",
+    "tag": "v1.008",
+    "url": "https://github.com/RosaWagner/Borel"
+  },
+  "version": "1.000"
+}

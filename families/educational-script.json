@@ -1,0 +1,97 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Educational Script",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a",
+      "fstype": 8,
+      "path": "fonts/round/EducationalScript-Black.ttf",
+      "postscript": [
+        "EducationalScript-Black"
+      ],
+      "sha256": "110cea2c4328178e5c65739b4c775c62c681ee86c8e7fce2841cb6c2ef69828f",
+      "size": 5760,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a",
+      "fstype": 8,
+      "path": "fonts/round/EducationalScript-Bold.ttf",
+      "postscript": [
+        "EducationalScript-Bold"
+      ],
+      "sha256": "e96c3644bf61c29c38c0139150047a5d3b7ce24f0611462f1de0e50c460a5676",
+      "size": 5512,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a",
+      "fstype": 8,
+      "path": "fonts/round/EducationalScript-Light.ttf",
+      "postscript": [
+        "EducationalScript-Light"
+      ],
+      "sha256": "66c20f64901305ec73eab42d0d9117c7612fc5c0af78a5dc45a1e8d49bb9dc31",
+      "size": 4136,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a",
+      "fstype": 8,
+      "path": "fonts/round/EducationalScript-Thin.ttf",
+      "postscript": [
+        "EducationalScript-Thin"
+      ],
+      "sha256": "974ce3aadd47425d36ba90c99aa1b3e310e364c5c3ed32f6cd048cdab8f0b1c0",
+      "size": 4544,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "ad52023c31eaa52e6212e717c93d1c4ef99e9fcd77effbe215362f4089ccaa6c",
+      "size": 4409
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Encode Sans"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "educational-script",
+  "upstream": {
+    "allowlist": "thundernixon-educational-cursive",
+    "commit": "fb383c1cce029df9fd24b58f08f1b5d2c1ff8444",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/thundernixon/educational-cursive"
+  },
+  "version": "1.000"
+}

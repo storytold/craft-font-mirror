@@ -1,0 +1,84 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2001-2010 by the STI Pub Companies, consisting of the American Chemical Society, the American Institute of Physics, the American Mathematical Society, the American Physical Society, Elsevier, Inc., and The Institute of Electrical and Electronic Engineers, Inc. Portions copyright (c) 1998-2003 by MicroPress, Inc. Portions copyright (c) 1990 by Elsevier, Inc. All rights reserved.",
+  "designer": "MicroPress Inc., with final additions and corrections provided by Coen Hoffman, Elsevier (retired)",
+  "family": "STIXSizeFiveSym",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,5f,a0,2c6-2c7,2dc,2f7,302-303,305,30c,330,332,338,203e,20d0-20d1,20d6-20d7,20ec-20ef,23b4-23b5,23dc-23e1",
+      "fstype": 0,
+      "path": "archive/STIXv1.0.0/Fonts/STIXSizFiveSymReg.otf",
+      "postscript": [
+        "STIXSizeFiveSym-Regular"
+      ],
+      "sha256": "f7d4b2d58f6805b94f62947cb9e7f27048174e62868a4dc1342186edf93c8973",
+      "size": 13598,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,5f,a0,2c6-2c7,2dc,2f7,302-303,305,30c,330,332,338,203e,20d0-20d1,20d6-20d7,20ec-20ef,23b4-23b5,23dc-23e1",
+      "copyright": "Copyright (c) 2001-2011 by the STI Pub Companies, consisting of the American Chemical Society, the American Institute of Physics, the American Mathematical Society, the American Physical Society, Elsevier, Inc., and The Institute of Electrical and Electronic Engineers, Inc. Portions copyright (c) 1998-2003 by MicroPress, Inc. Portions copyright (c) 1990 by Elsevier, Inc. All rights reserved.",
+      "fstype": 0,
+      "path": "archive/STIXv1.1.0/Fonts/STIX-General/STIXSizeFiveSym-Regular.otf",
+      "postscript": [
+        "STIXSizeFiveSym-Regular"
+      ],
+      "sha256": "ceea484bfe98f42e48f4b3c0fa7c32d8e20002408c8d2dde7e0044b082f000a8",
+      "size": 13464,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "0c8825913b60d858aacdb33c4ca6660a7d64b0d6464702efbb19313f5765861a",
+      "size": 4519
+    },
+    "name_table": {
+      "id13": "As a condition for receiving these fonts at no charge, each person downloading the fonts must agree to some simple license terms. The license is based on the SIL Open Font License <http://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL>. The SIL License is a free and open source license specifically designed for fonts and related software. The basic terms are that the recipient will not remove the copyright and trademark statements from the fonts and that, if the person decides to create a derivative work based on the STIX Fonts but incorporating some changes or enhancements, the derivative work (\"Modified Version\") will carry a different name. The copyright and trademark restrictions are part of the agreement between the STI Pub companies and the typeface designer. The \"renaming\" restriction results from the desire of the STI Pub companies to assure that the STIX Fonts will continue to function in a predictable fashion for all that use them. No copy of one or more of the individual Font typefaces that form the STIX Fonts(TM) set may be sold by itself, but other than this one restriction, licensees are free to sell the fonts either separately or as part of a package that combines other software or fonts with this font set.",
+      "id14": "http://www.stixfonts.org/user_license.html"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "4d458695d7166bc7100bfa3d7936390504304eff7e4defa3d98452d77a6677cb",
+      "size": 484
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "72370ec269d5a7941ab4d45b3057599db771d119e3546ee516ddee8c3bff4204",
+      "size": 42578
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "TM Math"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "stixsizefivesym",
+  "upstream": {
+    "allowlist": "stipub-stixfonts",
+    "commit": "744a22a4dd626cd14d75728aef34fc8ad7c85db0",
+    "kind": "git",
+    "tag": "v2.13b171",
+    "url": "https://github.com/stipub/stixfonts"
+  },
+  "version": "1.0.0"
+}

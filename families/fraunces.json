@@ -1,9 +1,2935 @@
 {
   "categories": [],
-  "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+  "copyright": "",
   "designer": "",
   "family": "Fraunces",
   "files": [
+    {
+      "axes": [
+        {
+          "max": 1000,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 72,
+          "min": 6,
+          "tag": "opsz"
+        }
+      ],
+      "cmap": "20-21,26,2c,2e,3a-3b,3f,41-45,47-4b,4d-55,57-5a,61-63,65-7a,a0-a1,bf,131,2d9,2018-2019,201c-201d,2026",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wght": 1000
+          },
+          "name": "Black OpMax"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wght": 1000
+          },
+          "name": "Black OpMin"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wght": 100
+          },
+          "name": "Light OpMax"
+        }
+      ],
+      "path": "documentation/family_planning/initial_tests/06_15_19_instanceconsistency/fonts/Fraunces-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMin",
+        "Fraunces-BlackOpMax",
+        "Fraunces-BlackOpMin",
+        "Fraunces-LightOpMax"
+      ],
+      "sha256": "eba49c0758f2379898f508b91d59cd94d6de2a6bc264612c80a08fba9ab371d3",
+      "size": 41816,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 9,
+          "tag": "opsz"
+        },
+        {
+          "max": 1000,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-21,26,2c,2e,3a-3b,3f,41-4b,4d-5a,61-63,65-7a,a0-a1,bf,131,2d9,2018-2019,201c-201d,2026",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "opsz": 144,
+            "wght": 1000
+          },
+          "name": "Black OpMax"
+        },
+        {
+          "coordinates": {
+            "opsz": 9,
+            "wght": 1000
+          },
+          "name": "Black OpMin"
+        },
+        {
+          "coordinates": {
+            "opsz": 144,
+            "wght": 100
+          },
+          "name": "Light OpMax"
+        },
+        {
+          "coordinates": {
+            "opsz": 144,
+            "wght": 380
+          },
+          "name": "Regular OpMax"
+        },
+        {
+          "coordinates": {
+            "opsz": 9,
+            "wght": 380
+          },
+          "name": "Regular OpMin"
+        }
+      ],
+      "path": "documentation/proofs/190730/fonts/Fraunces-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMin",
+        "Fraunces-BlackOpMax",
+        "Fraunces-BlackOpMin",
+        "Fraunces-LightOpMax",
+        "Fraunces-RegularOpMax",
+        "Fraunces-RegularOpMin"
+      ],
+      "sha256": "f311c673aade0fb359cf3a5e9a4ba0d86fec532d8a35427f91ba0ba122e9835f",
+      "size": 42724,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 9,
+          "tag": "opsz"
+        },
+        {
+          "max": 100,
+          "min": 1,
+          "tag": "goof"
+        },
+        {
+          "max": 1000,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-21,26,2c,2e,3a-3b,3f,41-4b,4d-5a,61-63,65-7a,a0-a1,bf,131,2d9,2018-2019,201c-201d,2026",
+      "fstype": 4,
+      "path": "documentation/proofs/190802/fonts/Fraunces_GoofyAxis-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMinGoofMin"
+      ],
+      "sha256": "76ca4fdeff6ac529cea21c32875b0bfd5e4a29b5f7ba2fff3859646d74225896",
+      "size": 75224,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 9,
+          "tag": "opsz"
+        },
+        {
+          "max": 1000,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-21,26,2c,2e,3a-3b,3f,41-4b,4d-5a,61-63,65-7a,a0-a1,bf,131,2d9,2018-2019,201c-201d,2026",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "opsz": 144,
+            "wght": 1000
+          },
+          "name": "Black OpMax"
+        },
+        {
+          "coordinates": {
+            "opsz": 9,
+            "wght": 1000
+          },
+          "name": "Black OpMin"
+        },
+        {
+          "coordinates": {
+            "opsz": 144,
+            "wght": 100
+          },
+          "name": "Light OpMax"
+        },
+        {
+          "coordinates": {
+            "opsz": 144,
+            "wght": 380
+          },
+          "name": "Regular OpMax"
+        },
+        {
+          "coordinates": {
+            "opsz": 9,
+            "wght": 380
+          },
+          "name": "Regular OpMin"
+        }
+      ],
+      "path": "documentation/proofs/190805/fonts/Fraunces-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMin",
+        "Fraunces-BlackOpMax",
+        "Fraunces-BlackOpMin",
+        "Fraunces-LightOpMax",
+        "Fraunces-RegularOpMax",
+        "Fraunces-RegularOpMin"
+      ],
+      "sha256": "99119eb8f0059f4038b9515586a74e475703ced8b8d7004f505358db91c84b03",
+      "size": 42748,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 9,
+          "tag": "opsz"
+        },
+        {
+          "max": 100,
+          "min": 1,
+          "tag": "goof"
+        },
+        {
+          "max": 1000,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-21,26,2c,2e,3a-3b,3f,41-4b,4d-5a,61-63,65-7a,a0-a1,bf,131,2d9,2018-2019,201c-201d,2026",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "goof": 100,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "Regular OpMin GoofMax"
+        },
+        {
+          "coordinates": {
+            "goof": 100,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "Regular OpMax GoofMax"
+        }
+      ],
+      "path": "documentation/proofs/190808/fonts/Fraunces_GoofyAxis-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMinGoofMin",
+        "Fraunces-RegularOpMinGoofMax",
+        "Fraunces-RegularOpMaxGoofMax"
+      ],
+      "sha256": "07fc5654f931df6fe61db2e8d9dad5c5255005f594ad45d6b9a7d36313f51f2d",
+      "size": 74480,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 9,
+          "tag": "opsz"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "WONK"
+        }
+      ],
+      "cmap": "20-21,26,2c,2e,3a-3b,3f,41-5a,61-7a,a0-a1,bf,2026",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 900
+          },
+          "name": "Black OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 900
+          },
+          "name": "Black OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 100
+          },
+          "name": "Light OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "Regular OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "Regular OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 100
+          },
+          "name": "Light OpMin"
+        }
+      ],
+      "path": "documentation/proofs/190903/fonts/Fraunces-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMin",
+        "Fraunces-BlackOpMax",
+        "Fraunces-BlackOpMin",
+        "Fraunces-LightOpMax",
+        "Fraunces-RegularOpMin",
+        "Fraunces-RegularOpMax",
+        "Fraunces-LightOpMin"
+      ],
+      "sha256": "41eb84155136cb11c59a5bcfdb3de99858f0bfda5d9944dcc8e0bc1cd966bcf5",
+      "size": 50364,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 9,
+          "tag": "opsz"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "WONK"
+        }
+      ],
+      "cmap": "20-22,26-29,2c-3b,3f,41-5d,61-7d,a0-a1,ab,bb,bf,2013-2014,2018-2019,201c-201d,2026,203a",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 900
+          },
+          "name": "Black OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 900
+          },
+          "name": "Black OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 100
+          },
+          "name": "Light OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "Regular OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "Regular OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 100
+          },
+          "name": "Light OpMin"
+        }
+      ],
+      "path": "documentation/proofs/190913/fonts/Fraunces-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMin",
+        "Fraunces-BlackOpMax",
+        "Fraunces-BlackOpMin",
+        "Fraunces-LightOpMax",
+        "Fraunces-RegularOpMin",
+        "Fraunces-RegularOpMax",
+        "Fraunces-LightOpMin"
+      ],
+      "sha256": "7e56145a6f4c43722a77eab57df3561a625803a30ce5a2086da299a928f469de",
+      "size": 61032,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 9,
+          "tag": "opsz"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "WONK"
+        }
+      ],
+      "cmap": "20-22,26-29,2c-3b,3f,41-5d,5f,61-7d,a0-a1,ab,bb,bf,2013-2014,2018-2019,201c-201d,2026,2039-203a",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 900
+          },
+          "name": "Black OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 900
+          },
+          "name": "Black OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 100
+          },
+          "name": "Light OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "Regular OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "Regular OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 100
+          },
+          "name": "Light OpMin"
+        }
+      ],
+      "path": "documentation/proofs/190917/fonts/Fraunces-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMin",
+        "Fraunces-BlackOpMax",
+        "Fraunces-BlackOpMin",
+        "Fraunces-LightOpMax",
+        "Fraunces-RegularOpMin",
+        "Fraunces-RegularOpMax",
+        "Fraunces-LightOpMin"
+      ],
+      "sha256": "97f6577920df47763967eac485d74ed9d50539ab591081524c00e8ed72460daa",
+      "size": 61384,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 9,
+          "tag": "opsz"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "WONK"
+        }
+      ],
+      "cmap": "20-22,26-29,2c-3b,3f,41-5d,5f,61-7d,a0-a1,ab,bb,bf,2013-2014,2018-2019,201c-201d,2026,2039-203a",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 900
+          },
+          "name": "Black OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 900
+          },
+          "name": "Black OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 100
+          },
+          "name": "Light OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "Regular OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "Regular OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 100
+          },
+          "name": "Light OpMin"
+        }
+      ],
+      "path": "documentation/proofs/190923/fonts/Fraunces-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMin",
+        "Fraunces-BlackOpMax",
+        "Fraunces-BlackOpMin",
+        "Fraunces-LightOpMax",
+        "Fraunces-RegularOpMin",
+        "Fraunces-RegularOpMax",
+        "Fraunces-LightOpMin"
+      ],
+      "sha256": "fa99f3bf5f4cd301dabbe89f479b8f490b5daf356cd78b6d9dd7107d8e073832",
+      "size": 61396,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 9,
+          "tag": "opsz"
+        },
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "wght"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "WONK"
+        }
+      ],
+      "cmap": "20-22,26-29,2c-3b,3f,41-5d,5f,61-7d,a0-a1,ab,bb,bf,2013-2014,2018-2019,201c-201d,2026,2039-203a",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 1000
+          },
+          "name": "Black OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 1000
+          },
+          "name": "Black OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 1000
+          },
+          "name": "Black OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 815.38
+          },
+          "name": "Bold OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 815.38
+          },
+          "name": "Bold OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 815.38
+          },
+          "name": "Bold OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 630.77
+          },
+          "name": "Semibold OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 630.77
+          },
+          "name": "Semibold OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 630.77
+          },
+          "name": "Semibold OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "Regular OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 400
+          },
+          "name": "Regular OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "Regular OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 200
+          },
+          "name": "Light OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 200
+          },
+          "name": "Light OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 200
+          },
+          "name": "Light OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 0
+          },
+          "name": "Thin OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 0
+          },
+          "name": "Thin OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 0
+          },
+          "name": "Thin OpMin"
+        }
+      ],
+      "path": "documentation/proofs/190930/fonts/Fraunces_SpecimenInstances-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMin",
+        "Fraunces-BlackOpMax",
+        "Fraunces-BlackOpMid",
+        "Fraunces-BlackOpMin",
+        "Fraunces-BoldOpMax",
+        "Fraunces-BoldOpMid",
+        "Fraunces-BoldOpMin",
+        "Fraunces-SemiboldOpMax",
+        "Fraunces-SemiboldOpMid",
+        "Fraunces-SemiboldOpMin",
+        "Fraunces-RegularOpMax",
+        "Fraunces-RegularOpMid",
+        "Fraunces-RegularOpMin",
+        "Fraunces-LightOpMax",
+        "Fraunces-LightOpMid",
+        "Fraunces-LightOpMin",
+        "Fraunces-ThinOpMax",
+        "Fraunces-ThinOpMid",
+        "Fraunces-ThinOpMin"
+      ],
+      "sha256": "3968c8443988e324c5404795e35ce941526e144c7ecb2bcac00bce1dea9cf658",
+      "size": 62964,
+      "style": "normal",
+      "weight": 0
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 9,
+          "tag": "opsz"
+        },
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "wght"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "WONK"
+        }
+      ],
+      "cmap": "20-22,26-29,2c-3b,3f,41-5d,5f,61-7d,a0-a1,ab,bb,bf,2013-2014,2018-2019,201c-201d,2026,2039-203a",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 1000
+          },
+          "name": "Black OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 1000
+          },
+          "name": "Black OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 1000
+          },
+          "name": "Black OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 815.38
+          },
+          "name": "Bold OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 815.38
+          },
+          "name": "Bold OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 815.38
+          },
+          "name": "Bold OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 630.77
+          },
+          "name": "Semibold OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 630.77
+          },
+          "name": "Semibold OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 630.77
+          },
+          "name": "Semibold OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "Regular OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 400
+          },
+          "name": "Regular OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "Regular OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 200
+          },
+          "name": "Light OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 200
+          },
+          "name": "Light OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 200
+          },
+          "name": "Light OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 0
+          },
+          "name": "Thin OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 0
+          },
+          "name": "Thin OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 0
+          },
+          "name": "Thin OpMin"
+        }
+      ],
+      "path": "documentation/proofs/191003/fonts/Fraunces-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMin",
+        "Fraunces-BlackOpMax",
+        "Fraunces-BlackOpMid",
+        "Fraunces-BlackOpMin",
+        "Fraunces-BoldOpMax",
+        "Fraunces-BoldOpMid",
+        "Fraunces-BoldOpMin",
+        "Fraunces-SemiboldOpMax",
+        "Fraunces-SemiboldOpMid",
+        "Fraunces-SemiboldOpMin",
+        "Fraunces-RegularOpMax",
+        "Fraunces-RegularOpMid",
+        "Fraunces-RegularOpMin",
+        "Fraunces-LightOpMax",
+        "Fraunces-LightOpMid",
+        "Fraunces-LightOpMin",
+        "Fraunces-ThinOpMax",
+        "Fraunces-ThinOpMid",
+        "Fraunces-ThinOpMin"
+      ],
+      "sha256": "2b99c8e129783e2c136501cea8d6e402d75168810ea6868e927dba653ab92947",
+      "size": 62800,
+      "style": "normal",
+      "weight": 0
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 9,
+          "tag": "opsz"
+        },
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "wght"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "WONK"
+        }
+      ],
+      "cmap": "20-22,26-29,2c-3b,3f,41-5d,5f,61-7d,a0-a1,ab,bb,bf,2013-2014,2018-2019,201c-201d,2026,2039-203a",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 1000
+          },
+          "name": "Black OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 1000
+          },
+          "name": "Black OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 1000
+          },
+          "name": "Black OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 815.38
+          },
+          "name": "Bold OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 815.38
+          },
+          "name": "Bold OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 815.38
+          },
+          "name": "Bold OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 630.77
+          },
+          "name": "Semibold OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 630.77
+          },
+          "name": "Semibold OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 630.77
+          },
+          "name": "Semibold OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "Regular OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 400
+          },
+          "name": "Regular OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "Regular OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 200
+          },
+          "name": "Light OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 200
+          },
+          "name": "Light OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 200
+          },
+          "name": "Light OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 0
+          },
+          "name": "Thin OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 0
+          },
+          "name": "Thin OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 0
+          },
+          "name": "Thin OpMin"
+        }
+      ],
+      "path": "documentation/proofs/191007/fonts/Fraunces-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMin",
+        "Fraunces-BlackOpMax",
+        "Fraunces-BlackOpMid",
+        "Fraunces-BlackOpMin",
+        "Fraunces-BoldOpMax",
+        "Fraunces-BoldOpMid",
+        "Fraunces-BoldOpMin",
+        "Fraunces-SemiboldOpMax",
+        "Fraunces-SemiboldOpMid",
+        "Fraunces-SemiboldOpMin",
+        "Fraunces-RegularOpMax",
+        "Fraunces-RegularOpMid",
+        "Fraunces-RegularOpMin",
+        "Fraunces-LightOpMax",
+        "Fraunces-LightOpMid",
+        "Fraunces-LightOpMin",
+        "Fraunces-ThinOpMax",
+        "Fraunces-ThinOpMid",
+        "Fraunces-ThinOpMin"
+      ],
+      "sha256": "23c26482a6f8379559f41a7070feb804a2c6005f252ce966c90460575ce33221",
+      "size": 62896,
+      "style": "normal",
+      "weight": 0
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 9,
+          "tag": "opsz"
+        },
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "wght"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "WONK"
+        }
+      ],
+      "cmap": "20-22,26-29,2c-3b,3f,41-5d,5f,61-7d,a0-a1,ab,bb,bf,2013-2014,2018-2019,201c-201d,2026,2039-203a",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 1000
+          },
+          "name": "Black OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 1000
+          },
+          "name": "Black OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 1000
+          },
+          "name": "Black OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 815.38
+          },
+          "name": "Bold OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 815.38
+          },
+          "name": "Bold OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 815.38
+          },
+          "name": "Bold OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 630.77
+          },
+          "name": "Semibold OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 630.77
+          },
+          "name": "Semibold OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 630.77
+          },
+          "name": "Semibold OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "Regular OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 400
+          },
+          "name": "Regular OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "Regular OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 200
+          },
+          "name": "Light OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 200
+          },
+          "name": "Light OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 200
+          },
+          "name": "Light OpMin"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 0
+          },
+          "name": "Thin OpMax"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 0
+          },
+          "name": "Thin OpMid"
+        },
+        {
+          "coordinates": {
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 0
+          },
+          "name": "Thin OpMin"
+        }
+      ],
+      "path": "documentation/proofs/191007/fonts/FrauncesItalic-VF.ttf",
+      "postscript": [
+        "Fraunces-ItalicLightOpMin",
+        "FrauncesItalic-BlackOpMax",
+        "FrauncesItalic-BlackOpMid",
+        "FrauncesItalic-BlackOpMin",
+        "FrauncesItalic-BoldOpMax",
+        "FrauncesItalic-BoldOpMid",
+        "FrauncesItalic-BoldOpMin",
+        "FrauncesItalic-SemiboldOpMax",
+        "FrauncesItalic-SemiboldOpMid",
+        "FrauncesItalic-SemiboldOpMin",
+        "FrauncesItalic-RegularOpMax",
+        "FrauncesItalic-RegularOpMid",
+        "FrauncesItalic-RegularOpMin",
+        "FrauncesItalic-LightOpMax",
+        "FrauncesItalic-LightOpMid",
+        "FrauncesItalic-LightOpMin",
+        "FrauncesItalic-ThinOpMax",
+        "FrauncesItalic-ThinOpMid",
+        "FrauncesItalic-ThinOpMin"
+      ],
+      "sha256": "cbdfadaba65d3b6c140372d3c24d330d5317cdbf5974bec6953c21801daa88f8",
+      "size": 70916,
+      "style": "normal",
+      "weight": 0
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 9,
+          "tag": "opsz"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "GOOF"
+        },
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "wght"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "WONK"
+        }
+      ],
+      "cmap": "20-22,26-29,2c-3b,3f,41-5d,5f,61-7d,a0-a1,ab,bb,bf,2013-2014,2018-2019,201c-201d,2026,2039-203a",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 1000
+          },
+          "name": "Black OpMax GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 1000
+          },
+          "name": "Black OpMid GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 1000
+          },
+          "name": "Black OpMin GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 800
+          },
+          "name": "Bold OpMax GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 800
+          },
+          "name": "Bold OpMid GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 800
+          },
+          "name": "Bold OpMin GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 600
+          },
+          "name": "Semibold OpMax GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 600
+          },
+          "name": "Semibold OpMid GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 600
+          },
+          "name": "Semibold OpMin GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "Regular OpMax GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 400
+          },
+          "name": "Regular OpMid GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "Regular OpMin GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 200
+          },
+          "name": "Light OpMax GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 200
+          },
+          "name": "Light OpMid GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 200
+          },
+          "name": "Light OpMin GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 0
+          },
+          "name": "Thin OpMax GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 0
+          },
+          "name": "Thin OpMid GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 0
+          },
+          "name": "Thin OpMin GoofyMin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 1000
+          },
+          "name": "Black OpMax GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 1000
+          },
+          "name": "Black OpMid GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 1000
+          },
+          "name": "Black OpMin GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 800
+          },
+          "name": "Bold OpMax GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 800
+          },
+          "name": "Bold OpMid GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 800
+          },
+          "name": "Bold OpMin GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 600
+          },
+          "name": "Semibold OpMax GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 600
+          },
+          "name": "Semibold OpMid GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 600
+          },
+          "name": "Semibold OpMin GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "Regular OpMax GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 400
+          },
+          "name": "Regular OpMid GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "Regular OpMin GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 200
+          },
+          "name": "Light OpMax GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 200
+          },
+          "name": "Light OpMid GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 200
+          },
+          "name": "Light OpMin GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 0
+          },
+          "name": "Thin OpMax GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 0
+          },
+          "name": "Thin OpMid GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 0
+          },
+          "name": "Thin OpMin GoofyMax"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 1000
+          },
+          "name": "Black OpMax GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 1000
+          },
+          "name": "Black OpMid GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 1000
+          },
+          "name": "Black OpMin GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 800
+          },
+          "name": "Bold OpMax GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 800
+          },
+          "name": "Bold OpMid GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 800
+          },
+          "name": "Bold OpMin GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 600
+          },
+          "name": "Semibold OpMax GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 600
+          },
+          "name": "Semibold OpMid GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 600
+          },
+          "name": "Semibold OpMin GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "Regular OpMax GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 400
+          },
+          "name": "Regular OpMid GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "Regular OpMin GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 200
+          },
+          "name": "Light OpMax GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 200
+          },
+          "name": "Light OpMid GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 200
+          },
+          "name": "Light OpMin GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 0
+          },
+          "name": "Thin OpMax GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 24,
+            "wght": 0
+          },
+          "name": "Thin OpMid GoofyMid"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 0
+          },
+          "name": "Thin OpMin GoofyMid"
+        }
+      ],
+      "path": "documentation/proofs/191017/fonts/Fraunces_GoofyAxis-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMin",
+        "Fraunces-BlackOpMaxGoofyMin",
+        "Fraunces-BlackOpMidGoofyMin",
+        "Fraunces-BlackOpMinGoofyMin",
+        "Fraunces-BoldOpMaxGoofyMin",
+        "Fraunces-BoldOpMidGoofyMin",
+        "Fraunces-BoldOpMinGoofyMin",
+        "Fraunces-SemiboldOpMaxGoofyMin",
+        "Fraunces-SemiboldOpMidGoofyMin",
+        "Fraunces-SemiboldOpMinGoofyMin",
+        "Fraunces-RegularOpMaxGoofyMin",
+        "Fraunces-RegularOpMidGoofyMin",
+        "Fraunces-RegularOpMinGoofyMin",
+        "Fraunces-LightOpMaxGoofyMin",
+        "Fraunces-LightOpMidGoofyMin",
+        "Fraunces-LightOpMinGoofyMin",
+        "Fraunces-ThinOpMaxGoofyMin",
+        "Fraunces-ThinOpMidGoofyMin",
+        "Fraunces-ThinOpMinGoofyMin",
+        "Fraunces-BlackOpMaxGoofyMax",
+        "Fraunces-BlackOpMidGoofyMax",
+        "Fraunces-BlackOpMinGoofyMax",
+        "Fraunces-BoldOpMaxGoofyMax",
+        "Fraunces-BoldOpMidGoofyMax",
+        "Fraunces-BoldOpMinGoofyMax",
+        "Fraunces-SemiboldOpMaxGoofyMax",
+        "Fraunces-SemiboldOpMidGoofyMax",
+        "Fraunces-SemiboldOpMinGoofyMax",
+        "Fraunces-RegularOpMaxGoofyMax",
+        "Fraunces-RegularOpMidGoofyMax",
+        "Fraunces-RegularOpMinGoofyMax",
+        "Fraunces-LightOpMaxGoofyMax",
+        "Fraunces-LightOpMidGoofyMax",
+        "Fraunces-LightOpMinGoofyMax",
+        "Fraunces-ThinOpMaxGoofyMax",
+        "Fraunces-ThinOpMidGoofyMax",
+        "Fraunces-ThinOpMinGoofyMax",
+        "Fraunces-BlackOpMaxGoofyMid",
+        "Fraunces-BlackOpMidGoofyMid",
+        "Fraunces-BlackOpMinGoofyMid",
+        "Fraunces-BoldOpMaxGoofyMid",
+        "Fraunces-BoldOpMidGoofyMid",
+        "Fraunces-BoldOpMinGoofyMid",
+        "Fraunces-SemiboldOpMaxGoofyMid",
+        "Fraunces-SemiboldOpMidGoofyMid",
+        "Fraunces-SemiboldOpMinGoofyMid",
+        "Fraunces-RegularOpMaxGoofyMid",
+        "Fraunces-RegularOpMidGoofyMid",
+        "Fraunces-RegularOpMinGoofyMid",
+        "Fraunces-LightOpMaxGoofyMid",
+        "Fraunces-LightOpMidGoofyMid",
+        "Fraunces-LightOpMinGoofyMid",
+        "Fraunces-ThinOpMaxGoofyMid",
+        "Fraunces-ThinOpMidGoofyMid",
+        "Fraunces-ThinOpMinGoofyMid"
+      ],
+      "sha256": "5ca98cf3b6a2f9b6d6751c62627d2290903b1c68c47eaaa4b0b695e6a92c108c",
+      "size": 116924,
+      "style": "normal",
+      "weight": 0
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 9,
+          "tag": "opsz"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "GOOF"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "WONK"
+        }
+      ],
+      "cmap": "20-7e,a0-ef,f1-103,105-117,11a-11c,11e,120,122,124-126,128-12d,12f-132,134-141,143-148,14a-166,168-17e,18f,192,1a0-1a1,1b0,1c7-1cc,1d9-1da,1e6,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 100
+          },
+          "name": "9 G0 Thin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 300
+          },
+          "name": "9 G0 Light"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "9 G0 Regular"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 600
+          },
+          "name": "9 G0 Semibold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 700
+          },
+          "name": "9 G0 Bold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 900
+          },
+          "name": "9 G0 Black"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 100
+          },
+          "name": "9 G50 Thin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 300
+          },
+          "name": "9 G50 Light"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "9 G50 Regular"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 600
+          },
+          "name": "9 G50 Semibold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 700
+          },
+          "name": "9 G50 Bold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 900
+          },
+          "name": "9 G50 Black"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 100
+          },
+          "name": "9 G100 Thin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 300
+          },
+          "name": "9 G100 Light"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 400
+          },
+          "name": "9 G100 Regular"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 600
+          },
+          "name": "9 G100 Semibold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 700
+          },
+          "name": "9 G100 Bold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 9,
+            "wght": 900
+          },
+          "name": "9 G100 Black"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 100
+          },
+          "name": "72 G0 Thin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 300
+          },
+          "name": "72 G0 Light"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 400
+          },
+          "name": "72 G0 Regular"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 600
+          },
+          "name": "72 G0 Semibold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 700
+          },
+          "name": "72 G0 Bold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 900
+          },
+          "name": "72 G0 Black"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 100
+          },
+          "name": "72 G50 Thin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 300
+          },
+          "name": "72 G50 Light"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 400
+          },
+          "name": "72 G50 Regular"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 600
+          },
+          "name": "72 G50 Semibold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 700
+          },
+          "name": "72 G50 Bold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 900
+          },
+          "name": "72 G50 Black"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 100
+          },
+          "name": "72 G100 Thin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 300
+          },
+          "name": "72 G100 Light"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 400
+          },
+          "name": "72 G100 Regular"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 600
+          },
+          "name": "72 G100 Semibold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 700
+          },
+          "name": "72 G100 Bold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 72,
+            "wght": 900
+          },
+          "name": "72 G100 Black"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 100
+          },
+          "name": "144 G0 Thin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 300
+          },
+          "name": "144 G0 Light"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "144 G0 Regular"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 600
+          },
+          "name": "144 G0 Semibold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 700
+          },
+          "name": "144 G0 Bold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 0,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 900
+          },
+          "name": "144 G0 Black"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 100
+          },
+          "name": "144 G50 Thin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 300
+          },
+          "name": "144 G50 Light"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "144 G50 Regular"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 600
+          },
+          "name": "144 G50 Semibold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 700
+          },
+          "name": "144 G50 Bold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 50,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 900
+          },
+          "name": "144 G50 Black"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 100
+          },
+          "name": "144 G100 Thin"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 300
+          },
+          "name": "144 G100 Light"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 400
+          },
+          "name": "144 G100 Regular"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 600
+          },
+          "name": "144 G100 Semibold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 700
+          },
+          "name": "144 G100 Bold"
+        },
+        {
+          "coordinates": {
+            "GOOF": 100,
+            "WONK": 0.5,
+            "opsz": 144,
+            "wght": 900
+          },
+          "name": "144 G100 Black"
+        }
+      ],
+      "path": "documentation/proofs/191213/fonts/Fraunces-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMinGoofyMin",
+        "Fraunces9G0-Thin",
+        "Fraunces9G0-Light",
+        "Fraunces9G0-Regular",
+        "Fraunces9G0-Semibold",
+        "Fraunces9G0-Bold",
+        "Fraunces9G0-Black",
+        "Fraunces9G50-Thin",
+        "Fraunces9G50-Light",
+        "Fraunces9G50-Regular",
+        "Fraunces9G50-Semibold",
+        "Fraunces9G50-Bold",
+        "Fraunces9G50-Black",
+        "Fraunces9G100-Thin",
+        "Fraunces9G100-Light",
+        "Fraunces9G100-Regular",
+        "Fraunces9G100-Semibold",
+        "Fraunces9G100-Bold",
+        "Fraunces9G100-Black",
+        "Fraunces72G0-Thin",
+        "Fraunces72G0-Light",
+        "Fraunces72G0-Regular",
+        "Fraunces72G0-Semibold",
+        "Fraunces72G0-Bold",
+        "Fraunces72G0-Black",
+        "Fraunces72G50-Thin",
+        "Fraunces72G50-Light",
+        "Fraunces72G50-Regular",
+        "Fraunces72G50-Semibold",
+        "Fraunces72G50-Bold",
+        "Fraunces72G50-Black",
+        "Fraunces72G100-Thin",
+        "Fraunces72G100-Light",
+        "Fraunces72G100-Regular",
+        "Fraunces72G100-Semibold",
+        "Fraunces72G100-Bold",
+        "Fraunces72G100-Black",
+        "Fraunces144G0-Thin",
+        "Fraunces144G0-Light",
+        "Fraunces144G0-Regular",
+        "Fraunces144G0-Semibold",
+        "Fraunces144G0-Bold",
+        "Fraunces144G0-Black",
+        "Fraunces144G50-Thin",
+        "Fraunces144G50-Light",
+        "Fraunces144G50-Regular",
+        "Fraunces144G50-Semibold",
+        "Fraunces144G50-Bold",
+        "Fraunces144G50-Black",
+        "Fraunces144G100-Thin",
+        "Fraunces144G100-Light",
+        "Fraunces144G100-Regular",
+        "Fraunces144G100-Semibold",
+        "Fraunces144G100-Bold",
+        "Fraunces144G100-Black"
+      ],
+      "sha256": "da3b759d9293d508de484e8f7ef190784f494ede1b68a59ffebb0b5816b8638c",
+      "size": 352408,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/191216/Fraunces Generated Masters Proof Folder/Document fonts/tmp30a6cf1t.otf",
+      "postscript": [
+        "Fraunces-BlackOpMinGoofyMin"
+      ],
+      "sha256": "1855d38f9c798816916f7adeafc25f646951749ade12b8a448c23a765936bd7d",
+      "size": 134740,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/191216/Fraunces Generated Masters Proof Folder/Document fonts/tmp_z7xasub.otf",
+      "postscript": [
+        "Fraunces-BlackOpMaxGoofyMax"
+      ],
+      "sha256": "420fc1e39db756d8ba068a6435466eaa6c09db312bbef1a424e8353a38b64f17",
+      "size": 130948,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/191216/Fraunces Generated Masters Proof Folder/Document fonts/tmpxwjak21t.otf",
+      "postscript": [
+        "Fraunces-LightOpMinGoofyMin"
+      ],
+      "sha256": "877b775b48be420b7c19c6b08b441d7988bcb16d962ff175d595cd2456642e34",
+      "size": 135576,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200106/Document fonts/Fraunces-BlackOpMaxGoofyMax.otf",
+      "postscript": [
+        "Fraunces-BlackOpMaxGoofyMax"
+      ],
+      "sha256": "c07f91b2a62dbed851578b82b4842110380df1005ea4128985757fce760879a6",
+      "size": 68488,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200106/Document fonts/Fraunces-BlackOpMin.otf",
+      "postscript": [
+        "Fraunces-BlackOpMin"
+      ],
+      "sha256": "0d493d181fafc2eb31aecac1a2ac3b9cb6bc26a2cd646283cc46e2799d78d37c",
+      "size": 63944,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200106/Document fonts/Fraunces-BlackOpMinGoofyMin.otf",
+      "postscript": [
+        "Fraunces-BlackOpMinGoofyMin"
+      ],
+      "sha256": "582e109d6a940df7f3f0a38d88ad63fc7adb883399a1839d8adbe896b5cd5924",
+      "size": 67044,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200106/Document fonts/Fraunces-BlackOptMax.otf",
+      "postscript": [
+        "Fraunces-BlackOptMax"
+      ],
+      "sha256": "dd1bd92785765ee167a8f71746e29bea4efeef2bef14759aa3d2c8d4c93edbf6",
+      "size": 69228,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,323-324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200106/Document fonts/Fraunces-LightOpMax.otf",
+      "postscript": [
+        "Fraunces-LightOpMax"
+      ],
+      "sha256": "37aaaea88cdec84c236cf526838859ee5101190fcd2d5bf2a276368c1707c173",
+      "size": 69556,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200106/Document fonts/Fraunces-LightOpMaxGoofyMax.otf",
+      "postscript": [
+        "Fraunces-LightOpMaxGoofyMax"
+      ],
+      "sha256": "694196421421de7dbab5aea061c55b031873fd43779da5f11e5665abcc1a59e1",
+      "size": 72912,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-23,27-2a,2c-2f,3a-3b,3f,41-5d,5f,61-7b,7d,a1,ab,ad,b7,bb,bf,2013-2014,2018-2019,201c-201e,2022,2026,2039-203a,27e8-27e9",
+      "fstype": 8,
+      "path": "documentation/proofs/200106/Document fonts/Fraunces-LightOpMaxGoofyMin.otf",
+      "postscript": [
+        "Fraunces-LightOpMaxGoofyMin"
+      ],
+      "sha256": "34988f0e1fed654cf472f4ac806dfee4d37642e5d731f854021b997d02af36a5",
+      "size": 15092,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200106/Document fonts/Fraunces-LightOpMin.otf",
+      "postscript": [
+        "Fraunces-LightOpMin"
+      ],
+      "sha256": "36c562aa39ac699321a1b15447fb20f618f8c0165cddcc092cf067d83d34811c",
+      "size": 72140,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200106/Document fonts/Fraunces-LightOpMinGoofyMin.otf",
+      "postscript": [
+        "Fraunces-LightOpMinGoofyMin"
+      ],
+      "sha256": "9bfc0973d471c031b3e2aa280c397fabb80dd9b59f998349812e6c5f5882cce3",
+      "size": 70488,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200112/Document fonts/Fraunces-Black_OpMax_GoofyMax.otf",
+      "postscript": [
+        "Fraunces-BlackOpMaxGoofyMax"
+      ],
+      "sha256": "d7970817212e4d876baaaae80a75f013ba57b0ef91e66c46a299bfd10a35fcd3",
+      "size": 165676,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200112/Document fonts/Fraunces-Black_OpMax_GoofyMin.otf",
+      "postscript": [
+        "Fraunces-BlackOptMax"
+      ],
+      "sha256": "477a5fe29ded6b0e25030228c8ad2734bd7679d51dae20e64194ee917fb61a4a",
+      "size": 163452,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200112/Document fonts/Fraunces-Black_OpMin_GoofyMax.otf",
+      "postscript": [
+        "Fraunces-BlackOpMin"
+      ],
+      "sha256": "c4383478d9fb1a07c55937b49856f869d800d385d808d3c0ac44fe97f8de4600",
+      "size": 168584,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200112/Document fonts/Fraunces-Black_OpMin_GoofyMin.otf",
+      "postscript": [
+        "Fraunces-BlackOpMinGoofyMin"
+      ],
+      "sha256": "1e6cf08c7fb07b873f3dca6f19719b877caed55c1e927fb54d4010a274f5547c",
+      "size": 166860,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200112/Document fonts/Fraunces-Light_OpMax_GoofyMax.otf",
+      "postscript": [
+        "Fraunces-LightOpMaxGoofyMax"
+      ],
+      "sha256": "606fa45f2960ffa77db12f38e5c841bcb9f34e0ea0e19fb5d1427cdfa489df30",
+      "size": 159448,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,323-324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200112/Document fonts/Fraunces-Light_OpMax_GoofyMin.otf",
+      "postscript": [
+        "Fraunces-LightOpMax"
+      ],
+      "sha256": "f99a760843284617c7c04af03d39145f6b1b0a7e8c7b1544fff4a1e688894b28",
+      "size": 159440,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200112/Document fonts/Fraunces-Light_OpMin_GoofyMax.otf",
+      "postscript": [
+        "Fraunces-LightOpMin"
+      ],
+      "sha256": "5754f80aeea1dd03eba4f0b6ae0ecaa4c19e6d0e24e22c06a24fd1ad60bab36b",
+      "size": 159696,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "fstype": 0,
+      "path": "documentation/proofs/200112/Document fonts/Fraunces-Light_OpMin_GoofyMin.otf",
+      "postscript": [
+        "Fraunces-LightOpMinGoofyMin"
+      ],
+      "sha256": "800b1b74a0359b888a05de3ceec706d305c9c7c052d00f55137fd3a745a81d71",
+      "size": 165528,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 1000,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 72,
+          "min": 9,
+          "tag": "opsz"
+        }
+      ],
+      "cmap": "20-21,26,2c,2e,3a-3b,3f,41-5a,61-63,65-7a,a0-a1,bf,131,2d9,2018-2019,201c-201d,2026",
+      "fstype": 4,
+      "path": "documentation/proofs/2018_to_Early_2019/Drawbot/fonts/Fraunces-VF.ttf",
+      "postscript": [
+        "Fraunces-LightOpMin"
+      ],
+      "sha256": "49a9a771dc0c383b9d4fc55d107ce069f085b4af0e7d6c3fc0ea324aceac8531",
+      "size": 43560,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 96,
+          "min": 24,
+          "tag": "opsz"
+        },
+        {
+          "max": 800,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-3c,3e-7e,a0-a7,aa-ab,ad,af-b0,b2-b4,b6-c4,c6-f6,f8-103,106-110,112-117,11a-126,128-12d,130-131,134-17e,18f,192,1b0,1c4-1cc,1e6-1e7,1ea,1fa-21b,22a-22d,230-233,259,2b9,2bc,2c6-2c7,2d8-2dc,3bc,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2052,2070,2074,20a1,20a4,20a6-20a7,20a9,20ab,20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2264,27e8-27e9,fb00-fb04",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wght": 400
+          },
+          "name": "Italic Regular OpMax"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wght": 600
+          },
+          "name": "Italic Semibold OpMax"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wght": 750
+          },
+          "name": "Italic Bold OpMax"
+        },
+        {
+          "coordinates": {
+            "opsz": 62,
+            "wght": 400
+          },
+          "name": "Italic Regular OpMid"
+        },
+        {
+          "coordinates": {
+            "opsz": 62,
+            "wght": 625
+          },
+          "name": "Italic Semibold OpMid"
+        },
+        {
+          "coordinates": {
+            "opsz": 62,
+            "wght": 775
+          },
+          "name": "Italic Bold OpMid"
+        },
+        {
+          "coordinates": {
+            "opsz": 24,
+            "wght": 400
+          },
+          "name": "Italic Regular OpMin"
+        },
+        {
+          "coordinates": {
+            "opsz": 24,
+            "wght": 650
+          },
+          "name": "Italic Semibold OpMin"
+        },
+        {
+          "coordinates": {
+            "opsz": 24,
+            "wght": 800
+          },
+          "name": "Italic Bold OpMin"
+        }
+      ],
+      "path": "documentation/proofs/2018_to_Early_2019/Drawbot/fonts/FrauncesItalic-VF.ttf",
+      "postscript": [
+        "Fraunces-ItalicRegularOpMin",
+        "Fraunces-ItalicRegularOpMax",
+        "Fraunces-ItalicSemiboldOpMax",
+        "Fraunces-ItalicBoldOpMax",
+        "Fraunces-ItalicRegularOpMid",
+        "Fraunces-ItalicSemiboldOpMid",
+        "Fraunces-ItalicBoldOpMid",
+        "Fraunces-ItalicRegularOpMin",
+        "Fraunces-ItalicSemiboldOpMin",
+        "Fraunces-ItalicBoldOpMin"
+      ],
+      "sha256": "fb8694d2326df6445c1d3a75b54bc8f3496b27af931f642d4ab1f0a772c5b9dd",
+      "size": 100228,
+      "style": "normal",
+      "weight": 400
+    },
     {
       "axes": [
         {
@@ -28,6 +2954,7 @@
         }
       ],
       "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,323-324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
       "fstype": 0,
       "instances": [
         {
@@ -85,7 +3012,7 @@
           "name": "Black Italic"
         }
       ],
-      "path": "public/fonts/Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf",
+      "path": "fonts/Fraunces-Italic[SOFT,WONK,opsz,wght].ttf",
       "postscript": [
         "Fraunces-9ptBlackItalic",
         "Fraunces-ThinItalic",
@@ -95,8 +3022,8 @@
         "Fraunces-BoldItalic",
         "Fraunces-BlackItalic"
       ],
-      "sha256": "ca6cb935cf1551a883af7904cfd83125d4322176a529c7ceff6438b180ebebdb",
-      "size": 407152,
+      "sha256": "82b2752b60e8647dfe4222dbc212c4e374a9def9ba2f8c880e41308d94d9fe84",
+      "size": 414904,
       "style": "italic",
       "weight": 900
     },
@@ -124,6 +3051,7 @@
         }
       ],
       "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
       "fstype": 0,
       "instances": [
         {
@@ -181,7 +3109,7 @@
           "name": "Black"
         }
       ],
-      "path": "public/fonts/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf",
+      "path": "fonts/Fraunces[SOFT,WONK,opsz,wght].ttf",
       "postscript": [
         "Fraunces-9ptBlack",
         "Fraunces-Thin",
@@ -191,8 +3119,8 @@
         "Fraunces-Bold",
         "Fraunces-Black"
       ],
-      "sha256": "62f98d8e481af48f40faa1f8c3871e79532a6b7f7ff07a232469d0c46e5f5a7a",
-      "size": 355624,
+      "sha256": "af851943b5801d6f28f2dc527b4060789849830304189b6b3161638379f48780",
+      "size": 360440,
       "style": "normal",
       "weight": 900
     }
@@ -200,26 +3128,32 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "LICENSE.OpenType.js.txt",
-      "sha256": "6c7ab80224c7d6a8b7306ca48e3f2e5b84ffefa589e8e71ed0293645ddac7997",
-      "size": 1084
+      "path": "OFL.txt",
+      "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+      "size": 4391
     },
-    "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-      "id14": "https://scripts.sil.org/OFL"
-    },
-    "spdx": "MIT"
+    "name_table": {},
+    "spdx": "OFL-1.1"
   },
-  "notice_files": [],
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "5551b8c9bea39e393ac1ed1d5856b978e5614b654db4f760f285efc863a1e2d0",
+      "size": 778
+    }
+  ],
   "primary_script": "Latn",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "public/fonts/Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; public/fonts/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+    "note": "fsType differs across the family: {0, 4, 8}; documentation/family_planning/initial_tests/06_15_19_instanceconsistency/fonts/Fraunces-VF.ttf: fsType 4; documentation/proofs/190730/fonts/Fraunces-VF.ttf: fsType 4; documentation/proofs/190802/fonts/Fraunces_GoofyAxis-VF.ttf: fsType 4; documentation/proofs/190805/fonts/Fraunces-VF.ttf: fsType 4; documentation/proofs/190808/fonts/Fraunces_GoofyAxis-VF.ttf: fsType 4; documentation/proofs/190903/fonts/Fraunces-VF.ttf: fsType 4; documentation/proofs/190913/fonts/Fraunces-VF.ttf: fsType 4; documentation/proofs/190917/fonts/Fraunces-VF.ttf: fsType 4; documentation/proofs/190923/fonts/Fraunces-VF.ttf: fsType 4; documentation/proofs/190930/fonts/Fraunces_SpecimenInstances-VF.ttf: fsType 4; documentation/proofs/191003/fonts/Fraunces-VF.ttf: fsType 4; documentation/proofs/191007/fonts/Fraunces-VF.ttf: fsType 4; documentation/proofs/191007/fonts/FrauncesItalic-VF.ttf: fsType 4; documentation/proofs/191017/fonts/Fraunces_GoofyAxis-VF.ttf: fsType 4; documentation/proofs/2018_to_Early_2019/Drawbot/fonts/Fraunces-VF.ttf: fsType 4; documentation/proofs/2018_to_Early_2019/Drawbot/fonts/FrauncesItalic-VF.ttf: fsType 4; empty copyright (name ID 0)",
     "reasons": [
-      "license-mismatch"
+      "fstype",
+      "other",
+      "name-table-license-absent"
     ],
     "rules": 2,
     "state": "review"
@@ -227,11 +3161,11 @@
   "schema": 1,
   "slug": "fraunces",
   "upstream": {
-    "allowlist": "hyvyys-bulletproof",
-    "commit": "12e62a149d3092282727a4a6a2dc64f74f7ea00a",
+    "allowlist": "undercasetype-fraunces",
+    "commit": "0bf87f6ff449871aade3921b27a9b0a04b33dba4",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/hyvyys/Bulletproof"
+    "tag": "1.000",
+    "url": "https://github.com/undercasetype/Fraunces"
   },
-  "version": "1.000;[b76b70a41]"
+  "version": "0.000"
 }

@@ -1,0 +1,1502 @@
+{
+  "entries": [
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Teleportation One",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "teleportation-one",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: fontsource (teleportation-one).",
+      "skipped": [],
+      "total_seconds": 1.4,
+      "upstream": "roksenhorn-teleportation-one"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.4,
+      "upstream": "romeovs-creep"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "RT Raleway",
+          "files": 12,
+          "notes": [
+            "fsType differs across the family: {4, 8}",
+            "webfonts/RTRaleway All Webfonts/rtraleway-bold-webfont.ttf: fsType 4",
+            "webfonts/RTRaleway All Webfonts/rtraleway-extrabold-webfont.ttf: fsType 4",
+            "webfonts/RTRaleway All Webfonts/rtraleway-light-webfont.ttf: fsType 4",
+            "webfonts/RTRaleway All Webfonts/rtraleway-medium-webfont.ttf: fsType 4",
+            "webfonts/RTRaleway All Webfonts/rtraleway-regular-webfont.ttf: fsType 4",
+            "webfonts/RTRaleway All Webfonts/rtraleway-semibold-webfont.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "rt-raleway",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: webfonts/RTRaleway All Webfonts/rtraleway-bold-webfont.woff",
+        "format: webfonts/RTRaleway All Webfonts/rtraleway-bold-webfont.woff2",
+        "format: webfonts/RTRaleway All Webfonts/rtraleway-extrabold-webfont.woff",
+        "format: webfonts/RTRaleway All Webfonts/rtraleway-extrabold-webfont.woff2",
+        "format: webfonts/RTRaleway All Webfonts/rtraleway-light-webfont.woff",
+        "format: webfonts/RTRaleway All Webfonts/rtraleway-light-webfont.woff2",
+        "format: webfonts/RTRaleway All Webfonts/rtraleway-medium-webfont.woff",
+        "format: webfonts/RTRaleway All Webfonts/rtraleway-medium-webfont.woff2",
+        "format: webfonts/RTRaleway All Webfonts/rtraleway-regular-webfont.woff",
+        "format: webfonts/RTRaleway All Webfonts/rtraleway-regular-webfont.woff2",
+        "format: webfonts/RTRaleway All Webfonts/rtraleway-semibold-webfont.woff",
+        "format: webfonts/RTRaleway All Webfonts/rtraleway-semibold-webfont.woff2",
+        "format: webfonts/RTRaleway Bold Web/rtraleway-bold-webfont.woff",
+        "format: webfonts/RTRaleway Bold Web/rtraleway-bold-webfont.woff2",
+        "format: webfonts/RTRaleway Extrabold Web/rtraleway-extrabold-webfont.woff",
+        "format: webfonts/RTRaleway Extrabold Web/rtraleway-extrabold-webfont.woff2",
+        "format: webfonts/RTRaleway Light Web/rtraleway-light-webfont.woff",
+        "format: webfonts/RTRaleway Light Web/rtraleway-light-webfont.woff2",
+        "format: webfonts/RTRaleway Medium Web/rtraleway-medium-webfont.woff",
+        "format: webfonts/RTRaleway Medium Web/rtraleway-medium-webfont.woff2",
+        "format: webfonts/RTRaleway Regular Web/rtraleway-regular-webfont.woff",
+        "format: webfonts/RTRaleway Regular Web/rtraleway-regular-webfont.woff2",
+        "format: webfonts/RTRaleway Semibold Web/rtraleway-semibold-webfont.woff",
+        "format: webfonts/RTRaleway Semibold Web/rtraleway-semibold-webfont.woff2"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "ronik-design-rt-raleway"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Minipax",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "minipax",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: fontsource (minipax).",
+      "skipped": [
+        "format: fonts/webfonts/Minipax-Bold.woff",
+        "format: fonts/webfonts/Minipax-Bold.woff2",
+        "format: fonts/webfonts/Minipax-Medium.woff",
+        "format: fonts/webfonts/Minipax-Medium.woff2",
+        "format: fonts/webfonts/Minipax-Regular.woff",
+        "format: fonts/webfonts/Minipax-Regular.woff2",
+        "format: fonts/webfonts/Minipax-SemiBold.woff",
+        "format: fonts/webfonts/Minipax-SemiBold.woff2"
+      ],
+      "total_seconds": 1.4,
+      "upstream": "ronotypo-minipax"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "Raleway",
+          "files": 18,
+          "notes": [
+            "Example/Example for RSFontSizes/Fonts/Raleway-Black.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-BlackItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-Bold.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-BoldItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-ExtraBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-ExtraBoldItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-ExtraLight.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-ExtraLightItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-Italic.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-Light.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-LightItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-Medium.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-MediumItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-SemiBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-SemiBoldItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-Thin.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "Example/Example for RSFontSizes/Fonts/Raleway-ThinItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "raleway",
+          "spdx": "MIT",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.6,
+      "upstream": "rootstrap-rsfontsizes"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Borel",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "borel",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Borel Display",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "borel-display",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Borel Display Rnd",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "borel-display-rnd",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Borel FR Trad",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "borel-fr-trad",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Borel Guides",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "borel-guides",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Borel Guides Blue",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "borel-guides-blue",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Borel Guides Gray",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "borel-guides-gray",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Borel Guides Green",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "borel-guides-green",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Borel Guides Pink",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "borel-guides-pink",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Borel Orn",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "borel-orn",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Borel Orn Rnd",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "borel-orn-rnd",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Borel/fonts/webfonts/Borel-Regular.woff2",
+        "format: Borel/fonts/webfonts/BorelDisplay-Regular.woff2",
+        "format: Borel/fonts/webfonts/BorelDisplayRnd-Regular.woff2",
+        "format: Borel/fonts/webfonts/BorelFRTrad-Regular.woff2",
+        "format: Borel/fonts/webfonts/BorelOrn-Regular.woff2",
+        "format: Borel/fonts/webfonts/BorelOrnRnd-Regular.woff2",
+        "format: BorelGuides/fonts/webfonts/BorelGuides[wdth,wght].woff2"
+      ],
+      "total_seconds": 3.5,
+      "upstream": "rosawagner-borel"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 3.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 3.4,
+      "upstream": "rosettatype-eczar"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Handjet",
+          "files": 2,
+          "notes": [
+            "fsType differs across the family: {0, 4}",
+            "docs/HandjetGX-GlyphsApp-export.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "handjet",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 3.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/Handjet[ELGR,ELSH,wght].woff2"
+      ],
+      "total_seconds": 3.7,
+      "upstream": "rosettatype-handjet"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Rasa",
+          "files": 13,
+          "notes": [],
+          "reasons": [],
+          "slug": "rasa",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Yrsa",
+          "files": 22,
+          "notes": [],
+          "reasons": [],
+          "slug": "yrsa",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 5.3,
+      "kind": "git",
+      "notes": "Listed by: github; debian (fonts-yrsa-rasa).",
+      "skipped": [
+        "format: fonts/RasaVariableWeb/RasaVFWeb-Its.woff2",
+        "format: fonts/RasaVariableWeb/RasaVFWeb-Ups.woff2",
+        "format: fonts/RasaWeb/RasaWeb-Bold.woff",
+        "format: fonts/RasaWeb/RasaWeb-Bold.woff2",
+        "format: fonts/RasaWeb/RasaWeb-Light.woff",
+        "format: fonts/RasaWeb/RasaWeb-Light.woff2",
+        "format: fonts/RasaWeb/RasaWeb-Medium.woff",
+        "format: fonts/RasaWeb/RasaWeb-Medium.woff2",
+        "format: fonts/RasaWeb/RasaWeb-Regular.woff",
+        "format: fonts/RasaWeb/RasaWeb-Regular.woff2",
+        "format: fonts/RasaWeb/RasaWeb-SemiBold.woff",
+        "format: fonts/RasaWeb/RasaWeb-SemiBold.woff2",
+        "format: fonts/YrsaVariableWeb/YrsaVFWeb-Its.woff2",
+        "format: fonts/YrsaVariableWeb/YrsaVFWeb-Ups.woff2",
+        "format: fonts/YrsaWeb/YrsaWeb-Bold.woff",
+        "format: fonts/YrsaWeb/YrsaWeb-Bold.woff2",
+        "format: fonts/YrsaWeb/YrsaWeb-BoldItalic.woff",
+        "format: fonts/YrsaWeb/YrsaWeb-BoldItalic.woff2",
+        "format: fonts/YrsaWeb/YrsaWeb-Italic.woff",
+        "format: fonts/YrsaWeb/YrsaWeb-Italic.woff2",
+        "format: fonts/YrsaWeb/YrsaWeb-Light.woff",
+        "format: fonts/YrsaWeb/YrsaWeb-Light.woff2",
+        "format: fonts/YrsaWeb/YrsaWeb-LightItalic.woff",
+        "format: fonts/YrsaWeb/YrsaWeb-LightItalic.woff2",
+        "format: fonts/YrsaWeb/YrsaWeb-Medium.woff",
+        "format: fonts/YrsaWeb/YrsaWeb-Medium.woff2",
+        "format: fonts/YrsaWeb/YrsaWeb-MediumItalic.woff",
+        "format: fonts/YrsaWeb/YrsaWeb-MediumItalic.woff2",
+        "format: fonts/YrsaWeb/YrsaWeb-Regular.woff",
+        "format: fonts/YrsaWeb/YrsaWeb-Regular.woff2",
+        "format: fonts/YrsaWeb/YrsaWeb-SemiBold.woff",
+        "format: fonts/YrsaWeb/YrsaWeb-SemiBold.woff2",
+        "format: fonts/YrsaWeb/YrsaWeb-SemiBoldItalic.woff",
+        "format: fonts/YrsaWeb/YrsaWeb-SemiBoldItalic.woff2"
+      ],
+      "total_seconds": 5.3,
+      "upstream": "rosettatype-yrsa-rasa"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Rosmaryn Esoteric",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "rosmaryn-esoteric",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: fontsource (rosmaryn-esoteric).",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "rosmaryn-dev-rosmaryn-esoteric-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Hovden Stitch",
+          "files": 2,
+          "notes": [
+            "fsType differs across the family: {1, 8}",
+            "font-files/HOVDSRG_.TTF: fsType 1"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "hovden-stitch",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "rsms-hovden-stitch"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Inter Variable",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "inter-variable",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.7,
+      "kind": "git",
+      "notes": "Listed by: github; debian (fonts-inter).",
+      "skipped": [
+        "format: docs/font-files/Inter-Black.woff2",
+        "format: docs/font-files/Inter-BlackItalic.woff2",
+        "format: docs/font-files/Inter-Bold.woff2",
+        "format: docs/font-files/Inter-BoldItalic.woff2",
+        "format: docs/font-files/Inter-ExtraBold.woff2",
+        "format: docs/font-files/Inter-ExtraBoldItalic.woff2",
+        "format: docs/font-files/Inter-ExtraLight.woff2",
+        "format: docs/font-files/Inter-ExtraLightItalic.woff2",
+        "format: docs/font-files/Inter-Italic.woff2",
+        "format: docs/font-files/Inter-Light.woff2",
+        "format: docs/font-files/Inter-LightItalic.woff2",
+        "format: docs/font-files/Inter-Medium.woff2",
+        "format: docs/font-files/Inter-MediumItalic.woff2",
+        "format: docs/font-files/Inter-Regular.woff2",
+        "format: docs/font-files/Inter-SemiBold.woff2",
+        "format: docs/font-files/Inter-SemiBoldItalic.woff2",
+        "format: docs/font-files/Inter-Thin.woff2",
+        "format: docs/font-files/Inter-ThinItalic.woff2",
+        "format: docs/font-files/InterDisplay-Black.woff2",
+        "format: docs/font-files/InterDisplay-BlackItalic.woff2",
+        "format: docs/font-files/InterDisplay-Bold.woff2",
+        "format: docs/font-files/InterDisplay-BoldItalic.woff2",
+        "format: docs/font-files/InterDisplay-ExtraBold.woff2",
+        "format: docs/font-files/InterDisplay-ExtraBoldItalic.woff2",
+        "format: docs/font-files/InterDisplay-ExtraLight.woff2",
+        "format: docs/font-files/InterDisplay-ExtraLightItalic.woff2",
+        "format: docs/font-files/InterDisplay-Italic.woff2",
+        "format: docs/font-files/InterDisplay-Light.woff2",
+        "format: docs/font-files/InterDisplay-LightItalic.woff2",
+        "format: docs/font-files/InterDisplay-Medium.woff2",
+        "format: docs/font-files/InterDisplay-MediumItalic.woff2",
+        "format: docs/font-files/InterDisplay-Regular.woff2",
+        "format: docs/font-files/InterDisplay-SemiBold.woff2",
+        "format: docs/font-files/InterDisplay-SemiBoldItalic.woff2",
+        "format: docs/font-files/InterDisplay-Thin.woff2",
+        "format: docs/font-files/InterDisplay-ThinItalic.woff2",
+        "format: docs/font-files/InterVariable-Italic.woff2",
+        "format: docs/font-files/InterVariable.woff2",
+        "format: docs/res/JetBrainsMono-Italic.woff2",
+        "format: docs/res/JetBrainsMono.woff2"
+      ],
+      "total_seconds": 3.7,
+      "upstream": "rsms-inter"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "FoundationOne",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "foundationone",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.9,
+      "upstream": "rsperberg-foundation-one"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Victor Mono",
+          "files": 3,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "victor-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: dist/woff/VictorMono-Bold.woff",
+        "format: dist/woff/VictorMono-BoldItalic.woff",
+        "format: dist/woff/VictorMono-Italic.woff",
+        "format: dist/woff/VictorMono-Regular.woff",
+        "format: dist/woff2/VictorMono-Bold.woff2",
+        "format: dist/woff2/VictorMono-BoldItalic.woff2",
+        "format: dist/woff2/VictorMono-Italic.woff2",
+        "format: dist/woff2/VictorMono-Regular.woff2",
+        "format: src/assets/VictorMono-Italic.woff",
+        "format: src/assets/VictorMono-Oblique.woff",
+        "format: src/assets/VictorMono-Regular.woff"
+      ],
+      "total_seconds": 4.3,
+      "upstream": "rubjo-victor-mono"
+    },
+    {
+      "expected_license": "CC0-1.0",
+      "families": [],
+      "fetch_seconds": 3.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 3.3,
+      "upstream": "runestar-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Digital Numbers",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "digital-numbers",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: demo/fonts/sa-digital-number.woff",
+        "format: dist/DigitalNumbers-Regular.woff"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "s-a-digital-numbers-font"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: debian (fonts-roadgeek).",
+      "skipped": [],
+      "total_seconds": 1.4,
+      "upstream": "sammdot-roadgeek-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Television Sans",
+          "files": 7,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "television-sans",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.4,
+      "upstream": "sammularczyk-television-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Monorale",
+          "files": 20,
+          "notes": [],
+          "reasons": [],
+          "slug": "monorale",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: woff/Monorale-Black.woff",
+        "format: woff/Monorale-BlackItalic.woff",
+        "format: woff/Monorale-Bold.woff",
+        "format: woff/Monorale-BoldItalic.woff",
+        "format: woff/Monorale-ExtraBold.woff",
+        "format: woff/Monorale-ExtraBoldItalic.woff",
+        "format: woff/Monorale-ExtraLight.woff",
+        "format: woff/Monorale-ExtraLightItalic.woff",
+        "format: woff/Monorale-Italic.woff",
+        "format: woff/Monorale-Light.woff",
+        "format: woff/Monorale-LightItalic.woff",
+        "format: woff/Monorale-Medium.woff",
+        "format: woff/Monorale-MediumItalic.woff",
+        "format: woff/Monorale-Regular.woff",
+        "format: woff/Monorale-SemiBold.woff",
+        "format: woff/Monorale-SemiBoldItalic.woff",
+        "format: woff/Monorale-Thin.woff",
+        "format: woff/Monorale-ThinItalic.woff",
+        "format: woff2/Monorale-Italic-VF.woff2",
+        "format: woff2/Monorale-VF.woff2"
+      ],
+      "total_seconds": 1.1,
+      "upstream": "samvk-monorale-raleway-sober"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Cherry Bomb One",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "cherry-bomb-one",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "satsuyako-cherrybomb"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Hina-Mincho",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "hina-mincho",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 4.4,
+      "upstream": "satsuyako-hina-mincho"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Yomogi",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "yomogi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Yomogi-Regular.woff2"
+      ],
+      "total_seconds": 4.8,
+      "upstream": "satsuyako-yomogifont"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Devadot",
+          "files": 2,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other"
+          ],
+          "slug": "devadot",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: fontsource (devadot).",
+      "skipped": [
+        "format: fonts/webfonts/Devadot-Regular.woff2"
+      ],
+      "total_seconds": 0.7,
+      "upstream": "sauravharsh-devadot"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Exetegue",
+          "files": 6,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other"
+          ],
+          "slug": "exetegue",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "scannerlicker-exetegue"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Jersey 10",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "jersey-10",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Jersey 10 Charted",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "jersey-10-charted",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Jersey 15",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "jersey-15",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Jersey 15 Charted",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "jersey-15-charted",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Jersey 20",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "jersey-20",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Jersey 20 Charted",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "jersey-20-charted",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Jersey 25",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "jersey-25",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Jersey 25 Charted",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "jersey-25-charted",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 5.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Jersey10-Regular.woff2",
+        "format: fonts/webfonts/Jersey10Charted-Regular.woff2",
+        "format: fonts/webfonts/Jersey15-Regular.woff2",
+        "format: fonts/webfonts/Jersey15Charted-Regular.woff2",
+        "format: fonts/webfonts/Jersey20-Regular.woff2",
+        "format: fonts/webfonts/Jersey20Charted-Regular.woff2",
+        "format: fonts/webfonts/Jersey25-Regular.woff2",
+        "format: fonts/webfonts/Jersey25Charted-Regular.woff2"
+      ],
+      "total_seconds": 5.2,
+      "upstream": "scfried-soft-type-jersey"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Schibsted Grotesk",
+          "files": 26,
+          "notes": [],
+          "reasons": [],
+          "slug": "schibsted-grotesk",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/variable/SchibstedGrotesk-Italic[wght].woff2",
+        "format: fonts/variable/SchibstedGrotesk[wght].woff2",
+        "format: fonts/webfonts/SchibstedGrotesk-Black.woff2",
+        "format: fonts/webfonts/SchibstedGrotesk-BlackItalic.woff2",
+        "format: fonts/webfonts/SchibstedGrotesk-Bold.woff2",
+        "format: fonts/webfonts/SchibstedGrotesk-BoldItalic.woff2",
+        "format: fonts/webfonts/SchibstedGrotesk-ExtraBold.woff2",
+        "format: fonts/webfonts/SchibstedGrotesk-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/SchibstedGrotesk-Italic.woff2",
+        "format: fonts/webfonts/SchibstedGrotesk-Medium.woff2",
+        "format: fonts/webfonts/SchibstedGrotesk-MediumItalic.woff2",
+        "format: fonts/webfonts/SchibstedGrotesk-Regular.woff2",
+        "format: fonts/webfonts/SchibstedGrotesk-SemiBold.woff2",
+        "format: fonts/webfonts/SchibstedGrotesk-SemiBoldItalic.woff2"
+      ],
+      "total_seconds": 2.2,
+      "upstream": "schibsted-schibsted-grotesk"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Bagnard",
+          "files": 1,
+          "notes": [
+            "Bagnard.otf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "bagnard",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.1,
+      "upstream": "sebsan-bagnard"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Bagnard Sans",
+          "files": 1,
+          "notes": [
+            "BagnardSans.otf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "bagnard-sans",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.6,
+      "upstream": "sebsan-bagnard-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Cotham Sans",
+          "files": 1,
+          "notes": [
+            "CothamSans.otf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "cotham-sans",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.6,
+      "upstream": "sebsan-cotham"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Reglo",
+          "files": 1,
+          "notes": [
+            "Reglo-Bold.otf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "reglo",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "sebsan-reglo"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "Dune Rise",
+          "files": 1,
+          "notes": [
+            "tests/Dune_Rise.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "dune-rise",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Open Sans",
+          "files": 1,
+          "notes": [
+            "example/dataset/OpenSans-Medium.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "open-sans",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Roboto",
+          "files": 1,
+          "notes": [
+            "example/dataset/Roboto-Medium.ttf: name table says Apache-2.0 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "roboto",
+          "spdx": "MIT",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "serceman-fontogen"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Cubuk",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "cubuk",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: fontsource (cubuk).",
+      "skipped": [
+        "format: fonts/woff2/Cubuk-Regular.woff2"
+      ],
+      "total_seconds": 0.7,
+      "upstream": "serkankosemek-maker-cubuk"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Fis",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "fis",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Fis Soluk",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "fis-soluk",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: fontsource (fis).",
+      "skipped": [
+        "format: fonts/woff2/Fis-Regular.woff2",
+        "format: fonts/woff2/FisSoluk-Regular.woff2"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "serkankosemek-maker-fis"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Igne",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "igne",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: fontsource (igne).",
+      "skipped": [
+        "format: fonts/woff2/Igne-Bold.woff2",
+        "format: fonts/woff2/Igne-Regular.woff2"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "serkankosemek-maker-igne"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Ilmek Kanavice",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "ilmek-kanavice",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Ilmek Orgu",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "ilmek-orgu",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: fontsource (ilmek-kanavice, ilmek-orgu).",
+      "skipped": [
+        "format: fonts/woff2/IlmekKanavice-Bold.woff2",
+        "format: fonts/woff2/IlmekKanavice-Regular.woff2",
+        "format: fonts/woff2/IlmekOrgu-Bold.woff2",
+        "format: fonts/woff2/IlmekOrgu-Regular.woff2"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "serkankosemek-maker-ilmek"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Kabartma",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "kabartma",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Kabartma Serit",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "kabartma-serit",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: fontsource (kabartma, kabartma-serit).",
+      "skipped": [
+        "format: fonts/woff2/Kabartma-Regular.woff2",
+        "format: fonts/woff2/KabartmaSerit-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "serkankosemek-maker-kabartma"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Kalem Kesik",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "kalem-kesik",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Kalem Kontrast",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "kalem-kontrast",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Kalem Lokum",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "kalem-lokum",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Kalem Serit",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "kalem-serit",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: fontsource (kalem-kesik, kalem-kontrast, kalem-lokum, ...).",
+      "skipped": [
+        "format: fonts/woff2/KalemKesik-Regular.woff2",
+        "format: fonts/woff2/KalemKontrast-Regular.woff2",
+        "format: fonts/woff2/KalemLokum-Regular.woff2",
+        "format: fonts/woff2/KalemSerit-Regular.woff2"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "serkankosemek-maker-kalem"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Kariye",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "kariye",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: fontsource (kariye).",
+      "skipped": [
+        "format: fonts/woff2/Kariye-Light.woff2",
+        "format: fonts/woff2/Kariye-Regular.woff2"
+      ],
+      "total_seconds": 1.0,
+      "upstream": "serkankosemek-maker-kariye"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Matris",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "matris",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Matris Kod",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "matris-kod",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: fontsource (matris, matris-kod).",
+      "skipped": [
+        "format: fonts/woff2/Matris-Regular.woff2",
+        "format: fonts/woff2/MatrisKod-Regular.woff2"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "serkankosemek-maker-matris"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Modul",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "modul",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Modul Dot",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "modul-dot",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Modul Grid",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "modul-grid",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: fontsource (modul, modul-dot, modul-grid).",
+      "skipped": [
+        "format: fonts/woff2/Modul-Bold.woff2",
+        "format: fonts/woff2/Modul-Regular.woff2",
+        "format: fonts/woff2/ModulDot-Bold.woff2",
+        "format: fonts/woff2/ModulDot-Regular.woff2",
+        "format: fonts/woff2/ModulGrid-Bold.woff2",
+        "format: fonts/woff2/ModulGrid-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "serkankosemek-maker-modul"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Oxanium",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "oxanium",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.4,
+      "upstream": "sevmeyer-oxanium"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "NF Pixels",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "nf-pixels",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.3,
+      "upstream": "sgigou-nf-pixels"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: site/fonts/Sergamon.woff2"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "sgmonda-sergamon"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Tekryno",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "tekryno",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: fontsource (tekryno).",
+      "skipped": [],
+      "total_seconds": 0.9,
+      "upstream": "sgproductionindia-tekryno"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.2,
+      "upstream": "sharpjs-jetbrainsmonoslashed"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.3,
+      "upstream": "sheep-realms-alice-in-cradle-magic-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Bellefair",
+          "files": 3,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "bellefair",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.0,
+      "upstream": "shinntype-bellefair"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.3,
+      "upstream": "shytikov-pragmasevka"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 0.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.6,
+      "upstream": "silnrsi-btrfsbackup"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Akatab",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "akatab",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Akatab Beta",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "akatab-beta",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.1,
+      "kind": "git",
+      "notes": "Listed by: github; sil-github (font-akatab); debian (fonts-sil-akatab).",
+      "skipped": [],
+      "total_seconds": 2.1,
+      "upstream": "silnrsi-font-akatab"
+    }
+  ],
+  "retrieved": "2026-12-15"
+}

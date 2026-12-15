@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Example_3_Output",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,2c-2e,30-3b,3f,41-5a,61-7a",
+      "fstype": 4,
+      "path": "Fonts_ttf/Example_3_Output.ttf",
+      "postscript": [
+        "Example_3_Output"
+      ],
+      "sha256": "2a951dcae568dc3f6d8b50e2d716159b0917e37c13521422f63a21b52279972b",
+      "size": 104932,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "7def4a1d821ef284d3b6f265e5ff386351ca31b16cb0ad57d637dfe3e68c78ef",
+      "size": 1084
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "Fonts_ttf/Example_3_Output.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "example-3-output",
+  "upstream": {
+    "allowlist": "snjake-ref2font",
+    "commit": "1a197bfd5b1cad9787ab9285987fe596bc6e850d",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/SnJake/Ref2Font"
+  },
+  "version": "1.0"
+}
