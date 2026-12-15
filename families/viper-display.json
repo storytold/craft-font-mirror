@@ -1,0 +1,70 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Viper Display",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,22,25,27-3a,3d,3f,41-5a,5c,5f,61-7a,b0",
+      "fstype": 4,
+      "path": "ViperDisplay-Bold.ttf",
+      "postscript": [
+        "ViperDisplay-Bold"
+      ],
+      "sha256": "6feec9c132222732b96d3ac61149ceee695f87d4bb7b3d96064edd130dcb0b1a",
+      "size": 15768,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,22,25,27-3a,3d,3f,41-5a,5c,5f,61-7a,b0",
+      "fstype": 4,
+      "path": "ViperDisplay-Regular.ttf",
+      "postscript": [
+        "ViperDisplay-Regular"
+      ],
+      "sha256": "d03e8b3df77274c4f8d40a372399ec73c7d452032b23b0756790313e6439f5b7",
+      "size": 17312,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "308ef86ae8d49425eb0d38e837f07cd3bcb852d209c9deba6423fc34fddf3f6c",
+      "size": 1068
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "ViperDisplay-Bold.ttf: fsType 4; ViperDisplay-Regular.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "viper-display",
+  "upstream": {
+    "allowlist": "0x408-viper-display",
+    "commit": "37fc02987912f7abc6ed23c163d53bf54f7ec3f4",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/0x408/viper-display"
+  },
+  "version": "1.0.0"
+}

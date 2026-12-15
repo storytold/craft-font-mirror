@@ -1,0 +1,55 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2015, Impallari Type (www.impallari.com)",
+  "designer": "Pablo Impallari, Rodrigo Fuenzalida",
+  "family": "Libre Franklin",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-b4,b6-17e,18f,192,1c4-1cc,1ea-1eb,1f1-1f5,1fa-21b,237,259,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,30f,311,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1eb8-1eb9,1ebc-1ebd,1eca-1ecd,1ee4-1ee5,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,212e,2153-2154,215b-215e,2202,2205,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
+      "fstype": 0,
+      "path": "samples/StarWars/assets/LibreFranklin-ExtraBold.ttf",
+      "postscript": [
+        "LibreFranklin-ExtraBold"
+      ],
+      "sha256": "b97d6df985b901e75d3462e41f081e44a1c80392139db59260786da54c6353e4",
+      "size": 82652,
+      "style": "normal",
+      "weight": 800
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "e58543fde70164548d6f4b37efe95203b2ce7a2a4821f7cffde194d780fd390a",
+      "size": 4357
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "libre-franklin",
+  "upstream": {
+    "allowlist": "chaoticbob-cinder-sdftext",
+    "commit": "9933c6d1fa100e8bc3f3ace14b77f3038ce59fa9",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/chaoticbob/Cinder-SdfText"
+  },
+  "version": "1.002; ttfautohint (v1.5)"
+}

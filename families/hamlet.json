@@ -1,0 +1,79 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2019 ANRT. All rights reserved.",
+  "designer": "Alexis Faudot, Rafael Ribas",
+  "family": "Hamlet",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,26-29,2c-2e,3a-3b,3f,41-5a,61-7a,c6,c8,e0,e7,e9,f9,2002-2005,2009-200a,201a,201e",
+      "fstype": 4,
+      "path": "fonts/Hamlet-Cicero12.otf",
+      "postscript": [
+        "Hamlet-Cicero12"
+      ],
+      "sha256": "530dfb7f97e9973a65172d2e3c59ed8b4cbd5a37b8879ecaef7c1f94f19f466b",
+      "size": 40616,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,27-29,2c-2e,30-3b,3f,41-5a,61-7a,c6,dc,df,e4,f6,fc,152,2002-2005,2009-200a,2018-201a,201e",
+      "copyright": "Copyright © 2019 by ANRT 2019. All rights reserved.",
+      "fstype": 4,
+      "path": "fonts/Hamlet-Tertia18.otf",
+      "postscript": [
+        "Hamlet-Tertia18"
+      ],
+      "sha256": "d6ef3f28e6841f44fe4e3b9c3732ec197fb6894a10ee464ebb9725bde54b675f",
+      "size": 42696,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "e45b5a4a1006c552bf697c483180298e6a85d3c1c90892ae196252694b30e286",
+      "size": 4385
+    },
+    "name_table": {
+      "id13": "SIL OPEN FONT LICENSE (OFL 1.1)",
+      "id14": "https://opensource.org/licenses/OFL-1.1"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "ad6c460eb05d0d4354b067a3b716bc5ccda95fbccbf0a1ec4202da4d69d3b70b",
+      "size": 384
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/Hamlet-Cicero12.otf: fsType 4; fonts/Hamlet-Tertia18.otf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "hamlet",
+  "upstream": {
+    "allowlist": "anrt-type-goticoantiqua",
+    "commit": "e13b3f5a59f8bcccd743190da50838b55352f479",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/anrt-type/GoticoAntiqua"
+  },
+  "version": "1.1"
+}

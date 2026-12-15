@@ -1,0 +1,125 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Recursive-test-curvy",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 14.04,
+          "min": 0,
+          "tag": "slnt"
+        },
+        {
+          "max": 800,
+          "min": 300,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "61",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "slnt": 0,
+            "wght": 300
+          },
+          "name": "Casual Light"
+        },
+        {
+          "coordinates": {
+            "slnt": 11,
+            "wght": 300
+          },
+          "name": "Casual Light SemiItalic"
+        },
+        {
+          "coordinates": {
+            "slnt": 14.04,
+            "wght": 300
+          },
+          "name": "Casual Light Italic"
+        },
+        {
+          "coordinates": {
+            "slnt": 0,
+            "wght": 800
+          },
+          "name": "Casual ExtraBold"
+        },
+        {
+          "coordinates": {
+            "slnt": 11,
+            "wght": 800
+          },
+          "name": "Casual ExtraBold SemiItalic"
+        },
+        {
+          "coordinates": {
+            "slnt": 14.04,
+            "wght": 800
+          },
+          "name": "Casual ExtraBold Italic"
+        }
+      ],
+      "path": "docs/experimental-masters/straight-to-curved-stems/variable_ttf/recursive-mono-casual-a_b-VF.ttf",
+      "postscript": [
+        "Recursive-test-curvy-Bold",
+        "RecursiveMono-CasualLight",
+        "RecursiveMono-CasualLightSemiItalic",
+        "RecursiveMono-CasualLightItalic",
+        "RecursiveMono-CasualExtraBold",
+        "RecursiveMono-CasualExtraBoldSemiItalic",
+        "RecursiveMono-CasualExtraBoldItalic"
+      ],
+      "sha256": "42deac2497afc00643198394dc8eb40c4eca94060dd6d7fe1ef2ca388e8122ad",
+      "size": 3620,
+      "style": "normal",
+      "weight": 300
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "f9f539cf7549bd417159dbdb9c400943a5b60a7366c2c6fbde9f095173d82479",
+      "size": 4389
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "6ae59c9cd8e7ea5a8cd7a824a07ce19ebe2207c1833d5b7b22531cb02adb9ddb",
+      "size": 660
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "docs/experimental-masters/straight-to-curved-stems/variable_ttf/recursive-mono-casual-a_b-VF.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "recursive-test-curvy",
+  "upstream": {
+    "allowlist": "arrowtype-recursive",
+    "commit": "5f4be025122d72d4710267e959128e8986ebe435",
+    "kind": "git",
+    "tag": "v1.085",
+    "url": "https://github.com/arrowtype/recursive"
+  },
+  "version": "0.000"
+}

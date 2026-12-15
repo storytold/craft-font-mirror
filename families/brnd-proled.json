@@ -1,0 +1,68 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2026 BRND Consulting, with Reserved Font Names \"BRND ProType\", \"BRND ProDigit\" and \"BRND ProLed\".",
+  "designer": "BRND Consulting",
+  "family": "BRND ProLed",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-5d,5f,61-7a,a0-a1,b0,bf,c1,c9,cd,d1,d3,da,dc,e1,e9,ed,f1,f3,fa,fc",
+      "fstype": 0,
+      "path": "ProLed/BRNDProLed-Regular.otf",
+      "postscript": [
+        "BRNDProLed-Regular"
+      ],
+      "sha256": "9ec274bb3aad7d0c0582d37600c956b07c93d402b0c59fa4dec273e34a8726d2",
+      "size": 32024,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "9a12ecda56a26a0865500b3606ee30200496f4e000b43f12364d1eed6604f78b",
+      "size": 4412
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "3d7332165d1ab0653a32a1a42eaea34c58185a74cb6181e9907f3cc8552396a4",
+      "size": 4450
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "BRND ProDigit",
+    "BRND ProLed",
+    "BRND ProType"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "brnd-proled",
+  "upstream": {
+    "allowlist": "brndconsulting-brnd-protype-font",
+    "commit": "11a63f77ccd9e1b14053ad3cf6eef9cc2f7e8a0f",
+    "kind": "git",
+    "tag": "v1.1.2",
+    "url": "https://github.com/brndconsulting/brnd-protype-font"
+  },
+  "version": "1.102"
+}

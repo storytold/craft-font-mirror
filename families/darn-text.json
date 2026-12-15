@@ -1,0 +1,75 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2026 The Darn Project Authors (https://github.com/chaosmos-studio/darn)",
+  "designer": "Shravanpuri Goswami",
+  "family": "Darn Text",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5,a7-ab,ae-b0,b4,b6-b8,ba-bb,bf-131,134-13e,141-148,14c-165,168-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2028-2029,2039-203a,20ac,20b9,2122,2212,25cc",
+      "fstype": 0,
+      "path": "fonts/ttf/DarnText-Bold.ttf",
+      "postscript": [
+        "DarnText-Bold"
+      ],
+      "sha256": "afb454255b46c878c37d25b3f2c70f631273ba8c1cd45c4ca95630954525aade",
+      "size": 76448,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5,a7-ab,ae-b0,b4,b6-b8,ba-bb,bf-131,134-13e,141-148,14c-165,168-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2028-2029,2039-203a,20ac,20b9,2122,2212,25cc",
+      "fstype": 0,
+      "path": "fonts/ttf/DarnText-Regular.ttf",
+      "postscript": [
+        "DarnText-Regular"
+      ],
+      "sha256": "f793c83f599cf4060c8e2bcf2cd40168f6c88dd17fd7d61485fab1aaf312ad7c",
+      "size": 76348,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "6d6608e8abf60dd3e43c5950315acf8dbf25346d6c31edfbe0fdebd7861ed8a7",
+      "size": 4384
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "d51570bb6b7023cef9980f9cc39f27afec7ed6a7c89447e47f93ce4df563f448",
+      "size": 147
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "darn-text",
+  "upstream": {
+    "allowlist": "chaosmos-studio-darn",
+    "commit": "1b15b1fcb0a2af0285282b97b16f60c8420c085c",
+    "kind": "git",
+    "tag": "v1.0.0",
+    "url": "https://github.com/chaosmos-studio/darn"
+  },
+  "version": "1.000"
+}

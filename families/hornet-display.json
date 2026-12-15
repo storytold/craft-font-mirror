@@ -1,0 +1,72 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "",
+  "designer": "Mørkvitnir",
+  "family": "Hornet Display",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,22,25,27-3a,3d,3f,41-5a,5c,5f,61-7a,b0",
+      "fstype": 4,
+      "path": "HornetDisplay-Bold.ttf",
+      "postscript": [
+        "HornetDisplay-Bold"
+      ],
+      "sha256": "24abd80807ee2ba44f36e3c4585f4c4e20e1ee1984423eda2fdbb90df2186f5a",
+      "size": 15784,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,22,25,27-3a,3d,3f,41-5a,5c,5f,61-7a,b0",
+      "fstype": 4,
+      "path": "HornetDisplay-Regular.ttf",
+      "postscript": [
+        "HornetDisplay-Regular"
+      ],
+      "sha256": "96af16405fd6ed8ed5de18e66db7fb7ee237ab96e77270b27b0b2a568e586640",
+      "size": 17264,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "3e299b0154fabbfb66a97c5d85f2429e94e60025cb436e6481e2ce1b2f19101c",
+      "size": 1068
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "HornetDisplay-Bold.ttf: fsType 4; HornetDisplay-Regular.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "hornet-display",
+  "upstream": {
+    "allowlist": "0x408-hornet-display",
+    "commit": "5d64918ccc7e78ef6daa9f265f8e9c2871f064d5",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/0x408/hornet-display"
+  },
+  "version": "1.000"
+}

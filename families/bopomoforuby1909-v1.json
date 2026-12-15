@@ -1,0 +1,55 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "BopomofoRuby1909-v1",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,30-39,41-5a,61-7a,2c7,2c9-2cb,2d9,2ea-2eb,3105-312f,31a0-31bb,4e00",
+      "fstype": 8,
+      "path": "font/BopomofoRuby1909-v1-Regular.ttf",
+      "postscript": [
+        "BopomofoRuby1909-v1-Regular"
+      ],
+      "sha256": "1689ff4f2dcf1b73f0a71f89b62cb9718642b6dc7d149ae9ec6a563016fc76fd",
+      "size": 61148,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": null,
+    "name_table": {},
+    "spdx": null
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "no-license-file",
+      "other",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "bopomoforuby1909-v1",
+  "upstream": {
+    "allowlist": "cmex-30-bopomofo-on-web",
+    "commit": "f86d793b7995c276bd30a2b7146e9b6dfb34d1fc",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/cmex-30/Bopomofo_on_Web"
+  },
+  "version": "1.100"
+}

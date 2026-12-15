@@ -1,0 +1,76 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2020 Andy Clymer",
+  "designer": "Andy Clymer",
+  "family": "Tilt Prism",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 45,
+          "min": -45,
+          "tag": "HROT"
+        },
+        {
+          "max": 45,
+          "min": -45,
+          "tag": "VROT"
+        }
+      ],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1fa-21b,228-22d,230-233,237,259,2b9-2bc,2be-2bf,2c6-2cc,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e69,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1e9e,1ea0-1ef9,2007-200b,2010,2012-2015,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2190-2193,2196-2199,2212,2215,2219,2248,2260,2264-2265,27e8-27e9",
+      "fstype": 4,
+      "path": "fonts/Releases/Tilt v1.000/TTF/Tilt-Prism.ttf",
+      "postscript": [
+        "TiltPrism-Regular"
+      ],
+      "sha256": "781d5d025852fa69e9de9407120da4ef2dcb8c5e17bcb6152c290249e1af46bf",
+      "size": 1047628,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/Releases/Tilt v1.000/License.txt",
+      "sha256": "bfca9ad9005fdc52a9724fe143ef41ccdf0f7ddbf3464872d1c2c534b7fb10e1",
+      "size": 4366
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "6dc5e8df7ddfb2763810ae880a49a5e45eec96fb1a5a872b646e0b515232eedc",
+      "size": 570
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/Releases/Tilt v1.000/TTF/Tilt-Prism.ttf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "tilt-prism",
+  "upstream": {
+    "allowlist": "andyclymer-tilt-typeface",
+    "commit": "8c11701f6a833bfe09817b388a10eba6ac42594e",
+    "kind": "git",
+    "tag": "v1.000",
+    "url": "https://github.com/andyclymer/Tilt-Typeface"
+  },
+  "version": "1.0 Version 1.0 2020_03_27"
+}

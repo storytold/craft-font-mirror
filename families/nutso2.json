@@ -1,0 +1,64 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Nutso2",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "d,20,2f-39,2044",
+      "fstype": 4,
+      "path": "sources/Settings/nut_fractions/fixed_pitch/Nutso2.otf",
+      "postscript": [
+        "Nutso2-Regular"
+      ],
+      "sha256": "d5b0bbd2e6617b96eb2c888d14241755b6125e60e2d93c44727a5af3ec8f5a3d",
+      "size": 10908,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "da1bf076a8c4166d6e6cde049073d872fb96b84403403c9f5c7f0134d0b45bd2",
+      "size": 4488
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "325627c5d3267dcdf56de461d779378628921c90d4efb45b651935210917f4a3",
+      "size": 59
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "sources/Settings/nut_fractions/fixed_pitch/Nutso2.otf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "nutso2",
+  "upstream": {
+    "allowlist": "clauseggers-playfair",
+    "commit": "80a334101928546b04fa9e709ad4b2f11f8a9e10",
+    "kind": "git",
+    "tag": "2.203",
+    "url": "https://github.com/clauseggers/Playfair"
+  },
+  "version": "1.003;PS Version 1.003 ;hotconv 1.0.73;makeotf.lib2.5.5900"
+}

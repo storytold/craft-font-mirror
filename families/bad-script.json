@@ -1,0 +1,81 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2011 The Bad Script Project Authors (https://github.com/alexeiva/badscript)",
+  "designer": "Roman Shchyukin (Gaslight Type Foundry), Cyreal (Charset Expansion)",
+  "family": "Bad Script",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1f1-1f3,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-337,400-45f,462-463,46a-46b,472-475,490-4bd,4c0-4c2,4cb-4cc,4cf-4d9,4dc-4e9,4ee-4f9,51a-51d,524-525,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/otf/BadScript-Regular.otf",
+      "postscript": [
+        "BadScript-Regular"
+      ],
+      "sha256": "fb0f3bdf09e965e0ef6d135f4f51ebad376bf6fa7271eea0fe2180d3ff7821fa",
+      "size": 99996,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1f1-1f3,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-337,400-45f,462-463,46a-46b,472-475,490-4bd,4c0-4c2,4cb-4cc,4cf-4d9,4dc-4e9,4ee-4f9,51a-51d,524-525,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/ttf/BadScript-Regular.ttf",
+      "postscript": [
+        "BadScript-Regular"
+      ],
+      "sha256": "86c61ee5ec15b3d9f61185e23cabbae36a93ebb21d5e3d891856aad585db3419",
+      "size": 184140,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "0b742ad45c246502b6d56c62146011e37098978b8feb5970d7da313553dedd91",
+      "size": 4390
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "644aaefed1fef6dd10bd4a551d46049f2c2c8caffc142d5067d0a14e5741bb69",
+      "size": 543
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "b3468f558be793ad55cb73f0da5ae5446b23dda7353542fbe4d294c1faba075c",
+      "size": 2191
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "bad-script",
+  "upstream": {
+    "allowlist": "alexeiva-badscript",
+    "commit": "d0e3e937187463b312aff6dd6e1b1716b120459f",
+    "kind": "git",
+    "tag": "v2.005",
+    "url": "https://github.com/alexeiva/badscript"
+  },
+  "version": "2.005"
+}

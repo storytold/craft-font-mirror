@@ -1,0 +1,65 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2019 ANRT. All rights reserved.",
+  "designer": "Alexis Faudot, Rafael Ribas",
+  "family": "Soufflet Vert",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,28-29,2d-2f,3b,3f,41-5a,61-7a,a7,101,113,12b,131,16b,17f,2002-2005,2009-200a,a76f",
+      "fstype": 4,
+      "path": "fonts/SouffletVert-Hybrid106R.otf",
+      "postscript": [
+        "SouffletVert-Hybrid106R"
+      ],
+      "sha256": "60b5ace6487917a39e9c5afb073ec6286e41308e1145b25cb08fd59d9e80f383",
+      "size": 16660,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "e45b5a4a1006c552bf697c483180298e6a85d3c1c90892ae196252694b30e286",
+      "size": 4385
+    },
+    "name_table": {
+      "id13": "SIL OPEN FONT LICENSE (OFL 1.1)",
+      "id14": "https://opensource.org/licenses/OFL-1.1"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "ad6c460eb05d0d4354b067a3b716bc5ccda95fbccbf0a1ec4202da4d69d3b70b",
+      "size": 384
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/SouffletVert-Hybrid106R.otf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "soufflet-vert",
+  "upstream": {
+    "allowlist": "anrt-type-goticoantiqua",
+    "commit": "e13b3f5a59f8bcccd743190da50838b55352f479",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/anrt-type/GoticoAntiqua"
+  },
+  "version": "1.1"
+}

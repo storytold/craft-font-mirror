@@ -1,0 +1,86 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Overlap Tester",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 800,
+          "min": 300,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "61-69",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "docs/overlapping-rendering-test-2019_06_05/variable_ttf/overlap-tester-VF.ttf",
+      "postscript": [
+        "OverlapTester-Light",
+        "OverlapTester-Regular",
+        "OverlapTester-Bold"
+      ],
+      "sha256": "bbc42e22f4fc549f6303060c7fa9ae603811f79c41195ea5eb9f34228b695a8d",
+      "size": 3388,
+      "style": "normal",
+      "weight": 300
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "f9f539cf7549bd417159dbdb9c400943a5b60a7366c2c6fbde9f095173d82479",
+      "size": 4389
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "6ae59c9cd8e7ea5a8cd7a824a07ce19ebe2207c1833d5b7b22531cb02adb9ddb",
+      "size": 660
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "docs/overlapping-rendering-test-2019_06_05/variable_ttf/overlap-tester-VF.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "overlap-tester",
+  "upstream": {
+    "allowlist": "arrowtype-recursive",
+    "commit": "5f4be025122d72d4710267e959128e8986ebe435",
+    "kind": "git",
+    "tag": "v1.085",
+    "url": "https://github.com/arrowtype/recursive"
+  },
+  "version": "1.013"
+}

@@ -1,0 +1,94 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "BopomofoGPOS",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "2c7,2ca-2cb,2d9,30c,2f00,3000-3002,3105-3129,4e00,5b57,ff01,ff0c,ff1f",
+      "fstype": 0,
+      "path": "past cases/case01/bpmfgpos.otf",
+      "postscript": [
+        "BopomofoGPOS"
+      ],
+      "sha256": "1510c01b17ec2b51848f32e8cbd07ff0ca49d2da45fd13b1a03dcff7c8ff790f",
+      "size": 9208,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,2c7,2c9-2cb,2d9,2ea-2eb,300-301,307,30c,3000,3105-312d,31a0-31b2,31b4-31b7",
+      "fstype": 0,
+      "path": "past cases/case02/BopomofoGPOS.otf",
+      "postscript": [
+        "BopomofoGPOS"
+      ],
+      "sha256": "0ab98934c125d1c246dbf50a1d1b5a0e0226ee3382883cfea2e10b2c9fa4f739",
+      "size": 14820,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2c7,2ca-2cb,2d9,30c,2f00,3000-3002,3105-3129,4e00,5b57,ff01,ff0c,ff1f",
+      "fstype": 0,
+      "path": "past cases/case05/bpmfgpos.otf",
+      "postscript": [
+        "BopomofoGPOS"
+      ],
+      "sha256": "12494a5e1ed33592cd4c3400d59202d6d3a06ee687a5036f7d711a50572eb9dc",
+      "size": 9132,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2c7,2ca-2cb,2d9,30c,2f00,3000-3002,3105-3129,4e00,5b57,ff01,ff0c,ff1f",
+      "fstype": 0,
+      "path": "past cases/case06/bpmfgpos_4.otf",
+      "postscript": [
+        "BopomofoGPOS"
+      ],
+      "sha256": "75430614443f64f5593e956963e7de1b92281ad1753590e657541ea5c3ecb66a",
+      "size": 9136,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": null,
+    "name_table": {},
+    "spdx": null
+  },
+  "notice_files": [],
+  "primary_script": "Hani",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "no-license-file",
+      "other",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "bopomofogpos",
+  "upstream": {
+    "allowlist": "cmex-30-bopomofo-on-web",
+    "commit": "f86d793b7995c276bd30a2b7146e9b6dfb34d1fc",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/cmex-30/Bopomofo_on_Web"
+  },
+  "version": "0.010;PS 1;hotconv 1.0.70;makeotf.lib2.5.5900 DEVELOPMENT"
+}

@@ -1,0 +1,62 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri).",
+  "designer": "Khaled Hosny",
+  "family": "Amiri Quran Colored",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,a2-a3,a5,a9,ab,ae,b0,b7,bb,d7,f7,305,30a,325,60c,615,617-61b,61e-61f,621-63a,640-658,65c,660-669,66e-671,67a,6a1,6ba,6cc,6d6-6ed,6f0-6f9,8f0-8f3,2000-200f,2013-2014,2018-2019,201c-201d,2022,2026,2028-202f,20ac,2212,25cc,fd3e-fd3f,fdfa,fdfd",
+      "fstype": 0,
+      "path": "fonts/AmiriQuranColored.ttf",
+      "postscript": [
+        "AmiriQuranColored-Regular"
+      ],
+      "sha256": "86b1af4a96c14384bd53c0a3bd5b953be9323e98ea6d1568eb05101f4706cfb4",
+      "size": 201748,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "72de68e5954f4fdd24702292ef5a32f003ca960ec9330dc86e5eefb5dffb9b22",
+      "size": 4389
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "17ccb649defe834aeb30a3e25cdf8ce065338d9c34f7fded38e4d241b1d65541",
+      "size": 325
+    }
+  ],
+  "primary_script": "Arab",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "amiri-quran-colored",
+  "upstream": {
+    "allowlist": "aliftype-amiri",
+    "commit": "480bb746e99ea700bb0d6b4dbf96302d58192103",
+    "kind": "git",
+    "tag": "1.003",
+    "url": "https://github.com/aliftype/amiri"
+  },
+  "version": "1.002"
+}

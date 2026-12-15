@@ -1,0 +1,96 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2015-2022 The Reem Kufi Project Authors (https://github.com/aliftype/reem-kufi).",
+  "designer": "Khaled Hosny",
+  "family": "Reem Kufi",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,a0-131,134-13e,141-148,14a-17e,18f,192,19d,1a0-1a1,1af-1b0,1d3-1d4,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,272,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335,60c,615,61b,61f,621-63a,640-656,65a,660-669,66e-671,674,679-67a,67e,686,688,68e,691,695,698,6a0-6a1,6a4,6a9,6ac,6ae-6af,6b5,6ba-6be,6c0-6c3,6c6,6ca-6cc,6ce-6d0,6d2-6d5,6e1,6e4,6f0-6f9,762,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2126,2212,2215,2219,2248,2260,2264-2265,25cc,2764,fe0f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "fonts/ReemKufi.ttf",
+      "postscript": [
+        "ReemKufi"
+      ],
+      "sha256": "2aa2116c39586410bb9bbfdd17c837b92255979e1d017735d2cc4bb6a9cd24fa",
+      "size": 127464,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "fedb204ccadda62524c5467136cef4968b6b67efdc6ca3e8752c1248d81e7f4e",
+      "size": 4435
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "3e1cc10bc2f36370203da25271821f3d4f3d18cfe027c7ad9c871ac6254504c6",
+      "size": 540
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Josefin Sans"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "reem-kufi",
+  "upstream": {
+    "allowlist": "aliftype-reem-kufi",
+    "commit": "dc4d6edb9d140fbc6a814a866290b01e134a71cf",
+    "kind": "git",
+    "tag": "v3.0",
+    "url": "https://github.com/aliftype/reem-kufi"
+  },
+  "version": "2.000"
+}

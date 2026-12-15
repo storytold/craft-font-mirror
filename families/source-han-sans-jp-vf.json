@@ -1,0 +1,119 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+  "designer": "Ryoko NISHIZUKA 西塚涼子 (kana, bopomofo & ideographs); Paul D. Hunt (Latin, Greek & Cyrillic); Sandoll Communications 산돌커뮤니케이션, Soo-young JANG 장수영 & Joo-yeon KANG 강주연 (hangul elements, letters & syllables)",
+  "family": "Source Han Sans JP VF",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 250,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,14d,16b,3001-3002,3041-3096,30a1-30f6,4eac,4eba,4eca,5165,51fa,5834,5927,5949,5b66,5e02,65e5,660e,66f8,672c,6765,6771,6821,685c,6bce,6c17,884c,8a9e,8aad,90fd,9ad8",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 250
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 350
+          },
+          "name": "Normal"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Heavy"
+        }
+      ],
+      "path": "packages/compiler/test/fixtures/SourceHanSansJP-VF-Subset.ttf",
+      "postscript": [
+        "SourceHanSansJPVF-ExtraLight",
+        "SourceHanSansJPVF-ExtraLight",
+        "SourceHanSansJPVF-Light",
+        "SourceHanSansJPVF-Normal",
+        "SourceHanSansJPVF-Regular",
+        "SourceHanSansJPVF-Medium",
+        "SourceHanSansJPVF-Bold",
+        "SourceHanSansJPVF-Heavy"
+      ],
+      "sha256": "3a7e6077cb2bdcfb1ef26f4ae48387252c1d5b696a46b2b6ea1868d1fefbdaa0",
+      "size": 182320,
+      "style": "normal",
+      "weight": 250
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "packages/compiler/test/fixtures/OFL.txt",
+      "sha256": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+      "size": 4463
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Hira",
+  "reserved_names": [
+    "Source"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "source-han-sans-jp-vf",
+  "upstream": {
+    "allowlist": "antfu-furifont",
+    "commit": "de6df29f8052d6e66e3eb29616ca778bf0aa36b4",
+    "kind": "git",
+    "tag": "v0.7.0",
+    "url": "https://github.com/antfu/furifont"
+  },
+  "version": "2.005;addfeatures 5.0.0b21"
+}

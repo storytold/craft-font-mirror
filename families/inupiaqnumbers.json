@@ -1,0 +1,56 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright (c) 2020, Nathan\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.",
+  "designer": "",
+  "family": "InupiaqNumbers",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "e5a0-e5b3",
+      "fstype": 0,
+      "path": "InupiaqNumbers.ttf",
+      "postscript": [
+        "InupiaqNumbers"
+      ],
+      "sha256": "5fa655176ffd7a31a19bc6414eff247e867e0211b9549df792565a06d0619840",
+      "size": 7832,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e6b44781b237b784e7651d01170b7fb93755d3adc014f51993e7d24dd0607752",
+      "size": 1081
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "inupiaqnumbers",
+  "upstream": {
+    "allowlist": "0xcf843ecf802c722f434d56-inupiaqnumbers",
+    "commit": "69d01c05047ebb85bcbd3d631ebcb71022a4d081",
+    "kind": "git",
+    "tag": "0.2",
+    "url": "https://github.com/0xcf843ecf802c722f434d56/InupiaqNumbers"
+  },
+  "version": "002.000"
+}

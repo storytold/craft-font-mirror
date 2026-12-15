@@ -1,0 +1,65 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2019 by ANRT 2019. All rights reserved.",
+  "designer": "Alexis Faudot, Rafael Ribas",
+  "family": "Parix",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,26,2c-2e,3a,41-5a,61-7a,b7,101,113,12b,131,14d,16b,17f,1ea3,2002-2005,2009-200a,a752,a757,a759,a769,a76b,a76f-a770,a775-a777,e5b8,e5dc,e665,e681,eed7",
+      "fstype": 4,
+      "path": "fonts/Parix-Hybrid111R.otf",
+      "postscript": [
+        "Parix-Hybrid111R"
+      ],
+      "sha256": "d83a99318a8155e521cb31bede3788919f03f652d8b25fc22057d2a76deadc58",
+      "size": 30008,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "e45b5a4a1006c552bf697c483180298e6a85d3c1c90892ae196252694b30e286",
+      "size": 4385
+    },
+    "name_table": {
+      "id13": "SIL OPEN FONT LICENSE (OFL 1.1)",
+      "id14": "https://opensource.org/licenses/OFL-1.1"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "ad6c460eb05d0d4354b067a3b716bc5ccda95fbccbf0a1ec4202da4d69d3b70b",
+      "size": 384
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/Parix-Hybrid111R.otf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "parix",
+  "upstream": {
+    "allowlist": "anrt-type-goticoantiqua",
+    "commit": "e13b3f5a59f8bcccd743190da50838b55352f479",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/anrt-type/GoticoAntiqua"
+  },
+  "version": "1.1"
+}

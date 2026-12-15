@@ -1,0 +1,79 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2018 ANRT. All rights reserved.",
+  "designer": "Alexis Faudot, Rafael Ribas",
+  "family": "Sweynheim & Pannartz",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,26,2d-2e,3a,3f,41-5a,61-7a,101,113,12b,14d,16b,17f,377,3b3,3bc,3c5,3c9,2002-2005,2009-200a,264c,a750,a753,a757,a759,a775,e5b8,e5dc,e665,e6e2,e8bf,eba2,eba6,eec5,fb00,fb05",
+      "fstype": 4,
+      "path": "fonts/Sweynheim&Pannartz-ProtoRoman115R.otf",
+      "postscript": [
+        "Sweynheim&Pannartz-Proto-Roman115R"
+      ],
+      "sha256": "d19d633f0d56121a377fa9aca15f929e38d5cda90b1100ba313e4d4b58a3778f",
+      "size": 17920,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,26,2d-2e,3a,3f,41-5a,61-7a,111,113,119,12b,14d,16b,16f,17f-180,397-398,3b1-3b5,3b8-3bc,3be-3c1,3c4-3c7,3c9,3ef,3fb,2002-2005,2009-200a,264c,a751-a752,a757,a759,a769,a770,a775,e5b8,e5dc,e68b,e8bf,eba6,eec5,fb01,fb05",
+      "copyright": "Copyright © 2019 ANRT. All rights reserved.",
+      "fstype": 4,
+      "path": "fonts/Sweynheim&Pannartz-Subiaco-ProtoRoman120R.otf",
+      "postscript": [
+        "Sweynheim&Pannartz-SubiacoProto-Roman120R"
+      ],
+      "sha256": "a2f79d0fb0e387c2d9ef71f07c9b9cd3a4611f9251c172a2e8e1fa8d0fb96bda",
+      "size": 27892,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "e45b5a4a1006c552bf697c483180298e6a85d3c1c90892ae196252694b30e286",
+      "size": 4385
+    },
+    "name_table": {
+      "id13": "SIL OPEN FONT LICENSE (OFL 1.1)",
+      "id14": "https://opensource.org/licenses/OFL-1.1"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "ad6c460eb05d0d4354b067a3b716bc5ccda95fbccbf0a1ec4202da4d69d3b70b",
+      "size": 384
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/Sweynheim&Pannartz-ProtoRoman115R.otf: fsType 4; fonts/Sweynheim&Pannartz-Subiaco-ProtoRoman120R.otf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "sweynheim-pannartz",
+  "upstream": {
+    "allowlist": "anrt-type-goticoantiqua",
+    "commit": "e13b3f5a59f8bcccd743190da50838b55352f479",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/anrt-type/GoticoAntiqua"
+  },
+  "version": "1.1"
+}

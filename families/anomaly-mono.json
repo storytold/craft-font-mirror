@@ -1,0 +1,86 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2021 The AnomalyMono Project Authors (https://github.com/benbusby/anomaly-mono)",
+  "designer": "Ben Busby",
+  "family": "Anomaly Mono",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,a,d,20-7e,a0-ff,131,152-153,178,2c6,2da,2dc,410,430,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,2074,20ac,2122,2212,2215,e0a0-e0a3,e0b0-e0c8,e0ca,e0cc-e0d2,e0d4,e5fa-e62f,e700-e7c5",
+      "fstype": 0,
+      "path": "AnomalyMono-Powerline.otf",
+      "postscript": [
+        "AnomalyMono-Regular"
+      ],
+      "sha256": "a8a1610733821ce6eb315590388d0335e4d266b88c7bfe22827055b60b16eb4a",
+      "size": 971220,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,a,d,20-7e,a0-ff,131,152-153,178,2c6,2da,2dc,410,430,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,2074,20ac,2122,2212,2215",
+      "fstype": 0,
+      "path": "AnomalyMono-Regular.otf",
+      "postscript": [
+        "AnomalyMono-Regular"
+      ],
+      "sha256": "f53d2929c820a25cbcd1e066ec3115098b806f0398c53408f43694118819f072",
+      "size": 56108,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,a,d,20-7e,a0,a2-a3,a5,a9,ad-ae,c0-c5,c7-cf,d1-d6,d8-dd,e0-e5,e7-ef,f1-f6,f8-fd,ff,410,430,2018-2019,201c-201d,20ac,2122,e0a0-e0a3,e0b0-e0c8,e0ca,e0cc-e0d2,e0d4,e5fa-e62f,e700-e7c5",
+      "copyright": "",
+      "fstype": 0,
+      "path": "old/AnomalyMonoBold.otf",
+      "postscript": [
+        "AnomalyMonoBold"
+      ],
+      "sha256": "600fc486bd8c24c0aaa1e7c6145efd54b22543bbc5d32f9fd925713757b39d9a",
+      "size": 955868,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "9aaeb3ca3851c33e90ae0c27918c7ec5a01e0a95b6ce2c61917f4e75c905b3bd",
+      "size": 4351
+    },
+    "name_table": {
+      "id13": "OFL-1.1",
+      "id14": "https://github.com/benbusby/anomaly-mono/blob/master/LICENSE"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "anomaly-mono",
+  "upstream": {
+    "allowlist": "benbusby-anomaly-mono",
+    "commit": "3f1d10fe8ee2c4da32c65a784164c494102c3f83",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/benbusby/anomaly-mono"
+  },
+  "version": "1.0"
+}

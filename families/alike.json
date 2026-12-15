@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2011, Cyreal (www.cyreal.org) with Reserved Font Name 'Alike'.",
+  "designer": "Cyreal (www.cyreal.org)",
+  "family": "Alike",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ff,131,152-153,2c6-2c7,2da,2dc,2013-2014,2018-201a,201c-201e,2022,2039-203a,2044,2074,20ac,2212",
+      "fstype": 0,
+      "path": "samples/MeshPages/assets/Alike-Regular.ttf",
+      "postscript": [
+        "Alike-Regular"
+      ],
+      "sha256": "680edb53fb586dbea30a4959aa0e452f7c5a34af6f67700f9b165dd109b1508f",
+      "size": 97072,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "e58543fde70164548d6f4b37efe95203b2ce7a2a4821f7cffde194d780fd390a",
+      "size": 4357
+    },
+    "name_table": {
+      "id13": "Copyright (c) 2011, Cyreal (www.cyreal.org)\rwith Reserved Font Name \"Alike\" and \"Alike Regular\".\r\rThis Font Software is licensed under the SIL Open Font License,\rVersion 1.1. This license is available with a FAQ at:\rhttp://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Alike"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "alike",
+  "upstream": {
+    "allowlist": "chaoticbob-cinder-sdftext",
+    "commit": "9933c6d1fa100e8bc3f3ace14b77f3038ce59fa9",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/chaoticbob/Cinder-SdfText"
+  },
+  "version": "1.212"
+}

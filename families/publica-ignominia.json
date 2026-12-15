@@ -1,0 +1,435 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2015 The Public Sans Project Authors (https://github.com/uswds/public-sans).\nAdditions and modifications copyright 2024 Michele Casanova.",
+  "designer": "",
+  "family": "Publica Ignominia",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "ital"
+        }
+      ],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "ital": 0,
+            "wght": 100
+          },
+          "name": "Thin Roman"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wght": 200
+          },
+          "name": "ExtraLight Roman"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wght": 300
+          },
+          "name": "Light Roman"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wght": 400
+          },
+          "name": "Regular Roman"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wght": 400
+          },
+          "name": "Regular Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wght": 500
+          },
+          "name": "Medium Roman"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wght": 600
+          },
+          "name": "SemiBold Roman"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wght": 700
+          },
+          "name": "Bold Roman"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wght": 800
+          },
+          "name": "ExtraBold Roman"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wght": 900
+          },
+          "name": "Black Roman"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        }
+      ],
+      "path": "font/PublicaIgnominia.ttf",
+      "postscript": [
+        "PublicaIgnominia-Thin"
+      ],
+      "sha256": "bc7af665a68a24ddf10c8236aab01c5b5c54ba633d37c3ed3da544eb80b5e3aa",
+      "size": 177340,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-BlackItalic.otf",
+      "postscript": [
+        "PublicaIgnominia-BlackItalic"
+      ],
+      "sha256": "dc3ae8f0426605afd646cdbb8b1186cfa9902591086978bbf894b5da56c7f688",
+      "size": 71984,
+      "style": "italic",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-BlackRoman.otf",
+      "postscript": [
+        "PublicaIgnominia-BlackRoman"
+      ],
+      "sha256": "ab8c952e4c2271741f2404d68ac6b19268cceb13a280f372abfc41092167e12d",
+      "size": 71496,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-BoldItalic.otf",
+      "postscript": [
+        "PublicaIgnominia-BoldItalic"
+      ],
+      "sha256": "aaf77b0f84a63fc10f45544099e2aacfff3bcebcf7b81d861673cdceef680117",
+      "size": 74680,
+      "style": "italic",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-BoldRoman.otf",
+      "postscript": [
+        "PublicaIgnominia-BoldRoman"
+      ],
+      "sha256": "cb76e8fcd4dc19ffbf16b24a6228ac64825deaf03256787228fd063dc9644011",
+      "size": 73704,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-ExtraBoldItalic.otf",
+      "postscript": [
+        "PublicaIgnominia-ExtBdIta"
+      ],
+      "sha256": "6a1f1e186051f0ddd2d432882ee311b3d374096f4e28ad5d91178037abdc975c",
+      "size": 74756,
+      "style": "italic",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-ExtraBoldRoman.otf",
+      "postscript": [
+        "PublicaIgnominia-ExtBdRoman"
+      ],
+      "sha256": "36f9982ac95439da64e77039409dadaa0b24a45c7e35847935a6bece1aa4838b",
+      "size": 73760,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-ExtraLightItalic.otf",
+      "postscript": [
+        "PublicaIgnominia-ExtLtIta"
+      ],
+      "sha256": "82e9698502ac2f460190e82b7ecfbef75aaf5935092e5d6d871535af2bb2eb9b",
+      "size": 74752,
+      "style": "italic",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-ExtraLightRoman.otf",
+      "postscript": [
+        "PublicaIgnominia-ExtLtRoman"
+      ],
+      "sha256": "a7f0551b2e0fc0dfd58d3b21afcf411031688100c4cf4f23d083da70f42b9e97",
+      "size": 73880,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-LightItalic.otf",
+      "postscript": [
+        "PublicaIgnominia-LightItalic"
+      ],
+      "sha256": "37a0caba4aa82a609f5569cd2751c5c1eb0c6b6e888ef4504c69ee1fbaea1501",
+      "size": 74896,
+      "style": "italic",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-LightRoman.otf",
+      "postscript": [
+        "PublicaIgnominia-LightRoman"
+      ],
+      "sha256": "e3d44c971b6eb44d5b20b7c764d4ad0ba38c2b330267d10cab0a3fed9a8d5699",
+      "size": 74060,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-MediumItalic.otf",
+      "postscript": [
+        "PublicaIgnominia-MediumItalic"
+      ],
+      "sha256": "091864c2cde5f5e2f80a7f7dba893911be430ad10a5a11549a3fc278eb69b906",
+      "size": 74940,
+      "style": "italic",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-MediumRoman.otf",
+      "postscript": [
+        "PublicaIgnominia-MediumRoman"
+      ],
+      "sha256": "cca9987f560c7b78b99796d6fe225dc38ce94b319bd8631c65b9bd049a0df99b",
+      "size": 74048,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-RegularItalic.otf",
+      "postscript": [
+        "PublicaIgnominia-RegIta"
+      ],
+      "sha256": "4dfab2d4927a5634bf02fdec63f08a81017d1946d42906e36a73e852617dce7e",
+      "size": 74892,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-RegularRoman.otf",
+      "postscript": [
+        "PublicaIgnominia-RegularRoman"
+      ],
+      "sha256": "7bfbdd1cda498eef060098b71dbb83c0b5a947f011be701148cceffbbde167bd",
+      "size": 74108,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-SemiBoldItalic.otf",
+      "postscript": [
+        "PublicaIgnominia-SemBdIta"
+      ],
+      "sha256": "c8e86d2fcbc99f46ce91de9d38c0601668b95c8253f1aaef7d1fdbef72d92154",
+      "size": 74804,
+      "style": "italic",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-SemiBoldRoman.otf",
+      "postscript": [
+        "PublicaIgnominia-SemBdRoman"
+      ],
+      "sha256": "fea974718de9038386bad4b84e2faabd0e59fd4aaaa6041830f628438198fb0f",
+      "size": 73924,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-ThinItalic.otf",
+      "postscript": [
+        "PublicaIgnominia-ThinItalic"
+      ],
+      "sha256": "ce40ce753f63557b290e343611324802ee10942213d38bc44df4b802d8b80f7b",
+      "size": 74476,
+      "style": "italic",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1d3-1d4,1ea-1eb,1fa-21b,21e-21f,228-229,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2000-2007,2009-200d,2012-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030-2031,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "fstype": 0,
+      "path": "otf/PublicaIgnominia-ThinRoman.otf",
+      "postscript": [
+        "PublicaIgnominia-ThinRoman"
+      ],
+      "sha256": "e7181089f0bbf282b0d846d01e9477d678a0c10b03eb39ef07d8a664861090a0",
+      "size": 72836,
+      "style": "normal",
+      "weight": 100
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "3103260a5cfa50fac49d839968c48206fc58e9db6ee657790eab1a2779b673d7",
+      "size": 4391
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded, \nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.md",
+      "sha256": "416ad773ca2da7dfb1427a7c118bf9c785488885e5c9888fc96845dfdfa18e25",
+      "size": 247
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "publica-ignominia",
+  "upstream": {
+    "allowlist": "codeberg-m-casanova-publicaignominia",
+    "commit": "9abd94175c495bc97d6cdf4081e854c01b83acdb",
+    "kind": "git",
+    "tag": null,
+    "url": "https://codeberg.org/m-casanova/PublicaIgnominia"
+  },
+  "version": "1.168"
+}

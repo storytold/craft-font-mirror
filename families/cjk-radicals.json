@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "© 2017-2019 Adobe (http://www.adobe.com/).",
+  "designer": "Ryoko NISHIZUKA 西塚涼子",
+  "family": "CJK Radicals",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,2e80-2e99,2e9b-2ef3,2f00-2fd5,3000",
+      "fstype": 0,
+      "path": "CJKRadicals-Regular.otf",
+      "postscript": [
+        "CJKRadicals-Regular"
+      ],
+      "sha256": "c86eab74af3b68a855199f3e9559a950fc33bd57b4eb320497c6bf1e269086f5",
+      "size": 62872,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,2e80-2e99,2e9b-2ef3,2f00-2fd5,3000",
+      "fstype": 0,
+      "path": "CJKRadicals-Regular.ttf",
+      "postscript": [
+        "CJKRadicals-Regular"
+      ],
+      "sha256": "6039916c635797e9e510958929bbac37f862ba625d27a01f5ef7d0fb247174ed",
+      "size": 75312,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.md",
+      "sha256": "ac23a1e312bc0d7557dbdb756e4a121af870c13dc1f8a372126f62b63224d28c",
+      "size": 4353
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "cjk-radicals",
+  "upstream": {
+    "allowlist": "adobe-fonts-cjk-radicals",
+    "commit": "99edb1db1d3d3978ea0ea8a2fc4b0a3f87fc255a",
+    "kind": "git",
+    "tag": "1.001",
+    "url": "https://github.com/adobe-fonts/cjk-radicals"
+  },
+  "version": "1.001;hotconv 1.0.111;makeotfexe 2.5.65597"
+}

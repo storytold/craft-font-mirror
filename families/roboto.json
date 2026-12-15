@@ -1,0 +1,58 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+  "designer": "Google",
+  "family": "Roboto",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,2,d,20-7e,a0-17f,18f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,259,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2010-2011,2013-2015,2017-201e,2020-2022,2025-2027,2030,2032-2033,2039-203a,203c,2044,2074,207f,20a3-20a4,20a6-20ac,20b1,20b9-20ba,20bc-20bd,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,ee01-ee02,f6c3,fb01-fb04,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "samples/Basic/assets/Roboto-Regular.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "f0e5a21bf5c95e4c1bce2be98a3656ebcc6d42a21f41c4e3ebf69dd815702e54",
+      "size": 162876,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "e58543fde70164548d6f4b37efe95203b2ce7a2a4821f7cffde194d780fd390a",
+      "size": 4357
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "samples/Basic/assets/Roboto-Regular.ttf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "roboto",
+  "upstream": {
+    "allowlist": "chaoticbob-cinder-sdftext",
+    "commit": "9933c6d1fa100e8bc3f3ace14b77f3038ce59fa9",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/chaoticbob/Cinder-SdfText"
+  },
+  "version": "2.001101; 2014"
+}

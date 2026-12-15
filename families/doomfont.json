@@ -1,0 +1,81 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "DoomFont",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 1000,
+          "min": -1000,
+          "tag": "MOVX"
+        },
+        {
+          "max": 1000,
+          "min": -1000,
+          "tag": "MOVY"
+        },
+        {
+          "max": 1000,
+          "min": -1000,
+          "tag": "TURN"
+        },
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "FIRE"
+        },
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "ACTN"
+        }
+      ],
+      "cmap": "41",
+      "fstype": 4,
+      "path": "docs/doom.ttf",
+      "postscript": [],
+      "sha256": "2dfcb3b6126ede34a34eff375646f3d5ccc16a74b12086dc71485cbefe4d6615",
+      "size": 6580,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "9999b1052551346581ae2ed1663d1f4f6ed69e954ba7fe7f7c22112bc12329fa",
+      "size": 11217
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "docs/doom.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "doomfont",
+  "upstream": {
+    "allowlist": "4rh1t3ct0r7-ttf-doom",
+    "commit": "05742e2bbf1eee5778ce73461ea34e343e62bf1c",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/4RH1T3CT0R7/ttf-doom"
+  },
+  "version": ""
+}

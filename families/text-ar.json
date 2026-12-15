@@ -1,0 +1,59 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "Text AR",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,20-7e,a0-a3,a5,a7-ab,ae,b0-b7,b9-ff,131,152-153,160-161,178,17d-17e,2c6-2c7,2dc,300-303,308,30a,30c,60c,615,61b,61f,621-63a,640-656,658,660-66a,66d-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,e3f,1e9e,2002-2005,2007,2009-200a,2012-2014,2018-201a,201c-201e,2020-2022,2025-2026,202f,2039-203a,2044,2074,20a6,20a9-20ac,20b1,20b4,20b8-20ba,20bd,2120,2122,2212,2248,2260,2264-2265,fb01-fb02,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb6,fbfd-fbff,fd3e-fd3f,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 4,
+      "path": "sources/otf/TextAR-Light.otf",
+      "postscript": [
+        "TextAR-Light"
+      ],
+      "sha256": "3863224164c8128a6b03fcd4ed0d6a8e7d584760f2b66689b31b99afa48ca33b",
+      "size": 48920,
+      "style": "normal",
+      "weight": 300
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "b584dbf51b0af9d93dd7157bb464bc18e8c8989acbb7b83104162cc0eb255f01",
+      "size": 1071
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "sources/otf/TextAR-Light.otf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "text-ar",
+  "upstream": {
+    "allowlist": "arrowtype-agl-naming-script",
+    "commit": "be40e0a374a38a524dce0f6b6a9a02186c328532",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/arrowtype/agl-naming-script"
+  },
+  "version": "1.000"
+}

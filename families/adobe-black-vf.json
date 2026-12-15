@@ -1,0 +1,162 @@
+{
+  "categories": [],
+  "copyright": "© 2013-2019 Adobe (http://www.adobe.com/).",
+  "designer": "Dr. Ken Lunde",
+  "family": "Adobe Black VF",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "",
+      "fstype": 0,
+      "path": "Black/Master_0/Master_0.otf",
+      "postscript": [
+        "AdobeBlackVF"
+      ],
+      "sha256": "c77b5e7ffa9045f9f70fc9ec3b8cb1692db603235a6d9885b7756d6c70e997f2",
+      "size": 82104,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "",
+      "fstype": 0,
+      "path": "Black/Master_1/Master_1.otf",
+      "postscript": [
+        "AdobeBlackVF_1"
+      ],
+      "sha256": "72f468f7c08fb6703013622aae679ab8f2d454efb56ae1e63c617ea1069b39bb",
+      "size": 86172,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "",
+      "fstype": 0,
+      "path": "Black/Master_2/Master_2.otf",
+      "postscript": [
+        "AdobeBlackVF_2"
+      ],
+      "sha256": "bdfc8a839feb28626e4c0a46c4cd9b99ee70707957dd4c85dae7edc2d6ff1dd2",
+      "size": 77980,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "",
+      "fstype": 0,
+      "path": "Black/Master_3/Master_3.otf",
+      "postscript": [
+        "AdobeBlackVF_3"
+      ],
+      "sha256": "8a94a33455be1e41afd3cfc54c81d570ec8e51dd498c3bf51411e0db536656ae",
+      "size": 82072,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "wdth"
+        },
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "HGHT"
+        }
+      ],
+      "cmap": "0-d7ff,e000-fdcf,fdf0-fffd,10000-1fffd,20000-2fffd,30000-3fffd,40000-4fffd,50000-5fffd,60000-6fffd,70000-7fffd,80000-8fffd,90000-9fffd,a0000-afffd,b0000-bfffd,c0000-cfffd,d0000-dfffd,e0000-efffd,f0000-ffffd,100000-10fffd",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "HGHT": 0,
+            "wdth": 0
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "OTF/AdobeBlackVF.otf",
+      "postscript": [
+        "AdobeBlackVF",
+        "AdobeBlackVF-Regular"
+      ],
+      "sha256": "41d566b29d36e8d2e3a7e9ffee2c1d137c312eb13c1b1a7bce86721f4da9d751",
+      "size": 34144,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "wdth"
+        },
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "HGHT"
+        }
+      ],
+      "cmap": "0-d7ff,e000-fdcf,fdf0-fffd,10000-1fffd,20000-2fffd,30000-3fffd,40000-4fffd,50000-5fffd,60000-6fffd,70000-7fffd,80000-8fffd,90000-9fffd,a0000-afffd,b0000-bfffd,c0000-cfffd,d0000-dfffd,e0000-efffd,f0000-ffffd,100000-10fffd",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "HGHT": 0,
+            "wdth": 0
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "TTF/AdobeBlackVF.ttf",
+      "postscript": [
+        "AdobeBlackVF",
+        "AdobeBlackVF-Regular"
+      ],
+      "sha256": "bed83f66b4d33d24216565cb41968f4482ba050ae8fcec2874d5e0f1bb99628a",
+      "size": 171252,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.md",
+      "sha256": "1b35b54288b3fe99cf00c160b680c9153659807231e4e41e0cd927ac3580014c",
+      "size": 4353
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "adobe-black-vf",
+  "upstream": {
+    "allowlist": "adobe-fonts-adobe-blank-vf",
+    "commit": "22eef10a6484074efd0900a1810fef4c0b51d97d",
+    "kind": "git",
+    "tag": "1.003",
+    "url": "https://github.com/adobe-fonts/adobe-blank-vf"
+  },
+  "version": "1.003;hotconv 1.0.109;makeotfexe 2.5.65596"
+}

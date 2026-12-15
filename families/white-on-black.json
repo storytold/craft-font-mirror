@@ -1,0 +1,124 @@
+{
+  "categories": [],
+  "copyright": "© 2019 Adobe (http://www.adobe.com/).",
+  "designer": "Ryoko NISHIZUKA 西塚涼子",
+  "family": "White On Black",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 1000,
+          "min": 1,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "328e",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "WhiteOnBlack.otf",
+      "postscript": [
+        "WhiteOnBlack",
+        "WhiteOnBlack-Regular"
+      ],
+      "sha256": "4502e042294bf262285bfc9498f5b790077e41d1d34abf1a02f2a640a385a342",
+      "size": 2892,
+      "style": "normal",
+      "weight": 1
+    },
+    {
+      "axes": [
+        {
+          "max": 1000,
+          "min": 1,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "328e",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "WhiteOnBlack.ttf",
+      "postscript": [
+        "WhiteOnBlack",
+        "WhiteOnBlack-Regular"
+      ],
+      "sha256": "641bbd9c6edbcded668dcd9bda1561d82b118e71481222c5847989979be03e1c",
+      "size": 2924,
+      "style": "normal",
+      "weight": 1
+    },
+    {
+      "axes": [],
+      "cmap": "328e",
+      "fstype": 0,
+      "path": "WhiteOnBlack_0/Master_0.otf",
+      "postscript": [
+        "WhiteOnBlack"
+      ],
+      "sha256": "f29071e5495181f69d99743c369c4f56228eb66d8c3e20f2dede35363a02baed",
+      "size": 2520,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "328e",
+      "fstype": 0,
+      "path": "WhiteOnBlack_1/Master_1.otf",
+      "postscript": [
+        "WhiteOnBlack_1"
+      ],
+      "sha256": "18f44fedac55573aac1dbe12974e76a269543a9998bd44588e0c53a21e3f9a5d",
+      "size": 2500,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.md",
+      "sha256": "d6525775b82299afd32400f4126167df9fca846f39c738b42289b132182dcdd8",
+      "size": 4348
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "white-on-black",
+  "upstream": {
+    "allowlist": "adobe-fonts-white-on-black-vf",
+    "commit": "c27a19c1719a546ff19236f7d016fe558da804df",
+    "kind": "git",
+    "tag": "1.003",
+    "url": "https://github.com/adobe-fonts/white-on-black-vf"
+  },
+  "version": "1.003;hotconv 1.0.109;makeotfexe 2.5.65596"
+}

@@ -1,0 +1,77 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "Copyright 2026 Aalok Thakkar",
+  "designer": "Aalok Thakkar",
+  "family": "Margazhi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,23-26,28-2b,2d,30-39,3d,40-5a,5e-5f,61-7a,a0",
+      "fstype": 0,
+      "path": "fonts/otf/Margazhi-Bold.otf",
+      "postscript": [
+        "Margazhi-Bold"
+      ],
+      "sha256": "7c5b87905df1a9f84aeaf3ae7b1c3a4ea110ae7d0151bfb8c0de045b454b0779",
+      "size": 638536,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,23-26,28-2b,2d,30-39,3d,40-5a,5e-5f,61-7a,a0",
+      "fstype": 0,
+      "path": "fonts/otf/Margazhi-Regular.otf",
+      "postscript": [
+        "Margazhi-Regular"
+      ],
+      "sha256": "7d8c07e6412556e65d1977a228d54b60c50cf50d47f20c7c057b3f82c400552c",
+      "size": 617976,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "9c34e025f99f358b2afad14394005e5d0cf54f8e80aca9e522e224c986ffdeec",
+      "size": 4213
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "2c6635b7ab13dee06ae32a3bb0d41c70f2f97eb5049b4e885216f08d5c39426c",
+      "size": 1809
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "margazhi",
+  "upstream": {
+    "allowlist": "aalok-thakkar-margazhi",
+    "commit": "bcdd65edbc5c881cd238c8d32b875abbcbd5ee2f",
+    "kind": "git",
+    "tag": "v2.000",
+    "url": "https://github.com/aalok-thakkar/margazhi"
+  },
+  "version": "2.000"
+}

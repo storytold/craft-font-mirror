@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2015 by Borna Izadpanah (borna.izad@gmail.com). All rights reserved.",
+  "designer": "Borna Izadpanah",
+  "family": "FilmFarsi_V5",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a9,ab-ac,ae-b1,b4,b6-b8,bb,bf-107,10a-113,116-11b,11e-123,126-12b,12e-131,136-137,139-13e,141-148,14a-14d,150-15b,15e-16b,16e-17e,189,1a0-1a1,1af-1b0,1cd-1dc,1de-1df,1e6-1e7,1fe-1ff,218-21b,229-22b,243-244,24c,268,289,2c6-2c7,2d8-2dd,300-304,306-30c,312,31b,323,326-328,32d,335-338,601,603,60b-60c,615,61b,61f,621-63a,640-656,658,660-673,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c0-6c3,6cc,6d2-6d4,6d6,6f0-6f9,1e04-1e05,1e0c-1e0f,1e12-1e13,1e24-1e25,1e2e-1e2f,1e36-1e37,1e3c-1e3f,1e44-1e47,1e4a-1e4d,1e50-1e53,1e62-1e63,1e6c-1e71,1e80-1e85,1e92-1e93,1ea0-1ef9,2002-2003,2009,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2202,2205,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,25cc,fb01-fb02,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba5,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbf9-fbfa,fbfd-fbff,fc02-fc04,fc08-fc0a,fc0e-fc10,fc12-fc14,fc1f,fc21,fc25,fc31-fc32,fc35-fc36,fc3d-fc3e,fc42-fc44,fc4e-fc50,fc58,fc64-fc6e,fc70-fc7c,fc7e,fc83-fc84,fc86-fc87,fc8a-fc8f,fc91-fc94,fc9a-fc9b,fc9f-fca0,fca4-fca6,fcb0,fcb3,fcb7,fccc,fcd5-fcd6,fcdd-fcea,fcee-fcf1,fcfb-fcff,fd03,fd05-fd08,fd0c-fd10,fd17-fd1a,fd1f-fd20,fd22-fd24,fd28-fd2c,fd30-fd32,fd3e-fd3f,fdf2,fdfa,fdfc,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 8,
+      "path": "Specimen files/Source files/_Specimen_Lalezar/Document fonts/FilmFarsi_V5-Display.otf",
+      "postscript": [
+        "FilmFarsi_V5-Display"
+      ],
+      "sha256": "da48b3546e1c8e80e11dc90392ffea6ca5ee4568a9d9904157261804f504efe7",
+      "size": 137464,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "c7e660ce4d397cbaae1b89624710b0d477d9f69d737f6fe9595f2b2e3b6e963e",
+      "size": 4355
+    },
+    "name_table": {
+      "id13": "Please read about the license agreement at: http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "filmfarsi-v5",
+  "upstream": {
+    "allowlist": "bornaiz-lalezar",
+    "commit": "c3e0eae24240424069cd8c1b4350a6101346fb7b",
+    "kind": "git",
+    "tag": "1.003",
+    "url": "https://github.com/BornaIz/Lalezar"
+  },
+  "version": "1.000;PS 001.000;hotconv 1.0.88;makeotf.lib2.5.64775"
+}

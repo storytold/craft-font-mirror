@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2014 by Style-7. All rights reserved.",
+  "designer": "Sizenko Alexander",
+  "family": "Square Sans Serif 7",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ae,b0-ff,152-153,160-161,178,17d-17e,192,2c6,2dc,401-40c,40e-44f,451-45c,45e-45f,490-491,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,20ac,2116,2122",
+      "fstype": 0,
+      "path": "assets/fonts/square_sans_serif_7.ttf",
+      "postscript": [
+        "SquareSansSerif7"
+      ],
+      "sha256": "4e08f88a706dfe4cd873b16db6b84012c37d11eb8125c425c150d0a42fedf6b7",
+      "size": 65572,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e25edfc2e13ab2f5d3339300493f1b32a2df41d4c2cb1a562a6c9388692990d1",
+      "size": 1071
+    },
+    "name_table": {
+      "id13": "Freeware"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "square-sans-serif-7",
+  "upstream": {
+    "allowlist": "a544jh-panel-pop",
+    "commit": "9a0dfa3a6e59f105f8ad22a6349d1d340ccc65f3",
+    "kind": "git",
+    "tag": "0.0.3",
+    "url": "https://github.com/a544jh/panel-pop"
+  },
+  "version": "2.000"
+}

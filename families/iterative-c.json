@@ -1,0 +1,77 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Iterative C",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-17e,18f,192,19d,1e6-1e7,1ea-1eb,1fa-1ff,218-21b,232-233,237,259,272,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,315,323,326-328,3c0,1e80-1e85,1e9e,1ea0-1ea1,1eb8-1eb9,1ebc-1ebd,1eca-1ecd,1ee4-1ee5,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,203e,2044,20ac,20bf,2113,2122,2126,212e,2190-2193,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260-2261,2264-2265,25ca,e132-e133",
+      "fstype": 4,
+      "path": "docs/italic-tests/Iterative_C-wg400sl0.0xp0.0-Regular.ttf",
+      "postscript": [
+        "IterativeC-Regular"
+      ],
+      "sha256": "6cc2a640eff7bfbf2d25b6f6b5b8eaa50216b6d7d5937dcae75d4c3a72864b5c",
+      "size": 119720,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-17e,18f,192,19d,1e6-1e7,1ea-1eb,1fa-1ff,218-21b,232-233,237,259,272,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,315,323,326-328,3c0,1e80-1e85,1e9e,1ea0-1ea1,1eb8-1eb9,1ebc-1ebd,1eca-1ecd,1ee4-1ee5,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,203e,2044,20ac,20bf,2113,2122,2126,212e,2190-2193,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260-2261,2264-2265,25ca,e132-e133",
+      "fstype": 4,
+      "path": "docs/italic-tests/Iterative_C-wg400sl11.31xp1.0-Italic.ttf",
+      "postscript": [
+        "IterativeC-Italic"
+      ],
+      "sha256": "92e38fd578ae168949371a67949eb37a56f038761f97769e394751ba4cff9c54",
+      "size": 131680,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "f9f539cf7549bd417159dbdb9c400943a5b60a7366c2c6fbde9f095173d82479",
+      "size": 4389
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "6ae59c9cd8e7ea5a8cd7a824a07ce19ebe2207c1833d5b7b22531cb02adb9ddb",
+      "size": 660
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "docs/italic-tests/Iterative_C-wg400sl0.0xp0.0-Regular.ttf: fsType 4; docs/italic-tests/Iterative_C-wg400sl11.31xp1.0-Italic.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "iterative-c",
+  "upstream": {
+    "allowlist": "arrowtype-recursive",
+    "commit": "5f4be025122d72d4710267e959128e8986ebe435",
+    "kind": "git",
+    "tag": "v1.085",
+    "url": "https://github.com/arrowtype/recursive"
+  },
+  "version": "1.013"
+}

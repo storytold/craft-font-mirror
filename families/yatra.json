@@ -1,0 +1,74 @@
+{
+  "categories": [],
+  "copyright": "OFL",
+  "designer": "Catherine Leigh Schmidt",
+  "family": "Yatra",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-107,10c-113,116-11b,11e-11f,122-123,12a-12b,12e-131,136-137,139-13e,141-148,14c-14d,150-15b,15e-165,16a-16b,16e-173,178-17e,192,218-21b,2bc,2c6-2c7,2c9,2d8-2dd,3c0,901-90d,90f-911,913-928,92a-933,935-939,93c-949,94b-94d,950,958-95e,960-970,972,200b-200d,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20a8,20ac,20b9-20ba,20bd,2113,2122,2126,212e,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,25cc,fb00-fb04",
+      "fstype": 0,
+      "path": "Yatra-Regular-Hinted.ttf",
+      "postscript": [
+        "Yatra"
+      ],
+      "sha256": "3a4c41e04d1710053a4a99a945b54f886c78c35ffe0e59a5bc1b05bf3cc06afa",
+      "size": 281836,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-107,10c-113,116-11b,11e-11f,122-123,12a-12b,12e-131,136-137,139-13e,141-148,14c-14d,150-15b,15e-165,16a-16b,16e-173,178-17e,192,218-21b,2bc,2c6-2c7,2c9,2d8-2dd,3c0,901-90d,90f-911,913-928,92a-933,935-939,93c-949,94b-94d,950,958-95e,960-970,972,200b-200d,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20a8,20ac,20b9-20ba,20bd,2113,2122,2126,212e,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,25cc,fb00-fb04",
+      "fstype": 0,
+      "path": "Yatra-Regular.ttf",
+      "postscript": [
+        "Yatra"
+      ],
+      "sha256": "ee400f41ce20a0f4a22a907287590446dd998043e1c0d3918f2c5558253e257d",
+      "size": 210396,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "1547157a5425001437e8243ebcc49484e8ecc75c3833e15255bebad072fae052",
+      "size": 4443
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "44cc3ac42e9f553eb5e11d1db4beeab73b199ace7fde94ef8c5574c85954a245",
+      "size": 557
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "yatra",
+  "upstream": {
+    "allowlist": "cathschmidt-yatra-one",
+    "commit": "b991e49f275db52a5b59ee959c87d0f7ba5325f5",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/cathschmidt/yatra-one"
+  },
+  "version": "1.000;PS 1.0;hotconv 1.0.86;makeotf.lib2.5.63406; ttfautohint (v1.4.1)"
+}

@@ -1,0 +1,120 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2015-2025 The Mada Project Authors (https://github.com/aliftype/mada), with Reserved Font Name \"Source\".",
+  "designer": "Khaled Hosny",
+  "family": "Mada",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 200,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,a0-a3,a5-ab,ae-b1,b4,b6-b8,ba-bb,bf-137,139-180,18f,197,19a,1cd-1d4,1e2-1e3,1e5-1e7,1ea-1eb,1f4-1f5,1f8-1f9,1fc-201,204-205,208-209,20c-20d,218-21b,21e-21f,226-227,237,241,244,248-249,259,25f,261,268,26e,275,27f,283,289,292,294,2a1,2bb,2bd-2c1,2c6-2c7,2d8-2dd,300-308,30a-30d,30f-310,312-313,315,323,326-329,32e,330-331,337-338,340,34f,358,35e-35f,601,60c,615,61b,61f-66c,66e-6fc,6ff,751-75c,762-764,767-76d,770,772,77e,8a0-8a2,8b2,8b6-8b7,8d5-8d7,8f0-8f3,1d25,1e02-1e03,1e06-1e07,1e0a-1e11,1e1e-1e2b,1e32-1e37,1e3a-1e3b,1e3e-1e49,1e56-1e5b,1e5e-1e63,1e6a-1e6f,1e7e-1e85,1e8e-1e96,1e9e,1ea0-1ea1,1eb8-1eb9,1ebc-1ebd,1eca-1ecd,1ee4-1ee5,1ef2-1ef5,1ef8-1ef9,2007,2009-200b,2010-2015,2018-201e,2020-2023,2026,202f,2032-2033,2035,2039-203a,203e,2044,20ac,2105,2117,2120,2122,2212,2215,2219,2236,2260,2264-2265,2302-2303,2318,2325-2326,232b,25cc,27e6-27e9,2c61,2e3a-2e3b,a722-a725,feff,1f10d-1f10f,1f12f,1f16d-1f16f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "fonts/Mada.ttf",
+      "postscript": [
+        "Mada-Regular"
+      ],
+      "sha256": "f82a28fdf9ce849bf89443ec0da0fe33ded82ff711133d15d38a5fecd6930139",
+      "size": 191632,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "e15f74b13b1a30c878f162b2ce10aff4668d0e8ec8dae41dc61c1c12aa6d9eb9",
+      "size": 4419
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "8662e195376e5c506e57820e6517cfa495132babbab5a7271268539f760e1704",
+      "size": 500
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Source"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "mada",
+  "upstream": {
+    "allowlist": "aliftype-mada",
+    "commit": "9ae6d4ac1dd69817a6c632ee4beee7346126eb3e",
+    "kind": "git",
+    "tag": "v1.6",
+    "url": "https://github.com/aliftype/mada"
+  },
+  "version": "1.500"
+}

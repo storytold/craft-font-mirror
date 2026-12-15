@@ -1,0 +1,150 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "AVAR Test",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "61",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Heavy"
+        }
+      ],
+      "path": "docs/font-weight-avar--testing/web-test/avar-test-VF.ttf",
+      "postscript": [
+        "AVARTest-Light"
+      ],
+      "sha256": "d584ca44a0880fe98dc77cc2e0290aec765cd5fa26a15c1c86bf6b0e841d1f2d",
+      "size": 1336,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 0,
+          "min": -15,
+          "tag": "TILT"
+        }
+      ],
+      "cmap": "61",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "TILT": 0,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "TILT": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "TILT": 0,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "TILT": 0,
+            "wght": 900
+          },
+          "name": "Heavy"
+        }
+      ],
+      "path": "docs/font-weight-avar--testing/web-test/avar-test-nonregistered_axis-VF.ttf",
+      "postscript": [
+        "AVARTest-Light"
+      ],
+      "sha256": "bb711baa1c8ca7b1f8dc8b0745afd860305a516928a660800dc78a1e96df3b4a",
+      "size": 1504,
+      "style": "normal",
+      "weight": 100
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "f9f539cf7549bd417159dbdb9c400943a5b60a7366c2c6fbde9f095173d82479",
+      "size": 4389
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "6ae59c9cd8e7ea5a8cd7a824a07ce19ebe2207c1833d5b7b22531cb02adb9ddb",
+      "size": 660
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "docs/font-weight-avar--testing/web-test/avar-test-VF.ttf: fsType 4; docs/font-weight-avar--testing/web-test/avar-test-nonregistered_axis-VF.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "avar-test",
+  "upstream": {
+    "allowlist": "arrowtype-recursive",
+    "commit": "5f4be025122d72d4710267e959128e8986ebe435",
+    "kind": "git",
+    "tag": "v1.085",
+    "url": "https://github.com/arrowtype/recursive"
+  },
+  "version": "0.000"
+}

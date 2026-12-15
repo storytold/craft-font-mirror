@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "camunda Services GmbH",
+  "designer": "",
+  "family": "bpmn",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "e801,e804-e80f,e811-e82f,e831-e869,e86b,e8c3-e8c5,e8db-e8dc,e8e0-e8e1",
+      "fstype": 0,
+      "path": "dist/font/bpmn.ttf",
+      "postscript": [
+        "bpmn"
+      ],
+      "sha256": "dc0ed1bbe9a4ec02aefc12d63948caa3896f61928c676bf3724ad13b3ed4a8be",
+      "size": 48652,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e8b9c680806960866fef0bddc98903f61b0e4a53de59fb1e90c0c2723eb06c02",
+      "size": 4351
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "bpmn",
+  "upstream": {
+    "allowlist": "bpmn-io-bpmn-font",
+    "commit": "f2e373668b4ea1473d651d08b51fe234717dac9c",
+    "kind": "git",
+    "tag": "v0.13.0",
+    "url": "https://github.com/bpmn-io/bpmn-font"
+  },
+  "version": "1.0"
+}

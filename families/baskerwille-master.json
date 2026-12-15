@@ -1,0 +1,63 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Baskerwille-master",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,41-5a,61-7a",
+      "fstype": 8,
+      "path": "documents/workshop/OTF/tous-171013/Baskerwille-master-Regular.otf",
+      "postscript": [
+        "Baskerwille-master-Regular"
+      ],
+      "sha256": "406825b17b25a5cf5543c2a56970b7c3ce03b1f259bc53a6bdfce56a01c4ddda",
+      "size": 3132,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "93e68d5aa74b1d3194a26c3ad4003b14058aa488c4861416bad8125a96dcf1d9",
+      "size": 4401
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "780fb5ece57022cd639ca809af631533f02964ff4870ccda313303962fdd7084",
+      "size": 654
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "baskerwille-master",
+  "upstream": {
+    "allowlist": "anrt-type-anrt-baskervville",
+    "commit": "e556e793f9452ff43f0d434c0627079ff6d8eeee",
+    "kind": "git",
+    "tag": "v1.102",
+    "url": "https://github.com/anrt-type/ANRT-Baskervville"
+  },
+  "version": "1.000;PS 001.000;hotconv 1.0.88;makeotf.lib2.5.64775"
+}

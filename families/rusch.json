@@ -1,0 +1,78 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2019 ANRT. All rights reserved.",
+  "designer": "Alexis Faudot, Rafael Ribas",
+  "family": "Rusch",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,26,28-29,2c-2e,3a,3f,41-58,5a,61-7a,a7,101,12b,131,14d,16b,17f,2002-2005,2009-200a,a750,a753,a758,a76b,a76f-a770,eba6,eec5,eed7,fb05",
+      "fstype": 4,
+      "path": "fonts/Rusch-GoticoAntiqua100G.otf",
+      "postscript": [
+        "Rusch-Gotico-Antiqua100G"
+      ],
+      "sha256": "cd64db6cdb2a973275d3a80707a81dfa3a0ac8f8041e38c9aff18a13187359d1",
+      "size": 21576,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,26,28-29,2d-2e,3a,3f,41-5a,61-7a,101,113,12b,131,14d,16b,17f,1ea3,2002-2005,2009-200a,a750,a753,a757,a769,a76b,a76f-a770,e6e2,eba2,eba6,eec5,fb00,fb05",
+      "fstype": 4,
+      "path": "fonts/Rusch-R-Bizarre-ProtoRoman103R.otf",
+      "postscript": [
+        "Rusch-R-BizarreProto-Roman103R"
+      ],
+      "sha256": "b6881e454c33363da27c605b66165817f8df4191f8c73f5cdf9d3f4ff6ea902d",
+      "size": 19744,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "e45b5a4a1006c552bf697c483180298e6a85d3c1c90892ae196252694b30e286",
+      "size": 4385
+    },
+    "name_table": {
+      "id13": "SIL OPEN FONT LICENSE (OFL 1.1)",
+      "id14": "https://opensource.org/licenses/OFL-1.1"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "ad6c460eb05d0d4354b067a3b716bc5ccda95fbccbf0a1ec4202da4d69d3b70b",
+      "size": 384
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/Rusch-GoticoAntiqua100G.otf: fsType 4; fonts/Rusch-R-Bizarre-ProtoRoman103R.otf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "rusch",
+  "upstream": {
+    "allowlist": "anrt-type-goticoantiqua",
+    "commit": "e13b3f5a59f8bcccd743190da50838b55352f479",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/anrt-type/GoticoAntiqua"
+  },
+  "version": "1.1"
+}

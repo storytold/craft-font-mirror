@@ -1,0 +1,62 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2021 The Qahiri Project Authors (github.com/aliftype/qahiri).",
+  "designer": "Khaled Hosny",
+  "family": "Qahiri",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-22,25,27-29,2c-3b,3f,41-5d,5f,61-7b,7d,a0-a1,ab,b7,bb,bf,60c,615,61b,61f,621-63a,640-656,660-66a,66e-671,679,67e,686,688,691,698,6a1-6a2,6a4,6a7,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d5,6f0-6f9,8bb-8bd,2010-2011,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044",
+      "fstype": 0,
+      "path": "fonts/Qahiri-Regular.ttf",
+      "postscript": [
+        "Qahiri-Regular"
+      ],
+      "sha256": "c6e258228e1a2ecb8f2370022285452358c47c8149aeecc3c7f8264540b6e5bc",
+      "size": 48296,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "b66fe46639756be3356e5e3c3c7a23c49425c6850f7e66dfdb71d7618e7401e0",
+      "size": 4376
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "44b215377e05de1c6b668eba35df977b9a94c2d28dcbcbf244517d5c9b3a2e5c",
+      "size": 67
+    }
+  ],
+  "primary_script": "Arab",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "qahiri",
+  "upstream": {
+    "allowlist": "aliftype-qahiri",
+    "commit": "964c2f87c703108cba828161f1c61797c9cf099e",
+    "kind": "git",
+    "tag": "v4.00",
+    "url": "https://github.com/aliftype/qahiri"
+  },
+  "version": "3.000"
+}

@@ -1,0 +1,69 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Core Font",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a,a0",
+      "fstype": 8,
+      "path": "Regular/CoreFont-Regular.otf",
+      "postscript": [
+        "CoreFont-Regular"
+      ],
+      "sha256": "beee04279252a461ec277eb48aebe983e588b480ce623b07720ca57206b70fbe",
+      "size": 7716,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a,a0",
+      "fstype": 8,
+      "path": "Regular/CoreFont-Regular.ttf",
+      "postscript": [
+        "CoreFont-Regular"
+      ],
+      "sha256": "bb235a78421ad13fd615ae5a3744b2a9618b8273f4bff8dd67f0b57a8d940dce",
+      "size": 9992,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "a5d1b8ff85040d2828343c360fabf8f557df6003f1c5c3f4d5ca67d6f8931260",
+      "size": 1061
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "core-font",
+  "upstream": {
+    "allowlist": "1998code-core-font",
+    "commit": "993bd95507b5f57e9bc03384e2a7e718b30e90de",
+    "kind": "git",
+    "tag": "1.6.1",
+    "url": "https://github.com/1998code/Core-Font"
+  },
+  "version": "1.500;FEAKit 1.0"
+}

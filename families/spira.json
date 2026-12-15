@@ -1,0 +1,65 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2019 ANRT. All rights reserved.",
+  "designer": "Alexis Faudot, Rafael Ribas",
+  "family": "Spira",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,26,2d-2e,3a,3f,41-5a,61-7a,101,113,119,12b,14d,16b,17f,3b1,3b8,3c0,3c6,3c8-3c9,3ce,2002-2005,2009-200a,a750,a753,a757,a775,e6e2",
+      "fstype": 4,
+      "path": "fonts/Spira-ProtoRoman110R.otf",
+      "postscript": [
+        "Spira-Proto-Roman110R"
+      ],
+      "sha256": "1f53aee90fe7200ceca5193cba7b8189bb460dc79002a2eb36c9328caae249b3",
+      "size": 19116,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "e45b5a4a1006c552bf697c483180298e6a85d3c1c90892ae196252694b30e286",
+      "size": 4385
+    },
+    "name_table": {
+      "id13": "SIL OPEN FONT LICENSE (OFL 1.1)",
+      "id14": "https://opensource.org/licenses/OFL-1.1"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "ad6c460eb05d0d4354b067a3b716bc5ccda95fbccbf0a1ec4202da4d69d3b70b",
+      "size": 384
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/Spira-ProtoRoman110R.otf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "spira",
+  "upstream": {
+    "allowlist": "anrt-type-goticoantiqua",
+    "commit": "e13b3f5a59f8bcccd743190da50838b55352f479",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/anrt-type/GoticoAntiqua"
+  },
+  "version": "1.1"
+}

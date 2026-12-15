@@ -1,0 +1,4906 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2005–2023 The Playfair Project Authors (https://github.com/clauseggers/Playfair)",
+  "designer": "Claus Eggers Sørensen",
+  "family": "Playfair",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 1200,
+          "min": 5,
+          "tag": "opsz"
+        },
+        {
+          "max": 113,
+          "min": 88,
+          "tag": "wdth"
+        },
+        {
+          "max": 900,
+          "min": 360,
+          "tag": "wght"
+        },
+        {
+          "max": 1,
+          "min": 1,
+          "tag": "ital"
+        }
+      ],
+      "cmap": "d,20-7e,a0-148,14a-183,186-18a,18e-194,196-1a1,1a4-1a5,1a9,1ac-1b9,1c0-1c3,1cd-1f0,1f4-1f5,1f8-1f9,1fc-21b,21e-220,222-223,226-233,237,23a-23e,241-251,253-254,256-257,259,25b,260-261,263-266,268-26c,26f,272,275,27d-27e,283,288-28c,292,294-295,298,29d,2b0,2b7,2b9,2bb-2bc,2be-2c0,2c6-2c8,2ca-2cb,2d7-2dd,2ee,300-304,306-30d,30f-313,323-329,32d-332,334-335,337-338,358,35f,394,3a9,3bc,3c0,400-45f,462-463,46a-46b,490-493,496-497,49a-49b,4a2-4a3,4ae-4b3,4ba-4bb,4c9-4ca,4d8-4d9,4e8-4e9,e3f,1d43,1d49,1d4b,1d52-1d53,1d58,1d5b,1d7d,1da4-1da5,1db6,1dbb,1dc4-1dc7,1dca,1e00-1e96,1e9e,1ea0-1ef9,2002-2007,2009-200b,2010,2013-2015,2018-201a,201c-201e,2020-2022,2026,202f-2030,2032-2034,2039-203a,2044,2052,2070-2071,2074-2079,207f-2089,20a2-20a3,20a6-20a7,20a9-20ad,20b1-20b2,20b4-20b5,20b8-20ba,20bd-20be,2105,2116,2122,2126,212a-212b,2153-2154,215b-215e,2190-2199,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,22c5,24b6,24d0,25a0-25a1,25ca,2c60-2c66,2c6d,2c6f,2c72-2c73,a726-a727,a740-a741,a789-a78d,a7a8-a7aa,a7ac-a7ae,a7b2-a7b9,a7c7-a7c8,a7cb,a7da-a7dc,ab53,fb01-fb02,feff",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Micro SemiCondensed SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Micro SemiCondensed Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Micro SemiCondensed Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Micro SemiCondensed SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Micro SemiCondensed Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Micro SemiCondensed ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Micro SemiCondensed Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Micro SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Micro Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Micro Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Micro SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Micro Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Micro ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Micro Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Micro SemiExpanded SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Micro SemiExpanded Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Micro SemiExpanded Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Micro SemiExpanded SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Micro SemiExpanded Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Micro SemiExpanded ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 5,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Micro SemiExpanded Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Minuscule SemiCondensed SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Minuscule SemiCondensed Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Minuscule SemiCondensed Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Minuscule SemiCondensed SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Minuscule SemiCondensed Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Minuscule SemiCondensed ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Minuscule SemiCondensed Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Minuscule SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Minuscule Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Minuscule Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Minuscule SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Minuscule Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Minuscule ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Minuscule Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Minuscule SemiExpanded SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Minuscule SemiExpanded Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Minuscule SemiExpanded Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Minuscule SemiExpanded SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Minuscule SemiExpanded Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Minuscule SemiExpanded ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 6,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Minuscule SemiExpanded Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Miniature SemiCondensed SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Miniature SemiCondensed Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Miniature SemiCondensed Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Miniature SemiCondensed SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Miniature SemiCondensed Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Miniature SemiCondensed ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Miniature SemiCondensed Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Miniature SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Miniature Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Miniature Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Miniature SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Miniature Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Miniature ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Miniature Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Miniature SemiExpanded SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Miniature SemiExpanded Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Miniature SemiExpanded Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Miniature SemiExpanded SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Miniature SemiExpanded Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Miniature SemiExpanded ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 7,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Miniature SemiExpanded Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Caption SemiCondensed SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Caption SemiCondensed Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Caption SemiCondensed Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Caption SemiCondensed SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Caption SemiCondensed Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Caption SemiCondensed ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Caption SemiCondensed Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Caption SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Caption Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Caption Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Caption SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Caption Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Caption ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Caption Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Caption SemiExpanded SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Caption SemiExpanded Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Caption SemiExpanded Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Caption SemiExpanded SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Caption SemiExpanded Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Caption SemiExpanded ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 8,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Caption SemiExpanded Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Italic SemiCondensed SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Italic SemiCondensed Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Italic SemiCondensed Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Italic SemiCondensed SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Italic SemiCondensed Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Italic SemiCondensed ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Italic SemiCondensed Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Italic SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Italic Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Italic Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Italic SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Italic Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Italic ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Italic Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Italic SemiExpanded SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Italic SemiExpanded Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Italic SemiExpanded Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Italic SemiExpanded SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Italic SemiExpanded Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Italic SemiExpanded ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 12,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Italic SemiExpanded Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "SubHeading SemiCondensed SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "SubHeading SemiCondensed Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "SubHeading SemiCondensed Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "SubHeading SemiCondensed SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "SubHeading SemiCondensed Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "SubHeading SemiCondensed ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "SubHeading SemiCondensed Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "SubHeading SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "SubHeading Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "SubHeading Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SubHeading SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "SubHeading Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "SubHeading ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "SubHeading Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "SubHeading SemiExpanded SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "SubHeading SemiExpanded Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "SubHeading SemiExpanded Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "SubHeading SemiExpanded SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "SubHeading SemiExpanded Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "SubHeading SemiExpanded ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 16,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "SubHeading SemiExpanded Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Trumpet SemiCondensed SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Trumpet SemiCondensed Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Trumpet SemiCondensed Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Trumpet SemiCondensed SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Trumpet SemiCondensed Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Trumpet SemiCondensed ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Trumpet SemiCondensed Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Trumpet SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Trumpet Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Trumpet Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Trumpet SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Trumpet Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Trumpet ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Trumpet Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Trumpet SemiExpanded SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Trumpet SemiExpanded Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Trumpet SemiExpanded Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Trumpet SemiExpanded SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Trumpet SemiExpanded Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Trumpet SemiExpanded ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 21,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Trumpet SemiExpanded Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Headline SemiCondensed SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Headline SemiCondensed Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Headline SemiCondensed Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Headline SemiCondensed SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Headline SemiCondensed Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Headline SemiCondensed ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Headline SemiCondensed Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Headline SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Headline Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Headline Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Headline SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Headline Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Headline ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Headline Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Headline SemiExpanded SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Headline SemiExpanded Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Headline SemiExpanded Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Headline SemiExpanded SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Headline SemiExpanded Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Headline SemiExpanded ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 32,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Headline SemiExpanded Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Display SemiCondensed SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Display SemiCondensed Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Display SemiCondensed Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Display SemiCondensed SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Display SemiCondensed Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Display SemiCondensed ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Display SemiCondensed Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Display SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Display Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Display Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Display SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Display Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Display ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Display Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Display SemiExpanded SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Display SemiExpanded Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Display SemiExpanded Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Display SemiExpanded SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Display SemiExpanded Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Display SemiExpanded ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 48,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Display SemiExpanded Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Titling SemiCondensed SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Titling SemiCondensed Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Titling SemiCondensed Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Titling SemiCondensed SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Titling SemiCondensed Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Titling SemiCondensed ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Titling SemiCondensed Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Titling SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Titling Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Titling Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Titling SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Titling Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Titling ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Titling Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Titling SemiExpanded SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Titling SemiExpanded Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Titling SemiExpanded Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Titling SemiExpanded SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Titling SemiExpanded Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Titling SemiExpanded ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 72,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Titling SemiExpanded Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Hairline SemiCondensed SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Hairline SemiCondensed Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Hairline SemiCondensed Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Hairline SemiCondensed SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Hairline SemiCondensed Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Hairline SemiCondensed ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Hairline SemiCondensed Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Hairline SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Hairline Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Hairline Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Hairline SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Hairline Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Hairline ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Hairline Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Hairline SemiExpanded SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Hairline SemiExpanded Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Hairline SemiExpanded Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Hairline SemiExpanded SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Hairline SemiExpanded Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Hairline SemiExpanded ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 96,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Hairline SemiExpanded Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Needlepoint SemiCondensed SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Needlepoint SemiCondensed Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Needlepoint SemiCondensed Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Needlepoint SemiCondensed SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Needlepoint SemiCondensed Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Needlepoint SemiCondensed ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Needlepoint SemiCondensed Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Needlepoint SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Needlepoint Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Needlepoint Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Needlepoint SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Needlepoint Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Needlepoint ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Needlepoint Black Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Needlepoint SemiExpanded SemiLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Needlepoint SemiExpanded Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Needlepoint SemiExpanded Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Needlepoint SemiExpanded SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Needlepoint SemiExpanded Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Needlepoint SemiExpanded ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "opsz": 1200,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Needlepoint SemiExpanded Black Italic"
+        }
+      ],
+      "path": "fonts/VF-TTF/PlayfairItalicVF.ttf",
+      "postscript": [
+        "PlayfairItalic-MicroSemiCondensedSemiLightItalic",
+        "PlayfairItalic-MicroSemiCondensedSemiLightItalic",
+        "PlayfairItalic-MicroSemiCondensedItalic",
+        "PlayfairItalic-MicroSemiCondensedMediumItalic",
+        "PlayfairItalic-MicroSemiCondensedSemiBoldItalic",
+        "PlayfairItalic-MicroSemiCondensedBoldItalic",
+        "PlayfairItalic-MicroSemiCondensedExtraBoldItalic",
+        "PlayfairItalic-MicroSemiCondensedBlackItalic",
+        "PlayfairItalic-MicroSemiLightItalic",
+        "PlayfairItalic-MicroItalic",
+        "PlayfairItalic-MicroMediumItalic",
+        "PlayfairItalic-MicroSemiBoldItalic",
+        "PlayfairItalic-MicroBoldItalic",
+        "PlayfairItalic-MicroExtraBoldItalic",
+        "PlayfairItalic-MicroBlackItalic",
+        "PlayfairItalic-MicroSemiExpandedSemiLightItalic",
+        "PlayfairItalic-MicroSemiExpandedItalic",
+        "PlayfairItalic-MicroSemiExpandedMediumItalic",
+        "PlayfairItalic-MicroSemiExpandedSemiBoldItalic",
+        "PlayfairItalic-MicroSemiExpandedBoldItalic",
+        "PlayfairItalic-MicroSemiExpandedExtraBoldItalic",
+        "PlayfairItalic-MicroSemiExpandedBlackItalic",
+        "PlayfairItalic-MinusculeSemiCondensedSemiLightItalic",
+        "PlayfairItalic-MinusculeSemiCondensedItalic",
+        "PlayfairItalic-MinusculeSemiCondensedMediumItalic",
+        "PlayfairItalic-MinusculeSemiCondensedSemiBoldItalic",
+        "PlayfairItalic-MinusculeSemiCondensedBoldItalic",
+        "PlayfairItalic-MinusculeSemiCondensedExtraBoldItalic",
+        "PlayfairItalic-MinusculeSemiCondensedBlackItalic",
+        "PlayfairItalic-MinusculeSemiLightItalic",
+        "PlayfairItalic-MinusculeItalic",
+        "PlayfairItalic-MinusculeMediumItalic",
+        "PlayfairItalic-MinusculeSemiBoldItalic",
+        "PlayfairItalic-MinusculeBoldItalic",
+        "PlayfairItalic-MinusculeExtraBoldItalic",
+        "PlayfairItalic-MinusculeBlackItalic",
+        "PlayfairItalic-MinusculeSemiExpandedSemiLightItalic",
+        "PlayfairItalic-MinusculeSemiExpandedItalic",
+        "PlayfairItalic-MinusculeSemiExpandedMediumItalic",
+        "PlayfairItalic-MinusculeSemiExpandedSemiBoldItalic",
+        "PlayfairItalic-MinusculeSemiExpandedBoldItalic",
+        "PlayfairItalic-MinusculeSemiExpandedExtraBoldItalic",
+        "PlayfairItalic-MinusculeSemiExpandedBlackItalic",
+        "PlayfairItalic-MiniatureSemiCondensedSemiLightItalic",
+        "PlayfairItalic-MiniatureSemiCondensedItalic",
+        "PlayfairItalic-MiniatureSemiCondensedMediumItalic",
+        "PlayfairItalic-MiniatureSemiCondensedSemiBoldItalic",
+        "PlayfairItalic-MiniatureSemiCondensedBoldItalic",
+        "PlayfairItalic-MiniatureSemiCondensedExtraBoldItalic",
+        "PlayfairItalic-MiniatureSemiCondensedBlackItalic",
+        "PlayfairItalic-MiniatureSemiLightItalic",
+        "PlayfairItalic-MiniatureItalic",
+        "PlayfairItalic-MiniatureMediumItalic",
+        "PlayfairItalic-MiniatureSemiBoldItalic",
+        "PlayfairItalic-MiniatureBoldItalic",
+        "PlayfairItalic-MiniatureExtraBoldItalic",
+        "PlayfairItalic-MiniatureBlackItalic",
+        "PlayfairItalic-MiniatureSemiExpandedSemiLightItalic",
+        "PlayfairItalic-MiniatureSemiExpandedItalic",
+        "PlayfairItalic-MiniatureSemiExpandedMediumItalic",
+        "PlayfairItalic-MiniatureSemiExpandedSemiBoldItalic",
+        "PlayfairItalic-MiniatureSemiExpandedBoldItalic",
+        "PlayfairItalic-MiniatureSemiExpandedExtraBoldItalic",
+        "PlayfairItalic-MiniatureSemiExpandedBlackItalic",
+        "PlayfairItalic-CaptionSemiCondensedSemiLightItalic",
+        "PlayfairItalic-CaptionSemiCondensedItalic",
+        "PlayfairItalic-CaptionSemiCondensedMediumItalic",
+        "PlayfairItalic-CaptionSemiCondensedSemiBoldItalic",
+        "PlayfairItalic-CaptionSemiCondensedBoldItalic",
+        "PlayfairItalic-CaptionSemiCondensedExtraBoldItalic",
+        "PlayfairItalic-CaptionSemiCondensedBlackItalic",
+        "PlayfairItalic-CaptionSemiLightItalic",
+        "PlayfairItalic-CaptionItalic",
+        "PlayfairItalic-CaptionMediumItalic",
+        "PlayfairItalic-CaptionSemiBoldItalic",
+        "PlayfairItalic-CaptionBoldItalic",
+        "PlayfairItalic-CaptionExtraBoldItalic",
+        "PlayfairItalic-CaptionBlackItalic",
+        "PlayfairItalic-CaptionSemiExpandedSemiLightItalic",
+        "PlayfairItalic-CaptionSemiExpandedItalic",
+        "PlayfairItalic-CaptionSemiExpandedMediumItalic",
+        "PlayfairItalic-CaptionSemiExpandedSemiBoldItalic",
+        "PlayfairItalic-CaptionSemiExpandedBoldItalic",
+        "PlayfairItalic-CaptionSemiExpandedExtraBoldItalic",
+        "PlayfairItalic-CaptionSemiExpandedBlackItalic",
+        "PlayfairItalic-ItalicSemiCondensedSemiLightItalic",
+        "PlayfairItalic-ItalicSemiCondensedItalic",
+        "PlayfairItalic-ItalicSemiCondensedMediumItalic",
+        "PlayfairItalic-ItalicSemiCondensedSemiBoldItalic",
+        "PlayfairItalic-ItalicSemiCondensedBoldItalic",
+        "PlayfairItalic-ItalicSemiCondensedExtraBoldItalic",
+        "PlayfairItalic-ItalicSemiCondensedBlackItalic",
+        "PlayfairItalic-ItalicSemiLightItalic",
+        "PlayfairItalic-ItalicItalic",
+        "PlayfairItalic-ItalicMediumItalic",
+        "PlayfairItalic-ItalicSemiBoldItalic",
+        "PlayfairItalic-ItalicBoldItalic",
+        "PlayfairItalic-ItalicExtraBoldItalic",
+        "PlayfairItalic-ItalicBlackItalic",
+        "PlayfairItalic-ItalicSemiExpandedSemiLightItalic",
+        "PlayfairItalic-ItalicSemiExpandedItalic",
+        "PlayfairItalic-ItalicSemiExpandedMediumItalic",
+        "PlayfairItalic-ItalicSemiExpandedSemiBoldItalic",
+        "PlayfairItalic-ItalicSemiExpandedBoldItalic",
+        "PlayfairItalic-ItalicSemiExpandedExtraBoldItalic",
+        "PlayfairItalic-ItalicSemiExpandedBlackItalic",
+        "PlayfairItalic-SubHeadingSemiCondensedSemiLightItalic",
+        "PlayfairItalic-SubHeadingSemiCondensedItalic",
+        "PlayfairItalic-SubHeadingSemiCondensedMediumItalic",
+        "PlayfairItalic-SubHeadingSemiCondensedSemiBoldItalic",
+        "PlayfairItalic-SubHeadingSemiCondensedBoldItalic",
+        "PlayfairItalic-SubHeadingSemiCondensedExtraBoldItalic",
+        "PlayfairItalic-SubHeadingSemiCondensedBlackItalic",
+        "PlayfairItalic-SubHeadingSemiLightItalic",
+        "PlayfairItalic-SubHeadingItalic",
+        "PlayfairItalic-SubHeadingMediumItalic",
+        "PlayfairItalic-SubHeadingSemiBoldItalic",
+        "PlayfairItalic-SubHeadingBoldItalic",
+        "PlayfairItalic-SubHeadingExtraBoldItalic",
+        "PlayfairItalic-SubHeadingBlackItalic",
+        "PlayfairItalic-SubHeadingSemiExpandedSemiLightItalic",
+        "PlayfairItalic-SubHeadingSemiExpandedItalic",
+        "PlayfairItalic-SubHeadingSemiExpandedMediumItalic",
+        "PlayfairItalic-SubHeadingSemiExpandedSemiBoldItalic",
+        "PlayfairItalic-SubHeadingSemiExpandedBoldItalic",
+        "PlayfairItalic-SubHeadingSemiExpandedExtraBoldItalic",
+        "PlayfairItalic-SubHeadingSemiExpandedBlackItalic",
+        "PlayfairItalic-TrumpetSemiCondensedSemiLightItalic",
+        "PlayfairItalic-TrumpetSemiCondensedItalic",
+        "PlayfairItalic-TrumpetSemiCondensedMediumItalic",
+        "PlayfairItalic-TrumpetSemiCondensedSemiBoldItalic",
+        "PlayfairItalic-TrumpetSemiCondensedBoldItalic",
+        "PlayfairItalic-TrumpetSemiCondensedExtraBoldItalic",
+        "PlayfairItalic-TrumpetSemiCondensedBlackItalic",
+        "PlayfairItalic-TrumpetSemiLightItalic",
+        "PlayfairItalic-TrumpetItalic",
+        "PlayfairItalic-TrumpetMediumItalic",
+        "PlayfairItalic-TrumpetSemiBoldItalic",
+        "PlayfairItalic-TrumpetBoldItalic",
+        "PlayfairItalic-TrumpetExtraBoldItalic",
+        "PlayfairItalic-TrumpetBlackItalic",
+        "PlayfairItalic-TrumpetSemiExpandedSemiLightItalic",
+        "PlayfairItalic-TrumpetSemiExpandedItalic",
+        "PlayfairItalic-TrumpetSemiExpandedMediumItalic",
+        "PlayfairItalic-TrumpetSemiExpandedSemiBoldItalic",
+        "PlayfairItalic-TrumpetSemiExpandedBoldItalic",
+        "PlayfairItalic-TrumpetSemiExpandedExtraBoldItalic",
+        "PlayfairItalic-TrumpetSemiExpandedBlackItalic",
+        "PlayfairItalic-HeadlineSemiCondensedSemiLightItalic",
+        "PlayfairItalic-HeadlineSemiCondensedItalic",
+        "PlayfairItalic-HeadlineSemiCondensedMediumItalic",
+        "PlayfairItalic-HeadlineSemiCondensedSemiBoldItalic",
+        "PlayfairItalic-HeadlineSemiCondensedBoldItalic",
+        "PlayfairItalic-HeadlineSemiCondensedExtraBoldItalic",
+        "PlayfairItalic-HeadlineSemiCondensedBlackItalic",
+        "PlayfairItalic-HeadlineSemiLightItalic",
+        "PlayfairItalic-HeadlineItalic",
+        "PlayfairItalic-HeadlineMediumItalic",
+        "PlayfairItalic-HeadlineSemiBoldItalic",
+        "PlayfairItalic-HeadlineBoldItalic",
+        "PlayfairItalic-HeadlineExtraBoldItalic",
+        "PlayfairItalic-HeadlineBlackItalic",
+        "PlayfairItalic-HeadlineSemiExpandedSemiLightItalic",
+        "PlayfairItalic-HeadlineSemiExpandedItalic",
+        "PlayfairItalic-HeadlineSemiExpandedMediumItalic",
+        "PlayfairItalic-HeadlineSemiExpandedSemiBoldItalic",
+        "PlayfairItalic-HeadlineSemiExpandedBoldItalic",
+        "PlayfairItalic-HeadlineSemiExpandedExtraBoldItalic",
+        "PlayfairItalic-HeadlineSemiExpandedBlackItalic",
+        "PlayfairItalic-DisplaySemiCondensedSemiLightItalic",
+        "PlayfairItalic-DisplaySemiCondensedItalic",
+        "PlayfairItalic-DisplaySemiCondensedMediumItalic",
+        "PlayfairItalic-DisplaySemiCondensedSemiBoldItalic",
+        "PlayfairItalic-DisplaySemiCondensedBoldItalic",
+        "PlayfairItalic-DisplaySemiCondensedExtraBoldItalic",
+        "PlayfairItalic-DisplaySemiCondensedBlackItalic",
+        "PlayfairItalic-DisplaySemiLightItalic",
+        "PlayfairItalic-DisplayItalic",
+        "PlayfairItalic-DisplayMediumItalic",
+        "PlayfairItalic-DisplaySemiBoldItalic",
+        "PlayfairItalic-DisplayBoldItalic",
+        "PlayfairItalic-DisplayExtraBoldItalic",
+        "PlayfairItalic-DisplayBlackItalic",
+        "PlayfairItalic-DisplaySemiExpandedSemiLightItalic",
+        "PlayfairItalic-DisplaySemiExpandedItalic",
+        "PlayfairItalic-DisplaySemiExpandedMediumItalic",
+        "PlayfairItalic-DisplaySemiExpandedSemiBoldItalic",
+        "PlayfairItalic-DisplaySemiExpandedBoldItalic",
+        "PlayfairItalic-DisplaySemiExpandedExtraBoldItalic",
+        "PlayfairItalic-DisplaySemiExpandedBlackItalic",
+        "PlayfairItalic-TitlingSemiCondensedSemiLightItalic",
+        "PlayfairItalic-TitlingSemiCondensedItalic",
+        "PlayfairItalic-TitlingSemiCondensedMediumItalic",
+        "PlayfairItalic-TitlingSemiCondensedSemiBoldItalic",
+        "PlayfairItalic-TitlingSemiCondensedBoldItalic",
+        "PlayfairItalic-TitlingSemiCondensedExtraBoldItalic",
+        "PlayfairItalic-TitlingSemiCondensedBlackItalic",
+        "PlayfairItalic-TitlingSemiLightItalic",
+        "PlayfairItalic-TitlingItalic",
+        "PlayfairItalic-TitlingMediumItalic",
+        "PlayfairItalic-TitlingSemiBoldItalic",
+        "PlayfairItalic-TitlingBoldItalic",
+        "PlayfairItalic-TitlingExtraBoldItalic",
+        "PlayfairItalic-TitlingBlackItalic",
+        "PlayfairItalic-TitlingSemiExpandedSemiLightItalic",
+        "PlayfairItalic-TitlingSemiExpandedItalic",
+        "PlayfairItalic-TitlingSemiExpandedMediumItalic",
+        "PlayfairItalic-TitlingSemiExpandedSemiBoldItalic",
+        "PlayfairItalic-TitlingSemiExpandedBoldItalic",
+        "PlayfairItalic-TitlingSemiExpandedExtraBoldItalic",
+        "PlayfairItalic-TitlingSemiExpandedBlackItalic",
+        "PlayfairItalic-HairlineSemiCondensedSemiLightItalic",
+        "PlayfairItalic-HairlineSemiCondensedItalic",
+        "PlayfairItalic-HairlineSemiCondensedMediumItalic",
+        "PlayfairItalic-HairlineSemiCondensedSemiBoldItalic",
+        "PlayfairItalic-HairlineSemiCondensedBoldItalic",
+        "PlayfairItalic-HairlineSemiCondensedExtraBoldItalic",
+        "PlayfairItalic-HairlineSemiCondensedBlackItalic",
+        "PlayfairItalic-HairlineSemiLightItalic",
+        "PlayfairItalic-HairlineItalic",
+        "PlayfairItalic-HairlineMediumItalic",
+        "PlayfairItalic-HairlineSemiBoldItalic",
+        "PlayfairItalic-HairlineBoldItalic",
+        "PlayfairItalic-HairlineExtraBoldItalic",
+        "PlayfairItalic-HairlineBlackItalic",
+        "PlayfairItalic-HairlineSemiExpandedSemiLightItalic",
+        "PlayfairItalic-HairlineSemiExpandedItalic",
+        "PlayfairItalic-HairlineSemiExpandedMediumItalic",
+        "PlayfairItalic-HairlineSemiExpandedSemiBoldItalic",
+        "PlayfairItalic-HairlineSemiExpandedBoldItalic",
+        "PlayfairItalic-HairlineSemiExpandedExtraBoldItalic",
+        "PlayfairItalic-HairlineSemiExpandedBlackItalic",
+        "PlayfairItalic-NeedlepointSemiCondensedSemiLightItalic",
+        "PlayfairItalic-NeedlepointSemiCondensedItalic",
+        "PlayfairItalic-NeedlepointSemiCondensedMediumItalic",
+        "PlayfairItalic-NeedlepointSemiCondensedSemiBoldItalic",
+        "PlayfairItalic-NeedlepointSemiCondensedBoldItalic",
+        "PlayfairItalic-NeedlepointSemiCondensedExtraBoldItalic",
+        "PlayfairItalic-NeedlepointSemiCondensedBlackItalic",
+        "PlayfairItalic-NeedlepointSemiLightItalic",
+        "PlayfairItalic-NeedlepointItalic",
+        "PlayfairItalic-NeedlepointMediumItalic",
+        "PlayfairItalic-NeedlepointSemiBoldItalic",
+        "PlayfairItalic-NeedlepointBoldItalic",
+        "PlayfairItalic-NeedlepointExtraBoldItalic",
+        "PlayfairItalic-NeedlepointBlackItalic",
+        "PlayfairItalic-NeedlepointSemiExpandedSemiLightItalic",
+        "PlayfairItalic-NeedlepointSemiExpandedItalic",
+        "PlayfairItalic-NeedlepointSemiExpandedMediumItalic",
+        "PlayfairItalic-NeedlepointSemiExpandedSemiBoldItalic",
+        "PlayfairItalic-NeedlepointSemiExpandedBoldItalic",
+        "PlayfairItalic-NeedlepointSemiExpandedExtraBoldItalic",
+        "PlayfairItalic-NeedlepointSemiExpandedBlackItalic"
+      ],
+      "sha256": "ae99633d2cc12fabf6fb245b590cdea2dabdc92113d5a7236e78692347556dbb",
+      "size": 1897128,
+      "style": "italic",
+      "weight": 360,
+      "width": 87.5
+    },
+    {
+      "axes": [
+        {
+          "max": 1200,
+          "min": 5,
+          "tag": "opsz"
+        },
+        {
+          "max": 113,
+          "min": 88,
+          "tag": "wdth"
+        },
+        {
+          "max": 900,
+          "min": 360,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "d,20-7e,a0-148,14a-183,186-18a,18e-194,196-1a1,1a4-1a5,1a9,1ac-1b9,1c0-1c3,1cd-1f0,1f4-1f5,1f8-1f9,1fc-21b,21e-220,222-223,226-233,237,23a-23e,241-251,253-254,256-257,259,25b,260-261,263-266,268-26c,26f,272,275,27d-27e,283,288-28c,292,294-295,298,29d,2b0,2b7,2b9,2bb-2bc,2be-2c0,2c6-2c8,2ca-2cb,2d7-2dd,2ee,300-304,306-30d,30f-313,323-329,32d-332,334-335,337-338,358,35f,394,3a9,3bc,3c0,400-45f,462-463,46a-46b,490-493,496-497,49a-49b,4a2-4a3,4ae-4b3,4ba-4bb,4c9-4ca,4d8-4d9,4e8-4e9,e3f,1d43,1d49,1d4b,1d52-1d53,1d58,1d5b,1d7d,1da4-1da5,1db6,1dbb,1dc4-1dc7,1dca,1e00-1e96,1e9e,1ea0-1ef9,2002-2007,2009-200b,2010,2013-2015,2018-201a,201c-201e,2020-2022,2026,202f-2030,2032-2034,2039-203a,2044,2052,2070-2071,2074-2079,207f-2089,20a2-20a3,20a6-20a7,20a9-20ad,20b1-20b2,20b4-20b5,20b8-20ba,20bd-20be,2105,2116,2122,2126,212a-212b,2153-2154,215b-215e,2190-2199,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,22c5,25a0-25a1,25ca,2c60-2c66,2c6d,2c6f,2c72-2c73,a726-a727,a740-a741,a789-a78d,a7a8-a7aa,a7ac-a7ae,a7b2-a7b9,a7c7-a7c8,a7cb,a7da-a7dc,ab53,fb01-fb02,feff",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Micro SemiCondensed SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Micro SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Micro SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Micro SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Micro SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Micro SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Micro SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Micro SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Micro"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Micro Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Micro SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Micro Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Micro ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Micro Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Micro SemiExpanded SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Micro SemiExpanded"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Micro SemiExpanded Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Micro SemiExpanded SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Micro SemiExpanded Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Micro SemiExpanded ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 5,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Micro SemiExpanded Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Minuscule SemiCondensed SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Minuscule SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Minuscule SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Minuscule SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Minuscule SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Minuscule SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Minuscule SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Minuscule SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Minuscule"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Minuscule Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Minuscule SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Minuscule Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Minuscule ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Minuscule Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Minuscule SemiExpanded SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Minuscule SemiExpanded"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Minuscule SemiExpanded Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Minuscule SemiExpanded SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Minuscule SemiExpanded Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Minuscule SemiExpanded ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 6,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Minuscule SemiExpanded Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Miniature SemiCondensed SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Miniature SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Miniature SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Miniature SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Miniature SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Miniature SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Miniature SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Miniature SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Miniature"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Miniature Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Miniature SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Miniature Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Miniature ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Miniature Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Miniature SemiExpanded SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Miniature SemiExpanded"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Miniature SemiExpanded Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Miniature SemiExpanded SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Miniature SemiExpanded Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Miniature SemiExpanded ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 7,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Miniature SemiExpanded Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Caption SemiCondensed SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Caption SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Caption SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Caption SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Caption SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Caption SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Caption SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Caption SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Caption"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Caption Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Caption SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Caption Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Caption ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Caption Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Caption SemiExpanded SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Caption SemiExpanded"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Caption SemiExpanded Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Caption SemiExpanded SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Caption SemiExpanded Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Caption SemiExpanded ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 8,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Caption SemiExpanded Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Regular SemiCondensed SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Regular SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Regular SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Regular SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Regular SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Regular SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Regular SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Regular SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Regular Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Regular SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Regular Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Regular ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Regular Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Regular SemiExpanded SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Regular SemiExpanded"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Regular SemiExpanded Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Regular SemiExpanded SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Regular SemiExpanded Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Regular SemiExpanded ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 12,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Regular SemiExpanded Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "SubHeading SemiCondensed SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "SubHeading SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "SubHeading SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "SubHeading SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "SubHeading SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "SubHeading SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "SubHeading SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "SubHeading SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "SubHeading"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "SubHeading Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SubHeading SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "SubHeading Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "SubHeading ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "SubHeading Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "SubHeading SemiExpanded SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "SubHeading SemiExpanded"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "SubHeading SemiExpanded Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "SubHeading SemiExpanded SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "SubHeading SemiExpanded Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "SubHeading SemiExpanded ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 16,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "SubHeading SemiExpanded Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Trumpet SemiCondensed SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Trumpet SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Trumpet SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Trumpet SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Trumpet SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Trumpet SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Trumpet SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Trumpet SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Trumpet"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Trumpet Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Trumpet SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Trumpet Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Trumpet ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Trumpet Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Trumpet SemiExpanded SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Trumpet SemiExpanded"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Trumpet SemiExpanded Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Trumpet SemiExpanded SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Trumpet SemiExpanded Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Trumpet SemiExpanded ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 21,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Trumpet SemiExpanded Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Headline SemiCondensed SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Headline SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Headline SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Headline SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Headline SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Headline SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Headline SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Headline SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Headline"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Headline Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Headline SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Headline Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Headline ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Headline Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Headline SemiExpanded SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Headline SemiExpanded"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Headline SemiExpanded Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Headline SemiExpanded SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Headline SemiExpanded Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Headline SemiExpanded ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 32,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Headline SemiExpanded Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Display SemiCondensed SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Display SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Display SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Display SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Display SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Display SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Display SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Display SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Display"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Display Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Display SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Display Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Display ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Display Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Display SemiExpanded SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Display SemiExpanded"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Display SemiExpanded Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Display SemiExpanded SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Display SemiExpanded Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Display SemiExpanded ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 48,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Display SemiExpanded Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Titling SemiCondensed SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Titling SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Titling SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Titling SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Titling SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Titling SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Titling SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Titling SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Titling"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Titling Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Titling SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Titling Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Titling ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Titling Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Titling SemiExpanded SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Titling SemiExpanded"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Titling SemiExpanded Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Titling SemiExpanded SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Titling SemiExpanded Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Titling SemiExpanded ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Titling SemiExpanded Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Hairline SemiCondensed SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Hairline SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Hairline SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Hairline SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Hairline SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Hairline SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Hairline SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Hairline SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Hairline"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Hairline Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Hairline SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Hairline Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Hairline ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Hairline Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Hairline SemiExpanded SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Hairline SemiExpanded"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Hairline SemiExpanded Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Hairline SemiExpanded SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Hairline SemiExpanded Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Hairline SemiExpanded ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 96,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Hairline SemiExpanded Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 88,
+            "wght": 360
+          },
+          "name": "Needlepoint SemiCondensed SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 88,
+            "wght": 400
+          },
+          "name": "Needlepoint SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 88,
+            "wght": 500
+          },
+          "name": "Needlepoint SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 88,
+            "wght": 600
+          },
+          "name": "Needlepoint SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 88,
+            "wght": 700
+          },
+          "name": "Needlepoint SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 88,
+            "wght": 800
+          },
+          "name": "Needlepoint SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 88,
+            "wght": 900
+          },
+          "name": "Needlepoint SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 100,
+            "wght": 360
+          },
+          "name": "Needlepoint SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Needlepoint"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Needlepoint Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Needlepoint SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Needlepoint Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Needlepoint ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Needlepoint Black"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 113,
+            "wght": 360
+          },
+          "name": "Needlepoint SemiExpanded SemiLight"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 113,
+            "wght": 400
+          },
+          "name": "Needlepoint SemiExpanded"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 113,
+            "wght": 500
+          },
+          "name": "Needlepoint SemiExpanded Medium"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 113,
+            "wght": 600
+          },
+          "name": "Needlepoint SemiExpanded SemiBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 113,
+            "wght": 700
+          },
+          "name": "Needlepoint SemiExpanded Bold"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 113,
+            "wght": 800
+          },
+          "name": "Needlepoint SemiExpanded ExtraBold"
+        },
+        {
+          "coordinates": {
+            "opsz": 1200,
+            "wdth": 113,
+            "wght": 900
+          },
+          "name": "Needlepoint SemiExpanded Black"
+        }
+      ],
+      "path": "fonts/VF-TTF/PlayfairRomanVF.ttf",
+      "postscript": [
+        "PlayfairRoman-MicroSemiCondensedSemiLight",
+        "PlayfairRoman-MicroSemiCondensedSemiLight",
+        "PlayfairRoman-MicroSemiCondensed",
+        "PlayfairRoman-MicroSemiCondensedMedium",
+        "PlayfairRoman-MicroSemiCondensedSemiBold",
+        "PlayfairRoman-MicroSemiCondensedBold",
+        "PlayfairRoman-MicroSemiCondensedExtraBold",
+        "PlayfairRoman-MicroSemiCondensedBlack",
+        "PlayfairRoman-MicroSemiLight",
+        "PlayfairRoman-Micro",
+        "PlayfairRoman-MicroMedium",
+        "PlayfairRoman-MicroSemiBold",
+        "PlayfairRoman-MicroBold",
+        "PlayfairRoman-MicroExtraBold",
+        "PlayfairRoman-MicroBlack",
+        "PlayfairRoman-MicroSemiExpandedSemiLight",
+        "PlayfairRoman-MicroSemiExpanded",
+        "PlayfairRoman-MicroSemiExpandedMedium",
+        "PlayfairRoman-MicroSemiExpandedSemiBold",
+        "PlayfairRoman-MicroSemiExpandedBold",
+        "PlayfairRoman-MicroSemiExpandedExtraBold",
+        "PlayfairRoman-MicroSemiExpandedBlack",
+        "PlayfairRoman-MinusculeSemiCondensedSemiLight",
+        "PlayfairRoman-MinusculeSemiCondensed",
+        "PlayfairRoman-MinusculeSemiCondensedMedium",
+        "PlayfairRoman-MinusculeSemiCondensedSemiBold",
+        "PlayfairRoman-MinusculeSemiCondensedBold",
+        "PlayfairRoman-MinusculeSemiCondensedExtraBold",
+        "PlayfairRoman-MinusculeSemiCondensedBlack",
+        "PlayfairRoman-MinusculeSemiLight",
+        "PlayfairRoman-Minuscule",
+        "PlayfairRoman-MinusculeMedium",
+        "PlayfairRoman-MinusculeSemiBold",
+        "PlayfairRoman-MinusculeBold",
+        "PlayfairRoman-MinusculeExtraBold",
+        "PlayfairRoman-MinusculeBlack",
+        "PlayfairRoman-MinusculeSemiExpandedSemiLight",
+        "PlayfairRoman-MinusculeSemiExpanded",
+        "PlayfairRoman-MinusculeSemiExpandedMedium",
+        "PlayfairRoman-MinusculeSemiExpandedSemiBold",
+        "PlayfairRoman-MinusculeSemiExpandedBold",
+        "PlayfairRoman-MinusculeSemiExpandedExtraBold",
+        "PlayfairRoman-MinusculeSemiExpandedBlack",
+        "PlayfairRoman-MiniatureSemiCondensedSemiLight",
+        "PlayfairRoman-MiniatureSemiCondensed",
+        "PlayfairRoman-MiniatureSemiCondensedMedium",
+        "PlayfairRoman-MiniatureSemiCondensedSemiBold",
+        "PlayfairRoman-MiniatureSemiCondensedBold",
+        "PlayfairRoman-MiniatureSemiCondensedExtraBold",
+        "PlayfairRoman-MiniatureSemiCondensedBlack",
+        "PlayfairRoman-MiniatureSemiLight",
+        "PlayfairRoman-Miniature",
+        "PlayfairRoman-MiniatureMedium",
+        "PlayfairRoman-MiniatureSemiBold",
+        "PlayfairRoman-MiniatureBold",
+        "PlayfairRoman-MiniatureExtraBold",
+        "PlayfairRoman-MiniatureBlack",
+        "PlayfairRoman-MiniatureSemiExpandedSemiLight",
+        "PlayfairRoman-MiniatureSemiExpanded",
+        "PlayfairRoman-MiniatureSemiExpandedMedium",
+        "PlayfairRoman-MiniatureSemiExpandedSemiBold",
+        "PlayfairRoman-MiniatureSemiExpandedBold",
+        "PlayfairRoman-MiniatureSemiExpandedExtraBold",
+        "PlayfairRoman-MiniatureSemiExpandedBlack",
+        "PlayfairRoman-CaptionSemiCondensedSemiLight",
+        "PlayfairRoman-CaptionSemiCondensed",
+        "PlayfairRoman-CaptionSemiCondensedMedium",
+        "PlayfairRoman-CaptionSemiCondensedSemiBold",
+        "PlayfairRoman-CaptionSemiCondensedBold",
+        "PlayfairRoman-CaptionSemiCondensedExtraBold",
+        "PlayfairRoman-CaptionSemiCondensedBlack",
+        "PlayfairRoman-CaptionSemiLight",
+        "PlayfairRoman-Caption",
+        "PlayfairRoman-CaptionMedium",
+        "PlayfairRoman-CaptionSemiBold",
+        "PlayfairRoman-CaptionBold",
+        "PlayfairRoman-CaptionExtraBold",
+        "PlayfairRoman-CaptionBlack",
+        "PlayfairRoman-CaptionSemiExpandedSemiLight",
+        "PlayfairRoman-CaptionSemiExpanded",
+        "PlayfairRoman-CaptionSemiExpandedMedium",
+        "PlayfairRoman-CaptionSemiExpandedSemiBold",
+        "PlayfairRoman-CaptionSemiExpandedBold",
+        "PlayfairRoman-CaptionSemiExpandedExtraBold",
+        "PlayfairRoman-CaptionSemiExpandedBlack",
+        "PlayfairRoman-RegularSemiCondensedSemiLight",
+        "PlayfairRoman-RegularSemiCondensed",
+        "PlayfairRoman-RegularSemiCondensedMedium",
+        "PlayfairRoman-RegularSemiCondensedSemiBold",
+        "PlayfairRoman-RegularSemiCondensedBold",
+        "PlayfairRoman-RegularSemiCondensedExtraBold",
+        "PlayfairRoman-RegularSemiCondensedBlack",
+        "PlayfairRoman-RegularSemiLight",
+        "PlayfairRoman-Regular",
+        "PlayfairRoman-RegularMedium",
+        "PlayfairRoman-RegularSemiBold",
+        "PlayfairRoman-RegularBold",
+        "PlayfairRoman-RegularExtraBold",
+        "PlayfairRoman-RegularBlack",
+        "PlayfairRoman-RegularSemiExpandedSemiLight",
+        "PlayfairRoman-RegularSemiExpanded",
+        "PlayfairRoman-RegularSemiExpandedMedium",
+        "PlayfairRoman-RegularSemiExpandedSemiBold",
+        "PlayfairRoman-RegularSemiExpandedBold",
+        "PlayfairRoman-RegularSemiExpandedExtraBold",
+        "PlayfairRoman-RegularSemiExpandedBlack",
+        "PlayfairRoman-SubHeadingSemiCondensedSemiLight",
+        "PlayfairRoman-SubHeadingSemiCondensed",
+        "PlayfairRoman-SubHeadingSemiCondensedMedium",
+        "PlayfairRoman-SubHeadingSemiCondensedSemiBold",
+        "PlayfairRoman-SubHeadingSemiCondensedBold",
+        "PlayfairRoman-SubHeadingSemiCondensedExtraBold",
+        "PlayfairRoman-SubHeadingSemiCondensedBlack",
+        "PlayfairRoman-SubHeadingSemiLight",
+        "PlayfairRoman-SubHeading",
+        "PlayfairRoman-SubHeadingMedium",
+        "PlayfairRoman-SubHeadingSemiBold",
+        "PlayfairRoman-SubHeadingBold",
+        "PlayfairRoman-SubHeadingExtraBold",
+        "PlayfairRoman-SubHeadingBlack",
+        "PlayfairRoman-SubHeadingSemiExpandedSemiLight",
+        "PlayfairRoman-SubHeadingSemiExpanded",
+        "PlayfairRoman-SubHeadingSemiExpandedMedium",
+        "PlayfairRoman-SubHeadingSemiExpandedSemiBold",
+        "PlayfairRoman-SubHeadingSemiExpandedBold",
+        "PlayfairRoman-SubHeadingSemiExpandedExtraBold",
+        "PlayfairRoman-SubHeadingSemiExpandedBlack",
+        "PlayfairRoman-TrumpetSemiCondensedSemiLight",
+        "PlayfairRoman-TrumpetSemiCondensed",
+        "PlayfairRoman-TrumpetSemiCondensedMedium",
+        "PlayfairRoman-TrumpetSemiCondensedSemiBold",
+        "PlayfairRoman-TrumpetSemiCondensedBold",
+        "PlayfairRoman-TrumpetSemiCondensedExtraBold",
+        "PlayfairRoman-TrumpetSemiCondensedBlack",
+        "PlayfairRoman-TrumpetSemiLight",
+        "PlayfairRoman-Trumpet",
+        "PlayfairRoman-TrumpetMedium",
+        "PlayfairRoman-TrumpetSemiBold",
+        "PlayfairRoman-TrumpetBold",
+        "PlayfairRoman-TrumpetExtraBold",
+        "PlayfairRoman-TrumpetBlack",
+        "PlayfairRoman-TrumpetSemiExpandedSemiLight",
+        "PlayfairRoman-TrumpetSemiExpanded",
+        "PlayfairRoman-TrumpetSemiExpandedMedium",
+        "PlayfairRoman-TrumpetSemiExpandedSemiBold",
+        "PlayfairRoman-TrumpetSemiExpandedBold",
+        "PlayfairRoman-TrumpetSemiExpandedExtraBold",
+        "PlayfairRoman-TrumpetSemiExpandedBlack",
+        "PlayfairRoman-HeadlineSemiCondensedSemiLight",
+        "PlayfairRoman-HeadlineSemiCondensed",
+        "PlayfairRoman-HeadlineSemiCondensedMedium",
+        "PlayfairRoman-HeadlineSemiCondensedSemiBold",
+        "PlayfairRoman-HeadlineSemiCondensedBold",
+        "PlayfairRoman-HeadlineSemiCondensedExtraBold",
+        "PlayfairRoman-HeadlineSemiCondensedBlack",
+        "PlayfairRoman-HeadlineSemiLight",
+        "PlayfairRoman-Headline",
+        "PlayfairRoman-HeadlineMedium",
+        "PlayfairRoman-HeadlineSemiBold",
+        "PlayfairRoman-HeadlineBold",
+        "PlayfairRoman-HeadlineExtraBold",
+        "PlayfairRoman-HeadlineBlack",
+        "PlayfairRoman-HeadlineSemiExpandedSemiLight",
+        "PlayfairRoman-HeadlineSemiExpanded",
+        "PlayfairRoman-HeadlineSemiExpandedMedium",
+        "PlayfairRoman-HeadlineSemiExpandedSemiBold",
+        "PlayfairRoman-HeadlineSemiExpandedBold",
+        "PlayfairRoman-HeadlineSemiExpandedExtraBold",
+        "PlayfairRoman-HeadlineSemiExpandedBlack",
+        "PlayfairRoman-DisplaySemiCondensedSemiLight",
+        "PlayfairRoman-DisplaySemiCondensed",
+        "PlayfairRoman-DisplaySemiCondensedMedium",
+        "PlayfairRoman-DisplaySemiCondensedSemiBold",
+        "PlayfairRoman-DisplaySemiCondensedBold",
+        "PlayfairRoman-DisplaySemiCondensedExtraBold",
+        "PlayfairRoman-DisplaySemiCondensedBlack",
+        "PlayfairRoman-DisplaySemiLight",
+        "PlayfairRoman-Display",
+        "PlayfairRoman-DisplayMedium",
+        "PlayfairRoman-DisplaySemiBold",
+        "PlayfairRoman-DisplayBold",
+        "PlayfairRoman-DisplayExtraBold",
+        "PlayfairRoman-DisplayBlack",
+        "PlayfairRoman-DisplaySemiExpandedSemiLight",
+        "PlayfairRoman-DisplaySemiExpanded",
+        "PlayfairRoman-DisplaySemiExpandedMedium",
+        "PlayfairRoman-DisplaySemiExpandedSemiBold",
+        "PlayfairRoman-DisplaySemiExpandedBold",
+        "PlayfairRoman-DisplaySemiExpandedExtraBold",
+        "PlayfairRoman-DisplaySemiExpandedBlack",
+        "PlayfairRoman-TitlingSemiCondensedSemiLight",
+        "PlayfairRoman-TitlingSemiCondensed",
+        "PlayfairRoman-TitlingSemiCondensedMedium",
+        "PlayfairRoman-TitlingSemiCondensedSemiBold",
+        "PlayfairRoman-TitlingSemiCondensedBold",
+        "PlayfairRoman-TitlingSemiCondensedExtraBold",
+        "PlayfairRoman-TitlingSemiCondensedBlack",
+        "PlayfairRoman-TitlingSemiLight",
+        "PlayfairRoman-Titling",
+        "PlayfairRoman-TitlingMedium",
+        "PlayfairRoman-TitlingSemiBold",
+        "PlayfairRoman-TitlingBold",
+        "PlayfairRoman-TitlingExtraBold",
+        "PlayfairRoman-TitlingBlack",
+        "PlayfairRoman-TitlingSemiExpandedSemiLight",
+        "PlayfairRoman-TitlingSemiExpanded",
+        "PlayfairRoman-TitlingSemiExpandedMedium",
+        "PlayfairRoman-TitlingSemiExpandedSemiBold",
+        "PlayfairRoman-TitlingSemiExpandedBold",
+        "PlayfairRoman-TitlingSemiExpandedExtraBold",
+        "PlayfairRoman-TitlingSemiExpandedBlack",
+        "PlayfairRoman-HairlineSemiCondensedSemiLight",
+        "PlayfairRoman-HairlineSemiCondensed",
+        "PlayfairRoman-HairlineSemiCondensedMedium",
+        "PlayfairRoman-HairlineSemiCondensedSemiBold",
+        "PlayfairRoman-HairlineSemiCondensedBold",
+        "PlayfairRoman-HairlineSemiCondensedExtraBold",
+        "PlayfairRoman-HairlineSemiCondensedBlack",
+        "PlayfairRoman-HairlineSemiLight",
+        "PlayfairRoman-Hairline",
+        "PlayfairRoman-HairlineMedium",
+        "PlayfairRoman-HairlineSemiBold",
+        "PlayfairRoman-HairlineBold",
+        "PlayfairRoman-HairlineExtraBold",
+        "PlayfairRoman-HairlineBlack",
+        "PlayfairRoman-HairlineSemiExpandedSemiLight",
+        "PlayfairRoman-HairlineSemiExpanded",
+        "PlayfairRoman-HairlineSemiExpandedMedium",
+        "PlayfairRoman-HairlineSemiExpandedSemiBold",
+        "PlayfairRoman-HairlineSemiExpandedBold",
+        "PlayfairRoman-HairlineSemiExpandedExtraBold",
+        "PlayfairRoman-HairlineSemiExpandedBlack",
+        "PlayfairRoman-NeedlepointSemiCondensedSemiLight",
+        "PlayfairRoman-NeedlepointSemiCondensed",
+        "PlayfairRoman-NeedlepointSemiCondensedMedium",
+        "PlayfairRoman-NeedlepointSemiCondensedSemiBold",
+        "PlayfairRoman-NeedlepointSemiCondensedBold",
+        "PlayfairRoman-NeedlepointSemiCondensedExtraBold",
+        "PlayfairRoman-NeedlepointSemiCondensedBlack",
+        "PlayfairRoman-NeedlepointSemiLight",
+        "PlayfairRoman-Needlepoint",
+        "PlayfairRoman-NeedlepointMedium",
+        "PlayfairRoman-NeedlepointSemiBold",
+        "PlayfairRoman-NeedlepointBold",
+        "PlayfairRoman-NeedlepointExtraBold",
+        "PlayfairRoman-NeedlepointBlack",
+        "PlayfairRoman-NeedlepointSemiExpandedSemiLight",
+        "PlayfairRoman-NeedlepointSemiExpanded",
+        "PlayfairRoman-NeedlepointSemiExpandedMedium",
+        "PlayfairRoman-NeedlepointSemiExpandedSemiBold",
+        "PlayfairRoman-NeedlepointSemiExpandedBold",
+        "PlayfairRoman-NeedlepointSemiExpandedExtraBold",
+        "PlayfairRoman-NeedlepointSemiExpandedBlack"
+      ],
+      "sha256": "3afb1b1e1116c1246108679cc2ce017e548697bc3a6ede36d8723b57dc3e4786",
+      "size": 1864752,
+      "style": "normal",
+      "weight": 360,
+      "width": 87.5
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "da1bf076a8c4166d6e6cde049073d872fb96b84403403c9f5c7f0134d0b45bd2",
+      "size": 4488
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "325627c5d3267dcdf56de461d779378628921c90d4efb45b651935210917f4a3",
+      "size": 59
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "playfair",
+  "upstream": {
+    "allowlist": "clauseggers-playfair",
+    "commit": "80a334101928546b04fa9e709ad4b2f11f8a9e10",
+    "kind": "git",
+    "tag": "2.203",
+    "url": "https://github.com/clauseggers/Playfair"
+  },
+  "version": "2.203;Glyphs 3.3 (3326)"
+}

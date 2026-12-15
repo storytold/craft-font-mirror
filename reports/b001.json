@@ -1,0 +1,1745 @@
+{
+  "entries": [
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "Hornet Display",
+          "files": 2,
+          "notes": [
+            "HornetDisplay-Bold.ttf: fsType 4",
+            "HornetDisplay-Regular.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "hornet-display",
+          "spdx": "MIT",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: HornetDisplay-Bold.woff",
+        "format: HornetDisplay-Bold.woff2",
+        "format: HornetDisplay-Regular.woff",
+        "format: HornetDisplay-Regular.woff2"
+      ],
+      "total_seconds": 0.7,
+      "upstream": "0x408-hornet-display"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "Viper Display",
+          "files": 2,
+          "notes": [
+            "ViperDisplay-Bold.ttf: fsType 4",
+            "ViperDisplay-Regular.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "viper-display",
+          "spdx": "MIT",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: ViperDisplay-Bold.woff",
+        "format: ViperDisplay-Bold.woff2",
+        "format: ViperDisplay-Regular.woff",
+        "format: ViperDisplay-Regular.woff2"
+      ],
+      "total_seconds": 0.6,
+      "upstream": "0x408-viper-display"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "InupiaqNumbers",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "inupiaqnumbers",
+          "spdx": "MIT",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.2,
+      "upstream": "0xcf843ecf802c722f434d56-inupiaqnumbers"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "0xProto",
+          "files": 6,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "0xproto",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "0xProto NL",
+          "files": 6,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "0xproto-nl",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Zx Proto",
+          "files": 6,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "zx-proto",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.1,
+      "kind": "git",
+      "notes": "Listed by: github; fontsource (0xproto).",
+      "skipped": [
+        "format: fonts/0xProto-Bold.woff2",
+        "format: fonts/0xProto-Italic.woff2",
+        "format: fonts/0xProto-Regular.woff2"
+      ],
+      "total_seconds": 4.1,
+      "upstream": "0xtype-0xproto"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Zx Gamut",
+          "files": 19,
+          "notes": [],
+          "reasons": [],
+          "slug": "zx-gamut",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/static/ZxGamut-Black.woff2",
+        "format: fonts/static/ZxGamut-Bold.woff2",
+        "format: fonts/static/ZxGamut-ExtraBold.woff2",
+        "format: fonts/static/ZxGamut-ExtraLight.woff2",
+        "format: fonts/static/ZxGamut-Light.woff2",
+        "format: fonts/static/ZxGamut-Medium.woff2",
+        "format: fonts/static/ZxGamut-Regular.woff2",
+        "format: fonts/static/ZxGamut-SemiBold.woff2",
+        "format: fonts/static/ZxGamut-Thin.woff2",
+        "format: fonts/variable/ZxGamut[wght].woff2"
+      ],
+      "total_seconds": 1.7,
+      "upstream": "0xtype-gamut"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.9,
+      "upstream": "10d24d-nicefont"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "Core Font",
+          "files": 2,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "core-font",
+          "spdx": "MIT",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Regular/CoreFont-Regular.woff",
+        "format: Regular/CoreFont-Regular.woff2"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "1998code-core-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Asta Sans",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "asta-sans",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 8.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 8.7,
+      "upstream": "42dot-asta-sans"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [
+        {
+          "family": "DoomFont",
+          "files": 1,
+          "notes": [
+            "docs/doom.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "doomfont",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.3,
+      "upstream": "4rh1t3ct0r7-ttf-doom"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "Press Start 2P",
+          "files": 1,
+          "notes": [
+            "assets/fonts/PressStart2P.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "press-start-2p",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Square Sans Serif 7",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "square-sans-serif-7",
+          "spdx": "MIT",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 2.6,
+      "upstream": "a544jh-panel-pop"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Margazhi",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "margazhi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Margazhi Color",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "margazhi-color",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Margazhi Color Light",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "margazhi-color-light",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.7,
+      "kind": "git",
+      "notes": "Listed by: fontsource (margazhi).",
+      "skipped": [
+        "format: fonts/web/Margazhi-Bold.woff",
+        "format: fonts/web/Margazhi-Bold.woff2",
+        "format: fonts/web/Margazhi-Regular.woff",
+        "format: fonts/web/Margazhi-Regular.woff2",
+        "format: fonts/web/MargazhiColor-Bold.woff",
+        "format: fonts/web/MargazhiColor-Bold.woff2",
+        "format: fonts/web/MargazhiColor-Regular.woff",
+        "format: fonts/web/MargazhiColor-Regular.woff2",
+        "format: fonts/web/MargazhiColorLight-Bold.woff",
+        "format: fonts/web/MargazhiColorLight-Bold.woff2",
+        "format: fonts/web/MargazhiColorLight-Regular.woff",
+        "format: fonts/web/MargazhiColorLight-Regular.woff2"
+      ],
+      "total_seconds": 2.7,
+      "upstream": "aalok-thakkar-margazhi"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Bubble Sans",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "bubble-sans",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.1,
+      "kind": "git",
+      "notes": "Listed by: fontsource (bubble-sans).",
+      "skipped": [],
+      "total_seconds": 1.1,
+      "upstream": "abayemes-bubblesans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Lete Sans Math",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "lete-sans-math",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.5,
+      "upstream": "abccsss-letesansmath"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Odra Sans",
+          "files": 16,
+          "notes": [],
+          "reasons": [],
+          "slug": "odra-sans",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.3,
+      "kind": "git",
+      "notes": "Listed by: fontsource (odra-sans).",
+      "skipped": [
+        "format: fonts/webfonts/OdraSans-Black.woff2",
+        "format: fonts/webfonts/OdraSans-BlackItalic.woff2",
+        "format: fonts/webfonts/OdraSans-Bold.woff2",
+        "format: fonts/webfonts/OdraSans-BoldItalic.woff2",
+        "format: fonts/webfonts/OdraSans-ExtraBold.woff2",
+        "format: fonts/webfonts/OdraSans-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/OdraSans-Italic.woff2",
+        "format: fonts/webfonts/OdraSans-Italic[wght].woff2",
+        "format: fonts/webfonts/OdraSans-Light.woff2",
+        "format: fonts/webfonts/OdraSans-LightItalic.woff2",
+        "format: fonts/webfonts/OdraSans-Medium.woff2",
+        "format: fonts/webfonts/OdraSans-MediumItalic.woff2",
+        "format: fonts/webfonts/OdraSans-Regular.woff2",
+        "format: fonts/webfonts/OdraSans-SemiBold.woff2",
+        "format: fonts/webfonts/OdraSans-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/OdraSans[wght].woff2"
+      ],
+      "total_seconds": 2.3,
+      "upstream": "abhilashsahoo-odra-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Adobe Blank",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "adobe-blank",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: AdobeBlank.otf.woff",
+        "format: AdobeBlank.ttf.woff"
+      ],
+      "total_seconds": 1.7,
+      "upstream": "adobe-fonts-adobe-blank"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Adobe Blank 2",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "adobe-blank-2",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.5,
+      "upstream": "adobe-fonts-adobe-blank-2"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Adobe Black 2 VF",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "adobe-black-2-vf",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Adobe Black VF",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "adobe-black-vf",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Adobe Blank 2 VF",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "adobe-blank-2-vf",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Adobe Blank VF",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "adobe-blank-vf",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: WOFF2/OTF/AdobeBlack2VF.otf.woff2",
+        "format: WOFF2/OTF/AdobeBlackVF.otf.woff2",
+        "format: WOFF2/OTF/AdobeBlank2VF.otf.woff2",
+        "format: WOFF2/OTF/AdobeBlankVF.otf.woff2",
+        "format: WOFF2/TTF/AdobeBlack2VF.ttf.woff2",
+        "format: WOFF2/TTF/AdobeBlackVF.ttf.woff2",
+        "format: WOFF2/TTF/AdobeBlank2VF.ttf.woff2",
+        "format: WOFF2/TTF/AdobeBlankVF.ttf.woff2"
+      ],
+      "total_seconds": 2.3,
+      "upstream": "adobe-fonts-adobe-blank-vf"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Adobe NotDef",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "adobe-notdef",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.4,
+      "upstream": "adobe-fonts-adobe-notdef"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 2.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 2.0,
+      "upstream": "adobe-fonts-adobe-variable-font-prototype"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Adobe Test Font",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "adobe-test-font",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.4,
+      "upstream": "adobe-fonts-atf-localized-ss-names"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Hint Order Test",
+          "files": 1,
+          "notes": [
+            "hintordertest.otf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other"
+          ],
+          "slug": "hint-order-test",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "adobe-fonts-cff2-hint-ordering-test"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "CJK Radicals",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "cjk-radicals",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 1.3,
+      "upstream": "adobe-fonts-cjk-radicals"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "FDArray Test 257",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "fdarray-test-257",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "FDArray Test 65535",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "fdarray-test-65535",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 2.0,
+      "upstream": "adobe-fonts-fdarray-test"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 3.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 3.6,
+      "upstream": "adobe-fonts-ivs-test"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Kenten Generic",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "kenten-generic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.3,
+      "upstream": "adobe-fonts-kenten-generic"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "LOCL Test",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "locl-test",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "adobe-fonts-locl-test"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.6,
+      "upstream": "adobe-fonts-source-bengali-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Source Code Pro",
+          "files": 28,
+          "notes": [],
+          "reasons": [],
+          "slug": "source-code-pro",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "SourceCodeVF",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "sourcecodevf",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.8,
+      "kind": "git",
+      "notes": "Listed by: github; fedora (adobe-source-code-pro-fonts).",
+      "skipped": [
+        "format: WOFF/OTF/SourceCodePro-Black.otf.woff",
+        "format: WOFF/OTF/SourceCodePro-BlackIt.otf.woff",
+        "format: WOFF/OTF/SourceCodePro-Bold.otf.woff",
+        "format: WOFF/OTF/SourceCodePro-BoldIt.otf.woff",
+        "format: WOFF/OTF/SourceCodePro-ExtraLight.otf.woff",
+        "format: WOFF/OTF/SourceCodePro-ExtraLightIt.otf.woff",
+        "format: WOFF/OTF/SourceCodePro-It.otf.woff",
+        "format: WOFF/OTF/SourceCodePro-Light.otf.woff",
+        "format: WOFF/OTF/SourceCodePro-LightIt.otf.woff",
+        "format: WOFF/OTF/SourceCodePro-Medium.otf.woff",
+        "format: WOFF/OTF/SourceCodePro-MediumIt.otf.woff",
+        "format: WOFF/OTF/SourceCodePro-Regular.otf.woff",
+        "format: WOFF/OTF/SourceCodePro-Semibold.otf.woff",
+        "format: WOFF/OTF/SourceCodePro-SemiboldIt.otf.woff",
+        "format: WOFF/TTF/SourceCodePro-Black.ttf.woff",
+        "format: WOFF/TTF/SourceCodePro-BlackIt.ttf.woff",
+        "format: WOFF/TTF/SourceCodePro-Bold.ttf.woff",
+        "format: WOFF/TTF/SourceCodePro-BoldIt.ttf.woff",
+        "format: WOFF/TTF/SourceCodePro-ExtraLight.ttf.woff",
+        "format: WOFF/TTF/SourceCodePro-ExtraLightIt.ttf.woff",
+        "format: WOFF/TTF/SourceCodePro-It.ttf.woff",
+        "format: WOFF/TTF/SourceCodePro-Light.ttf.woff",
+        "format: WOFF/TTF/SourceCodePro-LightIt.ttf.woff",
+        "format: WOFF/TTF/SourceCodePro-Medium.ttf.woff",
+        "format: WOFF/TTF/SourceCodePro-MediumIt.ttf.woff",
+        "format: WOFF/TTF/SourceCodePro-Regular.ttf.woff",
+        "format: WOFF/TTF/SourceCodePro-Semibold.ttf.woff",
+        "format: WOFF/TTF/SourceCodePro-SemiboldIt.ttf.woff",
+        "format: WOFF/VF/SourceCodeVF-Italic.otf.woff",
+        "format: WOFF/VF/SourceCodeVF-Italic.ttf.woff",
+        "format: WOFF/VF/SourceCodeVF-Upright.otf.woff",
+        "format: WOFF/VF/SourceCodeVF-Upright.ttf.woff",
+        "format: WOFF2/OTF/SourceCodePro-Black.otf.woff2",
+        "format: WOFF2/OTF/SourceCodePro-BlackIt.otf.woff2",
+        "format: WOFF2/OTF/SourceCodePro-Bold.otf.woff2",
+        "format: WOFF2/OTF/SourceCodePro-BoldIt.otf.woff2",
+        "format: WOFF2/OTF/SourceCodePro-ExtraLight.otf.woff2",
+        "format: WOFF2/OTF/SourceCodePro-ExtraLightIt.otf.woff2",
+        "format: WOFF2/OTF/SourceCodePro-It.otf.woff2",
+        "format: WOFF2/OTF/SourceCodePro-Light.otf.woff2",
+        "format: WOFF2/OTF/SourceCodePro-LightIt.otf.woff2",
+        "format: WOFF2/OTF/SourceCodePro-Medium.otf.woff2",
+        "format: WOFF2/OTF/SourceCodePro-MediumIt.otf.woff2",
+        "format: WOFF2/OTF/SourceCodePro-Regular.otf.woff2",
+        "format: WOFF2/OTF/SourceCodePro-Semibold.otf.woff2",
+        "format: WOFF2/OTF/SourceCodePro-SemiboldIt.otf.woff2",
+        "format: WOFF2/OTF/SourceCodeVF-Italic.otf.woff2",
+        "format: WOFF2/OTF/SourceCodeVF-Upright.otf.woff2",
+        "format: WOFF2/TTF/SourceCodePro-Black.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodePro-BlackIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodePro-Bold.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodePro-BoldIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodePro-ExtraLight.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodePro-ExtraLightIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodePro-It.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodePro-Light.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodePro-LightIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodePro-Medium.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodePro-MediumIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodePro-Regular.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodePro-Semibold.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodePro-SemiboldIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodeVF-Italic.ttf.woff2",
+        "format: WOFF2/TTF/SourceCodeVF-Upright.ttf.woff2",
+        "format: WOFF2/VF/SourceCodeVF-Italic.otf.woff2",
+        "format: WOFF2/VF/SourceCodeVF-Italic.ttf.woff2",
+        "format: WOFF2/VF/SourceCodeVF-Upright.otf.woff2",
+        "format: WOFF2/VF/SourceCodeVF-Upright.ttf.woff2"
+      ],
+      "total_seconds": 4.8,
+      "upstream": "adobe-fonts-source-code-pro"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.1,
+      "upstream": "adobe-fonts-source-devanagari-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "adobe-fonts-source-gujarati-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "adobe-fonts-source-gurmukhi-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Source Han Code JP",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "source-han-code-jp",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 22.4,
+      "kind": "git",
+      "notes": "Listed by: github; fedora (adobe-source-han-code-jp-fonts).",
+      "skipped": [
+        "format: OTC/SourceHanCodeJP.ttc"
+      ],
+      "total_seconds": 22.9,
+      "upstream": "adobe-fonts-source-han-code-jp"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Source Han Mono",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "source-han-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Source Han Mono HC",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "source-han-mono-hc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Source Han Mono K",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "source-han-mono-k",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Source Han Mono SC",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "source-han-mono-sc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Source Han Mono TC",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "source-han-mono-tc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 406.5,
+      "kind": "git",
+      "notes": "Listed by: fedora (adobe-source-han-mono-fonts).",
+      "skipped": [],
+      "total_seconds": 416.9,
+      "upstream": "adobe-fonts-source-han-mono"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "adobe-fonts-source-kannada-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Source Sans 3",
+          "files": 28,
+          "notes": [],
+          "reasons": [],
+          "slug": "source-sans-3",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "SourceSans3VF",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "sourcesans3vf",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.2,
+      "kind": "git",
+      "notes": "Listed by: github; debian (fonts-adobe-sourcesans3); fedora (adobe-source-sans-pro-fonts).",
+      "skipped": [
+        "format: WOFF/OTF/SourceSans3-Black.otf.woff",
+        "format: WOFF/OTF/SourceSans3-BlackIt.otf.woff",
+        "format: WOFF/OTF/SourceSans3-Bold.otf.woff",
+        "format: WOFF/OTF/SourceSans3-BoldIt.otf.woff",
+        "format: WOFF/OTF/SourceSans3-ExtraLight.otf.woff",
+        "format: WOFF/OTF/SourceSans3-ExtraLightIt.otf.woff",
+        "format: WOFF/OTF/SourceSans3-It.otf.woff",
+        "format: WOFF/OTF/SourceSans3-Light.otf.woff",
+        "format: WOFF/OTF/SourceSans3-LightIt.otf.woff",
+        "format: WOFF/OTF/SourceSans3-Medium.otf.woff",
+        "format: WOFF/OTF/SourceSans3-MediumIt.otf.woff",
+        "format: WOFF/OTF/SourceSans3-Regular.otf.woff",
+        "format: WOFF/OTF/SourceSans3-Semibold.otf.woff",
+        "format: WOFF/OTF/SourceSans3-SemiboldIt.otf.woff",
+        "format: WOFF/TTF/SourceSans3-Black.ttf.woff",
+        "format: WOFF/TTF/SourceSans3-BlackIt.ttf.woff",
+        "format: WOFF/TTF/SourceSans3-Bold.ttf.woff",
+        "format: WOFF/TTF/SourceSans3-BoldIt.ttf.woff",
+        "format: WOFF/TTF/SourceSans3-ExtraLight.ttf.woff",
+        "format: WOFF/TTF/SourceSans3-ExtraLightIt.ttf.woff",
+        "format: WOFF/TTF/SourceSans3-It.ttf.woff",
+        "format: WOFF/TTF/SourceSans3-Light.ttf.woff",
+        "format: WOFF/TTF/SourceSans3-LightIt.ttf.woff",
+        "format: WOFF/TTF/SourceSans3-Medium.ttf.woff",
+        "format: WOFF/TTF/SourceSans3-MediumIt.ttf.woff",
+        "format: WOFF/TTF/SourceSans3-Regular.ttf.woff",
+        "format: WOFF/TTF/SourceSans3-Semibold.ttf.woff",
+        "format: WOFF/TTF/SourceSans3-SemiboldIt.ttf.woff",
+        "format: WOFF/VF/SourceSans3VF-Italic.otf.woff",
+        "format: WOFF/VF/SourceSans3VF-Italic.ttf.woff",
+        "format: WOFF/VF/SourceSans3VF-Upright.otf.woff",
+        "format: WOFF/VF/SourceSans3VF-Upright.ttf.woff",
+        "format: WOFF2/OTF/SourceSans3-Black.otf.woff2",
+        "format: WOFF2/OTF/SourceSans3-BlackIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSans3-Bold.otf.woff2",
+        "format: WOFF2/OTF/SourceSans3-BoldIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSans3-ExtraLight.otf.woff2",
+        "format: WOFF2/OTF/SourceSans3-ExtraLightIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSans3-It.otf.woff2",
+        "format: WOFF2/OTF/SourceSans3-Light.otf.woff2",
+        "format: WOFF2/OTF/SourceSans3-LightIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSans3-Medium.otf.woff2",
+        "format: WOFF2/OTF/SourceSans3-MediumIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSans3-Regular.otf.woff2",
+        "format: WOFF2/OTF/SourceSans3-Semibold.otf.woff2",
+        "format: WOFF2/OTF/SourceSans3-SemiboldIt.otf.woff2",
+        "format: WOFF2/TTF/SourceSans3-Black.ttf.woff2",
+        "format: WOFF2/TTF/SourceSans3-BlackIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSans3-Bold.ttf.woff2",
+        "format: WOFF2/TTF/SourceSans3-BoldIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSans3-ExtraLight.ttf.woff2",
+        "format: WOFF2/TTF/SourceSans3-ExtraLightIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSans3-It.ttf.woff2",
+        "format: WOFF2/TTF/SourceSans3-Light.ttf.woff2",
+        "format: WOFF2/TTF/SourceSans3-LightIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSans3-Medium.ttf.woff2",
+        "format: WOFF2/TTF/SourceSans3-MediumIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSans3-Regular.ttf.woff2",
+        "format: WOFF2/TTF/SourceSans3-Semibold.ttf.woff2",
+        "format: WOFF2/TTF/SourceSans3-SemiboldIt.ttf.woff2",
+        "format: WOFF2/VF/SourceSans3VF-Italic.otf.woff2",
+        "format: WOFF2/VF/SourceSans3VF-Italic.ttf.woff2",
+        "format: WOFF2/VF/SourceSans3VF-Upright.otf.woff2",
+        "format: WOFF2/VF/SourceSans3VF-Upright.ttf.woff2"
+      ],
+      "total_seconds": 3.3,
+      "upstream": "adobe-fonts-source-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Source Serif 4",
+          "files": 24,
+          "notes": [],
+          "reasons": [],
+          "slug": "source-serif-4",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Source Serif 4 Caption",
+          "files": 24,
+          "notes": [],
+          "reasons": [],
+          "slug": "source-serif-4-caption",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Source Serif 4 Display",
+          "files": 24,
+          "notes": [],
+          "reasons": [],
+          "slug": "source-serif-4-display",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Source Serif 4 SmText",
+          "files": 24,
+          "notes": [],
+          "reasons": [],
+          "slug": "source-serif-4-smtext",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Source Serif 4 Subhead",
+          "files": 24,
+          "notes": [],
+          "reasons": [],
+          "slug": "source-serif-4-subhead",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Source Serif 4 Variable",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "source-serif-4-variable",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.5,
+      "kind": "git",
+      "notes": "Listed by: github; fedora (adobe-source-serif-pro-fonts).",
+      "skipped": [
+        "format: WOFF/OTF/SourceSerif4-Black.otf.woff",
+        "format: WOFF/OTF/SourceSerif4-BlackIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4-Bold.otf.woff",
+        "format: WOFF/OTF/SourceSerif4-BoldIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4-ExtraLight.otf.woff",
+        "format: WOFF/OTF/SourceSerif4-ExtraLightIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4-It.otf.woff",
+        "format: WOFF/OTF/SourceSerif4-Light.otf.woff",
+        "format: WOFF/OTF/SourceSerif4-LightIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4-Regular.otf.woff",
+        "format: WOFF/OTF/SourceSerif4-Semibold.otf.woff",
+        "format: WOFF/OTF/SourceSerif4-SemiboldIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Caption-Black.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Caption-BlackIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Caption-Bold.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Caption-BoldIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Caption-ExtraLight.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Caption-ExtraLightIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Caption-It.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Caption-Light.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Caption-LightIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Caption-Regular.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Caption-Semibold.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Caption-SemiboldIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Display-Black.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Display-BlackIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Display-Bold.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Display-BoldIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Display-ExtraLight.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Display-ExtraLightIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Display-It.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Display-Light.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Display-LightIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Display-Regular.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Display-Semibold.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Display-SemiboldIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4SmText-Black.otf.woff",
+        "format: WOFF/OTF/SourceSerif4SmText-BlackIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4SmText-Bold.otf.woff",
+        "format: WOFF/OTF/SourceSerif4SmText-BoldIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4SmText-ExtraLight.otf.woff",
+        "format: WOFF/OTF/SourceSerif4SmText-ExtraLightIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4SmText-It.otf.woff",
+        "format: WOFF/OTF/SourceSerif4SmText-Light.otf.woff",
+        "format: WOFF/OTF/SourceSerif4SmText-LightIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4SmText-Regular.otf.woff",
+        "format: WOFF/OTF/SourceSerif4SmText-Semibold.otf.woff",
+        "format: WOFF/OTF/SourceSerif4SmText-SemiboldIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Subhead-Black.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Subhead-BlackIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Subhead-Bold.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Subhead-BoldIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Subhead-ExtraLight.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Subhead-ExtraLightIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Subhead-It.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Subhead-Light.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Subhead-LightIt.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Subhead-Regular.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Subhead-Semibold.otf.woff",
+        "format: WOFF/OTF/SourceSerif4Subhead-SemiboldIt.otf.woff",
+        "format: WOFF/TTF/SourceSerif4-Black.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4-BlackIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4-Bold.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4-BoldIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4-ExtraLight.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4-ExtraLightIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4-It.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4-Light.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4-LightIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4-Regular.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4-Semibold.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4-SemiboldIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Caption-Black.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Caption-BlackIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Caption-Bold.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Caption-BoldIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Caption-ExtraLight.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Caption-ExtraLightIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Caption-It.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Caption-Light.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Caption-LightIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Caption-Regular.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Caption-Semibold.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Caption-SemiboldIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Display-Black.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Display-BlackIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Display-Bold.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Display-BoldIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Display-ExtraLight.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Display-ExtraLightIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Display-It.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Display-Light.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Display-LightIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Display-Regular.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Display-Semibold.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Display-SemiboldIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4SmText-Black.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4SmText-BlackIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4SmText-Bold.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4SmText-BoldIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4SmText-ExtraLight.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4SmText-ExtraLightIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4SmText-It.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4SmText-Light.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4SmText-LightIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4SmText-Regular.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4SmText-Semibold.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4SmText-SemiboldIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Subhead-Black.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Subhead-BlackIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Subhead-Bold.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Subhead-BoldIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Subhead-ExtraLight.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Subhead-ExtraLightIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Subhead-It.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Subhead-Light.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Subhead-LightIt.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Subhead-Regular.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Subhead-Semibold.ttf.woff",
+        "format: WOFF/TTF/SourceSerif4Subhead-SemiboldIt.ttf.woff",
+        "format: WOFF/VAR/SourceSerif4Variable-Italic.otf.woff",
+        "format: WOFF/VAR/SourceSerif4Variable-Italic.ttf.woff",
+        "format: WOFF/VAR/SourceSerif4Variable-Roman.otf.woff",
+        "format: WOFF/VAR/SourceSerif4Variable-Roman.ttf.woff",
+        "format: WOFF2/OTF/SourceSerif4-Black.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4-BlackIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4-Bold.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4-BoldIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4-ExtraLight.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4-ExtraLightIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4-It.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4-Light.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4-LightIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4-Regular.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4-Semibold.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4-SemiboldIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Caption-Black.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Caption-BlackIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Caption-Bold.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Caption-BoldIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Caption-ExtraLight.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Caption-ExtraLightIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Caption-It.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Caption-Light.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Caption-LightIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Caption-Regular.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Caption-Semibold.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Caption-SemiboldIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Display-Black.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Display-BlackIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Display-Bold.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Display-BoldIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Display-ExtraLight.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Display-ExtraLightIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Display-It.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Display-Light.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Display-LightIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Display-Regular.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Display-Semibold.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Display-SemiboldIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4SmText-Black.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4SmText-BlackIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4SmText-Bold.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4SmText-BoldIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4SmText-ExtraLight.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4SmText-ExtraLightIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4SmText-It.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4SmText-Light.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4SmText-LightIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4SmText-Regular.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4SmText-Semibold.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4SmText-SemiboldIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Subhead-Black.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Subhead-BlackIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Subhead-Bold.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Subhead-BoldIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Subhead-ExtraLight.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Subhead-ExtraLightIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Subhead-It.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Subhead-Light.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Subhead-LightIt.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Subhead-Regular.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Subhead-Semibold.otf.woff2",
+        "format: WOFF2/OTF/SourceSerif4Subhead-SemiboldIt.otf.woff2",
+        "format: WOFF2/TTF/SourceSerif4-Black.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4-BlackIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4-Bold.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4-BoldIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4-ExtraLight.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4-ExtraLightIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4-It.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4-Light.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4-LightIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4-Regular.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4-Semibold.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4-SemiboldIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Caption-Black.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Caption-BlackIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Caption-Bold.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Caption-BoldIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Caption-ExtraLight.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Caption-ExtraLightIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Caption-It.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Caption-Light.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Caption-LightIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Caption-Regular.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Caption-Semibold.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Caption-SemiboldIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Display-Black.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Display-BlackIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Display-Bold.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Display-BoldIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Display-ExtraLight.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Display-ExtraLightIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Display-It.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Display-Light.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Display-LightIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Display-Regular.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Display-Semibold.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Display-SemiboldIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4SmText-Black.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4SmText-BlackIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4SmText-Bold.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4SmText-BoldIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4SmText-ExtraLight.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4SmText-ExtraLightIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4SmText-It.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4SmText-Light.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4SmText-LightIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4SmText-Regular.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4SmText-Semibold.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4SmText-SemiboldIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Subhead-Black.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Subhead-BlackIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Subhead-Bold.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Subhead-BoldIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Subhead-ExtraLight.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Subhead-ExtraLightIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Subhead-It.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Subhead-Light.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Subhead-LightIt.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Subhead-Regular.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Subhead-Semibold.ttf.woff2",
+        "format: WOFF2/TTF/SourceSerif4Subhead-SemiboldIt.ttf.woff2",
+        "format: WOFF2/VAR/SourceSerif4Variable-Italic.otf.woff2",
+        "format: WOFF2/VAR/SourceSerif4Variable-Italic.ttf.woff2",
+        "format: WOFF2/VAR/SourceSerif4Variable-Roman.otf.woff2",
+        "format: WOFF2/VAR/SourceSerif4Variable-Roman.ttf.woff2"
+      ],
+      "total_seconds": 4.7,
+      "upstream": "adobe-fonts-source-serif"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "adobe-fonts-source-tamil-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Tombo SP",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "tombo-sp",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.3,
+      "upstream": "adobe-fonts-tombo-sp"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Black On White",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "black-on-white",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "White On Black",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "white-on-black",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.3,
+      "upstream": "adobe-fonts-white-on-black-vf"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Width & Vertical Width VF",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "width-vertical-width-vf",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: WidthAndVWidthVF.otf.woff2",
+        "format: WidthAndVWidthVF.ttf.woff2"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "adobe-fonts-width-and-vertical-width-vf"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Width Test",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "width-test",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "adobe-fonts-width-test"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Sparks",
+          "files": 30,
+          "notes": [
+            "output/otf/Sparks-Bar-Extranarrow.otf: fsType 4",
+            "output/otf/Sparks-Bar-Extrawide.otf: fsType 4",
+            "output/otf/Sparks-Bar-Medium.otf: fsType 4",
+            "output/otf/Sparks-Bar-Narrow.otf: fsType 4",
+            "output/otf/Sparks-Bar-Wide.otf: fsType 4",
+            "output/otf/Sparks-Dot-Extralarge.otf: fsType 4",
+            "output/otf/Sparks-Dot-Extrasmall.otf: fsType 4",
+            "output/otf/Sparks-Dot-Large.otf: fsType 4",
+            "output/otf/Sparks-Dot-Medium.otf: fsType 4",
+            "output/otf/Sparks-Dot-Small.otf: fsType 4",
+            "output/otf/Sparks-Dotline-Extrathick.otf: fsType 4",
+            "output/otf/Sparks-Dotline-Extrathin.otf: fsType 4",
+            "output/otf/Sparks-Dotline-Medium.otf: fsType 4",
+            "output/otf/Sparks-Dotline-Thick.otf: fsType 4",
+            "output/otf/Sparks-Dotline-Thin.otf: fsType 4",
+            "output/ttf/Sparks-Bar-Extranarrow.ttf: fsType 4",
+            "output/ttf/Sparks-Bar-Extrawide.ttf: fsType 4",
+            "output/ttf/Sparks-Bar-Medium.ttf: fsType 4",
+            "output/ttf/Sparks-Bar-Narrow.ttf: fsType 4",
+            "output/ttf/Sparks-Bar-Wide.ttf: fsType 4",
+            "output/ttf/Sparks-Dot-Extralarge.ttf: fsType 4",
+            "output/ttf/Sparks-Dot-Extrasmall.ttf: fsType 4",
+            "output/ttf/Sparks-Dot-Large.ttf: fsType 4",
+            "output/ttf/Sparks-Dot-Medium.ttf: fsType 4",
+            "output/ttf/Sparks-Dot-Small.ttf: fsType 4",
+            "output/ttf/Sparks-Dotline-Extrathick.ttf: fsType 4",
+            "output/ttf/Sparks-Dotline-Extrathin.ttf: fsType 4",
+            "output/ttf/Sparks-Dotline-Medium.ttf: fsType 4",
+            "output/ttf/Sparks-Dotline-Thick.ttf: fsType 4",
+            "output/ttf/Sparks-Dotline-Thin.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "sparks",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 5.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: output/woff/Sparks-Bar-Extranarrow.woff",
+        "format: output/woff/Sparks-Bar-Extrawide.woff",
+        "format: output/woff/Sparks-Bar-Medium.woff",
+        "format: output/woff/Sparks-Bar-Narrow.woff",
+        "format: output/woff/Sparks-Bar-Wide.woff",
+        "format: output/woff/Sparks-Dot-Extralarge.woff",
+        "format: output/woff/Sparks-Dot-Extrasmall.woff",
+        "format: output/woff/Sparks-Dot-Large.woff",
+        "format: output/woff/Sparks-Dot-Medium.woff",
+        "format: output/woff/Sparks-Dot-Small.woff",
+        "format: output/woff/Sparks-Dotline-Extrathick.woff",
+        "format: output/woff/Sparks-Dotline-Extrathin.woff",
+        "format: output/woff/Sparks-Dotline-Medium.woff",
+        "format: output/woff/Sparks-Dotline-Thick.woff",
+        "format: output/woff/Sparks-Dotline-Thin.woff",
+        "format: output/woff2/Sparks-Bar-Extranarrow.woff2",
+        "format: output/woff2/Sparks-Bar-Extrawide.woff2",
+        "format: output/woff2/Sparks-Bar-Medium.woff2",
+        "format: output/woff2/Sparks-Bar-Narrow.woff2",
+        "format: output/woff2/Sparks-Bar-Wide.woff2",
+        "format: output/woff2/Sparks-Dot-Extralarge.woff2",
+        "format: output/woff2/Sparks-Dot-Extrasmall.woff2",
+        "format: output/woff2/Sparks-Dot-Large.woff2",
+        "format: output/woff2/Sparks-Dot-Medium.woff2",
+        "format: output/woff2/Sparks-Dot-Small.woff2",
+        "format: output/woff2/Sparks-Dotline-Extrathick.woff2",
+        "format: output/woff2/Sparks-Dotline-Extrathin.woff2",
+        "format: output/woff2/Sparks-Dotline-Medium.woff2",
+        "format: output/woff2/Sparks-Dotline-Thick.woff2",
+        "format: output/woff2/Sparks-Dotline-Thin.woff2"
+      ],
+      "total_seconds": 5.6,
+      "upstream": "aftertheflood-sparks"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Crispy",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other"
+          ],
+          "slug": "crispy",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 6.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 6.3,
+      "upstream": "agyeiarcher-crispy-vf"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 2.2,
+      "kind": "git",
+      "notes": "Listed by: fontsource (ioskeley-mono).",
+      "skipped": [
+        "format: site/fonts/IoskeleyMono-Black.woff2",
+        "format: site/fonts/IoskeleyMono-BlackItalic.woff2",
+        "format: site/fonts/IoskeleyMono-Bold.woff2",
+        "format: site/fonts/IoskeleyMono-BoldItalic.woff2",
+        "format: site/fonts/IoskeleyMono-ExtraBold.woff2",
+        "format: site/fonts/IoskeleyMono-ExtraBoldItalic.woff2",
+        "format: site/fonts/IoskeleyMono-ExtraLight.woff2",
+        "format: site/fonts/IoskeleyMono-ExtraLightItalic.woff2",
+        "format: site/fonts/IoskeleyMono-Italic.woff2",
+        "format: site/fonts/IoskeleyMono-Light.woff2",
+        "format: site/fonts/IoskeleyMono-LightItalic.woff2",
+        "format: site/fonts/IoskeleyMono-Medium.woff2",
+        "format: site/fonts/IoskeleyMono-MediumItalic.woff2",
+        "format: site/fonts/IoskeleyMono-Regular.woff2",
+        "format: site/fonts/IoskeleyMono-SemiBold.woff2",
+        "format: site/fonts/IoskeleyMono-SemiBoldItalic.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensed.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedBlack.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedBlackItalic.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedBold.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedBoldItalic.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedExtraBold.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedExtraBoldItalic.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedExtraLight.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedExtraLightItalic.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedItalic.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedLight.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedLightItalic.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedMedium.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedMediumItalic.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedSemiBold.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedSemiBoldItalic.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedSemiLight.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedSemiLightItalic.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedThin.woff2",
+        "format: site/fonts/IoskeleyMono-SemiCondensedThinItalic.woff2",
+        "format: site/fonts/IoskeleyMono-SemiLight.woff2",
+        "format: site/fonts/IoskeleyMono-SemiLightItalic.woff2",
+        "format: site/fonts/IoskeleyMono-Thin.woff2",
+        "format: site/fonts/IoskeleyMono-ThinItalic.woff2"
+      ],
+      "total_seconds": 2.2,
+      "upstream": "ahatem-ioskeleymono"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "AhmiCode",
+          "files": 20,
+          "notes": [],
+          "reasons": [],
+          "slug": "ahmicode",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Remedy Symbols",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "remedy-symbols",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.9,
+      "kind": "git",
+      "notes": "Listed by: fontsource (ahmicode).",
+      "skipped": [
+        "format: fonts/AhmiCode-Bold.woff2",
+        "format: fonts/AhmiCode-BoldItalic.woff2",
+        "format: fonts/AhmiCode-Italic.woff2",
+        "format: fonts/AhmiCode-Light.woff2",
+        "format: fonts/AhmiCode-LightItalic.woff2",
+        "format: fonts/AhmiCode-Regular.woff2",
+        "format: fonts/AhmiCode-Semibold.woff2",
+        "format: fonts/AhmiCode-SemiboldItalic.woff2",
+        "format: fonts/AhmiCode-Semilight.woff2",
+        "format: fonts/AhmiCode-SemilightItalic.woff2"
+      ],
+      "total_seconds": 1.9,
+      "upstream": "ahmidarrow-ahmicode"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Ahmi Pixel",
+          "files": 10,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "ahmi-pixel",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: fontsource (ahmi-pixel).",
+      "skipped": [
+        "format: fonts/AhmiPixel-Bold.woff2",
+        "format: fonts/AhmiPixel-Light.woff2",
+        "format: fonts/AhmiPixel-Regular.woff2",
+        "format: fonts/AhmiPixel-Semibold.woff2",
+        "format: fonts/AhmiPixel-Semilight.woff2"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "ahmidarrow-ahmipixelfont"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "AhmiPrint",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "ahmiprint",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.8,
+      "kind": "git",
+      "notes": "Listed by: fontsource (ahmiprint).",
+      "skipped": [
+        "format: fonts/AhmiPrint-Bold.woff2",
+        "format: fonts/AhmiPrint-Light.woff2",
+        "format: fonts/AhmiPrint-Regular.woff2",
+        "format: fonts/AhmiPrint-Semibold.woff2",
+        "format: fonts/AhmiPrint-Semilight.woff2"
+      ],
+      "total_seconds": 1.8,
+      "upstream": "ahmidarrow-ahmiprint"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Remedy Sans",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "remedy-sans",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.9,
+      "kind": "git",
+      "notes": "Listed by: fontsource (remedy-sans).",
+      "skipped": [
+        "format: fonts/RemedySans-Bold.woff2",
+        "format: fonts/RemedySans-Light.woff2",
+        "format: fonts/RemedySans-Regular.woff2",
+        "format: fonts/RemedySans-Semibold.woff2",
+        "format: fonts/RemedySans-Semilight.woff2"
+      ],
+      "total_seconds": 1.9,
+      "upstream": "ahmidarrow-remedysans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Remedy Sans UI",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "remedy-sans-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: fontsource (remedy-sans-ui).",
+      "skipped": [
+        "format: fonts/RemedySansUI-Bold.woff2",
+        "format: fonts/RemedySansUI-Light.woff2",
+        "format: fonts/RemedySansUI-Regular.woff2",
+        "format: fonts/RemedySansUI-Semibold.woff2",
+        "format: fonts/RemedySansUI-Semilight.woff2"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "ahmidarrow-remedysansui"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.5,
+      "upstream": "aiaf-kawkab-mono"
+    }
+  ],
+  "retrieved": "2026-12-15"
+}

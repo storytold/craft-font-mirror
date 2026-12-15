@@ -1,0 +1,130 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2013-2023 by Alessio Laiso (hello@alessiolaiso.com).",
+  "designer": "Alessio Laiso",
+  "family": "Aleo Variable Italic",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 170,
+          "min": 12,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20-7e,a0-17e,181,186-18a,18e-194,196-199,19d,1a0-1a1,1a4-1a5,1a9,1ac-1b4,1b7,1cd-1df,1e6-1e7,1ea-1eb,1fa-1ff,218-21b,228-22b,232-233,237,242-245,24b-24c,251,253-254,256-257,259,25b,260,263,266,268-269,272,27d-27e,283,288-28c,292,294-295,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,312,31b,323,326-328,32d,331,335,338,3c0,1e04-1e05,1e0c-1e0f,1e12-1e13,1e24-1e25,1e2e-1e2f,1e36-1e37,1e3c-1e3f,1e44-1e47,1e4a-1e4d,1e50-1e53,1e62-1e63,1e6c-1e71,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2126,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,25ef,2669,2c64,2c6d,2c72-2c73,a78b-a78d,a7aa,fb01-fb02",
+      "fstype": 8,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 27
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "wght": 44
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "wght": 70
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "wght": 98
+          },
+          "name": "Regular Italic"
+        },
+        {
+          "coordinates": {
+            "wght": 110
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "wght": 124
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "wght": 139
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "wght": 155
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "wght": 170
+          },
+          "name": "Black Italic"
+        }
+      ],
+      "path": "fonts/ttf/AleoVariableItalicGX.ttf",
+      "postscript": [
+        "AleoVariableItalic"
+      ],
+      "sha256": "c68df11f27f06138645e912e28c6e0ed9b7c244a5ecc40b00f47be0280a0e9ae",
+      "size": 313376,
+      "style": "normal",
+      "weight": 12
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "de08ff7a460541753999b1208f1254f1d31f16b421312aca4d4b8179d997de38",
+      "size": 4381
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "60b2270872877c368334e1070459265bee9c15d2c1d64e9f5c1e85b4d3b59c69",
+      "size": 509
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "6ee4f87c42ec2fd6beb6f081e5bb44f45d7eda323b8e90f6a07810e23f3db863",
+      "size": 1449
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "aleo-variable-italic",
+  "upstream": {
+    "allowlist": "alessiolaiso-aleo",
+    "commit": "727dffe84cc7d435cf72da1d734307622b469af1",
+    "kind": "git",
+    "tag": "2.0.0",
+    "url": "https://github.com/AlessioLaiso/aleo"
+  },
+  "version": "2.000"
+}

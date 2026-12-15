@@ -1,0 +1,116 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Overlapping Axis Test",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 96,
+          "min": 12,
+          "tag": "XONE"
+        },
+        {
+          "max": 128,
+          "min": 16,
+          "tag": "XTWO"
+        }
+      ],
+      "cmap": "61",
+      "fstype": 4,
+      "path": "variable_ttf/Overlapping Axis Test -- complex-VF.ttf",
+      "postscript": [
+        "OverlappingAxisTest-A"
+      ],
+      "sha256": "0b88ac7dc762d01430e5a58bb18c8d3aceaca6de5f96b8c3d721a5a59e48299f",
+      "size": 1948,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 96,
+          "min": 12,
+          "tag": "opsz"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "OPSC"
+        }
+      ],
+      "cmap": "61",
+      "fstype": 4,
+      "path": "variable_ttf/Overlapping Axis Test -- scaling-px2pt-VF.ttf",
+      "postscript": [
+        "OverlappingAxisTest-One_75.00_Two_100.00"
+      ],
+      "sha256": "2b0d49c54fd3afe73111b4e8c5c56c4c521f03774160e3ad41f4f130e1c19dca",
+      "size": 2180,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 96,
+          "min": 12,
+          "tag": "XONE"
+        },
+        {
+          "max": 128,
+          "min": 16,
+          "tag": "XTWO"
+        }
+      ],
+      "cmap": "61",
+      "fstype": 4,
+      "path": "variable_ttf/Overlapping Axis Test-VF.ttf",
+      "postscript": [
+        "OverlappingAxisTest-A"
+      ],
+      "sha256": "1ce50e273e1e80672978a8527d9ab14ec541f8b385c3c818c7d0c87bf54827bb",
+      "size": 1728,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "78db9d2734052ff956dbdbf7493f31b293abfad48e4d31f6cf39b56c2014f2c7",
+      "size": 4381
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "variable_ttf/Overlapping Axis Test -- complex-VF.ttf: fsType 4; variable_ttf/Overlapping Axis Test -- scaling-px2pt-VF.ttf: fsType 4; variable_ttf/Overlapping Axis Test-VF.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "overlapping-axis-test",
+  "upstream": {
+    "allowlist": "arrowtype-overlapping-axis-test",
+    "commit": "f7dace83338f809449d20d1ebda84945be2bf50e",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/arrowtype/overlapping-axis-test"
+  },
+  "version": "0.000"
+}

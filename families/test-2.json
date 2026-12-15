@@ -1,0 +1,101 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Test 2",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 800,
+          "min": 300,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "61-63",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        }
+      ],
+      "path": "variable_ttf/test_2-wght-light_regular_extrabold-VF.ttf",
+      "postscript": [
+        "Test2-Regular"
+      ],
+      "sha256": "58fbbd5d03377edc122430e68410b0c6567c2296ede9109cd5b3997dc0fd0e74",
+      "size": 2704,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "1659167bcd966f5918c2f654cc559087b3a1488a44ff5e6265d4862c6e6af132",
+      "size": 4369
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "variable_ttf/test_2-wght-light_regular_extrabold-VF.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "test-2",
+  "upstream": {
+    "allowlist": "arrowtype-vf-default-instance-test",
+    "commit": "b4a2fbab3cfb9f362bdd8adc23dd73a2ab2de0dd",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/arrowtype/vf-default-instance-test"
+  },
+  "version": "0.000"
+}

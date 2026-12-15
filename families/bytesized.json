@@ -1,0 +1,67 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "",
+  "designer": "baltdev",
+  "family": "Bytesized",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5,a7-ac,ae-b4,b6-b8,ba-bb,bf-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-148,14a-14b,150-155,158-15b,15e-161,164-167,16a-17f,1b7,1e4-1e5,1ee-1ef,218-21b,237,292,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,394,3b4,1e80-1e85,1e9e-1e9f,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2032-2033,2039-203a,20ac,2122,2202-2206,2208-220d,2212,2218,221a,221e,2227-222b,2234-2235,2237,2248,2260,2264-2265,2282-2289,22a2-22a5,2800-28ff",
+      "fstype": 0,
+      "path": "fonts/ttf/Bytesized-Regular.ttf",
+      "postscript": [
+        "Bytesized-Regular"
+      ],
+      "sha256": "3c14986d7739304ecc435ada966f5c117a9adc12fe2e4cf8b77632e1165eee38",
+      "size": 37524,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "5f1150f1ed33740aa5549f68f4bbbfd5d61b9bab8a5502d03349a08714765e46",
+      "size": 4485
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "db4155e425e2e9bb46106d0f061e6f98c5adf4a4b1b5c8f5b17d372820f0d34b",
+      "size": 523
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "bytesized",
+  "upstream": {
+    "allowlist": "balt-dev-bytesized-gf",
+    "commit": "539ff8c2562bf769388b5e2d52bf8757093a470a",
+    "kind": "git",
+    "tag": "v2.201",
+    "url": "https://github.com/balt-dev/bytesized-gf"
+  },
+  "version": "2.201"
+}

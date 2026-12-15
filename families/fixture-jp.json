@@ -1,0 +1,71 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Fixture JP",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "3041-3096,4eba,4eca,5927,5b66,65e5,672c,685c,6c17,8a9e",
+      "fstype": 4,
+      "path": "packages/compiler/test/fixtures/FixtureJP-NameKeyed.otf",
+      "postscript": [
+        "FixtureJP-Regular"
+      ],
+      "sha256": "0bd2473bc3b50d31bbcdec938471b6de3127ec742538e2b0c3547a72b6c43f45",
+      "size": 17348,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "3041-3096,4eba,4eca,5927,5b66,65e5,672c,685c,6c17,8a9e",
+      "fstype": 4,
+      "path": "packages/compiler/test/fixtures/FixtureJP-TrueType.ttf",
+      "postscript": [
+        "FixtureJP-Regular"
+      ],
+      "sha256": "3255d65df6fee93ba8eed3242c93b588a3c54e22d3e9301f6d186cb4580025cc",
+      "size": 22940,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "packages/compiler/test/fixtures/OFL.txt",
+      "sha256": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+      "size": 4463
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Hira",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "packages/compiler/test/fixtures/FixtureJP-NameKeyed.otf: fsType 4; packages/compiler/test/fixtures/FixtureJP-TrueType.ttf: fsType 4; empty copyright (name ID 0); allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "fstype",
+      "other",
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "fixture-jp",
+  "upstream": {
+    "allowlist": "antfu-furifont",
+    "commit": "de6df29f8052d6e66e3eb29616ca778bf0aa36b4",
+    "kind": "git",
+    "tag": "v0.7.0",
+    "url": "https://github.com/antfu/furifont"
+  },
+  "version": "1.000"
+}

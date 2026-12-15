@@ -1,0 +1,65 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2019 ANRT. All rights reserved.",
+  "designer": "Alexis Faudot, Rafael Ribas",
+  "family": "Fust & Schoeffer",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,26,28-29,2c-2e,3a,3f,41-5a,61-7a,a7,b7,101,111,113,12b,131,14d,16b,17f,1ea3,2002-2005,2009-200a,a750,a753,a759,a75f,a769,a76f-a770,a775,e5b8,e5dc,e665,e681,e6e2,e8bf,eec5,eed6-eed7,fb00-fb01",
+      "fstype": 4,
+      "path": "fonts/Fust&Schoeffer-Durandus-GoticoAntiqua118G.otf",
+      "postscript": [
+        "Fust&Schoeffer-DurandusGotico-Antiqua118G"
+      ],
+      "sha256": "9e50690a516511ee71c5607516fb8df4a528a743cb72cd9b57a25cae00cc8c02",
+      "size": 41052,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "e45b5a4a1006c552bf697c483180298e6a85d3c1c90892ae196252694b30e286",
+      "size": 4385
+    },
+    "name_table": {
+      "id13": "SIL OPEN FONT LICENSE (OFL 1.1)",
+      "id14": "https://opensource.org/licenses/OFL-1.1"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "ad6c460eb05d0d4354b067a3b716bc5ccda95fbccbf0a1ec4202da4d69d3b70b",
+      "size": 384
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/Fust&Schoeffer-Durandus-GoticoAntiqua118G.otf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "fust-schoeffer",
+  "upstream": {
+    "allowlist": "anrt-type-goticoantiqua",
+    "commit": "e13b3f5a59f8bcccd743190da50838b55352f479",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/anrt-type/GoticoAntiqua"
+  },
+  "version": "1.1"
+}

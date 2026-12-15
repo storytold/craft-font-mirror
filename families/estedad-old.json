@@ -1,0 +1,147 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2022 The Estedad-old Project Authors (https://github.com/aminabedi68/Estedad-old)",
+  "designer": "Amin Abedi",
+  "family": "Estedad-old",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 200,
+          "min": 100,
+          "tag": "KSHD"
+        }
+      ],
+      "cmap": "20-7e,a0-17f,189,18e-18f,1a0-1a1,1af-1b0,1b7,1c3-1e3,1e6-1ed,1f0-1f5,1f8-21b,21e-21f,226-233,237-239,240,245,250,255,259,262,26a,26e,274,280,283,28f,291-293,299,29c,29e-29f,2a3-2ab,2c2-2c7,2d2-2d3,2d8-2dd,300-30f,311,31b,323-328,32d-32e,330-331,600-604,609-612,615-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,1d00-1d01,1d04-1d05,1d07,1d0a-1d0b,1d0d,1d0f,1d18,1d1b-1d1c,1d20-1d22,1d6b,1e00-1e9e,1ea0-1ef9,200b-2015,2018-2022,2026,202a-202e,2030,2032-2037,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2103,2109,2116,2122,212b,2152-215f,2190-2199,220e,2212,2215,2248,2260,2460-2473,24ea-24f4,24ff,25a0,25cc,2776-277f,a728-a729,a730-a73d,a74e-a74f,a760-a761,a7ee-a7ef,ab50,ab5b,e000-e069,e06e-e0b4,f8ff,fb50-fbb1,fbd3-fbe9,fbfc-fbff,fcf2-fcf4,fd3c-fd3f,fdf2,fdfc,fe71,fe73,fe77,fe79,fe7b,fe7d,fe7f-fefc",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "KSHD": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "KSHD": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "KSHD": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "KSHD": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "KSHD": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "KSHD": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "KSHD": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "KSHD": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "KSHD": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "documentation/Estedad-old(v7.3-VF).ttf",
+      "postscript": [
+        "Estedad-old-VF",
+        "Estedad-old-Thin",
+        "Estedad-old-ExtraLight",
+        "Estedad-old-Light",
+        "Estedad-old-Regular",
+        "Estedad-old-Medium",
+        "Estedad-old-SemiBold",
+        "Estedad-old-Bold",
+        "Estedad-old-ExtraBold",
+        "Estedad-old-Black"
+      ],
+      "sha256": "242014234352f16bd40d1a0c8465a9ba6ca0f8aaa392fd60f8b5adcb3be85528",
+      "size": 302804,
+      "style": "normal",
+      "weight": 100
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "b0672e6521cd32ca77db2127e23c134719efb0e5d0cf11c2dfc2b23d05b365ce",
+      "size": 4388
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "40d66ddeb4e5957eb6ab1a9bb60d41234b527b4c88cb71d108351ca937ccd513",
+      "size": 35
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "estedad-old",
+  "upstream": {
+    "allowlist": "aminabedi68-estedad",
+    "commit": "97d10596b3a260c040336199c2e83a6305d37663",
+    "kind": "git",
+    "tag": "8.5",
+    "url": "https://github.com/aminabedi68/Estedad"
+  },
+  "version": "7.3"
+}

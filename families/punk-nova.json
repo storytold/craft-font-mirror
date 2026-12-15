@@ -1,0 +1,94 @@
+{
+  "categories": [],
+  "copyright": "Unlimited copying and redistribution of this file are permitted as long as this file is not modified. Modifications are permitted, but only if the resulting file is not named 'punknova-bold.otf' and the (internal) fontname differs from 'Punk Nova'.",
+  "designer": "",
+  "family": "Punk Nova",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,7d,a1,a8,af,b4,b8,bf,c6,d8,df,e6,f8,131,152-153,237,2c6-2c7,2d8-2da,2dc-2dd,391-3a1,3a3-3a9,2013-2014,2018-2019,201c-201d",
+      "fstype": 0,
+      "path": "punknova-bold.otf",
+      "postscript": [
+        "PunkNova-Bold"
+      ],
+      "sha256": "079470a29ae3d95876230a2074500fd9681475a62fe9540159e5a1046a854676",
+      "size": 432928,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,7d,a1,a8,af,b4,b8,bf,c6,d8,df,e6,f8,131,152-153,237,2c6-2c7,2d8-2da,2dc-2dd,391-3a1,3a3-3a9,2013-2014,2018-2019,201c-201d",
+      "copyright": "Unlimited copying and redistribution of this file are permitted as long as this file is not modified. Modifications are permitted, but only if the resulting file is not named 'punknova-boldslanted.otf' and the (internal) fontname differs from 'Punk Nova'.",
+      "fstype": 0,
+      "path": "punknova-boldslanted.otf",
+      "postscript": [
+        "PunkNova-BoldSlanted"
+      ],
+      "sha256": "ff067135e6a050339ec8d2c1174807d1bf3666505606dcd576ee2e7fdc07637d",
+      "size": 412488,
+      "style": "italic",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,7d,a1,a8,af,b4,b8,bf,c6,d8,df,e6,f8,131,152-153,237,2c6-2c7,2d8-2da,2dc-2dd,391-3a1,3a3-3a9,2013-2014,2018-2019,201c-201d",
+      "copyright": "Unlimited copying and redistribution of this file are permitted as long as this file is not modified. Modifications are permitted, but only if the resulting file is not named 'punknova-regular.otf' and the (internal) fontname differs from 'Punk Nova'.",
+      "fstype": 0,
+      "path": "punknova-regular.otf",
+      "postscript": [
+        "PunkNova"
+      ],
+      "sha256": "502e19761eb8ef04c16174723b3143962540d2e90af3c2bc09c212f27cf17a8a",
+      "size": 453944,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,7d,a1,a8,af,b4,b8,bf,c6,d8,df,e6,f8,131,152-153,237,2c6-2c7,2d8-2da,2dc-2dd,391-3a1,3a3-3a9,2013-2014,2018-2019,201c-201d",
+      "copyright": "Unlimited copying and redistribution of this file are permitted as long as this file is not modified. Modifications are permitted, but only if the resulting file is not named 'punknova-slanted.otf' and the (internal) fontname differs from 'Punk Nova'.",
+      "fstype": 0,
+      "path": "punknova-slanted.otf",
+      "postscript": [
+        "PunkNova-Slanted"
+      ],
+      "sha256": "4d90885681689d0157509c53c8a52ecd71782ca75f6c2938d848824e87f8c0ad",
+      "size": 431484,
+      "style": "italic",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": null,
+    "name_table": {},
+    "spdx": null
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "",
+    "reasons": [
+      "no-license-file",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "punk-nova",
+  "upstream": {
+    "allowlist": "aliftype-punk-otf",
+    "commit": "d3012bea023bf74e1f7e8114618d91f57f8276c4",
+    "kind": "git",
+    "tag": "v1.003",
+    "url": "https://github.com/aliftype/punk-otf"
+  },
+  "version": "001.003"
+}

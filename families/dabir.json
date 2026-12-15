@@ -1,0 +1,145 @@
+{
+  "categories": [],
+  "copyright": "copyright(c) 2020-2023 Dabir Project Authors (https://github.com/aminabedi68/Dabir)",
+  "designer": "Amin Abedi(@aminabedi68)",
+  "family": "Dabir",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 300,
+          "tag": "wght"
+        },
+        {
+          "max": 18.5,
+          "min": 8.5,
+          "tag": "slnt"
+        },
+        {
+          "max": 72,
+          "min": 10,
+          "tag": "opsz"
+        }
+      ],
+      "cmap": "20-7e,a0-17e,18f,1a0-1a1,1af-1b0,1c4-1ed,1f0-1f5,1f8-21b,21e-220,226-233,237,259,2bf,300-30c,30f,311,31b,323,327-328,3bc,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e90-1e93,1ea0-1ef9,2013-2014,2018-2023,2026,2032-2034,20ac,e000-e021,e100-e101,e103,e10a-e10d,e207,e300-e305,e400-e421,eec5-eecc,fb00-fb01,fb03,fb05-fb06",
+      "fstype": 8,
+      "instances": [
+        {
+          "coordinates": {
+            "opsz": 72,
+            "slnt": 8.5,
+            "wght": 300
+          },
+          "name": "Light-85-Display"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "slnt": 8.5,
+            "wght": 700
+          },
+          "name": "Bold-8.5-Display"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "slnt": 18.5,
+            "wght": 300
+          },
+          "name": "Light-18.5-Display"
+        },
+        {
+          "coordinates": {
+            "opsz": 72,
+            "slnt": 18.5,
+            "wght": 700
+          },
+          "name": "Bold-18.5-Display"
+        },
+        {
+          "coordinates": {
+            "opsz": 10,
+            "slnt": 8.5,
+            "wght": 300
+          },
+          "name": "Light-8.5-Text"
+        },
+        {
+          "coordinates": {
+            "opsz": 10,
+            "slnt": 18.5,
+            "wght": 300
+          },
+          "name": "Light-18.5-Text"
+        },
+        {
+          "coordinates": {
+            "opsz": 10,
+            "slnt": 8.5,
+            "wght": 700
+          },
+          "name": "Bold-8.5-Text"
+        },
+        {
+          "coordinates": {
+            "opsz": 10,
+            "slnt": 18.5,
+            "wght": 700
+          },
+          "name": "Bold-18.5-Text"
+        }
+      ],
+      "path": "Font/Dabir-VF.ttf",
+      "postscript": [
+        "Dabir",
+        "Dabir-Light-85-Display",
+        "Dabir-Bold-8.5-Display",
+        "Dabir-Light-18.5-Display",
+        "Dabir-Bold-18.5-Display",
+        "Dabir-Light-8.5-Text",
+        "Dabir-Light-18.5-Text",
+        "Dabir-Bold-8.5-Text",
+        "Dabir-Bold-18.5-Text"
+      ],
+      "sha256": "77374fc9f3d6dbc3335c50c0f6acb33f017e4d16bd71bd74cd9c88148155db48",
+      "size": 154640,
+      "style": "normal",
+      "weight": 300
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "addd29c9893cdc467c749436d9e0b519a5c81fb5c5e26b9838b72ebf66997c40",
+      "size": 4389
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "dabir",
+  "upstream": {
+    "allowlist": "aminabedi68-dabir",
+    "commit": "a25f110f12723f70ccca862e78bcbbe431376990",
+    "kind": "git",
+    "tag": "2.0",
+    "url": "https://github.com/aminabedi68/Dabir"
+  },
+  "version": "2.000"
+}

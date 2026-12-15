@@ -1,0 +1,55 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved\rFont Name \"Audiowide\"",
+  "designer": "Astigmatic (AOETI)",
+  "family": "Audiowide",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17e,192,1fc-1ff,237,2c6-2c7,2d8-2dd,312,315,326,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2202,2212,2248,fb01-fb02",
+      "fstype": 0,
+      "path": "samples/SaveLoad/assets/fonts/Audiowide-Regular.ttf",
+      "postscript": [
+        "Audiowide-Regular"
+      ],
+      "sha256": "977421788d493b4fb87fc25e66a5a4ef98b532b2fa7d35a736cc453d0e038c92",
+      "size": 70900,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "e58543fde70164548d6f4b37efe95203b2ce7a2a4821f7cffde194d780fd390a",
+      "size": 4357
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License,\rVersion 1.1. This license is available with a FAQ at:\rhttp://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "audiowide",
+  "upstream": {
+    "allowlist": "chaoticbob-cinder-sdftext",
+    "commit": "9933c6d1fa100e8bc3f3ace14b77f3038ce59fa9",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/chaoticbob/Cinder-SdfText"
+  },
+  "version": "1.002"
+}

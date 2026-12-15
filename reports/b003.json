@@ -1,0 +1,2051 @@
+{
+  "entries": [
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "AVAR Test",
+          "files": 2,
+          "notes": [
+            "docs/font-weight-avar--testing/web-test/avar-test-VF.ttf: fsType 4",
+            "docs/font-weight-avar--testing/web-test/avar-test-nonregistered_axis-VF.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "avar-test",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Arrowtype Mono Casual Static",
+          "files": 4,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "arrowtype-mono-casual-static",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Discursive Mono Casual Static",
+          "files": 4,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "discursive-mono-casual-static",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Fira Code DLIG",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "fira-code-dlig",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Iterative A",
+          "files": 2,
+          "notes": [
+            "docs/italic-tests/Iterative_A-wg400sl0.0xp0.0-Regular.ttf: fsType 4",
+            "docs/italic-tests/Iterative_A-wg400sl9.45xp0.0-Italic.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "iterative-a",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Iterative B",
+          "files": 2,
+          "notes": [
+            "docs/italic-tests/Iterative_B-wg400sl0.0xp0.0-Regular.ttf: fsType 4",
+            "docs/italic-tests/Iterative_B-wg400sl11.31xp0.0-Italic.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "iterative-b",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Iterative C",
+          "files": 2,
+          "notes": [
+            "docs/italic-tests/Iterative_C-wg400sl0.0xp0.0-Regular.ttf: fsType 4",
+            "docs/italic-tests/Iterative_C-wg400sl11.31xp1.0-Italic.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "iterative-c",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Iterative D",
+          "files": 2,
+          "notes": [
+            "docs/italic-tests/Iterative_D-wg400sl0.0xp0.0-Regular.ttf: fsType 4",
+            "docs/italic-tests/Iterative_D-wg400sl14.04xp0.0-Italic.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "iterative-d",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Overlap Tester",
+          "files": 1,
+          "notes": [
+            "docs/overlapping-rendering-test-2019_06_05/variable_ttf/overlap-tester-VF.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "overlap-tester",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Rec Mono Casual",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "rec-mono-casual",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Rec Mono Duotone",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "rec-mono-duotone",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Rec Mono Linear",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "rec-mono-linear",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Rec Mono Semicasual",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "rec-mono-semicasual",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "RecTest Sans Linear Static",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "rectest-sans-linear-static",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Recursive",
+          "files": 18,
+          "notes": [
+            "fsType differs across the family: {0, 1, 4}",
+            "docs/03-slnt_ital-axis-rename-tests/test-fonts/01-recursive-MONO_CASL_wght_slnt_ital-VF--as_is.ttf: fsType 1",
+            "docs/03-slnt_ital-axis-rename-tests/test-fonts/02-recursive-MONO_CASL_CRSV_wght_slnt-VF.ttf: fsType 1",
+            "docs/03-slnt_ital-axis-rename-tests/test-fonts/03-recursive-MONO_CASL_CRSV_wght_ital-VF.ttf: fsType 1",
+            "docs/03-slnt_ital-axis-rename-tests/test-fonts/06-recursive-MONO_CASL_wght_slnt_ital--MOD-VF.ttf: fsType 1",
+            "docs/07-debugging-mismatched-line_heights/Recursive-minY-maxY.ttf: fsType 1",
+            "docs/08-underline_strikethrough_mvar_test/simple-wght-axis/variable_ttf/recursive_mono-wght_300_800-VF.ttf: fsType 1",
+            "src/proofs/drawbot-specimens-and-diagrams/animate-vf-for-pixel-microscope/Recursive_VF_1.031.ttf: fsType 4",
+            "src/proofs/drawbot-specimens-and-diagrams/flipbook/fonts/Recursive-mono--w_ital_slnt-2019_08_13.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "recursive",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Recursive Beta 1.017",
+          "files": 1,
+          "notes": [
+            "src/proofs/drawbot-proofing/vietnamese-diacritics/recursive-mono--xprn_wght_slnt_ital--2019_09_23.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "recursive-beta-1-017",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Recursive Beta 1.018",
+          "files": 1,
+          "notes": [
+            "src/proofs/drawbot-proofing/vietnamese-diacritics/recursive-mono--xprn_wght_slnt_ital--2019_09_26.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "recursive-beta-1-018",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Recursive Beta 1.021 Weight Test",
+          "files": 9,
+          "notes": [
+            "docs/font-weight--testing/fonts/rec-mono_casl_wght_slnt_ital--stem_width_weights--2019_10_29-16_24.mono_wght.ttf: fsType 4",
+            "docs/font-weight--testing/fonts/rec-mono_casl_wght_slnt_ital--stem_width_weights-VF.CASL_wght.ttf: fsType 4",
+            "docs/font-weight--testing/fonts/rec-mono_casl_wght_slnt_ital--stem_width_weights-VF.MONO_wght.ttf: fsType 4",
+            "docs/font-weight--testing/fonts/rec-mono_casl_wght_slnt_ital--stem_width_weights-VF.fix.ttf: fsType 4",
+            "docs/font-weight--testing/fonts/rec-mono_casl_wght_slnt_ital--stem_width_weights-VF.wght.ttf: fsType 4",
+            "docs/font-weight--testing/fonts/rec-mono_casl_wght_slnt_ital--stem_width_weights-VF.wght_ital.ttf: fsType 4",
+            "docs/font-weight--testing/fonts/rec-mono_casl_wght_slnt_ital--stem_width_weights-VF.wght_slnt.ttf: fsType 4",
+            "docs/font-weight--testing/fonts/rec-mono_casl_wght_slnt_ital--stem_width_weights-VF.wght_slnt_ital.ttf: fsType 4",
+            "src/proofs/drawbot-specimens-and-diagrams/repo-artwork/font/recursive-MONO_CASL_wght_slnt_ital--2019_10_31-23_25.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "recursive-beta-1-021-weight-test",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Recursive DLIG test 100719 4",
+          "files": 1,
+          "notes": [
+            "docs/code-ligatures--implementation/assets/Recursive Mono-Linear B - DLIG test 100719 4.otf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "recursive-dlig-test-100719-4",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Recursive DLIG test 100819 2",
+          "files": 1,
+          "notes": [
+            "docs/code-ligatures--implementation/assets/Recursive Mono-Linear B--dlig_test-100819-2.otf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "recursive-dlig-test-100819-2",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Recursive Mono",
+          "files": 6,
+          "notes": [
+            "docs/binary-axes-and-opsz-experiments/test-fonts/recursive-mono-weight-a-opsz-2019_06_29.ttf: fsType 4",
+            "docs/binary-axes-and-opsz-experiments/test-fonts/recursive-mono-weight-b-2019_06_29.ttf: fsType 4",
+            "docs/binary-axes-and-opsz-experiments/test-fonts/recursive-mono-weight-b-opsz-2019_06_29.ttf: fsType 4",
+            "docs/binary-axes-and-opsz-experiments/test-fonts/recursive-mono-weight-b-slant-2019_07_01.ttf: fsType 4",
+            "docs/binary-axes-and-opsz-experiments/test-fonts/recursive-mono-weight-b-slant-opsz-2019_07_01.ttf: fsType 4",
+            "docs/experimental-masters/less-sloped-strict/recursive_mono-varfontprep-2019_04_15-17_59_02/variable_ttf/recursive-mono-casual-weight-b-VF.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "recursive-mono",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Recursive Mono Casual",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "recursive-mono-casual",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Recursive Mono Casual Static",
+          "files": 32,
+          "notes": [],
+          "reasons": [],
+          "slug": "recursive-mono-casual-static",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Recursive Mono Linear",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "recursive-mono-linear",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Recursive Mono Linear Static",
+          "files": 32,
+          "notes": [],
+          "reasons": [],
+          "slug": "recursive-mono-linear-static",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Recursive Sans",
+          "files": 2,
+          "notes": [
+            "src/proofs/drawbot-specimens-and-diagrams/flipbook/fonts/Recursive-sans--w_ital_slnt-2019_08_13.ttf: fsType 4",
+            "src/proofs/drawbot-specimens-and-diagrams/wavy-vf/recursive-sans-ext-var-italic-VF.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "recursive-sans",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Recursive Sans Casual Static",
+          "files": 32,
+          "notes": [],
+          "reasons": [],
+          "slug": "recursive-sans-casual-static",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Recursive Sans Linear Static",
+          "files": 35,
+          "notes": [],
+          "reasons": [],
+          "slug": "recursive-sans-linear-static",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Recursive b025",
+          "files": 15,
+          "notes": [
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--CASL_0_1--charsubset-basicLatinGF.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--MONO_0_1--charsubset-basicLatinGF.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--slnt_0_15--charsubset-basicLatinGF.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--slnt_0_15-mono_1--charsubset-basicLatinGF.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_1000--charsubset-basicLatinGF.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_1000-mono_0_1--charsubset-basicLatinGF.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_1000-mono_0_1-slnt_0_15--charsubset-basicLatinGF.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_1000-mono_0_1-slnt_0_15-ital_0_1--charsubset-basicLatinGF.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_1000-sln_t0_15--charsubset-basicLatinGF.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_800--charsubset-basicLatinGF.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_800-mono_0_1--charsubset-basicLatinGF.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_800-mono_0_1-slnt_0_15--charsubset-basicLatinGF.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_800-mono_0_1-slnt_0_15-ital_0_1--charsubset-basicLatinGF.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_800-slnt_0_15--charsubset-basicLatinGF.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_800-slnt_0_15-ital_0--charsubset-basicLatinGF.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "recursive-b025",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Recursive b025st",
+          "files": 16,
+          "notes": [
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--CASL_0_1.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--MONO_0_1.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--slnt_0_15-mono_1.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--slnt_0_15.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_1000-mono_0_1-slnt_0_15-ital_0_1.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_1000-mono_0_1-slnt_0_15.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_1000-mono_0_1.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_1000-sln_t0_15.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_1000.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_800-mono_0_1-slnt_0_15-ital_0_1.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_800-mono_0_1-slnt_0_15.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_800-mono_0_1.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_800-slnt_0_15-ital_0.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_800-slnt_0_15.ttf: fsType 4",
+            "docs/02-axis_subset_tests/subset-test-fonts/recursive--wght_300_800.ttf: fsType 4",
+            "src/proofs/drawbot-specimens-and-diagrams/running-test-style-gradient/fonts/recursive-MONO_CASL_wght_slnt_ital--full_gsub--2019_11_22-20_38.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "recursive-b025st",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Recursive-test-curvy",
+          "files": 1,
+          "notes": [
+            "docs/experimental-masters/straight-to-curved-stems/variable_ttf/recursive-mono-casual-a_b-VF.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "recursive-test-curvy",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Rocursive",
+          "files": 4,
+          "notes": [
+            "docs/ribbi-style-linking-macOS/recursive_v1.037--style-linking--test-cases/test-fonts--roboto-Rocursive/Rocursive-Bold.ttf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "docs/ribbi-style-linking-macOS/recursive_v1.037--style-linking--test-cases/test-fonts--roboto-Rocursive/Rocursive-BoldItalic.ttf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "docs/ribbi-style-linking-macOS/recursive_v1.037--style-linking--test-cases/test-fonts--roboto-Rocursive/Rocursive-Italic.ttf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "docs/ribbi-style-linking-macOS/recursive_v1.037--style-linking--test-cases/test-fonts--roboto-Rocursive/Rocursive-Regular.ttf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "rocursive",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "xCursivex Mono Casual Static",
+          "files": 4,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "xcursivex-mono-casual-static",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 50.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: docs/00--character_set_for_google_fonts/web-test/recursive-MONO_CASL_wght_slnt_ital--full_gsub--2019_11_11-20_12.woff2",
+        "format: docs/00--character_set_for_google_fonts/web-test/recursive-MONO_CASL_wght_slnt_ital--full_gsub--2019_11_12-14_18.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--CASL_0_1--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--CASL_0_1.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--MONO_0_1--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--MONO_0_1.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--slnt_0_15--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--slnt_0_15-mono_1--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--slnt_0_15-mono_1.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--slnt_0_15.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_1000--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_1000-mono_0_1--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_1000-mono_0_1-slnt_0_15--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_1000-mono_0_1-slnt_0_15-ital_0_1--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_1000-mono_0_1-slnt_0_15-ital_0_1.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_1000-mono_0_1-slnt_0_15.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_1000-mono_0_1.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_1000-sln_t0_15--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_1000-sln_t0_15.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_1000.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_800--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_800-mono_0_1--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_800-mono_0_1-slnt_0_15--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_800-mono_0_1-slnt_0_15-ital_0_1--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_800-mono_0_1-slnt_0_15-ital_0_1.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_800-mono_0_1-slnt_0_15.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_800-mono_0_1.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_800-slnt_0_15--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_800-slnt_0_15-ital_0--charsubset-basicLatinGF.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_800-slnt_0_15-ital_0.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_800-slnt_0_15.woff2",
+        "format: docs/02-axis_subset_tests/subset-test-fonts/woff2/recursive--wght_300_800.woff2",
+        "format: docs/02b-axis_subset_tests--apr_2020/Recursive_VF_1.047-wght_300_400.woff2",
+        "format: docs/02b-axis_subset_tests--apr_2020/Recursive_VF_1.047-wght_300_800.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/Recursive_VF_1.053--subset-GF_latin_basic.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--CASL_1.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--MONO_1--CASL_1.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--MONO_1--slnt_-7.5--CASL_1.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--MONO_1--slnt_-7.5.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--MONO_1--wght_500--CASL_1.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--MONO_1--wght_500--slnt_-7.5--CASL_1.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--MONO_1--wght_500--slnt_-7.5.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--MONO_1--wght_500.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--MONO_1.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--slnt_-7.5--CASL_1.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--slnt_-7.5.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--wght_500--CASL_1.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--wght_500--slnt_-7.5--CASL_1.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--wght_500--slnt_-7.5.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/Rec--1.053--subset-GF--latin--basic--wght_500.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/wght-300–800/Rec_1.053--subset-GF_latin_basic--MONO=1_wght=300:800.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/wght-300–800/Rec_1.053--subset-GF_latin_basic--MONO=1_wght=300:800_CASL=1.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/wght-300–800/Rec_1.053--subset-GF_latin_basic--MONO=1_wght=300:800_slnt=-7.5.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/wght-300–800/Rec_1.053--subset-GF_latin_basic--MONO=1_wght=300:800_slnt=-7.5_CASL=1.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/wght-300–800/Rec_1.053--subset-GF_latin_basic--wght=300:800.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/wght-300–800/Rec_1.053--subset-GF_latin_basic--wght=300:800_CASL=1.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/wght-300–800/Rec_1.053--subset-GF_latin_basic--wght=300:800_slnt=-7.5.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/partial-fonts/wght-300–800/Rec_1.053--subset-GF_latin_basic--wght=300:800_slnt=-7.5_CASL=1.woff2",
+        "format: docs/binary-axes-and-opsz-experiments/test-fonts/Recursive-mono-full--w_ital_slnt-binary_xprn-2019_06_29.woff2",
+        "format: docs/binary-axes-and-opsz-experiments/test-fonts/Recursive-mono-full--with_support-2019_06_28.woff2",
+        "format: docs/binary-axes-and-opsz-experiments/test-fonts/recursive-mono-weight-a-2019_06_29.woff2",
+        "format: docs/binary-axes-and-opsz-experiments/test-fonts/recursive-mono-weight-a-opsz-2019_06_29.woff2",
+        "format: docs/binary-axes-and-opsz-experiments/test-fonts/recursive-mono-weight-b-2019_06_29.woff2",
+        "format: docs/binary-axes-and-opsz-experiments/test-fonts/recursive-mono-weight-b-opsz-2019_06_29.woff2",
+        "format: docs/binary-axes-and-opsz-experiments/test-fonts/recursive-mono-weight-b-slant-2019_07_01.woff2",
+        "format: docs/binary-axes-and-opsz-experiments/test-fonts/recursive-mono-weight-b-slant-opsz-2019_07_01.woff2",
+        "format: docs/code-ligatures--testing/fonts/recursive_mono--calt_plus_CODE--2019_10_16.woff2",
+        "format: docs/code-ligatures--testing/fonts/recursive_mono--code_ligs_test__calt--2019_10_15.woff2",
+        "format: docs/code-ligatures--testing/fonts/recursive_mono--code_ligs_test__dlig--2019_10_15.woff2",
+        "format: docs/font-weight--testing/fonts/rec-mono_casl_wght_slnt_ital--stem_width_weights--2019_10_29-16_24.woff2",
+        "format: docs/font-weight-1000--testing/fonts/rec-mono_casl_wght_slnt_ital--stem_width_weights--2019_10_29-16_24.woff2",
+        "format: docs/font-weight-1000-static/RecursiveMonoCslSt-Black.woff2",
+        "format: docs/font-weight-1000-static/RecursiveMonoCslSt-XBlk.woff2",
+        "format: docs/gsub-bug-and-hack_fix-safari/font/recursive-MONO_CASL_wght_slnt_ital--2019_10_31-23_25.woff2",
+        "format: docs/overlapping-rendering-test-2019_06_05/variable_ttf/overlap-tester-VF.woff2",
+        "format: docs/slnt_CRSV/Recursive_VF_1.046--subset_range_english_basic.woff2",
+        "format: docs/subsetting-test/fonts/Recursive_VF_1.034--subset_sia_logo.woff2",
+        "format: docs/subsetting-test/fonts/Recursive_VF_1.034--wght300:800--subset_range_english_basic.woff2",
+        "format: docs/subsetting-test/fonts/Recursive_VF_1.034--wght300:800--subset_range_latin_1.woff2",
+        "format: docs/subsetting-test/fonts/Recursive_VF_1.034--wght300:800--subset_range_latin_1_punc.woff2",
+        "format: docs/subsetting-test/fonts/Recursive_VF_1.034--wght300:800--subset_range_latin_ext.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Desktop/recursive-static-OTFs.otc",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Desktop/recursive-static-TTFs.ttc",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-BdItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-Black.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-BlkItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-Bold.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-ExtraBd.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-Italic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-Light.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-LtItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-Med.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-MedItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-Regular.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-SemiBd.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-SmBdItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-XBdItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-XBlk.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoCslSt-XBlkItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-Black.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-BlackItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-Bold.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-BoldItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-ExBdItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-ExtraBold.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-Italic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-Light.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-LightItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-Med.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-MedItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-Regular.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-SemiBold.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-SmBdItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-XBlk.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveMonoLnrSt-XBlkItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-BdItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-Black.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-BlkItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-Bold.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-ExtraBd.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-Italic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-Light.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-LtItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-Med.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-MedItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-Regular.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-SemiBd.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-SmBdItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-XBdItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-XBlk.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansCslSt-XBlkItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-Black.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-BlackItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-Bold.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-BoldItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-ExBdItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-ExtraBold.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-Italic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-Light.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-LightItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-Med.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-MedItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-Regular.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-SemiBold.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-SmBdItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-XBlk.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_static/RecursiveSansLnrSt-XBlkItalic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_variable/Recursive_VF_1.085--subset-GF_latin_basic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_variable/Recursive_VF_1.085.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_variable_subsets/fonts/Recursive_VF_1.085--subset_range_english_basic.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_variable_subsets/fonts/Recursive_VF_1.085--subset_range_latin_1.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_variable_subsets/fonts/Recursive_VF_1.085--subset_range_latin_1_punc.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_variable_subsets/fonts/Recursive_VF_1.085--subset_range_latin_ext.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_variable_subsets/fonts/Recursive_VF_1.085--subset_range_remaining.woff2",
+        "format: fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_variable_subsets/fonts/Recursive_VF_1.085--subset_range_vietnamese.woff2",
+        "format: docs/02c-axis_subset_permutations--jul_2020/Recursive_VF_1.053--subset-GF_latin_basic-partial--wght=300_800.ttf",
+        "format: docs/02c-axis_subset_permutations--jul_2020/Recursive_VF_1.053--subset-GF_latin_basic-partial.ttf"
+      ],
+      "total_seconds": 52.0,
+      "upstream": "arrowtype-recursive"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Shantell Sans",
+          "files": 7,
+          "notes": [
+            "fsType differs across the family: {0, 4, 8}",
+            "sources/deprecated-sources/experiments/organic_experiment_03--shift-shaping/outputs/shantell-wght_orgn-300_800-VF.ttf: fsType 4",
+            "sources/deprecated-sources/experiments/organic_experiment_04-alts-shift-shaping/outputs/shantell-wght_orgn-300_800-VF.ttf: fsType 4",
+            "sources/deprecated-sources/experiments/organic_experiment_05--split_bounce_organic_axes/outputs/shantell-wght_ORGN_BNCE-300_800-VF.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "shantell-sans",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Shantell Sans Bouncy",
+          "files": 26,
+          "notes": [],
+          "reasons": [],
+          "slug": "shantell-sans-bouncy",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Shantell Sans Informal",
+          "files": 24,
+          "notes": [],
+          "reasons": [],
+          "slug": "shantell-sans-informal",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Shantell Sans Informal Bouncy",
+          "files": 26,
+          "notes": [],
+          "reasons": [],
+          "slug": "shantell-sans-informal-bouncy",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Shantell Sans Normal",
+          "files": 27,
+          "notes": [
+            "fsType differs across the family: {0, 8}"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "shantell-sans-normal",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 16.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/Shantell Sans/Web/ShantellSans[BNCE,INFM,SPAC,ital,wght].woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Bouncy_Bold.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Bouncy_Bold_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Bouncy_ExtraBold.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Bouncy_ExtraBold_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Bouncy_Light.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Bouncy_Light_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Bouncy_Medium.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Bouncy_Medium_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Bouncy_Regular.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Bouncy_Regular_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Bouncy_SemiBold.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Bouncy_SemiBold_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Bold.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Bold_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Bouncy_Bold.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Bouncy_Bold_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Bouncy_ExtraBold.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Bouncy_ExtraBold_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Bouncy_Light.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Bouncy_Light_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Bouncy_Medium.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Bouncy_Medium_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Bouncy_Regular.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Bouncy_Regular_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Bouncy_SemiBold.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Bouncy_SemiBold_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_ExtraBold.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_ExtraBold_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Light.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Light_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Medium.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Medium_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Regular.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_Regular_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_SemiBold.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Informal_SemiBold_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Normal-Bold.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Normal-Bold_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Normal-ExtraBold.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Normal-ExtraBold_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Normal-Light.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Normal-Light_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Normal-Medium.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Normal-Medium_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Normal-Regular.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Normal-Regular_Italic.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Normal-SemiBold.woff2",
+        "format: fonts/Shantell Sans/Web/Static/Shantell_Sans-Normal-SemiBold_Italic.woff2"
+      ],
+      "total_seconds": 17.1,
+      "upstream": "arrowtype-shantell-sans"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [],
+      "fetch_seconds": 9.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: src/fonts/Recursive_VF_1.066.woff2"
+      ],
+      "total_seconds": 9.9,
+      "upstream": "arrowtype-type-x"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [],
+      "fetch_seconds": 2.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 2.7,
+      "upstream": "arrowtype-ufo-workshop-april-2021"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.0,
+      "upstream": "arrowtype-varfont-prep"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Test 1",
+          "files": 1,
+          "notes": [
+            "variable_ttf/test_1-wght-light_extrabold-VF.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "test-1",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Test 2",
+          "files": 1,
+          "notes": [
+            "variable_ttf/test_2-wght-light_regular_extrabold-VF.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "test-2",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.5,
+      "upstream": "arrowtype-vf-default-instance-test"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "arrowtype-yaml-instance-list"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Saitamaar",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "saitamaar",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Saitamaar-Regular.woff2"
+      ],
+      "total_seconds": 2.2,
+      "upstream": "asciiart-development-saitamaarfont"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 2.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 2.6,
+      "upstream": "astro-2539-zlabs-pixel-12px"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.7,
+      "upstream": "astro-2539-zlabs-roundpix-12px"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 1.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.5,
+      "upstream": "astro-2539-zlabs-roundpix-16px"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 5.4,
+      "kind": "git",
+      "notes": "Listed by: github; fontsource (smiley-sans); debian (fonts-smiley-sans).",
+      "skipped": [],
+      "total_seconds": 5.4,
+      "upstream": "atelier-anchor-smiley-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Bricolage Grotesque",
+          "files": 15,
+          "notes": [],
+          "reasons": [],
+          "slug": "bricolage-grotesque",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Bricolage Grotesque 12pt",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "bricolage-grotesque-12pt",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Bricolage Grotesque 12pt Condensed",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "bricolage-grotesque-12pt-condensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Bricolage Grotesque 96pt",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "bricolage-grotesque-96pt",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Bricolage Grotesque 96pt Condensed",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "bricolage-grotesque-96pt-condensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/BricolageGrotesque-Bold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque-ExtraBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque-ExtraLight.woff2",
+        "format: fonts/webfonts/BricolageGrotesque-Light.woff2",
+        "format: fonts/webfonts/BricolageGrotesque-Medium.woff2",
+        "format: fonts/webfonts/BricolageGrotesque-Regular.woff2",
+        "format: fonts/webfonts/BricolageGrotesque-SemiBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque10pt-Bold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque10pt-ExtraBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque10pt-ExtraLight.woff2",
+        "format: fonts/webfonts/BricolageGrotesque10pt-Light.woff2",
+        "format: fonts/webfonts/BricolageGrotesque10pt-Medium.woff2",
+        "format: fonts/webfonts/BricolageGrotesque10pt-Regular.woff2",
+        "format: fonts/webfonts/BricolageGrotesque10pt-SemiBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque10ptCondensed-Bold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque10ptCondensed-ExtraBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque10ptCondensed-ExtraLight.woff2",
+        "format: fonts/webfonts/BricolageGrotesque10ptCondensed-Light.woff2",
+        "format: fonts/webfonts/BricolageGrotesque10ptCondensed-Medium.woff2",
+        "format: fonts/webfonts/BricolageGrotesque10ptCondensed-Regular.woff2",
+        "format: fonts/webfonts/BricolageGrotesque10ptCondensed-SemiBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque12pt-Bold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque12pt-ExtraBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque12pt-ExtraLight.woff2",
+        "format: fonts/webfonts/BricolageGrotesque12pt-Light.woff2",
+        "format: fonts/webfonts/BricolageGrotesque12pt-Medium.woff2",
+        "format: fonts/webfonts/BricolageGrotesque12pt-Regular.woff2",
+        "format: fonts/webfonts/BricolageGrotesque12pt-SemiBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque12ptCondensed-Bold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque12ptCondensed-ExtraBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque12ptCondensed-ExtraLight.woff2",
+        "format: fonts/webfonts/BricolageGrotesque12ptCondensed-Light.woff2",
+        "format: fonts/webfonts/BricolageGrotesque12ptCondensed-Medium.woff2",
+        "format: fonts/webfonts/BricolageGrotesque12ptCondensed-Regular.woff2",
+        "format: fonts/webfonts/BricolageGrotesque12ptCondensed-SemiBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque48pt-Bold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque48pt-ExtraBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque48pt-ExtraLight.woff2",
+        "format: fonts/webfonts/BricolageGrotesque48pt-Light.woff2",
+        "format: fonts/webfonts/BricolageGrotesque48pt-Medium.woff2",
+        "format: fonts/webfonts/BricolageGrotesque48pt-Regular.woff2",
+        "format: fonts/webfonts/BricolageGrotesque48pt-SemiBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque48ptCondensed-Bold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque48ptCondensed-ExtraBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque48ptCondensed-ExtraLight.woff2",
+        "format: fonts/webfonts/BricolageGrotesque48ptCondensed-Light.woff2",
+        "format: fonts/webfonts/BricolageGrotesque48ptCondensed-Medium.woff2",
+        "format: fonts/webfonts/BricolageGrotesque48ptCondensed-Regular.woff2",
+        "format: fonts/webfonts/BricolageGrotesque48ptCondensed-SemiBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque96pt-Bold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque96pt-ExtraBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque96pt-ExtraLight.woff2",
+        "format: fonts/webfonts/BricolageGrotesque96pt-Light.woff2",
+        "format: fonts/webfonts/BricolageGrotesque96pt-Medium.woff2",
+        "format: fonts/webfonts/BricolageGrotesque96pt-Regular.woff2",
+        "format: fonts/webfonts/BricolageGrotesque96pt-SemiBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque96ptCondensed-Bold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque96ptCondensed-ExtraBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque96ptCondensed-ExtraLight.woff2",
+        "format: fonts/webfonts/BricolageGrotesque96ptCondensed-Light.woff2",
+        "format: fonts/webfonts/BricolageGrotesque96ptCondensed-Medium.woff2",
+        "format: fonts/webfonts/BricolageGrotesque96ptCondensed-Regular.woff2",
+        "format: fonts/webfonts/BricolageGrotesque96ptCondensed-SemiBold.woff2",
+        "format: fonts/webfonts/BricolageGrotesque[opsz,wdth,wght].woff2"
+      ],
+      "total_seconds": 1.7,
+      "upstream": "ateliertriay-bricolage"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Interlude HK Variable",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "interlude-hk-variable",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Interlude SC Variable",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "interlude-sc-variable",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Interlude TC Variable",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "interlude-tc-variable",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Interlude Variable",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "interlude-variable",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 83.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/InterludeHKVariable.woff2",
+        "format: fonts/InterludeSCVariable.woff2",
+        "format: fonts/InterludeTCVariable.woff2",
+        "format: fonts/InterludeVariable.woff2"
+      ],
+      "total_seconds": 84.5,
+      "upstream": "avanturation-interlude"
+    },
+    {
+      "expected_license": "CC0-1.0",
+      "families": [],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.2,
+      "upstream": "avivace-iosevka-docker"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Varela Round",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "varela-round",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/VarelaRound-Regular.woff",
+        "format: fonts/VarelaRound-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "avrahamcornfeld-varela-round-hebrew"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.3,
+      "upstream": "ayaka14732-fanwunhak"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.4,
+      "upstream": "ayaka14732-fanwunming"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Kuhmard",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "kuhmard",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.4,
+      "kind": "git",
+      "notes": "Listed by: fontsource (kuhmard).",
+      "skipped": [
+        "format: fonts/webfonts/Kuhmard-Bold.woff2"
+      ],
+      "total_seconds": 2.4,
+      "upstream": "azrast-type-kuhmard"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 3.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 3.4,
+      "upstream": "balsamiq-balsamiqsans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Bytesized",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other"
+          ],
+          "slug": "bytesized",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Bytesized-Regular.woff2"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "balt-dev-bytesized-gf"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "BaoCanMou HuiTing",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "baocanmou-huiting",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.5,
+      "kind": "git",
+      "notes": "Listed by: fontsource (baocanmou-huiting).",
+      "skipped": [
+        "format: fonts/webfonts/BaoCanMouHuiTing-Regular.woff2"
+      ],
+      "total_seconds": 3.6,
+      "upstream": "baocanmou-baocanmou-huiting"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 6.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: public/fonts/grotesque/BasementGrotesque-Black_v1.202.woff",
+        "format: public/fonts/grotesque/BasementGrotesque-Black_v1.202.woff2",
+        "format: public/fonts/inter/Inter-italic.var.woff2",
+        "format: public/fonts/inter/Inter-roman.var.woff2"
+      ],
+      "total_seconds": 6.7,
+      "upstream": "basementstudio-basement-grotesque"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Fluma",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "fluma",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.2,
+      "kind": "git",
+      "notes": "Listed by: fontsource (fluma).",
+      "skipped": [
+        "format: fonts/woff/Fluma-Regular.woff",
+        "format: fonts/woff2/Fluma-Regular.woff2"
+      ],
+      "total_seconds": 2.2,
+      "upstream": "baturaykocatepe-fluma-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 5.1,
+      "kind": "git",
+      "notes": "Listed by: github; fontsource (iosevka, iosevka-aile, iosevka-curly, ...).",
+      "skipped": [],
+      "total_seconds": 5.1,
+      "upstream": "be5invis-iosevka"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 32.6,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: src/SourceHanSans-Bold.ttc",
+        "format: src/SourceHanSans-ExtraLight.ttc",
+        "format: src/SourceHanSans-Heavy.ttc",
+        "format: src/SourceHanSans-Light.ttc",
+        "format: src/SourceHanSans-Medium.ttc",
+        "format: src/SourceHanSans-Normal.ttc",
+        "format: src/SourceHanSans-Regular.ttc"
+      ],
+      "total_seconds": 32.6,
+      "upstream": "be5invis-source-han-sans-ttf"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 1.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.8,
+      "upstream": "beizhedenglong-weird-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 2.2,
+      "kind": "git",
+      "notes": "Listed by: github; fontsource (fantasque-sans-mono); debian (fonts-fantasque-sans).",
+      "skipped": [],
+      "total_seconds": 2.2,
+      "upstream": "belluzj-fantasque-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Anomaly Mono",
+          "files": 3,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "anomaly-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 1.4,
+      "upstream": "benbusby-anomaly-mono"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "National Park",
+          "files": 15,
+          "notes": [
+            "fsType differs across the family: {0, 8}",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "national-park",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 6.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/NationalPark-Bold.woff2",
+        "format: fonts/webfonts/NationalPark-ExtraBold.woff2",
+        "format: fonts/webfonts/NationalPark-ExtraLight.woff2",
+        "format: fonts/webfonts/NationalPark-Light.woff2",
+        "format: fonts/webfonts/NationalPark-Medium.woff2",
+        "format: fonts/webfonts/NationalPark-Regular.woff2",
+        "format: fonts/webfonts/NationalPark-SemiBold.woff2",
+        "format: fonts/webfonts/NationalPark[wght].woff2"
+      ],
+      "total_seconds": 6.7,
+      "upstream": "benhoepner-national-park"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Be Vietnam",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "be-vietnam",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.0,
+      "upstream": "bettergui-bevietnam"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Be Vietnam Pro",
+          "files": 38,
+          "notes": [],
+          "reasons": [],
+          "slug": "be-vietnam-pro",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/BeVietnamPro-Black.woff2",
+        "format: fonts/webfonts/BeVietnamPro-BlackItalic.woff2",
+        "format: fonts/webfonts/BeVietnamPro-Bold.woff2",
+        "format: fonts/webfonts/BeVietnamPro-BoldItalic.woff2",
+        "format: fonts/webfonts/BeVietnamPro-ExtraBold.woff2",
+        "format: fonts/webfonts/BeVietnamPro-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/BeVietnamPro-ExtraLight.woff2",
+        "format: fonts/webfonts/BeVietnamPro-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/BeVietnamPro-Italic.woff2",
+        "format: fonts/webfonts/BeVietnamPro-Light.woff2",
+        "format: fonts/webfonts/BeVietnamPro-LightItalic.woff2",
+        "format: fonts/webfonts/BeVietnamPro-Medium.woff2",
+        "format: fonts/webfonts/BeVietnamPro-MediumItalic.woff2",
+        "format: fonts/webfonts/BeVietnamPro-Regular.woff2",
+        "format: fonts/webfonts/BeVietnamPro-SemiBold.woff2",
+        "format: fonts/webfonts/BeVietnamPro-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/BeVietnamPro-Thin.woff2",
+        "format: fonts/webfonts/BeVietnamPro-ThinItalic.woff2"
+      ],
+      "total_seconds": 1.4,
+      "upstream": "bettergui-bevietnampro"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Darker Grotesque",
+          "files": 22,
+          "notes": [],
+          "reasons": [],
+          "slug": "darker-grotesque",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/old/webfont/DarkerGrotesque-Black.woff",
+        "format: fonts/old/webfont/DarkerGrotesque-Bold.woff",
+        "format: fonts/old/webfont/DarkerGrotesque-Extrabold.woff",
+        "format: fonts/old/webfont/DarkerGrotesque-Light.woff",
+        "format: fonts/old/webfont/DarkerGrotesque-Medium.woff",
+        "format: fonts/old/webfont/DarkerGrotesque-Regular.woff",
+        "format: fonts/old/webfont/DarkerGrotesque-Semibold.woff",
+        "format: fonts/webfonts/Darker-Grotesque[wght].woff2",
+        "format: fonts/webfonts/DarkerGrotesque-Black.woff2",
+        "format: fonts/webfonts/DarkerGrotesque-Bold.woff2",
+        "format: fonts/webfonts/DarkerGrotesque-Extrabold.woff2",
+        "format: fonts/webfonts/DarkerGrotesque-Light.woff2",
+        "format: fonts/webfonts/DarkerGrotesque-Medium.woff2",
+        "format: fonts/webfonts/DarkerGrotesque-Regular.woff2",
+        "format: fonts/webfonts/DarkerGrotesque-Semibold.woff2",
+        "format: fonts/webfonts/DarkerGrotesque[wght].woff2"
+      ],
+      "total_seconds": 1.1,
+      "upstream": "bettergui-darkergrotesque"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Inria Sans",
+          "files": 12,
+          "notes": [
+            "fonts/InriaSans/OTF/InriaSans-Bold.otf: fsType 4",
+            "fonts/InriaSans/OTF/InriaSans-BoldItalic.otf: fsType 4",
+            "fonts/InriaSans/OTF/InriaSans-Italic.otf: fsType 4",
+            "fonts/InriaSans/OTF/InriaSans-Light.otf: fsType 4",
+            "fonts/InriaSans/OTF/InriaSans-LightItalic.otf: fsType 4",
+            "fonts/InriaSans/OTF/InriaSans-Regular.otf: fsType 4",
+            "fonts/InriaSans/TTF/InriaSans-Bold.ttf: fsType 4",
+            "fonts/InriaSans/TTF/InriaSans-BoldItalic.ttf: fsType 4",
+            "fonts/InriaSans/TTF/InriaSans-Italic.ttf: fsType 4",
+            "fonts/InriaSans/TTF/InriaSans-Light.ttf: fsType 4",
+            "fonts/InriaSans/TTF/InriaSans-LightItalic.ttf: fsType 4",
+            "fonts/InriaSans/TTF/InriaSans-Regular.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "inria-sans",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Inria Serif",
+          "files": 12,
+          "notes": [
+            "fonts/InriaSerif/OTF/InriaSerif-Bold.otf: fsType 4",
+            "fonts/InriaSerif/OTF/InriaSerif-BoldItalic.otf: fsType 4",
+            "fonts/InriaSerif/OTF/InriaSerif-Italic.otf: fsType 4",
+            "fonts/InriaSerif/OTF/InriaSerif-Light.otf: fsType 4",
+            "fonts/InriaSerif/OTF/InriaSerif-LightItalic.otf: fsType 4",
+            "fonts/InriaSerif/OTF/InriaSerif-Regular.otf: fsType 4",
+            "fonts/InriaSerif/TTF/InriaSerif-Bold.ttf: fsType 4",
+            "fonts/InriaSerif/TTF/InriaSerif-BoldItalic.ttf: fsType 4",
+            "fonts/InriaSerif/TTF/InriaSerif-Italic.ttf: fsType 4",
+            "fonts/InriaSerif/TTF/InriaSerif-Light.ttf: fsType 4",
+            "fonts/InriaSerif/TTF/InriaSerif-LightItalic.ttf: fsType 4",
+            "fonts/InriaSerif/TTF/InriaSerif-Regular.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "inria-serif",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 2.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/InriaSans/Web/InriaSans-Bold.woff",
+        "format: fonts/InriaSans/Web/InriaSans-Bold.woff2",
+        "format: fonts/InriaSans/Web/InriaSans-BoldItalic.woff",
+        "format: fonts/InriaSans/Web/InriaSans-BoldItalic.woff2",
+        "format: fonts/InriaSans/Web/InriaSans-Italic.woff",
+        "format: fonts/InriaSans/Web/InriaSans-Italic.woff2",
+        "format: fonts/InriaSans/Web/InriaSans-Light.woff",
+        "format: fonts/InriaSans/Web/InriaSans-Light.woff2",
+        "format: fonts/InriaSans/Web/InriaSans-LightItalic.woff",
+        "format: fonts/InriaSans/Web/InriaSans-LightItalic.woff2",
+        "format: fonts/InriaSans/Web/InriaSans-Regular.woff",
+        "format: fonts/InriaSans/Web/InriaSans-Regular.woff2",
+        "format: fonts/InriaSerif/Web/InriaSerif-Bold.woff",
+        "format: fonts/InriaSerif/Web/InriaSerif-Bold.woff2",
+        "format: fonts/InriaSerif/Web/InriaSerif-BoldItalic.woff",
+        "format: fonts/InriaSerif/Web/InriaSerif-BoldItalic.woff2",
+        "format: fonts/InriaSerif/Web/InriaSerif-Italic.woff",
+        "format: fonts/InriaSerif/Web/InriaSerif-Italic.woff2",
+        "format: fonts/InriaSerif/Web/InriaSerif-Light.woff",
+        "format: fonts/InriaSerif/Web/InriaSerif-Light.woff2",
+        "format: fonts/InriaSerif/Web/InriaSerif-LightItalic.woff",
+        "format: fonts/InriaSerif/Web/InriaSerif-LightItalic.woff2",
+        "format: fonts/InriaSerif/Web/InriaSerif-Regular.woff",
+        "format: fonts/InriaSerif/Web/InriaSerif-Regular.woff2"
+      ],
+      "total_seconds": 2.3,
+      "upstream": "blackfoundrycom-inriafonts"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 0.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.6,
+      "upstream": "blobject-ino"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Oare Sans",
+          "files": 39,
+          "notes": [],
+          "reasons": [],
+          "slug": "oare-sans",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.6,
+      "kind": "git",
+      "notes": "Listed by: fontsource (oare-sans).",
+      "skipped": [
+        "format: fonts/variable/OareSans-Regular-VF.woff2",
+        "format: fonts/variable/OareSans[slnt,wght].woff2",
+        "format: fonts/woff2/OareSans-Black.woff2",
+        "format: fonts/woff2/OareSans-BlackOblique.woff2",
+        "format: fonts/woff2/OareSans-Bold.woff2",
+        "format: fonts/woff2/OareSans-BoldOblique.woff2",
+        "format: fonts/woff2/OareSans-ExtraBold.woff2",
+        "format: fonts/woff2/OareSans-ExtraBoldOblique.woff2",
+        "format: fonts/woff2/OareSans-ExtraLight.woff2",
+        "format: fonts/woff2/OareSans-ExtraLightOblique.woff2",
+        "format: fonts/woff2/OareSans-Light.woff2",
+        "format: fonts/woff2/OareSans-LightOblique.woff2",
+        "format: fonts/woff2/OareSans-Medium.woff2",
+        "format: fonts/woff2/OareSans-MediumOblique.woff2",
+        "format: fonts/woff2/OareSans-Oblique.woff2",
+        "format: fonts/woff2/OareSans-Regular.woff2",
+        "format: fonts/woff2/OareSans-SemiBold.woff2",
+        "format: fonts/woff2/OareSans-SemiBoldOblique.woff2",
+        "format: fonts/woff2/OareSans-Thin.woff2",
+        "format: fonts/woff2/OareSans-ThinOblique.woff2"
+      ],
+      "total_seconds": 2.6,
+      "upstream": "blueset-oare-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "emotional",
+          "files": 10,
+          "notes": [
+            "emotional-VF.ttf: fsType 4",
+            "source/emotional_default.ttf: fsType 4",
+            "source/emotional_neg_1.ttf: fsType 4",
+            "source/emotional_neg_2.ttf: fsType 4",
+            "source/emotional_neg_3.ttf: fsType 4",
+            "source/emotional_neg_4.ttf: fsType 4",
+            "source/emotional_pos_1.ttf: fsType 4",
+            "source/emotional_pos_2.ttf: fsType 4",
+            "source/emotional_pos_3.ttf: fsType 4",
+            "source/emotional_pos_4.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "emotional",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "boomwooq-emotionaltype"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "FilmFarsi",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "filmfarsi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "FilmFarsi_V5",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "filmfarsi-v5",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Lalezar",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "lalezar",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Web fonts/Lalezar-Regular.woff",
+        "format: Web fonts/Lalezar-Regular.woff2"
+      ],
+      "total_seconds": 4.2,
+      "upstream": "bornaiz-lalezar"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Markazi Text",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "markazi-text",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/MarkaziText-Bold.woff2",
+        "format: fonts/webfonts/MarkaziText-Medium.woff2",
+        "format: fonts/webfonts/MarkaziText-Regular.woff2",
+        "format: fonts/webfonts/MarkaziText-SemiBold.woff2"
+      ],
+      "total_seconds": 1.1,
+      "upstream": "bornaiz-markazitext"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "bpmn",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "bpmn",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: dist/font/bpmn.woff",
+        "format: dist/font/bpmn.woff2"
+      ],
+      "total_seconds": 2.1,
+      "upstream": "bpmn-io-bpmn-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "BRND ProDigit",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "brnd-prodigit",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "BRND ProLed",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "brnd-proled",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "BRND ProType",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "brnd-protype",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "BRND ProType Condensed",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "brnd-protype-condensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "BRND ProType Extended",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "brnd-protype-extended",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "BRND ProType Mono",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "brnd-protype-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Web/WOFF2/BRNDProDigit-Regular.woff2",
+        "format: Web/WOFF2/BRNDProLed-Regular.woff2",
+        "format: Web/WOFF2/BRNDProType-Black.woff2",
+        "format: Web/WOFF2/BRNDProType-BlackItalic.woff2",
+        "format: Web/WOFF2/BRNDProType-Bold.woff2",
+        "format: Web/WOFF2/BRNDProType-BoldItalic.woff2",
+        "format: Web/WOFF2/BRNDProType-ExtraBold.woff2",
+        "format: Web/WOFF2/BRNDProType-ExtraBoldItalic.woff2",
+        "format: Web/WOFF2/BRNDProType-Italic.woff2",
+        "format: Web/WOFF2/BRNDProType-Light.woff2",
+        "format: Web/WOFF2/BRNDProType-LightItalic.woff2",
+        "format: Web/WOFF2/BRNDProType-Medium.woff2",
+        "format: Web/WOFF2/BRNDProType-MediumItalic.woff2",
+        "format: Web/WOFF2/BRNDProType-MonoVariable.woff2",
+        "format: Web/WOFF2/BRNDProType-Regular.woff2",
+        "format: Web/WOFF2/BRNDProType-SemiBold.woff2",
+        "format: Web/WOFF2/BRNDProType-SemiBoldItalic.woff2",
+        "format: Web/WOFF2/BRNDProType-Variable.woff2",
+        "format: Web/WOFF2/BRNDProType-VariableItalic.woff2",
+        "format: Web/WOFF2/BRNDProTypeCondensed-Black.woff2",
+        "format: Web/WOFF2/BRNDProTypeCondensed-BlackItalic.woff2",
+        "format: Web/WOFF2/BRNDProTypeCondensed-Bold.woff2",
+        "format: Web/WOFF2/BRNDProTypeCondensed-BoldItalic.woff2",
+        "format: Web/WOFF2/BRNDProTypeCondensed-ExtraBold.woff2",
+        "format: Web/WOFF2/BRNDProTypeCondensed-ExtraBoldItalic.woff2",
+        "format: Web/WOFF2/BRNDProTypeCondensed-Italic.woff2",
+        "format: Web/WOFF2/BRNDProTypeCondensed-Light.woff2",
+        "format: Web/WOFF2/BRNDProTypeCondensed-LightItalic.woff2",
+        "format: Web/WOFF2/BRNDProTypeCondensed-Medium.woff2",
+        "format: Web/WOFF2/BRNDProTypeCondensed-MediumItalic.woff2",
+        "format: Web/WOFF2/BRNDProTypeCondensed-Regular.woff2",
+        "format: Web/WOFF2/BRNDProTypeCondensed-SemiBold.woff2",
+        "format: Web/WOFF2/BRNDProTypeCondensed-SemiBoldItalic.woff2",
+        "format: Web/WOFF2/BRNDProTypeExtended-Black.woff2",
+        "format: Web/WOFF2/BRNDProTypeExtended-BlackItalic.woff2",
+        "format: Web/WOFF2/BRNDProTypeExtended-Bold.woff2",
+        "format: Web/WOFF2/BRNDProTypeExtended-BoldItalic.woff2",
+        "format: Web/WOFF2/BRNDProTypeExtended-ExtraBold.woff2",
+        "format: Web/WOFF2/BRNDProTypeExtended-ExtraBoldItalic.woff2",
+        "format: Web/WOFF2/BRNDProTypeExtended-Italic.woff2",
+        "format: Web/WOFF2/BRNDProTypeExtended-Light.woff2",
+        "format: Web/WOFF2/BRNDProTypeExtended-LightItalic.woff2",
+        "format: Web/WOFF2/BRNDProTypeExtended-Medium.woff2",
+        "format: Web/WOFF2/BRNDProTypeExtended-MediumItalic.woff2",
+        "format: Web/WOFF2/BRNDProTypeExtended-Regular.woff2",
+        "format: Web/WOFF2/BRNDProTypeExtended-SemiBold.woff2",
+        "format: Web/WOFF2/BRNDProTypeExtended-SemiBoldItalic.woff2",
+        "format: Web/WOFF2/BRNDProTypeMono-Black.woff2",
+        "format: Web/WOFF2/BRNDProTypeMono-Bold.woff2",
+        "format: Web/WOFF2/BRNDProTypeMono-ExtraBold.woff2",
+        "format: Web/WOFF2/BRNDProTypeMono-Light.woff2",
+        "format: Web/WOFF2/BRNDProTypeMono-Medium.woff2",
+        "format: Web/WOFF2/BRNDProTypeMono-Regular.woff2",
+        "format: Web/WOFF2/BRNDProTypeMono-SemiBold.woff2"
+      ],
+      "total_seconds": 5.0,
+      "upstream": "brndconsulting-brnd-protype-font"
+    },
+    {
+      "expected_license": "CC0-1.0",
+      "families": [],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.6,
+      "upstream": "brsvh-chinese-fonts-overlay"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Buena Mono",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "buena-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 11.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/variable/BuenaMono-VF.woff2"
+      ],
+      "total_seconds": 12.0,
+      "upstream": "buenagames-buena-mono"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Tiejili SC",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "tiejili-sc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 4.1,
+      "upstream": "buernia-tiejili"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Zhudou Sans",
+          "files": 15,
+          "notes": [],
+          "reasons": [],
+          "slug": "zhudou-sans",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfont/ZhudouSans-Bold.woff",
+        "format: fonts/webfont/ZhudouSans-Bold.woff2",
+        "format: fonts/webfont/ZhudouSans-ExtraLight.woff",
+        "format: fonts/webfont/ZhudouSans-ExtraLight.woff2",
+        "format: fonts/webfont/ZhudouSans-Heavy.woff",
+        "format: fonts/webfont/ZhudouSans-Heavy.woff2",
+        "format: fonts/webfont/ZhudouSans-Light.woff",
+        "format: fonts/webfont/ZhudouSans-Light.woff2",
+        "format: fonts/webfont/ZhudouSans-Medium.woff",
+        "format: fonts/webfont/ZhudouSans-Medium.woff2",
+        "format: fonts/webfont/ZhudouSans-Normal.woff",
+        "format: fonts/webfont/ZhudouSans-Normal.woff2",
+        "format: fonts/webfont/ZhudouSans-Regular.woff",
+        "format: fonts/webfont/ZhudouSans-Regular.woff2",
+        "format: fonts/webfont/ZhudouSansVF.woff",
+        "format: fonts/webfont/ZhudouSansVF.woff2"
+      ],
+      "total_seconds": 1.8,
+      "upstream": "buernia-zhudou-sans"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: pages/GenYoExt3-R.woff",
+        "format: pages/LessonOne-Regular.woff"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "buttaiwan-writemyfont"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Intern",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "intern",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Intern Display",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "intern-display",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Intern[opsz,wght].woff2"
+      ],
+      "total_seconds": 1.9,
+      "upstream": "bvvst-intern"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Anuphan",
+          "files": 15,
+          "notes": [],
+          "reasons": [],
+          "slug": "anuphan",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Fonts/webfonts/Anuphan-Bold.woff2",
+        "format: Fonts/webfonts/Anuphan-ExtraLight.woff2",
+        "format: Fonts/webfonts/Anuphan-Light.woff2",
+        "format: Fonts/webfonts/Anuphan-Medium.woff2",
+        "format: Fonts/webfonts/Anuphan-Regular.woff2",
+        "format: Fonts/webfonts/Anuphan-SemiBold.woff2",
+        "format: Fonts/webfonts/Anuphan-Thin.woff2",
+        "format: Fonts/webfonts/Anuphan[wght].woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "cadsondemak-anuphan"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Athiti",
+          "files": 12,
+          "notes": [],
+          "reasons": [],
+          "slug": "athiti",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.7,
+      "upstream": "cadsondemak-athiti"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Chonburi",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "chonburi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.9,
+      "upstream": "cadsondemak-chonburi"
+    }
+  ],
+  "retrieved": "2026-12-15"
+}
