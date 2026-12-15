@@ -1,0 +1,59 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2008 The Bungee Project Authors (david@djr.com)",
+  "designer": "David Jonathan Ross",
+  "family": "Bungee Color",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-ac,ae-b1,b4,b6-b8,ba-bb,bf-de,e0-130,132-137,139-148,14a-17e,192,218-219,2c6-2c7,2d8-2dd,326,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,20ac,2117,2122,2212,2248,2260,2264-2265,e100-e135,e138-e13b",
+      "fstype": 1,
+      "path": "skera/test-data/fonts/BungeeColor-Regular.ttf",
+      "postscript": [
+        "BungeeColor-Regular"
+      ],
+      "sha256": "bb0faff7137113fbffdd981b67e9e0c0fafc4949ae59da86e97905615f555101",
+      "size": 75348,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/fonts/BungeeColor-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; skera/test-data/fonts/BungeeColor-Regular.ttf: fsType 1",
+    "reasons": [
+      "license-mismatch",
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "bungee-color",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "1.000;PS 1.0;hotconv 1.0.72;makeotf.lib2.5.5900"
+}

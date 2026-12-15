@@ -1,0 +1,97 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "cmap identity delta",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "1-7",
+      "fstype": 4,
+      "path": "skera/test-data/expected/cmap_identity_delta/cmap_identity_glyf.default.0001,0002,0003,0004,0005,0006,0007.ttf",
+      "postscript": [
+        "cmap-identity-delta-Regular"
+      ],
+      "sha256": "68663e97327c9c4d5845d799129d386119e9ff610625c2f99fecafc7c806ce34",
+      "size": 1020,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "1-4,6-7",
+      "fstype": 4,
+      "path": "skera/test-data/expected/cmap_identity_delta/cmap_identity_glyf.default.0001,0002,0003,0004,0006,0007.ttf",
+      "postscript": [
+        "cmap-identity-delta-Regular"
+      ],
+      "sha256": "c6b20b59e3018d8889086d66c1d06d5f836e984ecae1d70a935ea2b76b03ad51",
+      "size": 984,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "5",
+      "fstype": 4,
+      "path": "skera/test-data/expected/cmap_identity_delta/cmap_identity_glyf.default.0005.ttf",
+      "postscript": [
+        "cmap-identity-delta-Regular"
+      ],
+      "sha256": "9129820a84196b39afbbd54c66fe4a061372d3711a3b302e4a0fccb3b5dd4b86",
+      "size": 824,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "1-7",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/cmap_identity_glyf.ttf",
+      "postscript": [
+        "cmap-identity-delta-Regular"
+      ],
+      "sha256": "740d30f277a452a29f219edbb48d5cb4fdd0893db6aeb744ec3e78275e3a46f6",
+      "size": 1284,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/expected/cmap_identity_delta/cmap_identity_glyf.default.0001,0002,0003,0004,0005,0006,0007.ttf: fsType 4; skera/test-data/expected/cmap_identity_delta/cmap_identity_glyf.default.0001,0002,0003,0004,0006,0007.ttf: fsType 4; skera/test-data/expected/cmap_identity_delta/cmap_identity_glyf.default.0005.ttf: fsType 4; skera/test-data/fonts/cmap_identity_glyf.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "cmap-identity-delta",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "1.000"
+}

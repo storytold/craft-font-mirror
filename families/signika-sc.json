@@ -1,0 +1,137 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2011 by Anna Giedrys. All rights reserved. Reserved Font Name: Signika.",
+  "designer": "Anna Giedrys",
+  "family": "Signika SC",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 300,
+          "tag": "wght"
+        },
+        {
+          "max": 0,
+          "min": -1,
+          "tag": "NEGA"
+        }
+      ],
+      "cmap": "d,20-7e,a0-17f,192,218-21b,237,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-308,30a-30c,327-328,394,3a9,3bc,3c0,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2113,2122,2126,212e,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
+      "fstype": 8,
+      "instances": [
+        {
+          "coordinates": {
+            "NEGA": 0,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "NEGA": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "NEGA": 0,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "NEGA": 0,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "NEGA": -1,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "NEGA": -1,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "NEGA": -1,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "NEGA": -1,
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "docs/04-subsetting-small-caps/assets/SignikaSC-VF.ttf",
+      "postscript": [
+        "SignikaSC-Light"
+      ],
+      "sha256": "6894a6afdac78db9a5d0f7ff8fe8fb9f520df8a3a1e553a928003597d9263394",
+      "size": 203124,
+      "style": "normal",
+      "weight": 300
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "225fa26a24e27536ac01342419a0aa812469f5f2eaf0d79693a5f92904e86571",
+      "size": 4388
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "4e9cc502cd9d150c5a7f628d371820a3ab001c0828922396b7fec771685f53e3",
+      "size": 636
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "706134f837bd06535e77f4b40e4df5c51026966db5a00aa218ec3fa5bc0261a6",
+      "size": 2563
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "signika-sc",
+  "upstream": {
+    "allowlist": "googlefonts-signika",
+    "commit": "7361a224d1d77274af1ea11dd06448c54c16f598",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/googlefonts/Signika"
+  },
+  "version": "1.500"
+}

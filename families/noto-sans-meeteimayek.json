@@ -1,0 +1,164 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team and Neelakash Kshetrimayum",
+  "family": "Noto Sans MeeteiMayek",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,200b-200d,25cc,aae0-aaf6,abc0-abed,abf0-abf9",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansMeeteiMayek-VF.ttf",
+      "postscript": [
+        "NotoSansMeeteiMayek-Regular"
+      ],
+      "sha256": "e4ac52ca0bcb2c01b8c8664e31b8a98d1bfb665faff44002d49867ad69254a08",
+      "size": 28904,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,200b-200d,25cc,aae0-aaf6,abc0-abed,abf0-abf9",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansMeeteiMayek-VF.ttf",
+      "postscript": [
+        "NotoSansMeeteiMayek-Regular"
+      ],
+      "sha256": "dd7351bf90ebeff8484aa3f1088410f3d6708e7b860b1edfb18a1165acb0a547",
+      "size": 38192,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-meeteimayek",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.001"
+}

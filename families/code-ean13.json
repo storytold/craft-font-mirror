@@ -1,0 +1,77 @@
+{
+  "categories": [],
+  "copyright": "Grandzebu. 2003. All Rights Reserved - GNU General Public License",
+  "designer": "",
+  "family": "Code EAN13",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,2a-2b,30-3a,41-54,5b-5c,61-74",
+      "fstype": 8,
+      "path": "web_assets/grandzebu/CodeEAN13-fontforge.ttf",
+      "postscript": [
+        "CodeEAN13"
+      ],
+      "sha256": "37fa10136450ad5f00fcb1d8385934a08b2e7461f54ab0d0a6a0f5c5e497a550",
+      "size": 8576,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "f020,f02a-f02b,f030-f03a,f041-f054,f05b-f05c,f061-f074",
+      "fstype": 8,
+      "path": "web_assets/grandzebu/ean13.ttf",
+      "postscript": [
+        "CodeEAN13"
+      ],
+      "sha256": "ac45a0aded985afd3dd1894fd99d8029d0dfc432ca9663da6c57a4b45984d92c",
+      "size": 8508,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "web_assets/grandzebu/license.txt",
+      "sha256": "6591426ff854349fac7b9e8a985e05a339d86474fa88bcb094d982a014d8d534",
+      "size": 19943
+    },
+    "name_table": {},
+    "spdx": "LicenseRef-Personal-Use"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "e0cc0e7e4768fa274ef5a37b462ffd62f4d9deb06217054c0b012ab41d847aa7",
+      "size": 472
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "licence LicenseRef-Personal-Use is in the DENY class; allowlist expects OFL-1.1, found LicenseRef-Personal-Use",
+    "reasons": [
+      "license-class-review",
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "code-ean13",
+  "upstream": {
+    "allowlist": "graphicore-librebarcode",
+    "commit": "f9864c42b2c467f255659c8851c124e4cd56c67a",
+    "kind": "git",
+    "tag": "v1.008",
+    "url": "https://github.com/graphicore/librebarcode"
+  },
+  "version": "1,30 January 29, 2007"
+}

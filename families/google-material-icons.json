@@ -1,0 +1,82 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2019-2023 Google LLC. All Rights Reserved.",
+  "designer": "",
+  "family": "Google Material Icons",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,e577,e84d,e853,e951-e966,eb8d,ef37,efcd-efd0,f8fd",
+      "fstype": 0,
+      "path": "fauntlet/test_fonts/MaterialIcons.subset.otf",
+      "postscript": [
+        "GoogleMaterialIcons-Regular"
+      ],
+      "sha256": "fd5287d44b8517116f168ca9a27466bcaadda17520bbdfd6c3a8f429e08c7791",
+      "size": 6036,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "e951",
+      "fstype": 0,
+      "path": "font-test-data/test_data/ttf/material_icons_subset.ttf",
+      "postscript": [
+        "GoogleMaterialIcons-Regular"
+      ],
+      "sha256": "3e28a0ba5bd709f3184828cff1caf55adb826239ef5f3ee76978890fef2e19f7",
+      "size": 1272,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20",
+      "fstype": 0,
+      "path": "font-test-data/test_data/ttf/material_icons_subset_matrix.ttf",
+      "postscript": [
+        "GoogleMaterialIcons-Regular"
+      ],
+      "sha256": "fc54c509ab53c87b9a37f7329e47216da5f5e27141208615d1ff87a0dd07cca7",
+      "size": 1316,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "google-material-icons",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "2023-10-06T13:43:45.992309"
+}

@@ -1,0 +1,67 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Digitized data copyright (c) 2012-2013, The Mozilla Corporation and Telefonica S.A.",
+  "designer": "Carrois Corporate & Edenspiekermann",
+  "family": "Fira Sans OT",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,8e,9e,a0-17e,192,1fc-1ff,218-21b,237,2c6-2c7,2c9,2d8-2dd,300-304,306-308,30a-30c,312-313,326-328,335-336,384-386,388-38a,38c,38e-3a1,3a3-3ce,401-40c,40e-44f,451-45c,45e-45f,462-463,472-475,490-493,496-49d,4a0-4a3,4aa-4ab,4ae-4b3,4b8-4bb,4c0,4cb-4cc,4cf,4d8-4d9,4e2-4e3,4e8-4e9,4ee-4ef,2007-2008,200b,2012-2015,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-207e,2080-208e,20ac,2116,2122,2126,212e,2153-215f,2190-2199,21e6-21ea,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,22c5-22c6,2326-2328,232b,23ce,25af,25ca,272a-272d,27a1,2b05-2b07,fb01-fb02,feff,1f310",
+      "fstype": 0,
+      "path": "app/lib/bower_components/opentype.js/fonts/FiraSansOT-Medium.otf",
+      "postscript": [
+        "FiraSansOTMedium"
+      ],
+      "sha256": "3fd52d9958c91e865b153dc87fb01368a9ba95fcb9fcd1ca89236ebf1c803acd",
+      "size": 113100,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "app/lib/bower_components/opentype.js/LICENSE",
+      "sha256": "2db633a29122e6297185afaa2fb8e120b02fe63a5c4fb747c442a3625729ab4c",
+      "size": 1085
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "app/lib/bower_components/opentype.js/AUTHORS.md",
+      "sha256": "064eaeb01dd240df09a6e2b2d6b56e1d8e3e58be9f67b7acc796add5fbfa159c",
+      "size": 672
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "app/lib/bower_components/opentype.js/fonts/FiraSansOT-Medium.otf: name table says Apache-2.0 (ID 13/14), licence file says MIT; allowlist expects OFL-1.1, found MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "fira-sans-ot",
+  "upstream": {
+    "allowlist": "graphicore-librebarcode",
+    "commit": "f9864c42b2c467f255659c8851c124e4cd56c67a",
+    "kind": "git",
+    "tag": "v1.008",
+    "url": "https://github.com/graphicore/librebarcode"
+  },
+  "version": "2.001"
+}

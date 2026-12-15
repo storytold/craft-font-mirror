@@ -1,0 +1,84 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2026 The Yantar Project Authors (https://github.com/Goryuchnick/yantar)",
+  "designer": "Alexander Pronin",
+  "family": "Yantar Dot",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5,a7-ab,ae-b0,b4,b6-b8,ba-bb,bf-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-131,136-137,139-13e,141-148,150-155,158-15b,15e-161,164-165,16a-16b,16e-17e,218-21b,237,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,401-402,404,406-40b,40e-44f,451-452,454,456-45b,45e-45f,490-493,496-497,49a-49b,4a2-4a3,4ae-4b3,4b6-4b7,4ba-4bb,4d8-4d9,4e2-4e3,4e8-4e9,4ee-4ef,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,20bd,2116,2122,2212",
+      "fstype": 4,
+      "path": "fonts/static/YantarDot-Bold.ttf",
+      "postscript": [
+        "YantarDot-Bold"
+      ],
+      "sha256": "00f5f1ab6cfe7a3b741ff0f4f543dbb58291b153ff59ab17858759799ba42c27",
+      "size": 159884,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5,a7-ab,ae-b0,b4,b6-b8,ba-bb,bf-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-131,136-137,139-13e,141-148,150-155,158-15b,15e-161,164-165,16a-16b,16e-17e,218-21b,237,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,401-402,404,406-40b,40e-44f,451-452,454,456-45b,45e-45f,490-493,496-497,49a-49b,4a2-4a3,4ae-4b3,4b6-4b7,4ba-4bb,4d8-4d9,4e2-4e3,4e8-4e9,4ee-4ef,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,20bd,2116,2122,2212",
+      "fstype": 4,
+      "path": "fonts/static/YantarDot-Light.ttf",
+      "postscript": [
+        "YantarDot-Light"
+      ],
+      "sha256": "c8899e0189fc062c196b760d13d37205badb95ff63595c88a1a12fbaa186f78b",
+      "size": 159964,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5,a7-ab,ae-b0,b4,b6-b8,ba-bb,bf-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-131,136-137,139-13e,141-148,150-155,158-15b,15e-161,164-165,16a-16b,16e-17e,218-21b,237,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,401-402,404,406-40b,40e-44f,451-452,454,456-45b,45e-45f,490-493,496-497,49a-49b,4a2-4a3,4ae-4b3,4b6-4b7,4ba-4bb,4d8-4d9,4e2-4e3,4e8-4e9,4ee-4ef,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,20bd,2116,2122,2212",
+      "fstype": 4,
+      "path": "fonts/static/YantarDot-Regular.ttf",
+      "postscript": [
+        "YantarDot-Regular"
+      ],
+      "sha256": "19331901ae577946937426246ecc01c9f4ab4bd9c4d8baf28049c30486ba5dfc",
+      "size": 159856,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "cd693c602367b17fe55d5abb07bec7e7cde691a48e79957becfca83603921f87",
+      "size": 4386
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/static/YantarDot-Bold.ttf: fsType 4; fonts/static/YantarDot-Light.ttf: fsType 4; fonts/static/YantarDot-Regular.ttf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "yantar-dot",
+  "upstream": {
+    "allowlist": "goryuchnick-yantar",
+    "commit": "ac5f9a9f30f974342df4320f6df9143993188778",
+    "kind": "git",
+    "tag": "v1.000",
+    "url": "https://github.com/Goryuchnick/yantar"
+  },
+  "version": "1.000"
+}

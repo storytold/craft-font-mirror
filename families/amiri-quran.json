@@ -1,14 +1,27 @@
 {
   "categories": [],
   "copyright": "Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri).",
-  "designer": "Khaled Hosny",
+  "designer": "",
   "family": "Amiri Quran",
   "files": [
     {
       "axes": [],
+      "cmap": "627,647,649,64e",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.markfilteringset/AmiriQuran.layout-test.0649,064E,0647,0627.ttf",
+      "postscript": [
+        "AmiriQuran-Regular"
+      ],
+      "sha256": "97130507dcec33615459868f430d4083bf426bd9148cdd0cb38260fb69b448aa",
+      "size": 6584,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
       "cmap": "20-7e,a0,a2-a3,a5,a9,ab,ae,b0,b7,bb,d7,f7,305,30a,325,60c,615,617-61b,61e-61f,621-63a,640-658,65c,660-669,66e-671,67a,6a1,6ba,6cc,6d6-6ed,6f0-6f9,8f0-8f3,2000-200f,2013-2014,2018-2019,201c-201d,2022,2026,2028-202f,20ac,2212,25cc,fd3e-fd3f,fdfa,fdfd",
       "fstype": 0,
-      "path": "fonts/AmiriQuran.ttf",
+      "path": "skera/test-data/fonts/AmiriQuran.ttf",
       "postscript": [
         "AmiriQuran-Regular"
       ],
@@ -19,44 +32,38 @@
     }
   ],
   "license": {
-    "agree": true,
+    "agree": false,
     "file": {
-      "path": "OFL.txt",
-      "sha256": "72de68e5954f4fdd24702292ef5a32f003ca960ec9330dc86e5eefb5dffb9b22",
-      "size": 4389
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
     },
-    "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
-      "id14": "https://openfontlicense.org"
-    },
-    "spdx": "OFL-1.1"
+    "name_table": {},
+    "spdx": "Apache-2.0"
   },
-  "notice_files": [
-    {
-      "kind": "authors",
-      "path": "AUTHORS.txt",
-      "sha256": "17ccb649defe834aeb30a3e25cdf8ce065338d9c34f7fded38e4d241b1d65541",
-      "size": 325
-    }
-  ],
+  "notice_files": [],
   "primary_script": "Arab",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "reasons": [],
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/fonts/AmiriQuran.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
     "rules": 2,
-    "state": "accepted"
+    "state": "review"
   },
   "schema": 1,
   "slug": "amiri-quran",
   "upstream": {
-    "allowlist": "aliftype-amiri",
-    "commit": "480bb746e99ea700bb0d6b4dbf96302d58192103",
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
     "kind": "git",
-    "tag": "1.003",
-    "url": "https://github.com/aliftype/amiri"
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
   },
   "version": "1.002"
 }

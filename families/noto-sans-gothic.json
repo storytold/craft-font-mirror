@@ -1,0 +1,163 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Gothic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,304-305,308,331,10330-1034a",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansGothic/NotoSansGothic-Regular.ttf",
+      "postscript": [
+        "NotoSansGothic-Regular"
+      ],
+      "sha256": "4b48df3c8179b2b5f347aa3feb682c1b415691b056272e2ff4657afa2e365c4f",
+      "size": 11552,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,304-305,308,331,10330-1034a",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansGothic/NotoSansGothic-Regular.ttf",
+      "postscript": [
+        "NotoSansGothic-Regular"
+      ],
+      "sha256": "96840d4ff38d8a12c671d9f4a95688da62748a037dae4acf2a9f0413e2550297",
+      "size": 6060,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,304-305,308,331,10330-1034a",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansGothic/NotoSansGothic-Regular.ttf",
+      "postscript": [
+        "NotoSansGothic-Regular"
+      ],
+      "sha256": "def0891a923ba53cb5061883f2f81b873760b85bbfecc35dd5cb242b2a22fc1f",
+      "size": 11568,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,304-305,308,331,10330-1034a",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansGothic/NotoSansGothic-Regular.otf",
+      "postscript": [
+        "NotoSansGothic-Regular"
+      ],
+      "sha256": "7efa47a5bec92f8007a62ee04831f79f12b74c6b4c56814e1bb88d679deb4fdf",
+      "size": 5416,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,304-305,308,331,10330-1034a",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansGothic-VF.ttf",
+      "postscript": [
+        "NotoSansGothic-Regular"
+      ],
+      "sha256": "8e5d0064923fc1b1bab7bbdbcee3ddb7f0840cd37b7889ae6981653b457c65a5",
+      "size": 6288,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,304-305,308,331,10330-1034a",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansGothic/NotoSansGothic-Regular.ttf",
+      "postscript": [
+        "NotoSansGothic-Regular"
+      ],
+      "sha256": "a6bd4b59d5f1701415a32777559e0e127fe6a17f647489850be588f03e9e93f9",
+      "size": 6052,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,304-305,308,331,10330-1034a",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansGothic-VF.ttf",
+      "postscript": [
+        "NotoSansGothic-Regular"
+      ],
+      "sha256": "4c84d702305e556a7dcd770fc703f3f4ccc03bf124b29502888f87ce171f4508",
+      "size": 6408,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-gothic",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000; ttfautohint (v1.8.2)"
+}

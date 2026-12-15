@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Palmyrene",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10860-1087f",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansPalmyrene/NotoSansPalmyrene-Regular.ttf",
+      "postscript": [
+        "NotoSansPalmyrene-Regular"
+      ],
+      "sha256": "423efb9332749af76150f6e96b65167a654b86e88fef8e648f9ab25679d005f9",
+      "size": 15684,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10860-1087f",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansPalmyrene/NotoSansPalmyrene-Regular.ttf",
+      "postscript": [
+        "NotoSansPalmyrene-Regular"
+      ],
+      "sha256": "0303c0e1a6653b05035a74255423e812529f89b8ef3d006513ce48b1756a2365",
+      "size": 15684,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10860-1087f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansPalmyrene/NotoSansPalmyrene-Regular.ttf",
+      "postscript": [
+        "NotoSansPalmyrene-Regular"
+      ],
+      "sha256": "2f83d2d3a6baa6894570a42958b477750f3b1dadf876f8ffea78680910f3c33f",
+      "size": 15708,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10860-1087f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansPalmyrene/NotoSansPalmyrene-Regular.otf",
+      "postscript": [
+        "NotoSansPalmyrene-Regular"
+      ],
+      "sha256": "da61838d26da375a25fd9d796f8be62fd45268b01034537d10edd4a4a276fe4d",
+      "size": 8528,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10860-1087f",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansPalmyrene/NotoSansPalmyrene-Regular.ttf",
+      "postscript": [
+        "NotoSansPalmyrene-Regular"
+      ],
+      "sha256": "874969b3b02147d52bdb3e6534625f31e9519e868174cbea6791b8e65a19b992",
+      "size": 15684,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-palmyrene",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

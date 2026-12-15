@@ -2,20 +2,1010 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/malayalam)",
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
   "designer": "Jelle Bosma - Monotype Design Team",
   "family": "Noto Sans Malayalam UI",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
       "fstype": 0,
-      "path": "fonts/unicode/Noto-Sans-Malayalam-UI/NotoSansMalayalamUI-Black.ttf",
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Black.ttf",
       "postscript": [
         "NotoSansMalayalamUI-Black"
       ],
-      "sha256": "73183c09f808c0fbd5b410fc42447b3a5c78da18a99068cfc8cc17facf61fd62",
-      "size": 118392,
+      "sha256": "c7690cbce4b8eb823ad9c2f88b53e901d087d57a52a88aa98c4f85072cc376f5",
+      "size": 113872,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Bold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Bold"
+      ],
+      "sha256": "38b044cc07ac582f3e385e91e042ca3fb6c124593483cd7caca6864cde8d29e9",
+      "size": 113664,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Condensed.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Condensed"
+      ],
+      "sha256": "48d93254536463a0f5bf9158d9d3def4ea05382903b7384a0913749981c6526b",
+      "size": 128872,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedBlack"
+      ],
+      "sha256": "4bee958c9b83c2fcd66216c8e633f6af39affcaba799902e90cf630c96463ced",
+      "size": 113008,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedBold"
+      ],
+      "sha256": "398aa50228fa3d288661c7e6684ccbdf5ee59354eaf2aab1cae9df5667ea17e7",
+      "size": 114532,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedExtraBold"
+      ],
+      "sha256": "acf3cd84372b8d31d8cb7fc430205da3daf40e563b73f699bb225dca2e15ee7d",
+      "size": 111424,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedExtraLight"
+      ],
+      "sha256": "52cb7a880b0b10424646f7aff13b395046df9aaeeee3e8f5c4a57780382fe307",
+      "size": 98680,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedLight"
+      ],
+      "sha256": "d0f9cbfba2fd3c17f422fc9fb89d44b5faa37cdabb2cf37b5685c184054b6e04",
+      "size": 99508,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedMedium"
+      ],
+      "sha256": "e4c660198f92b0ce6d66773d7c4a822184a1fac0967b6631df05d79e09d66484",
+      "size": 108500,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedSemiBold"
+      ],
+      "sha256": "9c1a59b8ade85949d0cebb89309f59944bcb9d59d816298eee52d201fd7ecbc1",
+      "size": 111716,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedThin"
+      ],
+      "sha256": "18ab265e7cdd482e63fe9ffe330b5f72f574a1499602981db46c6750452c6915",
+      "size": 101316,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraBold"
+      ],
+      "sha256": "ace61e4cde40dd76a6f77e65f3d06958e3d3a0fa87e6f1413805798dd2a4f4b7",
+      "size": 112548,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensed"
+      ],
+      "sha256": "69a7f55804601af376deba85056fbedb6f8f58382adc56c0735c68bc6267412d",
+      "size": 128700,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedBlack"
+      ],
+      "sha256": "e2cfc175e274bb4226e6285ad518dc8385d6e73528de7819f7f25b277ede8742",
+      "size": 112256,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedBold"
+      ],
+      "sha256": "958fb72ecacecd02a7fc8e76f46eb72a63dd2356959a65a2fcef507eb249f3ac",
+      "size": 116084,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedExtraBold"
+      ],
+      "sha256": "08315ba8eca8682e6e2fe3d1110aa8e4eca9977d78e01a5b8036cc7b4e62c825",
+      "size": 112924,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedExtraLight"
+      ],
+      "sha256": "0668301772d080561d573dd1fa53efc05dce06bc872ff18b7b2efde2a2009418",
+      "size": 99524,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedLight"
+      ],
+      "sha256": "2dbfa91d22e093f52e0537754cc9151a3d631351cb9d220b1d28fedd5ff47781",
+      "size": 99508,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedMedium"
+      ],
+      "sha256": "585b1dbb150ace5c6c351fabff16c6f9568e6039c0465fdde68df1e87ed4c21e",
+      "size": 108524,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedSemiBold"
+      ],
+      "sha256": "6719217e2c792bb48401a169f073355be61496c420dcfc5e0b5c8a977eeb75fa",
+      "size": 110640,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedThin"
+      ],
+      "sha256": "def0e726b7f4c7f5250beb4df0ea976a3835bf37df6cd2da618f49db50433ae2",
+      "size": 103272,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraLight"
+      ],
+      "sha256": "112b6b813e9f048f77ed06e3cf81a5d35b4face34a524daf8e3d1a0c9eeb39e6",
+      "size": 100732,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Light.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Light"
+      ],
+      "sha256": "cb5d248508f19b2b9f70b812491a427d6afd532e02c839b796ce6009a4b1b585",
+      "size": 102004,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Medium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Medium"
+      ],
+      "sha256": "9aa087d8a3d99f071cf8f0130165892f325ef9f6a1951c088710ff2c27ebd846",
+      "size": 109884,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Regular.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Regular"
+      ],
+      "sha256": "7151f875cb3c107de5905d7a0f1038ac46905b3f61a0ce2af867d150474f843a",
+      "size": 108252,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiBold"
+      ],
+      "sha256": "142006ccf05261432024c5fcf597614ad063e777cf29f0420a53bcaa28f452cc",
+      "size": 111640,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensed"
+      ],
+      "sha256": "0a588752424ef545110073356e460f1f05cfa9abd216b6f545ed10216cfb5abc",
+      "size": 108000,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedBlack"
+      ],
+      "sha256": "6de2abbf69afdf242908eb390f4b481ff6e1408118cd09f6629dbc8745aaf4b0",
+      "size": 113816,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedBold"
+      ],
+      "sha256": "e5c1f9d5ec4624174d0ef3b5618f0a71b2f2f4fcfd2619342d5c40261bfbf22b",
+      "size": 114052,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedExtraBold"
+      ],
+      "sha256": "3dee10b836287695a488b83698712a4a47524a781d71e5cb436c0f2686cbebbe",
+      "size": 112532,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedExtraLight"
+      ],
+      "sha256": "2156cca57b22f05d6263f7d8341631b1397b5bc08dd983080d8b3ceb610fa8d7",
+      "size": 99916,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedLight"
+      ],
+      "sha256": "c5d0ef970649fb62f037636d3a5e51c66e67e6bb4161ab76504240c08630c196",
+      "size": 100488,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedMedium"
+      ],
+      "sha256": "8d487bdc45d057dbaa05462d859d160640fdd0e0cf57e136b298014c75af3b77",
+      "size": 108960,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedSemiBold"
+      ],
+      "sha256": "bd5b24acad9064b39ccdd0cf4b5e6b253ab4f503e0cac31af95ad9cbab5723af",
+      "size": 111276,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedThin"
+      ],
+      "sha256": "057d47f0959ac21a8ff227a0fd372b88346d155a34ff4163ea5ff1433bf14747",
+      "size": 100480,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Thin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Thin"
+      ],
+      "sha256": "bdf16245fcf9834b2011ebda9deb9e4276d152eb4f3adf350d66adf50552e63b",
+      "size": 101364,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Black.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Black"
+      ],
+      "sha256": "986c4182e55eaa93d0b1a9a76736ca153ba3b505a48f1e755a4e72785f74ff30",
+      "size": 71852,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Bold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Bold"
+      ],
+      "sha256": "cca6b51015bbe27582e80dc971e284e8cc41d015ec67b89d6b49cda3ca12992f",
+      "size": 72172,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Condensed.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Condensed"
+      ],
+      "sha256": "00ac158b2a03e6c80580800a34764575d38f2f583e5e2e2a1808bb89f2001e9c",
+      "size": 72052,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedBlack"
+      ],
+      "sha256": "110998bddc5f9c103c563a815a6a655d444b27a63536aa7472042f9fe81b5b01",
+      "size": 70860,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedBold"
+      ],
+      "sha256": "a9515a98557e597520b42b762695236719d6acd9b4eef940ef318c880b01abf3",
+      "size": 72192,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedExtraBold"
+      ],
+      "sha256": "76c64579aebe717cfe0e518ac839874c600f9231da8b663e18a5acb0ce2474cd",
+      "size": 71016,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedExtraLight"
+      ],
+      "sha256": "495c2537715868e824e30526fe9d7152991497d4ec12da91c316f8020b495b7d",
+      "size": 73528,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedLight"
+      ],
+      "sha256": "8ba213796bb64058ffd36ef37cbac5c2dedbb2901be9bedc7ef70f83905cc5b9",
+      "size": 72392,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedMedium"
+      ],
+      "sha256": "603f233776ce1baf947572b5e500deecdd5706d4bbd1c68d77ea746388835191",
+      "size": 71656,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedSemiBold"
+      ],
+      "sha256": "c3541d914a213e6a05b95255a4517a22e767067d73bfc2564736d247d9bc3341",
+      "size": 71704,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedThin"
+      ],
+      "sha256": "aa51ec289527142ae77dd55b34ec4ab598915ffe280d3969bc823af72cff0cbc",
+      "size": 74144,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraBold"
+      ],
+      "sha256": "f3b16a0520aaf182d985e48db677445a00cb9e6cf0130ee0e12f8906f36515ac",
+      "size": 71564,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensed"
+      ],
+      "sha256": "931c3f19d421dc96b11ca94ae0fd7fa9f3bc164cccb9a9a3795aa02a779defdf",
+      "size": 71940,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedBlack"
+      ],
+      "sha256": "6f8fda855b8be5f9c9e895560b331a11469062ff264a6b4181950c42666fd1a9",
+      "size": 70836,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedBold"
+      ],
+      "sha256": "b299c75283be1b3865d45aee1569114a7d96a941edda5ade1113e9af6e4e4bb0",
+      "size": 72220,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedExtraBold"
+      ],
+      "sha256": "c6b3196bcd82e091958eca5650e0776af85cf9598eaffd78dc73e214842475b7",
+      "size": 71276,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedExtraLight"
+      ],
+      "sha256": "d3607b2d31e41f61e585d8990474a84ddbf384356f458c9a2ee69614dc333de1",
+      "size": 73440,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedLight"
+      ],
+      "sha256": "755e3a62352abfafd2df3c982c25fed9c4eabe7e0865304d4e5e4d0400fa0b3c",
+      "size": 72416,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedMedium"
+      ],
+      "sha256": "aa3a63c57188052dcd7b284e4a35ba4fb63ed0091e992054a661f95005a9cd93",
+      "size": 71564,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedSemiBold"
+      ],
+      "sha256": "48e7dd298e4e52184e599f10ef5dbc6b93f4344f2c3d74714d80dcbb331048d6",
+      "size": 71768,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedThin"
+      ],
+      "sha256": "0b5562eae965ef30b31bf50747cffabe9536c61379bb65b8683add35709a2257",
+      "size": 74344,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraLight"
+      ],
+      "sha256": "e32927cabea5c6a3533f7bcd486f9a3db272d4ea858ad260275a94592ab2afda",
+      "size": 74484,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Light.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Light"
+      ],
+      "sha256": "f533a13c5473435323b158464133775e48706f8f54454f3a8acc5a27d2f36b14",
+      "size": 73632,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Medium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Medium"
+      ],
+      "sha256": "ca2567f3d81e53cb2ba586b799b5d2593ef4d8e03a1ed461f885a40663827491",
+      "size": 73092,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Regular.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Regular"
+      ],
+      "sha256": "040b8e6eba8fa89030254d58662539e0424c6328f7ae86d3d8dbd3722360f401",
+      "size": 73468,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiBold"
+      ],
+      "sha256": "bd4ec84e2638ad5fefbc74d4f8d75ecf74ebd24d508c2cf2aa4e45af3041d910",
+      "size": 72716,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensed"
+      ],
+      "sha256": "8fa1c74f89f7c3f380f5f75b6d5053522e9d6c2052611d4f7c18511824638ac3",
+      "size": 72676,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedBlack"
+      ],
+      "sha256": "5735ace56d7dde7cefeb823a41447a6484c5cc619929e96fe9c969579c53aac6",
+      "size": 71228,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedBold"
+      ],
+      "sha256": "e05f43e380665e00ca08360f06651e90cc607e5b1eceffcb8d22ab5e76b281e7",
+      "size": 72100,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedExtraBold"
+      ],
+      "sha256": "0b4917e1c89a61fd273eb51228a971450636b51ad472807ce723df3149262adc",
+      "size": 71216,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedExtraLight"
+      ],
+      "sha256": "a5f5fefb80c29f41e82c0761f9578a609f7fa4b0d7cb4fdb413249b1b5299f17",
+      "size": 74044,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedLight"
+      ],
+      "sha256": "50286dcd710e0639ca9f373b3ff0dcd6e2524e760512d3577dbc29d669c247c2",
+      "size": 72956,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedMedium"
+      ],
+      "sha256": "f5680bab46ee6c5c10942c54fbf6d2533b9bbeda83b631f2e44ce1a1bbec1c19",
+      "size": 72244,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedSemiBold"
+      ],
+      "sha256": "dfba99403557968946cdbdc3cd4bd615d7536456b77896c07b52476d6da44791",
+      "size": 72072,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedThin"
+      ],
+      "sha256": "85a955b96fea2e545210b5719c4247e0744dcc4b8b3a04a895286c834b5c29e6",
+      "size": 74552,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMalayalamUI/NotoSansMalayalamUI-Thin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Thin"
+      ],
+      "sha256": "84d31cca544601a4804974777779ca1f4981f8005946ee9311bda01ace9b9a5b",
+      "size": 75280,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Black.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Black"
+      ],
+      "sha256": "90c0ae657f42c1a1aeb7dd4c623bb864da3ce38f0aa53914258baa416e9edcae",
+      "size": 116072,
       "style": "normal",
       "weight": 900
     },
@@ -23,12 +1013,12 @@
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
       "fstype": 0,
-      "path": "fonts/unicode/Noto-Sans-Malayalam-UI/NotoSansMalayalamUI-Bold.ttf",
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Bold.ttf",
       "postscript": [
         "NotoSansMalayalamUI-Bold"
       ],
-      "sha256": "c4ca0777b23139262a1f77e608a68c541db082be7f0405e8a449bbb812dedb2d",
-      "size": 118264,
+      "sha256": "60533343d04e680c2eb0ce54860143e2c739742c685eedffc556a4a6a5b1fdac",
+      "size": 115852,
       "style": "normal",
       "weight": 700
     },
@@ -36,12 +1026,138 @@
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
       "fstype": 0,
-      "path": "fonts/unicode/Noto-Sans-Malayalam-UI/NotoSansMalayalamUI-ExtraBold.ttf",
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Condensed.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Condensed"
+      ],
+      "sha256": "56e6beed9dcc95fb41d15144080a7d82fe05f2c852bbdd7ef8de3186f6b146d6",
+      "size": 131060,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedBlack"
+      ],
+      "sha256": "9234f3dd7cd74ec120094b13bab9b4bf82c942050181274b06219f56279d5216",
+      "size": 115168,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedBold"
+      ],
+      "sha256": "1d2e6ef0104d2867d3d9f98b2c5a7ce66dca12f7224d8836436df54f0e2314fe",
+      "size": 114856,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedExtraBold"
+      ],
+      "sha256": "9c1ad53aa61bf144453e96747d79566298da537bf6db6d3d99382246aca9f721",
+      "size": 114024,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedExtraLight"
+      ],
+      "sha256": "58388cc1f84d802fae72926c97c9996b5a56bc83c798f5971ce3b70f25fd8a8e",
+      "size": 100692,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedLight"
+      ],
+      "sha256": "db3366257143d5cc78a3b6c33ebb474c8d297ecf616ee57c26fbfdc7467923d5",
+      "size": 101500,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedMedium"
+      ],
+      "sha256": "5f207a9b9bea6b87222bcf4fbcd084713c5c419f325a288cc7ebf6d7addea6b8",
+      "size": 110308,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedSemiBold"
+      ],
+      "sha256": "571b82afb8ce3b0e8f71f479fe37fd5899329d3ffa208a80c0a5b4f28dc3f8c7",
+      "size": 112080,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedThin"
+      ],
+      "sha256": "8a40158f40d303e789c763c933903c13d48c847685b439bbe4fa6d175fe37ce4",
+      "size": 103320,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraBold.ttf",
       "postscript": [
         "NotoSansMalayalamUI-ExtraBold"
       ],
-      "sha256": "e8a3ae936f5156722974859ab37f7671d38f75d96787d568aa86292c5dc8b54c",
-      "size": 117052,
+      "sha256": "312e385a2dfcd4ea0632e1b4b7b3e75dc04b103727e5e354edb033a141c9e60a",
+      "size": 114728,
       "style": "normal",
       "weight": 800
     },
@@ -49,12 +1165,138 @@
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
       "fstype": 0,
-      "path": "fonts/unicode/Noto-Sans-Malayalam-UI/NotoSansMalayalamUI-ExtraLight.ttf",
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensed"
+      ],
+      "sha256": "21d73dfe5e5f5441f695d087a2529d187e31b1f7cd28b2bf25b74cc7b26cac3d",
+      "size": 130876,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedBlack"
+      ],
+      "sha256": "f73e925627dd7ca349f88c62500e181111d7a56fe0b0af32817af15b7c5b60b8",
+      "size": 114400,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedBold"
+      ],
+      "sha256": "82d09a6c7d50072118f223bf0dc92ccef125d8ea4a3f6f814490f17c4d0aa5e8",
+      "size": 113464,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedExtraBold"
+      ],
+      "sha256": "846038ddddd300c34e9390abe0fc712f21a8cfc679edb71aee75e7694b38ae1e",
+      "size": 114256,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedExtraLight"
+      ],
+      "sha256": "30223138b1e7740c2c46e4f537958eba30f534df94d14f36786712f0ef7e2a9b",
+      "size": 101516,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedLight"
+      ],
+      "sha256": "c2371b1e2f57e30aa3d90e49b7fb8f9bda910f66c1221df1c2fc4e94cea99b7a",
+      "size": 101588,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedMedium"
+      ],
+      "sha256": "c3d07462403e7c9d9f2cbc4dc1ac5ab93da1a6fdf8dc09f65732f9ed6168009c",
+      "size": 109420,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedSemiBold"
+      ],
+      "sha256": "204712688f0ca465464dfce14968513d9c2f2234ad81ca2cd0162cec33543262",
+      "size": 111668,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedThin"
+      ],
+      "sha256": "b979982991f313642917f6b1f2bb3e5c0cfc4d76e102b4b47975f346428ced4d",
+      "size": 105280,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraLight.ttf",
       "postscript": [
         "NotoSansMalayalamUI-ExtraLight"
       ],
-      "sha256": "5c811532798e2b74a66873c8a5a88a7ce9101f9a674b689e69353cc7d3820cf1",
-      "size": 105244,
+      "sha256": "0682302e4bfbeeb7121d48dc1a8c7e83ef0fe33ab23c4b090f739555dbe9bacd",
+      "size": 102780,
       "style": "normal",
       "weight": 200
     },
@@ -62,12 +1304,12 @@
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
       "fstype": 0,
-      "path": "fonts/unicode/Noto-Sans-Malayalam-UI/NotoSansMalayalamUI-Light.ttf",
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Light.ttf",
       "postscript": [
         "NotoSansMalayalamUI-Light"
       ],
-      "sha256": "7042b8230cf2c773be531ee3bdfee67638afce30a8d283eddf878b7da53ce8ce",
-      "size": 106488,
+      "sha256": "c61bf0579b50d766b7ec63f2648fd5346b0a4854b1c22b53984166554e4d1b45",
+      "size": 104000,
       "style": "normal",
       "weight": 300
     },
@@ -75,12 +1317,12 @@
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
       "fstype": 0,
-      "path": "fonts/unicode/Noto-Sans-Malayalam-UI/NotoSansMalayalamUI-Medium.ttf",
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Medium.ttf",
       "postscript": [
         "NotoSansMalayalamUI-Medium"
       ],
-      "sha256": "15ce7a4157790c6a8318ac04c8829502ea478953db108a5c9aab3c27fbe6a8c9",
-      "size": 114692,
+      "sha256": "9b8e5d328e39e75ddc51cf2a55fe912c9e1338487e9c9cb0307b7ce7d9b86ac9",
+      "size": 112116,
       "style": "normal",
       "weight": 500
     },
@@ -88,12 +1330,12 @@
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
       "fstype": 0,
-      "path": "fonts/unicode/Noto-Sans-Malayalam-UI/NotoSansMalayalamUI-Regular.ttf",
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Regular.ttf",
       "postscript": [
         "NotoSansMalayalamUI-Regular"
       ],
-      "sha256": "035011757d268479cb5119b8ab0f5be3c4d0a0454b04aba0268010faba5b6279",
-      "size": 113092,
+      "sha256": "975c3ee73d00af9c623cd0c467bce5bf746807abb5ab7abdef7796a0480269df",
+      "size": 110492,
       "style": "normal",
       "weight": 400
     },
@@ -101,12 +1343,12 @@
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
       "fstype": 0,
-      "path": "fonts/unicode/Noto-Sans-Malayalam-UI/NotoSansMalayalamUI-SemiBold.ttf",
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiBold.ttf",
       "postscript": [
         "NotoSansMalayalamUI-SemiBold"
       ],
-      "sha256": "4bd400b3ecb638d1b573c05acb76305b86f71b92ed6cf44a9fb84d6631177707",
-      "size": 116228,
+      "sha256": "6bee325cbb7f54e3e2cc3d97175fe212c9883cde200bbec061f8ee9f768eb9d8",
+      "size": 113868,
       "style": "normal",
       "weight": 600
     },
@@ -114,26 +1356,1465 @@
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
       "fstype": 0,
-      "path": "fonts/unicode/Noto-Sans-Malayalam-UI/NotoSansMalayalamUI-Thin.ttf",
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensed"
+      ],
+      "sha256": "8816346c9c6257580cad08d3fc3585480cb82cfd037595d1b4f71edb03c8ddd2",
+      "size": 110236,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedBlack"
+      ],
+      "sha256": "229ba7c5bee549e08e80a30f85ea9bb03775f83daeb312be9a1c7551ff1e4ebd",
+      "size": 115976,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedBold"
+      ],
+      "sha256": "55e1e3916b0e319f4a1623bfd196a9c6f864955e17bc7c87f22284c7e67775f1",
+      "size": 115864,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedExtraBold"
+      ],
+      "sha256": "16c73dbaf90c0956c953a3164f89d33312d9a63e087d91f2e48586f889176a52",
+      "size": 114344,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedExtraLight"
+      ],
+      "sha256": "8df2220a794847ccb5a6dbe1a02c4f7bda547367f3bdf77035c7d9809ff370e6",
+      "size": 101920,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedLight"
+      ],
+      "sha256": "1aab4ebe5613e09958e2b554808ffe2fe8b656aba7be7fdf911b9b1890687f89",
+      "size": 102484,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedMedium"
+      ],
+      "sha256": "b78b31821a8e98548b109bf47df8ec2175fdd72cc5d4a9eb1d00c86b33c4ff85",
+      "size": 111544,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedSemiBold"
+      ],
+      "sha256": "fb8b82cf4b63cf5a26049008195ad0fa1c8d6e76aca8f72efa20e01c22cd112b",
+      "size": 113676,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedThin"
+      ],
+      "sha256": "c3673031870c3cecd785a6cbdd0d717ad9a1b039b18cb8bfdd53c9f56701b8cc",
+      "size": 102480,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Thin.ttf",
       "postscript": [
         "NotoSansMalayalamUI-Thin"
       ],
-      "sha256": "1cce5f1ec9f8e561c65ad62d0ffffc0eadba8eb99b0d5d2a1cf0afab4dd496c8",
-      "size": 105904,
+      "sha256": "c0d7f38added5ac47247f91c00fb4b512ab6d5ccc0c2d35f9c82d6abeb53fb78",
+      "size": 103372,
       "style": "normal",
       "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-Black.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-Black"
+      ],
+      "sha256": "7d193967fec05b83bc66243cf1e96ab44dfed452217cea8ca361f93dbfde8e54",
+      "size": 47808,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-Bold.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-Bold"
+      ],
+      "sha256": "8ffa17e12e38eea314fece9adc7dbaf7d2721ead0d0293090f30d621fe6ae702",
+      "size": 48596,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-Condensed.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-Condensed"
+      ],
+      "sha256": "1a8f0a12905ababd02e650f1cc72afebc21ca3e2f3d6bce91e6a5a7114bd1966",
+      "size": 53368,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedBlack.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedBlack"
+      ],
+      "sha256": "cd9b3c38edb617bfa23cc93a2ae4b98aba14cea4ed926da150238852ea52170c",
+      "size": 53848,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedBold.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedBold"
+      ],
+      "sha256": "801b5fbac16eedf0a47dadec872ebe4ef93bedcc363a210d9a933e3d986d9f5f",
+      "size": 55256,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedExtraBold"
+      ],
+      "sha256": "98ac1e3b45df58a6bc83880aac5c7edbe09360ae5a03ea02dc44830a6f3ac297",
+      "size": 55616,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedExtraLight"
+      ],
+      "sha256": "06088974fa54aff97eaa5902f30abfd112b031f96c7850d4a2bdaae191775636",
+      "size": 54244,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedLight.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedLight"
+      ],
+      "sha256": "3c9108ef297bfd0e2f536e61b1e43a12e7be046981b6fed5df7f5d9bba18a1e6",
+      "size": 53956,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedMedium.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedMedium"
+      ],
+      "sha256": "a3ccdf59b29e0c43023b72f705d26d41c141bebf23ebb321f31f9edb5f358add",
+      "size": 54740,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedSemiBold"
+      ],
+      "sha256": "1ae015f94b1eb4e29bbe98944775c133c0c561d67e6e7205e0ef9b926ab037ca",
+      "size": 54648,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedThin.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedThin"
+      ],
+      "sha256": "bdfb82a84a7f5a81ac770ae445736e6fab636a4ab0dd7b7f3578fee0d59a74df",
+      "size": 52928,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraBold.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraBold"
+      ],
+      "sha256": "dde6f313faeacce363eb53676ba5c68832a6f2e0f72ca4b6e62d4a80db907e67",
+      "size": 54184,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensed.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensed"
+      ],
+      "sha256": "4ffaee79221bec0c114f711330f690fac8eef08eac6c89a68180776c4af2196a",
+      "size": 47468,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedBlack.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedBlack"
+      ],
+      "sha256": "ac826e6ab59039c3999435641fa20b6984c097eb92582d4ba2445dc499d2ffc6",
+      "size": 47960,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedBold.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedBold"
+      ],
+      "sha256": "192f0c7d1d660658553a48f7d87b19a4249e23538e45fce44f0cddab9e2df217",
+      "size": 55828,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedExtraBold"
+      ],
+      "sha256": "843b1f5f82cf9eb86bf17ce211b8b3a76b737ededd40d7d9ef06416e8574ef89",
+      "size": 55432,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedExtraLight"
+      ],
+      "sha256": "dc00dc35ccae49fb452b019b263c3c0bd4c59825a91a5cbad28cb6e5fa77fd30",
+      "size": 52592,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedLight.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedLight"
+      ],
+      "sha256": "74608fb4f85581d0fa3c5c11ec7210ff7afa7b2f0e65a230d4ec13fbf09e3cf9",
+      "size": 51332,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedMedium.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedMedium"
+      ],
+      "sha256": "08ab9a8a46b3b83a9172a044705491b69fdcb4e5c7e8ee27d4252769d17d8d43",
+      "size": 54728,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedSemiBold"
+      ],
+      "sha256": "5ac7e375aa87e1801701d09a3acbb259197b370cc4c3a1d3007acf3f9ac08496",
+      "size": 55852,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedThin.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedThin"
+      ],
+      "sha256": "d6a2ece4cb23482397dd52d8aaaf4b03986ae52969c090ad19f145e1d9bc8ff8",
+      "size": 46608,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraLight.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraLight"
+      ],
+      "sha256": "a04d43163b687d591878827d8f63349cb36037cebf6bd0f4779fbb09a68f72b4",
+      "size": 53936,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-Light.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-Light"
+      ],
+      "sha256": "2f2d704bcd239c1fc3652696e374520cadf538a152647d4dbdb3acce029e9509",
+      "size": 52160,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-Medium.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-Medium"
+      ],
+      "sha256": "b7d7a79a4448a6bc3a3249bceafd4cad985a8f81bd686c7b85e9b7e179c23099",
+      "size": 54252,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-Regular.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-Regular"
+      ],
+      "sha256": "0d87232a5438fe5e696bfe805369b4fb6d9a2cf0c197a24990434e2b0756d1e5",
+      "size": 48664,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiBold.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiBold"
+      ],
+      "sha256": "838333adfc4d2039e7f567de3f45404c4ffed9d8eda800d086ea313cda842205",
+      "size": 54340,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensed.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensed"
+      ],
+      "sha256": "8cc41b84882f56212a557b0ec0d65066f68d28b38781354f86da97dcd99eaa8e",
+      "size": 53696,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedBlack.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedBlack"
+      ],
+      "sha256": "f9af09ee3a94a878fd0094a51bc983a3ebe6026d3812cbc941f5810b0559432e",
+      "size": 54040,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedBold.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedBold"
+      ],
+      "sha256": "0f2a3d7cd0edfc56be40b9b878c991310dbf98ecb62f0bf658294f4a051a71ae",
+      "size": 55556,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedExtraBold"
+      ],
+      "sha256": "18e30ff5f35eb167c297f61dc3364f1d307ba3bcb3f694004cdba7045efb0470",
+      "size": 55604,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedExtraLight"
+      ],
+      "sha256": "4f28937c7e89ad358d46d031ea39ddc3ea6dc9bcaffb39a2789849bc54d19213",
+      "size": 53636,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedLight.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedLight"
+      ],
+      "sha256": "3afd904af04be32a8e2d892fa2bf521152b94a503c90e3442e586b388d86076e",
+      "size": 54080,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedMedium.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedMedium"
+      ],
+      "sha256": "c50b9099958e1d4b8209608e1b1d84a7cc73654402a46139e4ad9f569f3de7b1",
+      "size": 55300,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedSemiBold"
+      ],
+      "sha256": "92a6945115172842343a5f4a41b439514358b9ff10908c7fe4a0904fbac1e572",
+      "size": 55568,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedThin.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedThin"
+      ],
+      "sha256": "61a0c03b264c5994c9917faf56e8d499ccb654a33f9584dbc711674100a90169",
+      "size": 52704,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMalayalamUI/NotoSansMalayalamUI-Thin.otf",
+      "postscript": [
+        "NotoSansMalayalamUI-Thin"
+      ],
+      "sha256": "307abfe487a1761075f7fe6a070568877b3f2b98d8c3c7c1ca65dcb3edf69dc1",
+      "size": 46600,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansMalayalamUI-VF.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Regular"
+      ],
+      "sha256": "268f6daa686ba6571c12cba36cfbda1b464cf5402ecc36dcb5755fff83e1d7ca",
+      "size": 137588,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Black.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Black"
+      ],
+      "sha256": "c2fc9947ecb6cfe3d4ffa2ce077acfc6e05640f60a85d3ebba5005528a779b28",
+      "size": 73304,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Bold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Bold"
+      ],
+      "sha256": "a4fca4a65ff4d8d29716892b007af4d246c5a9e57b5f68d2e06c7b4bd00b66f0",
+      "size": 73600,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Condensed.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Condensed"
+      ],
+      "sha256": "65e614372adb53978b6d0f7ea741003435f44063e7b03003a7474af1d79e8fa4",
+      "size": 73496,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedBlack"
+      ],
+      "sha256": "1621058d7eb469847c97251b315993a01539396ff5779928bc1478a2cfeb2d75",
+      "size": 72264,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedBold"
+      ],
+      "sha256": "adfae8c578cbdf329ac28a487cab80a4146c710f1bed3dd37258a5ec86df60ac",
+      "size": 73620,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedExtraBold"
+      ],
+      "sha256": "7f9ba54510c7ab0a1fd3276141066e15ca67f9b68710de8764ec04f2b30e7561",
+      "size": 72424,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedExtraLight"
+      ],
+      "sha256": "ad25284ed298ae752b4ccc65f2a4128a488f620bc9fd27cf7ec6c39df0f62a0d",
+      "size": 74996,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedLight"
+      ],
+      "sha256": "a1ffc2d4a5af9b619408475cdeb68eef6db4fec2a775072c2eff033a3930d6f9",
+      "size": 73848,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedMedium"
+      ],
+      "sha256": "c80177fcba43fc22db4aa5474a16b8215960458c3ebf656f7a9423555d79a2cf",
+      "size": 73096,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedSemiBold"
+      ],
+      "sha256": "c25ede5b4ebf30af8fdf8d300260aca10236d8071bb81b44e6bbea7420707bff",
+      "size": 73144,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-CondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-CondensedThin"
+      ],
+      "sha256": "e236729fee0c4d1df759471d43ba827292d8c4ac1b1ff455ed83cc53123d76c2",
+      "size": 75616,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraBold"
+      ],
+      "sha256": "68173f65c65f7a08112fd417cd8488217c7fe17cd7332a8ea7d913703cc73936",
+      "size": 72988,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensed"
+      ],
+      "sha256": "6626208a65d5c98866c4a77a857acb7d0d5be6f83ebeb312212db56cca5d752e",
+      "size": 73388,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedBlack"
+      ],
+      "sha256": "ae71788b7e49836d45ddb19027e3f9e172d2eb3e3d2966138d7bb1ca72afb29e",
+      "size": 72248,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedBold"
+      ],
+      "sha256": "6297c3ba2db11b1752275700348d1b71f258efd31381cb26cdbf00709d4b35fc",
+      "size": 73688,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedExtraBold"
+      ],
+      "sha256": "ad7dfb13489b5924090fb037065ff0e4909d970845b96915aff2f22921ee4a4c",
+      "size": 72708,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedExtraLight"
+      ],
+      "sha256": "2027f60c068c5869604b1e0c031567028ebba7253438513f5a99868a838d804c",
+      "size": 74904,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedLight"
+      ],
+      "sha256": "adf159f23ee134c29c97ca71f08e81e3e0274a007d5a5b3854d2146b26757ac6",
+      "size": 73864,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedMedium"
+      ],
+      "sha256": "09d81a2c43f6e004754b665ffbd6dd12e6d3fe4e11e7382ba451c90b1ec3fa8e",
+      "size": 72992,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedSemiBold"
+      ],
+      "sha256": "c391cfa2a00bee904275ecf31d683c2930b44725b23b0609e60e221ac02e1625",
+      "size": 73228,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraCondensedThin"
+      ],
+      "sha256": "7515bc12d87a74d8b64e88356a3d44ed095c2be9bcf606f736237018228c2f30",
+      "size": 75820,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-ExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-ExtraLight"
+      ],
+      "sha256": "1a827c4259fa94323ab0547a2a068bcde6d9a40e041dd96c8d022141075a49de",
+      "size": 75992,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Light.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Light"
+      ],
+      "sha256": "51475dfa63a3b12bc2ca44c8271f5e289b1982f32ec4f5d200f93e777dbe9880",
+      "size": 75104,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Medium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Medium"
+      ],
+      "sha256": "8d9c33406a41e0b0617b401e62bc1ec2fce574442910c5ffe49f7e7166a9360c",
+      "size": 74576,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Regular.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Regular"
+      ],
+      "sha256": "9b964a4e1a038d06535807e9cfd29459780472a0e2d41ed3517a16ca4177e7bc",
+      "size": 74952,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiBold"
+      ],
+      "sha256": "f8be25833cdbbc1d619adc0bd3052b97b711a31a7e209cccbaf42ec26649b660",
+      "size": 74192,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensed"
+      ],
+      "sha256": "fcd8d9320a7fd021f34649d458cedf37a9a900954ea64efd6369a9a24d3292e4",
+      "size": 74164,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedBlack"
+      ],
+      "sha256": "fbc65a43afa3a435d6b1c6fd534342fa1cdf8ce9001c8ce9487ebb80fd71e424",
+      "size": 72644,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedBold"
+      ],
+      "sha256": "6fbdd57cee80db7ee92063c8c4117e5da5b349793bb767e9b04a20ae2e4625d7",
+      "size": 73532,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedExtraBold"
+      ],
+      "sha256": "a984cf9b62c7ed398378e41ef6d3811fdf6c25fb468f9e24458d7a4537eac3ca",
+      "size": 72632,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedExtraLight"
+      ],
+      "sha256": "e0de49808b5bf8e5465af5c7bc79fd294ab527fc19c21e9bf53129f7c50952b0",
+      "size": 75500,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedLight"
+      ],
+      "sha256": "257f663370e4f4b91ac1fd8dd46998d1ccfcb3a83155c849478b702ed7ec735a",
+      "size": 74416,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedMedium"
+      ],
+      "sha256": "9e0376ac8125f43cf9d2e123c0b08a0d5dea0b54ea7ef2b063fe46ca7387594c",
+      "size": 73704,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedSemiBold"
+      ],
+      "sha256": "b30208b7965b4d74360700c641660ad0175556328c95b8df98c268013909e895",
+      "size": 73556,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-SemiCondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-SemiCondensedThin"
+      ],
+      "sha256": "59ac818fe92d31fd2370a86e1343ece2d6f2303f37b5bd3c15532e322583d71d",
+      "size": 76024,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMalayalamUI/NotoSansMalayalamUI-Thin.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Thin"
+      ],
+      "sha256": "9313e36a47817510f66ee2d78002b8a8b9458b9c3b1727d8bf656b7d4d36deaf",
+      "size": 76752,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 62.5,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a832",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 100
+          },
+          "name": "SemiCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 200
+          },
+          "name": "SemiCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 300
+          },
+          "name": "SemiCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 400
+          },
+          "name": "SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 500
+          },
+          "name": "SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 600
+          },
+          "name": "SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 700
+          },
+          "name": "SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 800
+          },
+          "name": "SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 900
+          },
+          "name": "SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 100
+          },
+          "name": "ExtraCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 200
+          },
+          "name": "ExtraCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 300
+          },
+          "name": "ExtraCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 400
+          },
+          "name": "ExtraCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 500
+          },
+          "name": "ExtraCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 600
+          },
+          "name": "ExtraCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 700
+          },
+          "name": "ExtraCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 800
+          },
+          "name": "ExtraCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 900
+          },
+          "name": "ExtraCondensed Black"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansMalayalamUI-VF.ttf",
+      "postscript": [
+        "NotoSansMalayalamUI-Regular"
+      ],
+      "sha256": "6980d9e69af585a3346e21cdaf2e20fcbd292e24db043da679ddf2bf2acb884c",
+      "size": 394848,
+      "style": "normal",
+      "weight": 400
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
-      "path": "fonts/unicode/Noto-Sans-Malayalam-UI/OFL.txt",
-      "sha256": "1df18163a0bf60f02131401ba1609df90051f40c4047684dda1c8a2e9586f7f2",
-      "size": 4385
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-      "id14": "https://scripts.sil.org/OFL"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
     "spdx": "OFL-1.1"
   },
@@ -144,21 +2825,18 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "allowlist expects MIT, found OFL-1.1",
-    "reasons": [
-      "license-mismatch"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "noto-sans-malayalam-ui",
   "upstream": {
-    "allowlist": "dexters-hub-kalkandam",
-    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/Dexters-Hub/kalkandam"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "2.104; ttfautohint (v1.8.4.7-5d5b)"
+  "version": "2.000; ttfautohint (v1.8.2)"
 }

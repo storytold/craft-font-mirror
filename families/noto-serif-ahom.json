@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Serif Ahom",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11700-1171a,1171d-1172b,11730-1173f",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSerifAhom/NotoSerifAhom-Regular.ttf",
+      "postscript": [
+        "NotoSerifAhom-Regular"
+      ],
+      "sha256": "18c024a09b1116ebb52fa44107b9ecd8ee2fa4776855003a6df66dda863fd2eb",
+      "size": 19364,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11700-1171a,1171d-1172b,11730-1173f",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSerifAhom/NotoSerifAhom-Regular.ttf",
+      "postscript": [
+        "NotoSerifAhom-Regular"
+      ],
+      "sha256": "635cd17bfcbd37457c98f0f9e70c7a0aa520f7f202a2b267b09f18fe5e80223d",
+      "size": 19512,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11700-1171a,1171d-1172b,11730-1173f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSerifAhom/NotoSerifAhom-Regular.ttf",
+      "postscript": [
+        "NotoSerifAhom-Regular"
+      ],
+      "sha256": "e7e109f1044f118e39b63d2410f7eacc986d0755e9eb484bcffd3ddea3f98db7",
+      "size": 19536,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11700-1171a,1171d-1172b,11730-1173f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSerifAhom/NotoSerifAhom-Regular.otf",
+      "postscript": [
+        "NotoSerifAhom-Regular"
+      ],
+      "sha256": "7f9e0134d87f547f271a2290a438791c9e7c8cea36af6f628eeb38d9a3a72ee6",
+      "size": 14516,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11700-1171a,1171d-1172b,11730-1173f",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSerifAhom/NotoSerifAhom-Regular.ttf",
+      "postscript": [
+        "NotoSerifAhom-Regular"
+      ],
+      "sha256": "c3b4c678b167cb8e35ea839487a6d20175d2921964384ec8700fdd2e260383a6",
+      "size": 19512,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-serif-ahom",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.002"
+}

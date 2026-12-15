@@ -1,0 +1,155 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2026 The Yantar Project Authors (https://github.com/Goryuchnick/yantar)",
+  "designer": "Alexander Pronin",
+  "family": "Yantar",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 3,
+          "min": 0,
+          "tag": "ELSH"
+        },
+        {
+          "max": 700,
+          "min": 300,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,a0-a3,a5,a7-ab,ae-b0,b4,b6-b8,ba-bb,bf-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-131,136-137,139-13e,141-148,150-155,158-15b,15e-161,164-165,16a-16b,16e-17e,218-21b,237,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,401-402,404,406-40b,40e-44f,451-452,454,456-45b,45e-45f,490-493,496-497,49a-49b,4a2-4a3,4ae-4b3,4b6-4b7,4ba-4bb,4d8-4d9,4e2-4e3,4e8-4e9,4ee-4ef,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,20bd,2116,2122,2212",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "ELSH": 2,
+            "wght": 300
+          },
+          "name": "Dot Light"
+        },
+        {
+          "coordinates": {
+            "ELSH": 2,
+            "wght": 400
+          },
+          "name": "Dot"
+        },
+        {
+          "coordinates": {
+            "ELSH": 2,
+            "wght": 700
+          },
+          "name": "Dot Bold"
+        },
+        {
+          "coordinates": {
+            "ELSH": 3,
+            "wght": 300
+          },
+          "name": "Dash Light"
+        },
+        {
+          "coordinates": {
+            "ELSH": 3,
+            "wght": 400
+          },
+          "name": "Dash"
+        },
+        {
+          "coordinates": {
+            "ELSH": 3,
+            "wght": 700
+          },
+          "name": "Dash Bold"
+        },
+        {
+          "coordinates": {
+            "ELSH": 1,
+            "wght": 300
+          },
+          "name": "Rounded Light"
+        },
+        {
+          "coordinates": {
+            "ELSH": 1,
+            "wght": 400
+          },
+          "name": "Rounded"
+        },
+        {
+          "coordinates": {
+            "ELSH": 1,
+            "wght": 700
+          },
+          "name": "Rounded Bold"
+        },
+        {
+          "coordinates": {
+            "ELSH": 0,
+            "wght": 300
+          },
+          "name": "Square Light"
+        },
+        {
+          "coordinates": {
+            "ELSH": 0,
+            "wght": 400
+          },
+          "name": "Square"
+        },
+        {
+          "coordinates": {
+            "ELSH": 0,
+            "wght": 700
+          },
+          "name": "Square Bold"
+        }
+      ],
+      "path": "fonts/variable/Yantar[ELSH,wght].ttf",
+      "postscript": [
+        "Yantar-Regular"
+      ],
+      "sha256": "5538b58acbbe50d248c832a3b853f1924030eea725d52aa1098104f4f93c100c",
+      "size": 63204,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "cd693c602367b17fe55d5abb07bec7e7cde691a48e79957becfca83603921f87",
+      "size": 4386
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/variable/Yantar[ELSH,wght].ttf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "yantar",
+  "upstream": {
+    "allowlist": "goryuchnick-yantar",
+    "commit": "ac5f9a9f30f974342df4320f6df9143993188778",
+    "kind": "git",
+    "tag": "v1.000",
+    "url": "https://github.com/Goryuchnick/yantar"
+  },
+  "version": "1.000"
+}

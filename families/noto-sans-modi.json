@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Modi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200c-200d,25cc,a830-a839,11600-11644,11650-11659",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansModi/NotoSansModi-Regular.ttf",
+      "postscript": [
+        "NotoSansModi-Regular"
+      ],
+      "sha256": "f3dc380407436e67178c8e930c678696fbeaacac90dbc8f763ca2504eb99016c",
+      "size": 42688,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200c-200d,25cc,a830-a839,11600-11644,11650-11659",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansModi/NotoSansModi-Regular.ttf",
+      "postscript": [
+        "NotoSansModi-Regular"
+      ],
+      "sha256": "be1dbe9c189e98ac2df4dc497148b81585865457c8c8f53f1698cc3fac6e0a27",
+      "size": 42688,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200c-200d,25cc,a830-a839,11600-11644,11650-11659",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansModi/NotoSansModi-Regular.ttf",
+      "postscript": [
+        "NotoSansModi-Regular"
+      ],
+      "sha256": "3d40c43b899261f8ff6d73524abc3d442db743d05b738a99fe58f63850159ae0",
+      "size": 42712,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200c-200d,25cc,a830-a839,11600-11644,11650-11659",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansModi/NotoSansModi-Regular.otf",
+      "postscript": [
+        "NotoSansModi-Regular"
+      ],
+      "sha256": "fe61fd48801350068d8b269e6863b547966ec15bef38044042a3eac4ac645780",
+      "size": 29412,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200c-200d,25cc,a830-a839,11600-11644,11650-11659",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansModi/NotoSansModi-Regular.ttf",
+      "postscript": [
+        "NotoSansModi-Regular"
+      ],
+      "sha256": "980f27c1af84e04f1c8f575ce001edff6bcd13421fdeffb29f4a7c9de8ad9337",
+      "size": 42688,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-modi",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

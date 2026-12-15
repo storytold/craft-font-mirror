@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "GSUB math closure test",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "61",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/gsub-math-closure.ttf",
+      "postscript": [],
+      "sha256": "b0b06b48a4a2a667dab8730f12515624cce0b6d070d59d1955f5753a4117b19a",
+      "size": 1024,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/fonts/gsub-math-closure.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "gsub-math-closure-test",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": ""
+}

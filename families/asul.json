@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2011, Mariela Monsalve (marmonsalve@gmail.com), with Reserved Font Name \"Asul\"",
+  "designer": "Mariela Monsalve",
+  "family": "Asul",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-ff,127-129,131-135,137-138,13f-144,152-154,156-159,237,2c6-2c7,2da,2dc,307,3bc,2013-2014,2018-201a,201c-201e,2022,2039-203a,20ac",
+      "fstype": 0,
+      "path": "tests/fonts/Asul-Regular.ttf",
+      "postscript": [
+        "Asul-Regular"
+      ],
+      "sha256": "2bd614af0594c9657cc6f986f602b294d2a903b3a7ce137942a35ac01b6f1f76",
+      "size": 33440,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "size": 11324
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Asul"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tests/fonts/Asul-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "asul",
+  "upstream": {
+    "allowlist": "googlefonts-fontquant",
+    "commit": "f1c9e8fc86a463e91d0affbfb016a45143b154fc",
+    "kind": "git",
+    "tag": "v0.1.5",
+    "url": "https://github.com/googlefonts/fontquant"
+  },
+  "version": "1.002"
+}

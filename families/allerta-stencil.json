@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2009, Matt McInerney <matt@pixelspread.com> with Reserved Font Name Allerta.",
+  "designer": "Matt McInerney",
+  "family": "Allerta Stencil",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-22,24-5d,60-7a,7c,a0-a5,a8,ab,b4,b8,bb,bf-c5,c7-d7,d9-e5,e7-f7,f9-ff,131,141-142,160-161,178,17d-17e,2c6-2c7,2d8-2dd,2013-2014,2018-2019,201c-201d,2039-203a,20ac",
+      "fstype": 0,
+      "path": "tests/fonts/AllertaStencil-Regular.ttf",
+      "postscript": [
+        "AllertaStencil-Regular"
+      ],
+      "sha256": "8c504d1be20768941ab04251a389ad82d5782d647fa1c4029c811dc5bc2abd59",
+      "size": 20260,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "size": 11324
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Allerta"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tests/fonts/AllertaStencil-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "allerta-stencil",
+  "upstream": {
+    "allowlist": "googlefonts-fontquant",
+    "commit": "f1c9e8fc86a463e91d0affbfb016a45143b154fc",
+    "kind": "git",
+    "tag": "v0.1.5",
+    "url": "https://github.com/googlefonts/fontquant"
+  },
+  "version": "1.02"
+}

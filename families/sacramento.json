@@ -1,0 +1,78 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2012 The Sacramento Project Authors (https://github.com/googlefonts/SacramentoFont), with Reserved Font Name \"Sacramento\"",
+  "designer": "Astigmatic (AOETI)",
+  "family": "Sacramento",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-17e,192,1fc-1ff,237,2c6-2c7,2d8-2dd,315,326,3bc,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2202,2212,2215,221a,221e,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/ttf/Sacramento-Regular.ttf",
+      "postscript": [
+        "Sacramento-Regular"
+      ],
+      "sha256": "172e2af53c1b3f6baa4b9fc026096d46821ab3dc98eda4f568a1cb3b8a43dd01",
+      "size": 86620,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-129,12b-17e,192,1fc-1ff,237,2c6-2c7,2d8-2dd,315,3bc,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2202,2212,2215,221a,221e,2248,2260,2264-2265,fb01-fb02",
+      "copyright": "Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved\rFont Name \"Sacramento\"",
+      "fstype": 0,
+      "path": "old/version-1.000/Sacramento-Regular.otf",
+      "postscript": [
+        "Sacramento-Regular"
+      ],
+      "sha256": "1a492014faf46ff23ca48f354255f96002aabec742868e3f78e01b5bbfe1586e",
+      "size": 62932,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "d19192ec2a5663754c6b152ae335dec331964be46a2554a9bfdc877d82bad2fc",
+      "size": 4434
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "cbd3f02301f91d40ea8bcd592152a8a3ea38637c760e20be72f9a0011e155c59",
+      "size": 549
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Sacramento"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "sacramento",
+  "upstream": {
+    "allowlist": "googlefonts-sacramentofont",
+    "commit": "86d34cf5a57af8dfa41c01e32a9529ed6aa499b6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/googlefonts/SacramentoFont"
+  },
+  "version": "1.100"
+}

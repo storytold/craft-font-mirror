@@ -1,0 +1,162 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/).",
+  "designer": "",
+  "family": "Noto Sans CJK JP Regular",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "53a9,53f1",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gsub3/gsub_alternate_substitution.layout-test-retain-gids.53A9,53F1.otf",
+      "postscript": [
+        "NotoSansCJKjp-Regular"
+      ],
+      "sha256": "6eb8cf3c092d1e8f444a15388a5b7eba456cf2591e6b5d6a58cf3ff5c69354a3",
+      "size": 4072,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "53a9",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gsub3/gsub_alternate_substitution.layout-test-retain-gids.53A9.otf",
+      "postscript": [
+        "NotoSansCJKjp-Regular"
+      ],
+      "sha256": "21dd1a632eaff925c4aeb4943039bb49dac59c96408b0e0a9b04fd53f865ce8d",
+      "size": 3644,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "53f1",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gsub3/gsub_alternate_substitution.layout-test-retain-gids.53F1.otf",
+      "postscript": [
+        "NotoSansCJKjp-Regular"
+      ],
+      "sha256": "a975247b47826c7805967617e220d7a88409b4422e183c7d7a107a342406ee14",
+      "size": 2544,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "53a9,53f1,5abe,6062",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gsub3/gsub_alternate_substitution.layout-test-retain-gids.all.otf",
+      "postscript": [
+        "NotoSansCJKjp-Regular"
+      ],
+      "sha256": "8cc4d714f6391e18df0197ed5c9b8eced635d9c1276ad08bce440cff086ce6a9",
+      "size": 6220,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "53a9,53f1",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gsub3/gsub_alternate_substitution.layout-test.53A9,53F1.otf",
+      "postscript": [
+        "NotoSansCJKjp-Regular"
+      ],
+      "sha256": "54b98d514a2c55379bf132a3bd5ff06d3974f5751a785550c1adaab08f6732dd",
+      "size": 3916,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "53a9",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gsub3/gsub_alternate_substitution.layout-test.53A9.otf",
+      "postscript": [
+        "NotoSansCJKjp-Regular"
+      ],
+      "sha256": "cb9342fa4c1a35e5ea6094f4ae6ad996d09642615170f65b6300d9e324965014",
+      "size": 3480,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "53f1",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gsub3/gsub_alternate_substitution.layout-test.53F1.otf",
+      "postscript": [
+        "NotoSansCJKjp-Regular"
+      ],
+      "sha256": "52a6fda1ec5193d74ff33e1b8ed6e01e06980a412b7952e4545bb292b5b73e55",
+      "size": 2352,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "53a9,53f1,5abe,6062",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gsub3/gsub_alternate_substitution.layout-test.all.otf",
+      "postscript": [
+        "NotoSansCJKjp-Regular"
+      ],
+      "sha256": "aa54374bc143f7bb1937dad67e34aac520ebe68ba287fe3208a7e514b2c27274",
+      "size": 6128,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "53a9,53f1,5abe,6062",
+      "fstype": 0,
+      "path": "skera/test-data/fonts/gsub_alternate_substitution.otf",
+      "postscript": [
+        "NotoSansCJKjp-Regular"
+      ],
+      "sha256": "0492491aa0325f876c554d4d66b91365f925ffbe19a03d857ef335c5bff18476",
+      "size": 8448,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Hani",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "noto-sans-cjk-jp-regular",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "1.004;PS 1.004;hotconv 1.0.82;makeotf.lib2.5.63406"
+}

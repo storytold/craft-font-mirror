@@ -1,0 +1,211 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2021 The Hubot Sans Project Authors (https://github.com/github/hubot-sans), with Reserved Font Name \"Hubot\"",
+  "designer": "",
+  "family": "Hubot Sans Condensed ExtraLight",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 125,
+          "min": 75,
+          "tag": "wdth"
+        },
+        {
+          "max": 900,
+          "min": 200,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "21,48",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        }
+      ],
+      "path": "skera/test-data/expected/empty_variation_device/HubotSans-Italic_subset.default.21,48.ttf",
+      "postscript": [
+        "HubotSans-CondensedExtraLightItalic"
+      ],
+      "sha256": "ee544ce7201cd058de43616eea2b9f7d388e0d7dbf77aac785297a6dbf5cd8af",
+      "size": 3664,
+      "style": "italic",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [
+        {
+          "max": 125,
+          "min": 75,
+          "tag": "wdth"
+        },
+        {
+          "max": 900,
+          "min": 200,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "21,48",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        }
+      ],
+      "path": "skera/test-data/fonts/HubotSans-Italic_subset.ttf",
+      "postscript": [
+        "HubotSans-CondensedExtraLightItalic"
+      ],
+      "sha256": "7ccab8be36e72903381b41bccf743061020a5c888c73357cb7b5855937c9d4c3",
+      "size": 3680,
+      "style": "italic",
+      "weight": 200,
+      "width": 75
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Hubot"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "hubot-sans-condensed-extralight",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "2.000"
+}

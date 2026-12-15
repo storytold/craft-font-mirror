@@ -1,0 +1,60 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved\rFont Name \"Marcellus\"",
+  "designer": "Astigmatic (AOETI)",
+  "family": "Marcellus",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17e,192,1fc-1ff,237,2c6-2c7,2d8-2dd,3bc,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2202,2212,2215,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "tests/fonts/Marcellus-Regular.ttf",
+      "postscript": [
+        "Marcellus-Regular"
+      ],
+      "sha256": "1cf0cd10b17d35e852729962cc1ffaffed94514895972458345e2df34abb2f81",
+      "size": 46004,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "size": 11324
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License,\rVersion 1.1. This license is available with a FAQ at:\rhttp://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tests/fonts/Marcellus-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "marcellus",
+  "upstream": {
+    "allowlist": "googlefonts-fontquant",
+    "commit": "f1c9e8fc86a463e91d0affbfb016a45143b154fc",
+    "kind": "git",
+    "tag": "v0.1.5",
+    "url": "https://github.com/googlefonts/fontquant"
+  },
+  "version": "1.000"
+}

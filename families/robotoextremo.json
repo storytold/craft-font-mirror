@@ -1,0 +1,71 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2011, 2017 Google Inc. All Rights Reserved.",
+  "designer": "Berlow after Robertson",
+  "family": "RobotoExtremo",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 125,
+          "min": 75,
+          "tag": "wdth"
+        },
+        {
+          "max": 144,
+          "min": 8,
+          "tag": "opsz"
+        }
+      ],
+      "cmap": "20-7e",
+      "fstype": 0,
+      "path": "docs/assets/fonts/RobotoExtremo-VF.ttf",
+      "postscript": [
+        "RobotoExtremo-Regular"
+      ],
+      "sha256": "0b24a10ac2ee812a1ea978f50410f2da39876cd4c8c528dd9e7668b4176d1ea1",
+      "size": 91560,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "robotoextremo",
+  "upstream": {
+    "allowlist": "googlefonts-fluid",
+    "commit": "ad7fc960779f0bcb3a905ec3c7e8f2a3041098de",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/googlefonts/fluid"
+  },
+  "version": "2.136"
+}

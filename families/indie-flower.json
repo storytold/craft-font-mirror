@@ -1,0 +1,92 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2010 The Indie Flower Authors (kimberlygeswein.com)",
+  "designer": "Kimberly Geswein",
+  "family": "Indie Flower",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-131,134-17e,18f,192,1a0-1a1,1af-1b0,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/IndieFlower-Regular.otf",
+      "postscript": [
+        "IndieFlower-Regular"
+      ],
+      "sha256": "678695103d98ac3f36e4f7003faea8ed0e65912a86897f3cc85d280ebbe2388a",
+      "size": 65392,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-131,134-17e,18f,192,1a0-1a1,1af-1b0,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/IndieFlower-Regular.ttf",
+      "postscript": [
+        "IndieFlower-Regular"
+      ],
+      "sha256": "4bba43cdba26c2b05bae61b57ca1185a002f23a69a11f66814ed2049d371ebdb",
+      "size": 108196,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-125,127-129,12b-131,134-137,139-149,14c-165,168-17e,192,1fc-1ff,218-219,2c6-2c7,2d8-2dd,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2039-203a,2044,20ac,2122,2212,f6c3,fb01-fb02",
+      "copyright": "Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com)",
+      "fstype": 4,
+      "path": "old/version-1.001/fonts/IndieFlower.ttf",
+      "postscript": [
+        "IndieFlower"
+      ],
+      "sha256": "51cb8e84366792b2dd557c7339c2ec64b6d52a80706895c20494226386e0f7f4",
+      "size": 61556,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "d9cdb075679d15a99bab2a8541b9c4fdc71347502111fbe9affd1d462219d96b",
+      "size": 4366
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "435fdec626a901cef4e9055950b9096df337b31c41eecf708723c9c4decfd24b",
+      "size": 404
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fsType differs across the family: {0, 4}; old/version-1.001/fonts/IndieFlower.ttf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "indie-flower",
+  "upstream": {
+    "allowlist": "googlefonts-indieflower",
+    "commit": "db44d10c34c1d74011b7f3bee8c7c12123b6068e",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/googlefonts/indieflower"
+  },
+  "version": "2.000;PS 002.000;hotconv 1.0.88;makeotf.lib2.5.64775"
+}

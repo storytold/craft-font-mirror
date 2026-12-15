@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Tai Le",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansTaiLe/NotoSansTaiLe-Regular.ttf",
+      "postscript": [
+        "NotoSansTaiLe-Regular"
+      ],
+      "sha256": "1be719f3985455be2e1bcaabeb37b2ec6ce946f9b888b958fe41c1e22bee5dae",
+      "size": 19704,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansTaiLe/NotoSansTaiLe-Regular.ttf",
+      "postscript": [
+        "NotoSansTaiLe-Regular"
+      ],
+      "sha256": "9b5edb63683220463c3a289c86746a238146fdeaa808c400a77a681d4d6da1fb",
+      "size": 12004,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansTaiLe/NotoSansTaiLe-Regular.ttf",
+      "postscript": [
+        "NotoSansTaiLe-Regular"
+      ],
+      "sha256": "594fa6f2428beb547d448ac47e9829501c0dfafff4743170415c62575c4c8022",
+      "size": 19728,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansTaiLe/NotoSansTaiLe-Regular.otf",
+      "postscript": [
+        "NotoSansTaiLe-Regular"
+      ],
+      "sha256": "2f1049c029a37bd294a2ab3c3e64ebb9fe1eb6a82d82327ace209ffab464c0c1",
+      "size": 8616,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansTaiLe/NotoSansTaiLe-Regular.ttf",
+      "postscript": [
+        "NotoSansTaiLe-Regular"
+      ],
+      "sha256": "a86abd1e85ff97eea1e7b40944f9f08e7715f9c93dc4b9a384790f50eb11e1c4",
+      "size": 12004,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-tai-le",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000; ttfautohint (v1.8.2)"
+}

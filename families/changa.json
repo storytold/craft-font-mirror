@@ -1,0 +1,64 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2011 Eduardo Tunni (www.tipo.net.ar)",
+  "designer": "",
+  "family": "Changa",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "path": "app/lib/bower_components/opentype.js/fonts/Changa-Regular.ttf",
+      "postscript": [
+        "Changa-Regular"
+      ],
+      "sha256": "64efd0f9ef5de29f6ac8d20214b043e348ee86a19ec505a1777ef6593adddf98",
+      "size": 147848,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "app/lib/bower_components/opentype.js/LICENSE",
+      "sha256": "2db633a29122e6297185afaa2fb8e120b02fe63a5c4fb747c442a3625729ab4c",
+      "size": 1085
+    },
+    "name_table": {
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "app/lib/bower_components/opentype.js/AUTHORS.md",
+      "sha256": "064eaeb01dd240df09a6e2b2d6b56e1d8e3e58be9f67b7acc796add5fbfa159c",
+      "size": 672
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "app/lib/bower_components/opentype.js/fonts/Changa-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; allowlist expects OFL-1.1, found MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "changa",
+  "upstream": {
+    "allowlist": "graphicore-librebarcode",
+    "commit": "f9864c42b2c467f255659c8851c124e4cd56c67a",
+    "kind": "git",
+    "tag": "v1.008",
+    "url": "https://github.com/graphicore/librebarcode"
+  },
+  "version": "2.002; ttfautohint (v1.5.10-5e6f)"
+}

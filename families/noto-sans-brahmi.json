@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Brahmi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,11000-1104d,11052-1106f,1107f",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansBrahmi/NotoSansBrahmi-Regular.ttf",
+      "postscript": [
+        "NotoSansBrahmi-Regular"
+      ],
+      "sha256": "d9fc622cee7495db507a3bdf5494f6d4c20425988949e4490a7d30ee9828f656",
+      "size": 39360,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,11000-1104d,11052-1106f,1107f",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansBrahmi/NotoSansBrahmi-Regular.ttf",
+      "postscript": [
+        "NotoSansBrahmi-Regular"
+      ],
+      "sha256": "0f0e9d20e8b87f646ca08d8e6e90cd12eebbf888b5a81fc96d27f887e183dd1e",
+      "size": 41892,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,11000-1104d,11052-1106f,1107f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansBrahmi/NotoSansBrahmi-Regular.ttf",
+      "postscript": [
+        "NotoSansBrahmi-Regular"
+      ],
+      "sha256": "49a67c75b98fcd2e27edb5a98193eeaedcaae91b65dd8dd130ac213bd188f156",
+      "size": 41916,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,11000-1104d,11052-1106f,1107f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansBrahmi/NotoSansBrahmi-Regular.otf",
+      "postscript": [
+        "NotoSansBrahmi-Regular"
+      ],
+      "sha256": "8274a20b262d71717f009212b9cf476d34d8bbbf418b7b6a16409577168a7f70",
+      "size": 29544,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,11000-1104d,11052-1106f,1107f",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansBrahmi/NotoSansBrahmi-Regular.ttf",
+      "postscript": [
+        "NotoSansBrahmi-Regular"
+      ],
+      "sha256": "1f4551506e3b06b840f10763c8deea2ca3fe83ee957913c091a67908d1144780",
+      "size": 41892,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-brahmi",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

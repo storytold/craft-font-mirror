@@ -1,0 +1,247 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2019 The Cantarell Project Authors (https://gitlab.gnome.org/GNOME/cantarell-fonts)",
+  "designer": "",
+  "family": "Cantarell",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 800,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "41-43,c0-c6,100,102,104,106,10c,1cd,1fa,1fc,200,202,44e,1ea0,1ea2,1ea4,1ea6,1ea8,1eaa,1eac,1eae,1eb0,1eb2,1eb4,1eb6",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "Extra Bold"
+        }
+      ],
+      "path": "fauntlet/test_fonts/Cantarell-VF.subset.otf",
+      "postscript": [
+        "Cantarell-Regular"
+      ],
+      "sha256": "0e4e785d3a189bd408f4632156f97550bd751abc09d3450c58e107971a187614",
+      "size": 5824,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 800,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "69-6c",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "Extra Bold"
+        }
+      ],
+      "path": "font-test-data/test_data/ttf/cantarell_vf_trimmed.ttf",
+      "postscript": [
+        "Cantarell-Regular"
+      ],
+      "sha256": "4b3c5e4dbc6437f04fea1fd3c45f96746c8851b4ebb09881b47cc4e44c5ecfa4",
+      "size": 2460,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 800,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "41-43",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "Extra Bold"
+        }
+      ],
+      "path": "skera/test-data/expected/downgrade_cff2_iftb/Cantarell-VF-ABC.downgrade-cff2-iftb.41,42,43.otf",
+      "postscript": [
+        "Cantarell-Regular"
+      ],
+      "sha256": "15bfd79c777340c36b35c6732cc9fb67e2b3a901669e4c579330b0d3927e6a3a",
+      "size": 2488,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 800,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "41-43",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "Extra Bold"
+        }
+      ],
+      "path": "skera/test-data/fonts/Cantarell-VF-ABC.otf",
+      "postscript": [
+        "Cantarell-Regular"
+      ],
+      "sha256": "150ba8a209281293f335a1500e3030f89038d98578954577d7670548fdae0ff8",
+      "size": 2508,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "cantarell",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "0.303"
+}

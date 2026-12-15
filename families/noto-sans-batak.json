@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Batak",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansBatak/NotoSansBatak-Regular.ttf",
+      "postscript": [
+        "NotoSansBatak-Regular"
+      ],
+      "sha256": "bfdc56ff72675d4ca8ff67b1e4536c923d187598ad90d3b3cd9a399788150d67",
+      "size": 15080,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansBatak/NotoSansBatak-Regular.ttf",
+      "postscript": [
+        "NotoSansBatak-Regular"
+      ],
+      "sha256": "b507220e7f9ff3c8470ecdbca81a4326a3035955de2268e2d9506b63f7d4101c",
+      "size": 15080,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansBatak/NotoSansBatak-Regular.ttf",
+      "postscript": [
+        "NotoSansBatak-Regular"
+      ],
+      "sha256": "92e74db6565ec5fa4ac3d73418c0547ac0307900c93edb74e24a3f4b09e2116e",
+      "size": 15104,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansBatak/NotoSansBatak-Regular.otf",
+      "postscript": [
+        "NotoSansBatak-Regular"
+      ],
+      "sha256": "7e4b3c43b2398598902b9995f0b85bbe3d1fc34fab4f5b34c76229c1f6d56ff5",
+      "size": 11108,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansBatak/NotoSansBatak-Regular.ttf",
+      "postscript": [
+        "NotoSansBatak-Regular"
+      ],
+      "sha256": "77d70fbc0e5fa23718a1cb441c924b431d1b45383a1bb57f8f5831e617c4fd1f",
+      "size": 15080,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-batak",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

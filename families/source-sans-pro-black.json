@@ -1,0 +1,64 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Source Sans Pro Black",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-131,134-149,14c-165,168-17e,180,18f,192,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,1ea-1eb,218-21b,237,243,251,259,261,2b0,2b2-2b3,2b7-2b9,2bb-2bc,2be-2bf,2c6-2cc,2d8-2dd,2e1-2e3,300-304,306-30c,30f,312-313,31b,323-324,326-328,32e,331,3c0,1d43,1d47-1d49,1d4d,1d4f-1d50,1d52,1d56-1d58,1d5b,1d9c,1da0,1dbb,1e06-1e07,1e0c-1e0f,1e16-1e17,1e20-1e21,1e24-1e25,1e2a-1e2b,1e34-1e3b,1e42-1e49,1e52-1e53,1e5a-1e63,1e6c-1e6f,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1e9e,1ea0-1ef9,2007,2012-2016,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,203d,2044,2070-2071,2074-2079,207d-2089,208d-208e,2094,20a1,20a4,20a6-20a7,20ab-20ac,20b1-20b2,20b5,20b9-20ba,2113,2117,2120,2122,2126,212e,2153-2154,215b-215e,2190-2193,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,231c-231f,25a0,25b2-25b3,25b6-25b7,25bc-25bd,25c0-25c1,25c6,25c9-25ca,2610-2611,266a,2713,2752,27e6-27e7,2e22-2e25,fb00-fb02,feff",
+      "fstype": 0,
+      "path": "app/lib/bower_components/opentype.js/fonts/source-gen.otf",
+      "postscript": [
+        "SourceSansProBlack-Regular"
+      ],
+      "sha256": "9ec8978251075f6e1d825251c6bbb87173873a696f1db9f7e9aa855e340f3a69",
+      "size": 207844,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "app/lib/bower_components/opentype.js/LICENSE",
+      "sha256": "2db633a29122e6297185afaa2fb8e120b02fe63a5c4fb747c442a3625729ab4c",
+      "size": 1085
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "app/lib/bower_components/opentype.js/AUTHORS.md",
+      "sha256": "064eaeb01dd240df09a6e2b2d6b56e1d8e3e58be9f67b7acc796add5fbfa159c",
+      "size": 672
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0); allowlist expects OFL-1.1, found MIT",
+    "reasons": [
+      "other",
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "source-sans-pro-black",
+  "upstream": {
+    "allowlist": "graphicore-librebarcode",
+    "commit": "f9864c42b2c467f255659c8851c124e4cd56c67a",
+    "kind": "git",
+    "tag": "v1.008",
+    "url": "https://github.com/graphicore/librebarcode"
+  },
+  "version": "0.1"
+}

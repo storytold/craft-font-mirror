@@ -1,0 +1,65 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2022 Google Inc.",
+  "designer": "",
+  "family": "Noto Color Emoji Flags",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "1f1e6-1f1ff,fe4e5-fe4ee",
+      "fstype": 0,
+      "path": "2D/fonts/NotoColorEmoji-flagsonly.ttf",
+      "postscript": [
+        "NotoColorEmojiFlags"
+      ],
+      "sha256": "6d3b266ee9631119cd6fea9eea7ea2226874a441532e18908c5b839322f3c5dd",
+      "size": 872100,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "2D/fonts/LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS",
+      "sha256": "451de3fcfd07574e43cb5131f7a6cc688372fa8b1d4f52c26d1a3f7ce03aff32",
+      "size": 364
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects Apache-2.0 AND OFL-1.1, found OFL-1.1",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "noto-color-emoji-flags",
+  "upstream": {
+    "allowlist": "googlefonts-noto-emoji",
+    "commit": "e20cbc2bbec1926686be9f9bee7d1d2cfa1fea0e",
+    "kind": "git",
+    "tag": "v2026-09-24-unicode18_0",
+    "url": "https://github.com/googlefonts/noto-emoji"
+  },
+  "version": "2.057;GOOG;noto-emoji:20260911:fc4ca365e7c20e78278ae702aa20434bfe704c8f"
+}

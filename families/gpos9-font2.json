@@ -1,0 +1,138 @@
+{
+  "categories": [
+    "SERIF"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "gpos9_font2",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "41-42",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gpos9/gpos9_font2.layout-test-retain-gids.41,42.otf",
+      "postscript": [
+        "gpos9_font2"
+      ],
+      "sha256": "f8c24ef76dfe10168d1e098f7debff3ffa803fa05d1746d473d5b6aecc779887",
+      "size": 1968,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gpos9/gpos9_font2.layout-test-retain-gids.41.otf",
+      "postscript": [
+        "gpos9_font2"
+      ],
+      "sha256": "4a3168edc99706e4e33829823530d5b73c044d7fcf9412b7fcaa9cc9665455b7",
+      "size": 1928,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "42",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gpos9/gpos9_font2.layout-test-retain-gids.42.otf",
+      "postscript": [
+        "gpos9_font2"
+      ],
+      "sha256": "9759c33b97ecb6d382fb9b8402cc3d9f420f996b616ff5c759267ff4867323d9",
+      "size": 1800,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-42",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gpos9/gpos9_font2.layout-test.41,42.otf",
+      "postscript": [
+        "gpos9_font2"
+      ],
+      "sha256": "89ec3142f6e03c65b4c196858b65f8f8ec8303a2d8d7967925d6b091bc891c1f",
+      "size": 1260,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gpos9/gpos9_font2.layout-test.41.otf",
+      "postscript": [
+        "gpos9_font2"
+      ],
+      "sha256": "a2c8cd5832cb845a12a583c51c2b468d3011871a2ec91f45b5b2faaacfa31490",
+      "size": 1224,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "42",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gpos9/gpos9_font2.layout-test.42.otf",
+      "postscript": [
+        "gpos9_font2"
+      ],
+      "sha256": "0b7d4b8e85532ac1e94c9aac29fd2db6ff517fe65109398c698da50d6db2915a",
+      "size": 1084,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "1-63",
+      "fstype": 12,
+      "path": "skera/test-data/fonts/gpos9_font2.otf",
+      "postscript": [
+        "gpos9_font2"
+      ],
+      "sha256": "76274e0732a3162390a3cf54fc6455584a05247cf0544d57c170540a7cab0ad8",
+      "size": 4588,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/expected/layout.gpos9/gpos9_font2.layout-test-retain-gids.41,42.otf: fsType 12; skera/test-data/expected/layout.gpos9/gpos9_font2.layout-test-retain-gids.41.otf: fsType 12; skera/test-data/expected/layout.gpos9/gpos9_font2.layout-test-retain-gids.42.otf: fsType 12; skera/test-data/expected/layout.gpos9/gpos9_font2.layout-test.41,42.otf: fsType 12; skera/test-data/expected/layout.gpos9/gpos9_font2.layout-test.41.otf: fsType 12; skera/test-data/expected/layout.gpos9/gpos9_font2.layout-test.42.otf: fsType 12; skera/test-data/fonts/gpos9_font2.otf: fsType 12; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "gpos9-font2",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "Version1.0"
+}

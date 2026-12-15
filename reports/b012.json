@@ -1,0 +1,3725 @@
+{
+  "entries": [
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "googlefonts-sansitaone"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Sassy Frass",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "sassy-frass",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/SassyFrass-Regular.woff2"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-sassy-frass"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Scada",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "scada",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-scada"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-seaweedscript"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Send Flowers",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "send-flowers",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/SendFlowers-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-send-flowers"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Sepehr",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "sepehr",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.2,
+      "upstream": "googlefonts-sepehr-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Shalimar",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "shalimar",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Shalimar-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-shalimar"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [],
+      "fetch_seconds": 1.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.5,
+      "upstream": "googlefonts-shaperglot"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Signika",
+          "files": 14,
+          "notes": [
+            "fsType differs across the family: {0, 4}",
+            "docs/02-negative-axis/diffs/Signika-Semibold-new.ttf: fsType 4",
+            "docs/04-subsetting-small-caps/assets/Signika-VF.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "signika",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Signika Light SC",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "signika-light-sc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Signika Negative",
+          "files": 11,
+          "notes": [],
+          "reasons": [],
+          "slug": "signika-negative",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Signika SC",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "signika-sc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Signika-Bold.woff2",
+        "format: fonts/webfonts/Signika-Light.woff2",
+        "format: fonts/webfonts/Signika-Medium.woff2",
+        "format: fonts/webfonts/Signika-Regular.woff2",
+        "format: fonts/webfonts/Signika-Semibold.woff2",
+        "format: fonts/webfonts/SignikaNegative-Bold.woff2",
+        "format: fonts/webfonts/SignikaNegative-Light.woff2",
+        "format: fonts/webfonts/SignikaNegative-Medium.woff2",
+        "format: fonts/webfonts/SignikaNegative-Regular.woff2",
+        "format: fonts/webfonts/SignikaNegative-Semibold.woff2",
+        "format: fonts/webfonts/Signika[GRAD,wght].woff2"
+      ],
+      "total_seconds": 3.0,
+      "upstream": "googlefonts-signika"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Silkscreen",
+          "files": 6,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "silkscreen",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Silkscreen-Bold.woff2",
+        "format: fonts/webfonts/Silkscreen-Regular.woff2"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-silkscreen"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Sistype",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "sistype",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Sistype-Bold.woff2",
+        "format: fonts/webfonts/Sistype-Italic.woff2",
+        "format: fonts/webfonts/Sistype-Regular.woff2"
+      ],
+      "total_seconds": 1.1,
+      "upstream": "googlefonts-sistype"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [
+        {
+          "family": "Caveat",
+          "files": 1,
+          "notes": [
+            "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+            "resources/testdata/caveat.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "caveat",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Google Symbols",
+          "files": 1,
+          "notes": [
+            "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "name-table-license-absent"
+          ],
+          "slug": "google-symbols",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Material Symbols Outlined",
+          "files": 4,
+          "notes": [
+            "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "name-table-license-absent"
+          ],
+          "slug": "material-symbols-outlined",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Noto Kufi Arabic",
+          "files": 1,
+          "notes": [
+            "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+            "resources/testdata/NotoKufiArabic[wght].ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "noto-kufi-arabic",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Test",
+          "files": 1,
+          "notes": [
+            "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "name-table-license-absent"
+          ],
+          "slug": "test",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "unreadable: resources/testdata/mostly_off_curve.ttf (no family name)"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "googlefonts-sleipnir"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Smooch",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "smooch",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-smooch"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Smooch Sans",
+          "files": 19,
+          "notes": [],
+          "reasons": [],
+          "slug": "smooch-sans",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/SmoochSans-Black.woff2",
+        "format: fonts/webfonts/SmoochSans-Bold.woff2",
+        "format: fonts/webfonts/SmoochSans-ExtraBold.woff2",
+        "format: fonts/webfonts/SmoochSans-ExtraLight.woff2",
+        "format: fonts/webfonts/SmoochSans-Light.woff2",
+        "format: fonts/webfonts/SmoochSans-Medium.woff2",
+        "format: fonts/webfonts/SmoochSans-Regular.woff2",
+        "format: fonts/webfonts/SmoochSans-SemiBold.woff2",
+        "format: fonts/webfonts/SmoochSans-Thin.woff2"
+      ],
+      "total_seconds": 1.2,
+      "upstream": "googlefonts-smooch-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Space Mono",
+          "files": 16,
+          "notes": [
+            "fsType differs across the family: {0, 4}",
+            "sources/Roman/Bold/Space-Mono-Bold-NH.ttf: fsType 4",
+            "sources/Roman/Bold/Space-Mono-Bold-source.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "space-mono",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 1.8,
+      "upstream": "googlefonts-spacemono"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Splash",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "splash",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Splash-Regular.woff2"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "googlefonts-splash"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Square Peg",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "square-peg",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/SquarePeg-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-square-peg"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Staatliches",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "staatliches",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 1.2,
+      "upstream": "googlefonts-staatliches"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Style Script",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "style-script",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.1,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/StyleScript-Regular.woff2"
+      ],
+      "total_seconds": 1.1,
+      "upstream": "googlefonts-style-script"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [
+        {
+          "family": "Noto Sans",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "noto-sans",
+          "spdx": "Apache-2.0",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans JP",
+          "files": 7,
+          "notes": [
+            "allowlist expects Apache-2.0, found OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "noto-sans-jp",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Noto Sans JP Black",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "noto-sans-jp-black",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Noto Sans JP Bold",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "noto-sans-jp-bold",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Noto Sans JP DemiLight",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "noto-sans-jp-demilight",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Noto Sans JP Light",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "noto-sans-jp-light",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Noto Sans JP Medium",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "noto-sans-jp-medium",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Noto Sans JP Regular",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "noto-sans-jp-regular",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Noto Sans JP Thin",
+          "files": 6,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "noto-sans-jp-thin",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Noto Sans KR",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-kr",
+          "spdx": "Apache-2.0",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans KR DemiLight",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "noto-sans-kr-demilight",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Noto Sans KR Medium",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "noto-sans-kr-medium",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Noto Sans KR Thin",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "noto-sans-kr-thin",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 32.8,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: build_time/third_party/adobe/SourceCodePro_WebFontsOnly-1.017/WOFF/OTF/SourceCodePro-ExtraLight.otf.woff",
+        "format: run_time/src/gae_server/fonts/v1DroidSansFallback/DroidSansFallback.woff",
+        "format: run_time/src/gae_server/fonts/v1NanumBrushScript-Regular/NanumBrushScript-Regular.woff",
+        "format: run_time/src/gae_server/fonts/v1NotoSansCJK-Thin/NotoSansCJK-Thin.woff",
+        "format: run_time/src/gae_server/fonts/v1NotoSansKR-Thin/NotoSansKR-Thin.woff"
+      ],
+      "total_seconds": 33.6,
+      "upstream": "googlefonts-tachyfont"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Tajawal",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "tajawal",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 1.2,
+      "upstream": "googlefonts-tajawal"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Tangerine",
+          "files": 4,
+          "notes": [
+            "fsType differs across the family: {0, 4}",
+            "old/version-1.000/Tangerine_Bold.ttf: fsType 4",
+            "old/version-1.000/Tangerine_Regular.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "tangerine",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-tangerinefont"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Tapestry",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "tapestry",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Tapestry-Regular.woff2"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-tapestry"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "The Nautigal",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "the-nautigal",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/TheNautigal-Bold.woff2",
+        "format: fonts/webfonts/TheNautigal-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-the-nautigal"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Tinos",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "tinos",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Tinos-Bold.woff2",
+        "format: fonts/webfonts/Tinos-BoldItalic.woff2",
+        "format: fonts/webfonts/Tinos-Italic.woff2",
+        "format: fonts/webfonts/Tinos-Regular.woff2"
+      ],
+      "total_seconds": 1.4,
+      "upstream": "googlefonts-tinos"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [
+        {
+          "family": "Tofu",
+          "files": 1,
+          "notes": [
+            "tofu.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "tofu",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-tofu"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Twinkle Star",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "twinkle-star",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/TwinkleStar-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-twinkle-star"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Updock",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "updock",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Updock-Regular.woff2"
+      ],
+      "total_seconds": 1.0,
+      "upstream": "googlefonts-updock"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Voces",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "voces",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-vocesfont"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Vujahday Script",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "vujahday-script",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/VujahdayScript-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-vujahday"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Water Brush",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "water-brush",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/WaterBrush-Regular.woff2"
+      ],
+      "total_seconds": 1.0,
+      "upstream": "googlefonts-water-brush"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Waterfall",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "waterfall",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Waterfall-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-waterfall"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Whisper",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "whisper",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Whisper-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-whisper"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "WindSong",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "windsong",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/WindSong-Medium.woff2",
+        "format: fonts/webfonts/WindSong-Regular.woff2"
+      ],
+      "total_seconds": 1.2,
+      "upstream": "googlefonts-windsong"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Zain",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "zain",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 2.0,
+      "upstream": "googlefonts-zain"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Zen Antique",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "zen-antique",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Zen Antique Soft",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "zen-antique-soft",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.6,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 3.7,
+      "upstream": "googlefonts-zen-antique"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Zen Kaku Gothic Antique",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "zen-kaku-gothic-antique",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Zen Kaku Gothic New",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "zen-kaku-gothic-new",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 7.3,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 7.5,
+      "upstream": "googlefonts-zen-kakugothic"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Zen Kurenaido",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "zen-kurenaido",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 3.0,
+      "upstream": "googlefonts-zen-kurenaido"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Zen Maru Gothic",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "zen-maru-gothic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 5.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 5.3,
+      "upstream": "googlefonts-zen-marugothic"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Zen Old Mincho",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "zen-old-mincho",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 8.7,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 8.9,
+      "upstream": "googlefonts-zen-oldmincho"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Arimo",
+          "files": 21,
+          "notes": [],
+          "reasons": [],
+          "slug": "arimo",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Cousine",
+          "files": 21,
+          "notes": [],
+          "reasons": [],
+          "slug": "cousine",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Kufi Arabic",
+          "files": 33,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-kufi-arabic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Music",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-music",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Naskh Arabic",
+          "files": 16,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-naskh-arabic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Naskh Arabic UI",
+          "files": 16,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-naskh-arabic-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Nastaliq Urdu",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-nastaliq-urdu",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Rashi Hebrew",
+          "files": 29,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-rashi-hebrew",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans",
+          "files": 364,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Adlam",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-adlam",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Adlam Unjoined",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-adlam-unjoined",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Anatolian Hieroglyphs",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-anatolian-hieroglyphs",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Arabic",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-arabic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Arabic UI",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-arabic-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Armenian",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-armenian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Avestan",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-avestan",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Balinese",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-balinese",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Bamum",
+          "files": 16,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-bamum",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Bassa Vah",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-bassa-vah",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Batak",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-batak",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Bengali",
+          "files": 62,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-bengali",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Bengali UI",
+          "files": 62,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-bengali-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Bhaiksuki",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-bhaiksuki",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Brahmi",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-brahmi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Buginese",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-buginese",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Buhid",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-buhid",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Canadian Aboriginal",
+          "files": 47,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-canadian-aboriginal",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Carian",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-carian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Caucasian Albanian",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-caucasian-albanian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Chakma",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-chakma",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Cham",
+          "files": 47,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-cham",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Cherokee",
+          "files": 47,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-cherokee",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Coptic",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-coptic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Cuneiform",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-cuneiform",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Cypriot",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-cypriot",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Deseret",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-deseret",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Devanagari",
+          "files": 181,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-devanagari",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Devanagari UI",
+          "files": 181,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-devanagari-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Display",
+          "files": 364,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-display",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Duployan",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-duployan",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Egyptian Hieroglyphs",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-egyptian-hieroglyphs",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Elbasan",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-elbasan",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Elymaic",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-elymaic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Ethiopic",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-ethiopic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Georgian",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-georgian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Glagolitic",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-glagolitic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Gothic",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-gothic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Grantha",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-grantha",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Gujarati",
+          "files": 110,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-gujarati",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Gujarati UI",
+          "files": 110,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-gujarati-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Gunjala Gondi",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-gunjala-gondi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Gurmukhi",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-gurmukhi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Gurmukhi UI",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-gurmukhi-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Hanifi Rohingya",
+          "files": 16,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "noto-sans-hanifi-rohingya",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Hanunoo",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-hanunoo",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Hatran",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-hatran",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Hebrew",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-hebrew",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Imperial Aramaic",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-imperial-aramaic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Indic Siyaq Numbers",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-indic-siyaq-numbers",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Inscriptional Pahlavi",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-inscriptional-pahlavi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Inscriptional Parthian",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-inscriptional-parthian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Javanese",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-javanese",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Kaithi",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-kaithi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Kannada",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-kannada",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Kannada UI",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-kannada-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Kayah Li",
+          "files": 16,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-kayah-li",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Kharoshthi",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-kharoshthi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Khmer",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-khmer",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Khmer UI",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-khmer-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Khojki",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-khojki",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Khudawadi",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-khudawadi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Lao",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-lao",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Lao Looped",
+          "files": 110,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-lao-looped",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Lao UI",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-lao-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Lepcha",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-lepcha",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Limbu",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-limbu",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Linear A",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-linear-a",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Linear B",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-linear-b",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Lisu",
+          "files": 19,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-lisu",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Lycian",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-lycian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Lydian",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-lydian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Mahajani",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-mahajani",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Malayalam",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-malayalam",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Malayalam UI",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-malayalam-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Mandaic",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-mandaic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Manichaean",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-manichaean",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Marchen",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-marchen",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Masaram Gondi",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-masaram-gondi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Math",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-math",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Mayan Numerals",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-mayan-numerals",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Medefaidrin",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-medefaidrin",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Meetei Mayek",
+          "files": 29,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-meetei-mayek",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans MeeteiMayek",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-meeteimayek",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Mende Kikakui",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-mende-kikakui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Meroitic",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-meroitic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Miao",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-miao",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Modi",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-modi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Mongolian",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-mongolian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Mono",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Mro",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-mro",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Multani",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-multani",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Myanmar",
+          "files": 181,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-myanmar",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Myanmar UI",
+          "files": 181,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-myanmar-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans NKo",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-nko",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Nabataean",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-nabataean",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans New Tai Lue",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-new-tai-lue",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Newa",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-newa",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Nushu",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-nushu",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Ogham",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-ogham",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Ol Chiki",
+          "files": 19,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-ol-chiki",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Old Hungarian",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-old-hungarian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Old Italic",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-old-italic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Old North Arabian",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-old-north-arabian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Old Permic",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-old-permic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Old Persian",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-old-persian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Old Sogdian",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-old-sogdian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Old South Arabian",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-old-south-arabian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Old Turkic",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-old-turkic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Oriya",
+          "files": 39,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-oriya",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Oriya UI",
+          "files": 39,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-oriya-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Osage",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-osage",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Osmanya",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-osmanya",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Pahawh Hmong",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-pahawh-hmong",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Palmyrene",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-palmyrene",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Pau Cin Hau",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-pau-cin-hau",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans PhagsPa",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-phagspa",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Phoenician",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-phoenician",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Psalter Pahlavi",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-psalter-pahlavi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Rejang",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-rejang",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Runic",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-runic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Samaritan",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-samaritan",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Saurashtra",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-saurashtra",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Sharada",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-sharada",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Shavian",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-shavian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Siddham",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-siddham",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans SignWriting",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-signwriting",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Sinhala",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-sinhala",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Sinhala UI",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-sinhala-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Sogdian",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-sogdian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Sora Sompeng",
+          "files": 16,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-sora-sompeng",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Soyombo",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-soyombo",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Sundanese",
+          "files": 16,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-sundanese",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Syloti Nagri",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-syloti-nagri",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Symbols",
+          "files": 47,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-symbols",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Symbols2",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-symbols2",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Syriac",
+          "files": 12,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-syriac",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tagalog",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tagalog",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tagbanwa",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tagbanwa",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tai Le",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tai-le",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tai Tham",
+          "files": 15,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tai-tham",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tai Viet",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tai-viet",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Takri",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-takri",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tamil",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tamil",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tamil Supplement",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tamil-supplement",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tamil UI",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tamil-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Telugu",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-telugu",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Telugu UI",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-telugu-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Thaana",
+          "files": 47,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-thaana",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Thai",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-thai",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Thai Looped",
+          "files": 110,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-thai-looped",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Thai UI",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-thai-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tibetan",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tibetan",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tifinagh",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tifinagh",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tifinagh APT",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tifinagh-apt",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tifinagh Adrar",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tifinagh-adrar",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tifinagh Agraw Imazighen",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tifinagh-agraw-imazighen",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tifinagh Ahaggar",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tifinagh-ahaggar",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tifinagh Air",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tifinagh-air",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tifinagh Azawagh",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tifinagh-azawagh",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tifinagh Ghat",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tifinagh-ghat",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tifinagh Hawad",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tifinagh-hawad",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tifinagh Rhissa Ixa",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tifinagh-rhissa-ixa",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tifinagh SIL",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tifinagh-sil",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tifinagh Tawellemmet",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tifinagh-tawellemmet",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Tirhuta",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tirhuta",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Ugaritic",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-ugaritic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Vai",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-vai",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Wancho",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-wancho",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Warang Citi",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-warang-citi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Yi",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-yi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Zanabazar Square",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-zanabazar-square",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto SansThai Looped",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sansthai-looped",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif",
+          "files": 364,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Ahom",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-ahom",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Armenian",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-armenian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Balinese",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-balinese",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Bengali",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-bengali",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Devanagari",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-devanagari",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Display",
+          "files": 364,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-display",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Dogra",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-dogra",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Ethiopic",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-ethiopic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Georgian",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-georgian",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Grantha",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-grantha",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Gujarati",
+          "files": 47,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-gujarati",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Gurmukhi",
+          "files": 47,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-gurmukhi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Hebrew",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-hebrew",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Hmong Nyiakeng",
+          "files": 12,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-hmong-nyiakeng",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Kannada",
+          "files": 47,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-kannada",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Khmer",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-khmer",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Khojki",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-khojki",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Lao",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-lao",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Malayalam",
+          "files": 47,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-malayalam",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Myanmar",
+          "files": 144,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-myanmar",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Nyiakeng Puachue Hmong",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-nyiakeng-puachue-hmong",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Sinhala",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-sinhala",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Tamil",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-tamil",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Tamil Slanted",
+          "files": 180,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-tamil-slanted",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Tangut",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-tangut",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Telugu",
+          "files": 47,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-telugu",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Thai",
+          "files": 182,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-thai",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Tibetan",
+          "files": 47,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-tibetan",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif Yezidi",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-yezidi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Traditional Nushu",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-traditional-nushu",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "NotoSerifTamilSlanted",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "notoseriftamilslanted",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Tinos",
+          "files": 21,
+          "notes": [],
+          "reasons": [],
+          "slug": "tinos",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 197.2,
+      "kind": "git",
+      "notes": "Listed by: debian (fonts-noto). Repository is archived.",
+      "skipped": [],
+      "total_seconds": 204.0,
+      "upstream": "googlei18n-noto-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Runic LCD",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "runic-lcd",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.8,
+      "kind": "git",
+      "notes": "Listed by: fontsource (runic-lcd).",
+      "skipped": [
+        "format: RunicLCD-Bold.woff",
+        "format: RunicLCD-Bold.woff2",
+        "format: RunicLCD-BoldItalic.woff",
+        "format: RunicLCD-BoldItalic.woff2",
+        "format: RunicLCD-Italic.woff",
+        "format: RunicLCD-Italic.woff2",
+        "format: RunicLCD-Regular.woff",
+        "format: RunicLCD-Regular.woff2"
+      ],
+      "total_seconds": 1.8,
+      "upstream": "goryswe-runic-lcd"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Yantar",
+          "files": 1,
+          "notes": [
+            "fonts/variable/Yantar[ELSH,wght].ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "yantar",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Yantar Dash",
+          "files": 3,
+          "notes": [
+            "fonts/static/YantarDash-Bold.ttf: fsType 4",
+            "fonts/static/YantarDash-Light.ttf: fsType 4",
+            "fonts/static/YantarDash-Regular.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "yantar-dash",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Yantar Dot",
+          "files": 3,
+          "notes": [
+            "fonts/static/YantarDot-Bold.ttf: fsType 4",
+            "fonts/static/YantarDot-Light.ttf: fsType 4",
+            "fonts/static/YantarDot-Regular.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "yantar-dot",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: fontsource (yantar).",
+      "skipped": [
+        "format: fonts/static/YantarDash-Bold.woff2",
+        "format: fonts/static/YantarDash-Light.woff2",
+        "format: fonts/static/YantarDash-Regular.woff2",
+        "format: fonts/static/YantarDot-Bold.woff2",
+        "format: fonts/static/YantarDot-Light.woff2",
+        "format: fonts/static/YantarDot-Regular.woff2",
+        "format: fonts/variable/Yantar[ELSH,wght].woff2"
+      ],
+      "total_seconds": 1.4,
+      "upstream": "goryuchnick-yantar"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Adobe NotDef",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "adobe-notdef",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Changa",
+          "files": 1,
+          "notes": [
+            "app/lib/bower_components/opentype.js/fonts/Changa-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "allowlist expects OFL-1.1, found MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "changa",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Code EAN13",
+          "files": 2,
+          "notes": [
+            "licence LicenseRef-Personal-Use is in the DENY class",
+            "allowlist expects OFL-1.1, found LicenseRef-Personal-Use"
+          ],
+          "reasons": [
+            "license-class-review",
+            "license-mismatch",
+            "name-table-license-missing"
+          ],
+          "slug": "code-ean13",
+          "spdx": "LicenseRef-Personal-Use",
+          "state": "rejected"
+        },
+        {
+          "family": "FDArray Test 257",
+          "files": 1,
+          "notes": [
+            "app/lib/bower_components/opentype.js/fonts/FDArrayTest257.otf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "allowlist expects OFL-1.1, found MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "fdarray-test-257",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Fira Sans OT",
+          "files": 1,
+          "notes": [
+            "app/lib/bower_components/opentype.js/fonts/FiraSansOT-Medium.otf: name table says Apache-2.0 (ID 13/14), licence file says MIT",
+            "allowlist expects OFL-1.1, found MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "fira-sans-ot",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Inconsolata",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "inconsolata",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Libre Barcode 128",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "libre-barcode-128",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Libre Barcode 128 Text",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "libre-barcode-128-text",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Libre Barcode 39",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "libre-barcode-39",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Libre Barcode 39 Extended",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "libre-barcode-39-extended",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Libre Barcode 39 Extended Text",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "libre-barcode-39-extended-text",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Libre Barcode 39 Text",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "libre-barcode-39-text",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Libre Barcode EAN13 Text",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "libre-barcode-ean13-text",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Roboto",
+          "files": 1,
+          "notes": [
+            "app/lib/bower_components/opentype.js/fonts/Roboto-Black.ttf: name table says Apache-2.0 (ID 13/14), licence file says MIT",
+            "allowlist expects OFL-1.1, found MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "roboto",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Scheherazade",
+          "files": 1,
+          "notes": [
+            "app/lib/bower_components/opentype.js/fonts/Scheherazade-Bold.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "allowlist expects OFL-1.1, found MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "scheherazade",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Source Sans Pro",
+          "files": 1,
+          "notes": [
+            "app/lib/bower_components/opentype.js/fonts/SourceSansPro-Regular.otf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "allowlist expects OFL-1.1, found MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "source-sans-pro",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Source Sans Pro Black",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)",
+            "allowlist expects OFL-1.1, found MIT"
+          ],
+          "reasons": [
+            "other",
+            "license-mismatch",
+            "name-table-license-missing"
+          ],
+          "slug": "source-sans-pro-black",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "TestItalicSwitch",
+          "files": 1,
+          "notes": [
+            "app/lib/bower_components/opentype.js/fonts/TestItalicSwitch.ttf: fsType 4",
+            "allowlist expects OFL-1.1, found MIT"
+          ],
+          "reasons": [
+            "fstype",
+            "license-mismatch",
+            "name-table-license-missing"
+          ],
+          "slug": "testitalicswitch",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "TrackingFont",
+          "files": 1,
+          "notes": [
+            "app/lib/bower_components/opentype.js/fonts/TestTracking3.ttf: fsType 4",
+            "allowlist expects OFL-1.1, found MIT"
+          ],
+          "reasons": [
+            "fstype",
+            "license-mismatch",
+            "name-table-license-missing"
+          ],
+          "slug": "trackingfont",
+          "spdx": "MIT",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: app/lib/bower_components/opentype.js/fonts/FiraSansMedium.woff",
+        "format: app/lib/bower_components/opentype.js/fonts/Vibur.woff",
+        "unreadable: app/lib/bower_components/opentype.js/fonts/badfont.otf (not an sfnt font: An offset was out of bounds)"
+      ],
+      "total_seconds": 1.9,
+      "upstream": "graphicore-librebarcode"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Farro",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "farro",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.4,
+      "upstream": "grayscaleltd-farro"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [
+        {
+          "family": "Noto Sans",
+          "files": 18,
+          "notes": [
+            "fonts/NotoSans-Black.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-BlackItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-Bold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-BoldItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-ExtraBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-ExtraBoldItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-ExtraLight.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-ExtraLightItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-Italic.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-Light.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-LightItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-Medium.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-MediumItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-SemiBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-SemiBoldItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-Thin.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+            "fonts/NotoSans-ThinItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "noto-sans",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 8.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/NotoSans-Black.woff",
+        "format: fonts/NotoSans-Black.woff2",
+        "format: fonts/NotoSans-BlackItalic.woff",
+        "format: fonts/NotoSans-BlackItalic.woff2",
+        "format: fonts/NotoSans-Bold.woff",
+        "format: fonts/NotoSans-Bold.woff2",
+        "format: fonts/NotoSans-BoldItalic.woff",
+        "format: fonts/NotoSans-BoldItalic.woff2",
+        "format: fonts/NotoSans-ExtraBold.woff",
+        "format: fonts/NotoSans-ExtraBold.woff2",
+        "format: fonts/NotoSans-ExtraBoldItalic.woff",
+        "format: fonts/NotoSans-ExtraBoldItalic.woff2",
+        "format: fonts/NotoSans-ExtraLight.woff",
+        "format: fonts/NotoSans-ExtraLight.woff2",
+        "format: fonts/NotoSans-ExtraLightItalic.woff",
+        "format: fonts/NotoSans-ExtraLightItalic.woff2",
+        "format: fonts/NotoSans-Italic.woff",
+        "format: fonts/NotoSans-Italic.woff2",
+        "format: fonts/NotoSans-Light.woff",
+        "format: fonts/NotoSans-Light.woff2",
+        "format: fonts/NotoSans-LightItalic.woff",
+        "format: fonts/NotoSans-LightItalic.woff2",
+        "format: fonts/NotoSans-Medium.woff",
+        "format: fonts/NotoSans-Medium.woff2",
+        "format: fonts/NotoSans-MediumItalic.woff",
+        "format: fonts/NotoSans-MediumItalic.woff2",
+        "format: fonts/NotoSans-Regular.woff",
+        "format: fonts/NotoSans-Regular.woff2",
+        "format: fonts/NotoSans-SemiBold.woff",
+        "format: fonts/NotoSans-SemiBold.woff2",
+        "format: fonts/NotoSans-SemiBoldItalic.woff",
+        "format: fonts/NotoSans-SemiBoldItalic.woff2",
+        "format: fonts/NotoSans-Thin.woff",
+        "format: fonts/NotoSans-Thin.woff2",
+        "format: fonts/NotoSans-ThinItalic.woff",
+        "format: fonts/NotoSans-ThinItalic.woff2"
+      ],
+      "total_seconds": 8.9,
+      "upstream": "greatwizard-notosans-fontface"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Alexandria",
+          "files": 28,
+          "notes": [],
+          "reasons": [],
+          "slug": "alexandria",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Montserrat-Arabic",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "montserrat-arabic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/WEB/Alexandria-Black.woff",
+        "format: fonts/WEB/Alexandria-Black.woff2",
+        "format: fonts/WEB/Alexandria-Bold.woff",
+        "format: fonts/WEB/Alexandria-Bold.woff2",
+        "format: fonts/WEB/Alexandria-ExtraBold.woff",
+        "format: fonts/WEB/Alexandria-ExtraBold.woff2",
+        "format: fonts/WEB/Alexandria-ExtraLight.woff",
+        "format: fonts/WEB/Alexandria-ExtraLight.woff2",
+        "format: fonts/WEB/Alexandria-Light.woff",
+        "format: fonts/WEB/Alexandria-Light.woff2",
+        "format: fonts/WEB/Alexandria-Medium.woff",
+        "format: fonts/WEB/Alexandria-Medium.woff2",
+        "format: fonts/WEB/Alexandria-Regular.woff",
+        "format: fonts/WEB/Alexandria-Regular.woff2",
+        "format: fonts/WEB/Alexandria-SemiBold.woff",
+        "format: fonts/WEB/Alexandria-SemiBold.woff2",
+        "format: fonts/WEB/Alexandria-Thin.woff",
+        "format: fonts/WEB/Alexandria-Thin.woff2"
+      ],
+      "total_seconds": 4.8,
+      "upstream": "gue3bara-alexandria"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Blaka",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "blaka",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Blaka Hollow",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "blaka-hollow",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Blaka Ink",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "blaka-ink",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.9,
+      "upstream": "gue3bara-blaka"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Cairo",
+          "files": 63,
+          "notes": [],
+          "reasons": [],
+          "slug": "cairo",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 6.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/Web/Cairo-Black.woff",
+        "format: fonts/Web/Cairo-Black.woff2",
+        "format: fonts/Web/Cairo-BlackItalic.woff",
+        "format: fonts/Web/Cairo-BlackItalic.woff2",
+        "format: fonts/Web/Cairo-BlackSlantLeft.woff",
+        "format: fonts/Web/Cairo-BlackSlantLeft.woff2",
+        "format: fonts/Web/Cairo-BlackSlantRight.woff",
+        "format: fonts/Web/Cairo-BlackSlantRight.woff2",
+        "format: fonts/Web/Cairo-Bold.woff",
+        "format: fonts/Web/Cairo-Bold.woff2",
+        "format: fonts/Web/Cairo-BoldItalic.woff",
+        "format: fonts/Web/Cairo-BoldItalic.woff2",
+        "format: fonts/Web/Cairo-BoldSlantLeft.woff",
+        "format: fonts/Web/Cairo-BoldSlantLeft.woff2",
+        "format: fonts/Web/Cairo-BoldSlantRight.woff",
+        "format: fonts/Web/Cairo-BoldSlantRight.woff2",
+        "format: fonts/Web/Cairo-ExtraBlack.woff",
+        "format: fonts/Web/Cairo-ExtraBlack.woff2",
+        "format: fonts/Web/Cairo-ExtraBlackSlantLeft.woff",
+        "format: fonts/Web/Cairo-ExtraBlackSlantLeft.woff2",
+        "format: fonts/Web/Cairo-ExtraBlackSlantRight.woff",
+        "format: fonts/Web/Cairo-ExtraBlackSlantRight.woff2",
+        "format: fonts/Web/Cairo-ExtraLight.woff",
+        "format: fonts/Web/Cairo-ExtraLight.woff2",
+        "format: fonts/Web/Cairo-ExtraLightItalic.woff",
+        "format: fonts/Web/Cairo-ExtraLightItalic.woff2",
+        "format: fonts/Web/Cairo-ExtraLightSlantLeft.woff",
+        "format: fonts/Web/Cairo-ExtraLightSlantLeft.woff2",
+        "format: fonts/Web/Cairo-ExtraLightSlantRight.woff",
+        "format: fonts/Web/Cairo-ExtraLightSlantRight.woff2",
+        "format: fonts/Web/Cairo-Heavy.woff",
+        "format: fonts/Web/Cairo-Heavy.woff2",
+        "format: fonts/Web/Cairo-HeavyItalic.woff",
+        "format: fonts/Web/Cairo-HeavyItalic.woff2",
+        "format: fonts/Web/Cairo-HeavySlantLeft.woff",
+        "format: fonts/Web/Cairo-HeavySlantLeft.woff2",
+        "format: fonts/Web/Cairo-HeavySlantRight.woff",
+        "format: fonts/Web/Cairo-HeavySlantRight.woff2",
+        "format: fonts/Web/Cairo-Italic.woff",
+        "format: fonts/Web/Cairo-Italic.woff2",
+        "format: fonts/Web/Cairo-Light.woff",
+        "format: fonts/Web/Cairo-Light.woff2",
+        "format: fonts/Web/Cairo-LightItalic.woff",
+        "format: fonts/Web/Cairo-LightItalic.woff2",
+        "format: fonts/Web/Cairo-LightSlantLeft.woff",
+        "format: fonts/Web/Cairo-LightSlantLeft.woff2",
+        "format: fonts/Web/Cairo-LightSlantRight.woff",
+        "format: fonts/Web/Cairo-LightSlantRight.woff2",
+        "format: fonts/Web/Cairo-Regular.woff",
+        "format: fonts/Web/Cairo-Regular.woff2",
+        "format: fonts/Web/Cairo-SemiBold.woff",
+        "format: fonts/Web/Cairo-SemiBold.woff2",
+        "format: fonts/Web/Cairo-SemiBoldItalic.woff",
+        "format: fonts/Web/Cairo-SemiBoldItalic.woff2",
+        "format: fonts/Web/Cairo-SemiBoldSlantLeft.woff",
+        "format: fonts/Web/Cairo-SemiBoldSlantLeft.woff2",
+        "format: fonts/Web/Cairo-SemiBoldSlantRight.woff",
+        "format: fonts/Web/Cairo-SemiBoldSlantRight.woff2",
+        "format: fonts/Web/Cairo-SlantLeft.woff",
+        "format: fonts/Web/Cairo-SlantLeft.woff2",
+        "format: fonts/Web/Cairo-SlantRight.woff",
+        "format: fonts/Web/Cairo-SlantRight.woff2"
+      ],
+      "total_seconds": 6.5,
+      "upstream": "gue3bara-cairo"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "El Messiri",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "el-messiri",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/ElMessiri-Bold.woff2",
+        "format: fonts/webfonts/ElMessiri-Medium.woff2",
+        "format: fonts/webfonts/ElMessiri-Regular.woff2",
+        "format: fonts/webfonts/ElMessiri-SemiBold.woff2"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "gue3bara-el-messiri"
+    }
+  ],
+  "retrieved": "2026-12-15"
+}

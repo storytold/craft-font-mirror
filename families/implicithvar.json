@@ -1,0 +1,96 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "ImplicitHVAR",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "41-43",
+      "fstype": 4,
+      "path": "skera/test-data/expected/hvar_partial_instance_implicit_map/ImplicitHVAR.default.41,42,43.ttf",
+      "postscript": [],
+      "sha256": "05486b734e35260a9341a59556d6eba45371ca48ce65dcbac0344dad0f03c966",
+      "size": 800,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "41-45",
+      "fstype": 4,
+      "path": "skera/test-data/expected/hvar_partial_instance_implicit_map/ImplicitHVAR.default.all.ttf",
+      "postscript": [],
+      "sha256": "c39648f626ad521b504481e8db4a0281dd2a9c1fcb65621db57e26bac6610452",
+      "size": 864,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "41-45",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/ImplicitHVAR.ttf",
+      "postscript": [],
+      "sha256": "e06691944a41384ecfd19bcb63e2c3223d3e4cfc5ec697fa762c33b270b803e0",
+      "size": 968,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/expected/hvar_partial_instance_implicit_map/ImplicitHVAR.default.41,42,43.ttf: fsType 4; skera/test-data/expected/hvar_partial_instance_implicit_map/ImplicitHVAR.default.all.ttf: fsType 4; skera/test-data/fonts/ImplicitHVAR.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "implicithvar",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": ""
+}

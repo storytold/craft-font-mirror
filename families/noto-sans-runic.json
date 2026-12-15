@@ -1,0 +1,163 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Runic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,16a0-16f8",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansRunic/NotoSansRunic-Regular.ttf",
+      "postscript": [
+        "NotoSansRunic-Regular"
+      ],
+      "sha256": "7ac986db9b3b79da3516b7570cfa50acd6ba3f072fde2594eb7213fcbc28c9b6",
+      "size": 9020,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,16a0-16f8",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansRunic/NotoSansRunic-Regular.ttf",
+      "postscript": [
+        "NotoSansRunic-Regular"
+      ],
+      "sha256": "6c326743978134f07b72b00d5de4ccec9ee46783a9dc3dee72368b0cf9191b2b",
+      "size": 9020,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,16a0-16f8",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansRunic/NotoSansRunic-Regular.ttf",
+      "postscript": [
+        "NotoSansRunic-Regular"
+      ],
+      "sha256": "8b9920e42203c0f257ad412929a18a287c1a2652ea7e399a635ee3d86994a0ed",
+      "size": 9044,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,16a0-16f8",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansRunic/NotoSansRunic-Regular.otf",
+      "postscript": [
+        "NotoSansRunic-Regular"
+      ],
+      "sha256": "d1dfdee60e25f2da7dd25c228bce2ee4fb0e50cde129ad66124766ce6b762140",
+      "size": 7200,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,16a0-16f8",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansRunic-VF.ttf",
+      "postscript": [
+        "NotoSansRunic-Regular"
+      ],
+      "sha256": "05476deb7e401a4e3f938a847664004daba2ecaf2d242b78ee4ad93ee63098dc",
+      "size": 9248,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,16a0-16f8",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansRunic/NotoSansRunic-Regular.ttf",
+      "postscript": [
+        "NotoSansRunic-Regular"
+      ],
+      "sha256": "5ee7f68f747165b5216ee39c97514e98fe49a14fb872091f2229a6ed06d8df97",
+      "size": 9020,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,16a0-16f8",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansRunic-VF.ttf",
+      "postscript": [
+        "NotoSansRunic-Regular"
+      ],
+      "sha256": "870a195d6f489996c6c016d10193ceb5fd19e968ec94f1b9a3c84ac3d631ef3d",
+      "size": 9476,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-runic",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

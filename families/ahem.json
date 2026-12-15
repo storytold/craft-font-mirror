@@ -1,0 +1,58 @@
+{
+  "categories": [],
+  "copyright": "The Ahem font belongs to the public domain. In jurisdictions that do not recognize public domain ownership of these files, the following Creative Commons Zero declaration applies: http://labs.creativecommons.org/licenses/zero-waive/1.0/us/legalcode",
+  "designer": "",
+  "family": "Ahem",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-26,28-7e,a0-ff,131,152-153,178,192,2c6-2c7,2c9,2d8-2dd,394,3a5,3a7,3a9,3bc,3c0,2002-2006,2009-200d,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2122,2126,2202,2206,220f,2211-2212,2219-221a,221e,222b,2248,2260,2264-2265,22f2,25ca,3000,3007,4e00,4e03,4e09,4e5d,4e8c,4e94,516b,516d,5341,56d7,56db,571f,6728,6a2a,6a6b,6c34,706b,7e26,7e31,7eb5,91d1,f000-f002,feff",
+      "fstype": 0,
+      "path": "font-test-data/test_data/ttf/ahem.ttf",
+      "postscript": [
+        "Ahem"
+      ],
+      "sha256": "f0a92cd0cc45735591c9b5b1fa8aecd5194e8dc518895ca22af94a46c23550dc",
+      "size": 22572,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {
+      "id14": "http://dev.w3.org/CSS/fonts/ahem/COPYING"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ahem",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "1.50"
+}

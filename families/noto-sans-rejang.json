@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Rejang",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a930-a953,a95f",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansRejang/NotoSansRejang-Regular.ttf",
+      "postscript": [
+        "NotoSansRejang-Regular"
+      ],
+      "sha256": "779dc207c692c35a2f20794904b7e0f02295e595c1412c1765803159744400d2",
+      "size": 7552,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a930-a953,a95f",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansRejang/NotoSansRejang-Regular.ttf",
+      "postscript": [
+        "NotoSansRejang-Regular"
+      ],
+      "sha256": "17e75ff673998ff60fe177c7c3205a2bff54c18b33f69c54221cfd4b007ff5d8",
+      "size": 7552,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a930-a953,a95f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansRejang/NotoSansRejang-Regular.ttf",
+      "postscript": [
+        "NotoSansRejang-Regular"
+      ],
+      "sha256": "e8c71059d72b2bfa24d4f7db2c3462bcc1bb15a90c8d456074c3b5e6e3332163",
+      "size": 7576,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a930-a953,a95f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansRejang/NotoSansRejang-Regular.otf",
+      "postscript": [
+        "NotoSansRejang-Regular"
+      ],
+      "sha256": "cb0925b64ca3cb14b70278865108e67c26090cc4067f24736d1a88eb473baea9",
+      "size": 6488,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a930-a953,a95f",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansRejang/NotoSansRejang-Regular.ttf",
+      "postscript": [
+        "NotoSansRejang-Regular"
+      ],
+      "sha256": "4cc4b1162e9e67372a67ee9932638f26987c3f999f8546c3052212b99e750e43",
+      "size": 7552,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-rejang",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

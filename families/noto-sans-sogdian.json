@@ -1,0 +1,96 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Sogdian",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,200c,25cc,10f30-10f59",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansSogdian/NotoSansSogdian-Regular.ttf",
+      "postscript": [
+        "NotoSansSogdian-Regular"
+      ],
+      "sha256": "894938f89a54728be8b3ec2d0152f32dfc7f4cf2c06742d1e6b56edc3ebdf9e4",
+      "size": 77232,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,200c,25cc,10f30-10f59",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansSogdian/NotoSansSogdian-Regular.ttf",
+      "postscript": [
+        "NotoSansSogdian-Regular"
+      ],
+      "sha256": "6e0e00f899a2aece3e39fc884b237dcae7ecb40054a64fde914b4e27ec613778",
+      "size": 101556,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,200c,25cc,10f30-10f59",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansSogdian/NotoSansSogdian-Regular.otf",
+      "postscript": [
+        "NotoSansSogdian-Regular"
+      ],
+      "sha256": "2af55fc000f7f2c5d1604d47b1d61b91ad63bb451f75f90199aa9758a2d270d6",
+      "size": 48356,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,200c,25cc,10f30-10f59",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansSogdian/NotoSansSogdian-Regular.ttf",
+      "postscript": [
+        "NotoSansSogdian-Regular"
+      ],
+      "sha256": "88cb13bc00bb1ad9d71cbde7569659010812aa318de0ef690aa67bbd439ab266",
+      "size": 77232,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-sogdian",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

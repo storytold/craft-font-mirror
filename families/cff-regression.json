@@ -1,0 +1,156 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "CFF regression",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "41-42",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/cff1_caller_subr.otf",
+      "postscript": [],
+      "sha256": "12f4b97ce71a93cfc24eeee713af10645995b3dc718951798e5559faa555fdbb",
+      "size": 652,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-42",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/cff1_contextual_masks_forward.otf",
+      "postscript": [],
+      "sha256": "231634d9a4a0be8daa4aa3de26865c0ddc74f753138aec134a1c734bd4f827f6",
+      "size": 704,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-42",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/cff1_contextual_masks_reverse.otf",
+      "postscript": [],
+      "sha256": "af1092a2342003f7074184d2ce527ce8c83abc244833f12b3bcf5d842f5db55a",
+      "size": 708,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-42",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/cff1_dotsection_live_args.otf",
+      "postscript": [],
+      "sha256": "1e87d01e114b5ec0f18f9afb113779e88fc197bacd21d9f64a179aec12075506",
+      "size": 636,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-42",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/cff1_shared_hint_operands.otf",
+      "postscript": [],
+      "sha256": "df5ce8dcb8f46ff0aa4cceef7aa110f2ab3ff0bd319fba2da7ef286143d4632a",
+      "size": 644,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "41-42",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/cff2_blend_identity.otf",
+      "postscript": [],
+      "sha256": "f936694b3dc6e74107b6fe8ecfe20b3de0f3770a2cfffaba671b97c8d7bd2871",
+      "size": 1304,
+      "style": "normal",
+      "weight": 0
+    },
+    {
+      "axes": [],
+      "cmap": "41-42",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/cff2_caller_subr.otf",
+      "postscript": [],
+      "sha256": "323b4afadf829a347273c58f23736e2cd290d52594882aed25740cc2b43d102c",
+      "size": 628,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "41-42",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/cff2_long_private_blends.otf",
+      "postscript": [],
+      "sha256": "8d8b1ba8cfe3fae66b5f5d02c4bffd3807f05e5ad952b1141240c982f4bb8cc3",
+      "size": 1632,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-42",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/cff2_shared_global.otf",
+      "postscript": [],
+      "sha256": "686c516f438e166a122a12d88c224739099b04f9a12517fc9a496810a3387567",
+      "size": 624,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/fonts/cff1_caller_subr.otf: fsType 4; skera/test-data/fonts/cff1_contextual_masks_forward.otf: fsType 4; skera/test-data/fonts/cff1_contextual_masks_reverse.otf: fsType 4; skera/test-data/fonts/cff1_dotsection_live_args.otf: fsType 4; skera/test-data/fonts/cff1_shared_hint_operands.otf: fsType 4; skera/test-data/fonts/cff2_blend_identity.otf: fsType 4; skera/test-data/fonts/cff2_caller_subr.otf: fsType 4; skera/test-data/fonts/cff2_long_private_blends.otf: fsType 4; skera/test-data/fonts/cff2_shared_global.otf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "cff-regression",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": ""
+}

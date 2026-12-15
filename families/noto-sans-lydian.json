@@ -1,0 +1,163 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Lydian",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10920-10939,1093f",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansLydian/NotoSansLydian-Regular.ttf",
+      "postscript": [
+        "NotoSansLydian-Regular"
+      ],
+      "sha256": "22723280db2b8db8476ee4c1a858134b477232c0604c7d6caeb7edf1ba45d48d",
+      "size": 4500,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10920-10939,1093f",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansLydian/NotoSansLydian-Regular.ttf",
+      "postscript": [
+        "NotoSansLydian-Regular"
+      ],
+      "sha256": "0728c8e37efdb3085052bd305a914dca806493efdc10816fc10586797aa39e9a",
+      "size": 4500,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10920-10939,1093f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansLydian/NotoSansLydian-Regular.ttf",
+      "postscript": [
+        "NotoSansLydian-Regular"
+      ],
+      "sha256": "732d8a241004896767369674af70739dc374bf9cd9a5f5a32d37ecfbb35af38a",
+      "size": 4524,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10920-10939,1093f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansLydian/NotoSansLydian-Regular.otf",
+      "postscript": [
+        "NotoSansLydian-Regular"
+      ],
+      "sha256": "15101e5b9d72fd6df55e8a0183efc4101f279a43bc666a47085ab837210aa811",
+      "size": 4088,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,10920-10939,1093f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansLydian-VF.ttf",
+      "postscript": [
+        "NotoSansLydian-Regular"
+      ],
+      "sha256": "32f8ee1b6746fd455346ea560dfc4d40911ce0cedac4e8def4d196bd6310c0cd",
+      "size": 4736,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10920-10939,1093f",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansLydian/NotoSansLydian-Regular.ttf",
+      "postscript": [
+        "NotoSansLydian-Regular"
+      ],
+      "sha256": "2096b83f6219f13c835c1932ae523e95ddca42d832b96976ecfbc116fb62d4bd",
+      "size": 4500,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,10920-10939,1093f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansLydian-VF.ttf",
+      "postscript": [
+        "NotoSansLydian-Regular"
+      ],
+      "sha256": "cc2c7caa6100377aa02fd35528c9d5f28a3bd0e477e5cb09ab3832bc12d6ceee",
+      "size": 4840,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-lydian",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

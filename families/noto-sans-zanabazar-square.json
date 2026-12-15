@@ -1,0 +1,155 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Zanabazar Square",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11a00-11a47",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansZanabazarSquare/NotoSansZanabazarSquare-Regular.ttf",
+      "postscript": [
+        "NotoSansZanabazarSquare-Regular"
+      ],
+      "sha256": "efd8c025b1440881654c4b757643558f6ac6ee47e9edbda9d4955b41faf28756",
+      "size": 17988,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11a00-11a47",
+      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansZanabazarSquare/NotoSansZanabazarSquare-Regular.ttf",
+      "postscript": [
+        "NotoSansZanabazarSquare-Regular"
+      ],
+      "sha256": "38b8fe36b67513185d9e23039a6b923ec778309a215ed97809d62603b352dd6e",
+      "size": 19440,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11a00-11a47",
+      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansZanabazarSquare/NotoSansZanabazarSquare-Regular.otf",
+      "postscript": [
+        "NotoSansZanabazarSquare-Regular"
+      ],
+      "sha256": "31390a651a3b84bc0ec0026937adbfedae36fdb6e64c8884cfd85bfdbb14f6c0",
+      "size": 13804,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,25cc,11a00-11a47",
+      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansZanabazarSquare-VF.ttf",
+      "postscript": [
+        "NotoSansZanabazarSquare-Regular"
+      ],
+      "sha256": "1c71364492352648d08d2f959f77eb4af18a83bfe50d1bb5491d0f0f9c717650",
+      "size": 19684,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11a00-11a47",
+      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansZanabazarSquare/NotoSansZanabazarSquare-Regular.ttf",
+      "postscript": [
+        "NotoSansZanabazarSquare-Regular"
+      ],
+      "sha256": "36c1d9bce2604a244d878d02cfb2e090a1b4c2e604680f51336747a1eebe7a3b",
+      "size": 19416,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,25cc,11a00-11a47",
+      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansZanabazarSquare-VF.ttf",
+      "postscript": [
+        "NotoSansZanabazarSquare-Regular"
+      ],
+      "sha256": "50174a38bbaa8ab41fbd45859ca7eb66ac9069f0f45cdd7eb3b3ba180020eef4",
+      "size": 20032,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-zanabazar-square",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

@@ -1,0 +1,163 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Ugaritic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10380-1039d,1039f",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansUgaritic/NotoSansUgaritic-Regular.ttf",
+      "postscript": [
+        "NotoSansUgaritic-Regular"
+      ],
+      "sha256": "7e96e5c0cd7c7ad17c6f2cb4cda7d80116179ded874813db95a6e000d4a22e61",
+      "size": 7564,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10380-1039d,1039f",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansUgaritic/NotoSansUgaritic-Regular.ttf",
+      "postscript": [
+        "NotoSansUgaritic-Regular"
+      ],
+      "sha256": "c66002323615333244568501a226ca3e6f9d590a6642691fd892aa765a45f7a2",
+      "size": 7564,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10380-1039d,1039f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansUgaritic/NotoSansUgaritic-Regular.ttf",
+      "postscript": [
+        "NotoSansUgaritic-Regular"
+      ],
+      "sha256": "6be71f292be25b3a100fc9d7ce53029b5c87d7e00fb27674d3abe861d95d7af5",
+      "size": 7300,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10380-1039d,1039f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansUgaritic/NotoSansUgaritic-Regular.otf",
+      "postscript": [
+        "NotoSansUgaritic-Regular"
+      ],
+      "sha256": "7eb5f322b29d2be83f0ec8f5c8dc5e55c003a4d25e8a408507b0c7c1c2b53926",
+      "size": 5048,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,10380-1039d,1039f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansUgaritic-VF.ttf",
+      "postscript": [
+        "NotoSansUgaritic-Regular"
+      ],
+      "sha256": "3703628c8300409e344c346beae526dca9d2fef4d31a8159864f3e59a7ef0085",
+      "size": 7592,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10380-1039d,1039f",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansUgaritic/NotoSansUgaritic-Regular.ttf",
+      "postscript": [
+        "NotoSansUgaritic-Regular"
+      ],
+      "sha256": "9c5e68c27c6ae4456f202f952c5d31904dd13c81bbbc5ec771eb8f6679bc464a",
+      "size": 7276,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,10380-1039d,1039f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansUgaritic-VF.ttf",
+      "postscript": [
+        "NotoSansUgaritic-Regular"
+      ],
+      "sha256": "04d6a540bc9691cc92c9e44e1df1db7747966a7ff2183ef7a0c9492783404c8e",
+      "size": 7704,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-ugaritic",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

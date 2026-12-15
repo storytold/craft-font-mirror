@@ -1,0 +1,1270 @@
+{
+  "entries": [
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Moon Dance",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "moon-dance",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/MoonDance-Regular.woff2"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-moondance"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "BIZ UDGothic",
+          "files": 6,
+          "notes": [
+            "fsType differs across the family: {0, 4}",
+            "sources/extensions/otf/BIZ-UDGothic-Bold.otf: fsType 4",
+            "sources/extensions/otf/BIZ-UDGothic.otf: fsType 4",
+            "sources/ttf/BIZ-UDGothic-Bold.ttf: fsType 4",
+            "sources/ttf/BIZ-UDGothic.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "biz-udgothic",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "BIZ UDPGothic",
+          "files": 6,
+          "notes": [
+            "fsType differs across the family: {0, 4}",
+            "sources/extensions/otf/BIZ-UDPGothic-Bold.otf: fsType 4",
+            "sources/extensions/otf/BIZ-UDPGothic.otf: fsType 4",
+            "sources/ttf/BIZ-UDPGothic-Bold.ttf: fsType 4",
+            "sources/ttf/BIZ-UDPGothic.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "biz-udpgothic",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 8.5,
+      "kind": "git",
+      "notes": "Listed by: debian (fonts-morisawa-bizud-gothic); fedora (mrsw-biz-udgothic-fonts).",
+      "skipped": [],
+      "total_seconds": 8.8,
+      "upstream": "googlefonts-morisawa-biz-ud-gothic"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "BIZ UDMincho",
+          "files": 6,
+          "notes": [
+            "fsType differs across the family: {0, 4}",
+            "sources/extensions/otf/BIZ-UDMincho-Heavy.otf: fsType 4",
+            "sources/extensions/otf/BIZ-UDMincho-Medium.otf: fsType 4",
+            "sources/ttf/BIZ-UDMincho-Heavy.ttf: fsType 4",
+            "sources/ttf/BIZ-UDMincho-Medium.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "biz-udmincho",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "BIZ UDPMincho",
+          "files": 6,
+          "notes": [
+            "fsType differs across the family: {0, 4}",
+            "sources/extensions/otf/BIZ-UDPMincho-Heavy.otf: fsType 4",
+            "sources/extensions/otf/BIZ-UDPMincho-Medium.otf: fsType 4",
+            "sources/ttf/BIZ-UDPMincho-Heavy.ttf: fsType 4",
+            "sources/ttf/BIZ-UDPMincho-Medium.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "biz-udpmincho",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 10.3,
+      "kind": "git",
+      "notes": "Listed by: debian (fonts-morisawa-bizud-mincho); fedora (mrsw-biz-udmincho-fonts).",
+      "skipped": [],
+      "total_seconds": 10.8,
+      "upstream": "googlefonts-morisawa-biz-ud-mincho"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Ms Madi",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "ms-madi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/MsMadi-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-ms-madi"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "My Soul",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "my-soul",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/MySoul-Regular.woff2"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-my-soul"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Neonderthaw",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "neonderthaw",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Neonderthaw-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-neonderthaw"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Notable",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "notable",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "googlefonts-notable"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Noto Sans CJK HK",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-cjk-hk",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans CJK JP",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-cjk-jp",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans CJK KR",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-cjk-kr",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans CJK SC",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-cjk-sc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans CJK TC",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-cjk-tc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans HK",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-hk",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans JP",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-jp",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans KR",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-kr",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Mono CJK HK",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-mono-cjk-hk",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Mono CJK JP",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-mono-cjk-jp",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Mono CJK KR",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-mono-cjk-kr",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Mono CJK SC",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-mono-cjk-sc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans Mono CJK TC",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-mono-cjk-tc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans SC",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-sc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Sans TC",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-sans-tc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif CJK HK",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-cjk-hk",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif CJK JP",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-cjk-jp",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif CJK KR",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-cjk-kr",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif CJK SC",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-cjk-sc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif CJK TC",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-cjk-tc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif HK",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-hk",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif JP",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-jp",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif KR",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-kr",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif SC",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-sc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Serif TC",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "noto-serif-tc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 954.3,
+      "kind": "git",
+      "notes": "Listed by: fedora (google-noto-sans-cjk-fonts, google-noto-sans-cjk-subset-fonts, google-noto-sans-cjk-vf-fonts, ...).",
+      "skipped": [
+        "format: Sans/OTC/NotoSansCJK-Black.ttc",
+        "format: Sans/OTC/NotoSansCJK-Bold.ttc",
+        "format: Sans/OTC/NotoSansCJK-DemiLight.ttc",
+        "format: Sans/OTC/NotoSansCJK-Light.ttc",
+        "format: Sans/OTC/NotoSansCJK-Medium.ttc",
+        "format: Sans/OTC/NotoSansCJK-Regular.ttc",
+        "format: Sans/OTC/NotoSansCJK-Thin.ttc",
+        "format: Sans/Variable/OTC/NotoSansCJK-VF.otf.ttc",
+        "format: Sans/Variable/OTC/NotoSansCJK-VF.ttf.ttc",
+        "format: Sans/Variable/OTC/NotoSansMonoCJK-VF.otf.ttc",
+        "format: Sans/Variable/OTC/NotoSansMonoCJK-VF.ttf.ttc",
+        "format: Serif/OTC/NotoSerifCJK-Black.ttc",
+        "format: Serif/OTC/NotoSerifCJK-Bold.ttc",
+        "format: Serif/OTC/NotoSerifCJK-ExtraLight.ttc",
+        "format: Serif/OTC/NotoSerifCJK-Light.ttc",
+        "format: Serif/OTC/NotoSerifCJK-Medium.ttc",
+        "format: Serif/OTC/NotoSerifCJK-Regular.ttc",
+        "format: Serif/OTC/NotoSerifCJK-SemiBold.ttc",
+        "format: Serif/Variable/OTC/NotoSerifCJK-VF.otf.ttc",
+        "format: Serif/Variable/OTC/NotoSerifCJK-VF.ttf.ttc",
+        "format: android/NotoSansCJK-wght-400-900.ttf.ttc",
+        "format: android/NotoSansCJK-wght-400-900.ttf.woff2",
+        "format: android/NotoSerifCJK-wght-400-900.ttf.ttc",
+        "format: android/NotoSerifCJK-wght-400-900.ttf.woff2"
+      ],
+      "total_seconds": 973.0,
+      "upstream": "googlefonts-noto-cjk"
+    },
+    {
+      "expected_license": "Apache-2.0 AND OFL-1.1",
+      "families": [
+        {
+          "family": "Noto Color Emoji",
+          "files": 7,
+          "notes": [
+            "allowlist expects Apache-2.0 AND OFL-1.1, found OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "name-table-license-missing"
+          ],
+          "slug": "noto-color-emoji",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Noto Color Emoji Flags",
+          "files": 1,
+          "notes": [
+            "allowlist expects Apache-2.0 AND OFL-1.1, found OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "name-table-license-missing"
+          ],
+          "slug": "noto-color-emoji-flags",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 102.0,
+      "kind": "git",
+      "notes": "Listed by: debian (fonts-noto-color-emoji); fedora (google-noto-emoji-fonts).",
+      "skipped": [
+        "format: 3D/fonts/Noto-3D-128-flagsonly.ttf",
+        "format: 3D/fonts/Noto-3D-128-noflags.ttf",
+        "format: 3D/fonts/Noto-3D-128.ttf",
+        "format: 3D/fonts/Noto-3D-192-flagsonly.ttf",
+        "format: 3D/fonts/Noto-3D-192-noflags.ttf",
+        "format: 3D/fonts/Noto-3D-192.ttf",
+        "format: 3D/fonts/Noto-3D-watch-flagsonly.ttf",
+        "format: 3D/fonts/Noto-3D-watch-noflags.ttf",
+        "format: 3D/fonts/Noto-3D-watch.ttf"
+      ],
+      "total_seconds": 102.3,
+      "upstream": "googlefonts-noto-emoji"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Nunito Sans",
+          "files": 53,
+          "notes": [],
+          "reasons": [],
+          "slug": "nunito-sans",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Nunito Sans Condensed",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "nunito-sans-condensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Nunito Sans Expanded",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "nunito-sans-expanded",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Nunito Sans ExtraBlack",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "nunito-sans-extrablack",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Nunito Sans Heavy",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "nunito-sans-heavy",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.6,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 2.7,
+      "upstream": "googlefonts-nunitosans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-ojuju-grotesk-display"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Ole",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "ole",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Ole-Regular.woff2"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-ole"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-oleoscript"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-oleoscriptswashcaps"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Oooh Baby",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "oooh-baby",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/OoohBaby-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-oooh-baby"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Orbitron",
+          "files": 13,
+          "notes": [],
+          "reasons": [],
+          "slug": "orbitron",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Orbitron-Black.woff2",
+        "format: fonts/webfonts/Orbitron-Bold.woff2",
+        "format: fonts/webfonts/Orbitron-ExtraBold.woff2",
+        "format: fonts/webfonts/Orbitron-Medium.woff2",
+        "format: fonts/webfonts/Orbitron-Regular.woff2",
+        "format: fonts/webfonts/Orbitron-SemiBold.woff2"
+      ],
+      "total_seconds": 1.2,
+      "upstream": "googlefonts-orbitron-vf"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Passions Conflict",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "passions-conflict",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/PassionsConflict-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-passions-conflict"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Petemoss",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "petemoss",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Petemoss-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-petemoss"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-petitformalscript"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Playball",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "playball",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Playball-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-play-ball"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "googlefonts-portersansblock"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "googlefonts-portlligatsans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Praise",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "praise",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Praise-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-praise-script"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-ptsans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "googlefonts-ptsanscaption"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.7,
+      "upstream": "googlefonts-ptsansnarrow"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-ptserif"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-ptserifcaption"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Puppies Play",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "puppies-play",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/PuppiesPlay-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-puppies-play"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-quan-ziku-ziti-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-quattrocentosans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Questrial",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "questrial",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 1.0,
+      "upstream": "googlefonts-questrial"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Qwigley",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "qwigley",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Qwigley-Regular.woff2"
+      ],
+      "total_seconds": 1.0,
+      "upstream": "googlefonts-qwigley"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Qwitcher Grypen",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "qwitcher-grypen",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/QwitcherGrypen-Bold.woff2",
+        "format: fonts/webfonts/QwitcherGrypen-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-qwitcher-grypen"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "googlefonts-racingsansone"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Radio Canada Big",
+          "files": 26,
+          "notes": [],
+          "reasons": [],
+          "slug": "radio-canada-big",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Radio Canada Big Condensed",
+          "files": 24,
+          "notes": [],
+          "reasons": [],
+          "slug": "radio-canada-big-condensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBig-Bold.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBig-BoldItalic.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBig-ExtraBold.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBig-ExtraBoldItalic.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBig-Italic.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBig-Italic[wdth,wght].woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBig-Light.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBig-LightItalic.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBig-Medium.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBig-MediumItalic.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBig-Regular.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBig-SemiBold.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBig-SemiBoldItalic.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBigCondensed-Bold.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBigCondensed-BoldItalic.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBigCondensed-ExtraBold.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBigCondensed-ExtraBoldItalic.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBigCondensed-Italic.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBigCondensed-Light.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBigCondensed-LightItalic.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBigCondensed-Medium.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBigCondensed-MediumItalic.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBigCondensed-Regular.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBigCondensed-SemiBold.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBigCondensed-SemiBoldItalic.woff2",
+        "format: fonts/RadioCanadaBig/webfonts/RadioCanadaBig[wdth,wght].woff2"
+      ],
+      "total_seconds": 1.8,
+      "upstream": "googlefonts-radio-canada-display"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-radio-canada-text"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Road Rage",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "road-rage",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/RoadRage-Regular.woff2"
+      ],
+      "total_seconds": 1.0,
+      "upstream": "googlefonts-road-rage"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 15.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 15.4,
+      "upstream": "googlefonts-roboto-3-classic"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "RobotoDelta",
+          "files": 2,
+          "notes": [
+            "fonts/RobotoDelta-VF.ttf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "fonts/RobotoDelta_v2-VF.ttf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "robotodelta",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 5.7,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 5.8,
+      "upstream": "googlefonts-roboto-delta-2018"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 50.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 51.8,
+      "upstream": "googlefonts-roboto-serif"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Roboto Mono",
+          "files": 22,
+          "notes": [],
+          "reasons": [],
+          "slug": "roboto-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.8,
+      "kind": "git",
+      "notes": "Listed by: github; fedora (google-roboto-mono-fonts).",
+      "skipped": [
+        "format: fonts/webfonts/RobotoMono-Bold.woff2",
+        "format: fonts/webfonts/RobotoMono-BoldItalic.woff2",
+        "format: fonts/webfonts/RobotoMono-Italic.woff2",
+        "format: fonts/webfonts/RobotoMono-Italic[wght].woff2",
+        "format: fonts/webfonts/RobotoMono-Light.woff2",
+        "format: fonts/webfonts/RobotoMono-LightItalic.woff2",
+        "format: fonts/webfonts/RobotoMono-Medium.woff2",
+        "format: fonts/webfonts/RobotoMono-MediumItalic.woff2",
+        "format: fonts/webfonts/RobotoMono-Regular.woff2",
+        "format: fonts/webfonts/RobotoMono-Thin.woff2",
+        "format: fonts/webfonts/RobotoMono-ThinItalic.woff2",
+        "format: fonts/webfonts/RobotoMono[wght].woff2"
+      ],
+      "total_seconds": 3.9,
+      "upstream": "googlefonts-robotomono"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [
+        {
+          "family": "Roboto Slab",
+          "files": 23,
+          "notes": [],
+          "reasons": [],
+          "slug": "roboto-slab",
+          "spdx": "Apache-2.0",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github; debian (fonts-roboto-slab). Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/RobotoSlab-Black.woff2",
+        "format: fonts/webfonts/RobotoSlab-Bold.woff2",
+        "format: fonts/webfonts/RobotoSlab-ExtraBold.woff2",
+        "format: fonts/webfonts/RobotoSlab-ExtraLight.woff2",
+        "format: fonts/webfonts/RobotoSlab-Light.woff2",
+        "format: fonts/webfonts/RobotoSlab-Medium.woff2",
+        "format: fonts/webfonts/RobotoSlab-Regular.woff2",
+        "format: fonts/webfonts/RobotoSlab-SemiBold.woff2",
+        "format: fonts/webfonts/RobotoSlab-Thin.woff2",
+        "format: fonts/webfonts/RobotoSlab[wght].woff2"
+      ],
+      "total_seconds": 1.4,
+      "upstream": "googlefonts-robotoslab"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.0,
+      "upstream": "googlefonts-rocohn"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "googlefonts-rougescript"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Rubik",
+          "files": 64,
+          "notes": [],
+          "reasons": [],
+          "slug": "rubik",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.9,
+      "kind": "git",
+      "notes": "Listed by: github; fedora (google-rubik-fonts). Repository is archived.",
+      "skipped": [],
+      "total_seconds": 3.9,
+      "upstream": "googlefonts-rubik"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Ruge Boogie",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "ruge-boogie",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/RugeBoogie-Regular.woff2"
+      ],
+      "total_seconds": 1.0,
+      "upstream": "googlefonts-ruge-boogie"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Ruthie",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "ruthie",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Ruthie-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "googlefonts-ruthie"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Sacramento",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "sacramento",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "googlefonts-sacramentofont"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "googlefonts-sansation"
+    }
+  ],
+  "retrieved": "2026-12-15"
+}

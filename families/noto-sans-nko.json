@@ -1,0 +1,96 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans NKo",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,60c,61b,61f,66a,7c0-7fa,200c-200f,25cc,2e1c-2e1d,fd3e-fd3f",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansNKo/NotoSansNKo-Regular.ttf",
+      "postscript": [
+        "NotoSansNKo-Regular"
+      ],
+      "sha256": "564448a900cf132fa1d1a4bbf3b534e63018431d591a7f317f7a907f7b822237",
+      "size": 35928,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,60c,61b,61f,66a,7c0-7fa,200c-200f,25cc,2e1c-2e1d,fd3e-fd3f",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansNKo/NotoSansNKo-Regular.ttf",
+      "postscript": [
+        "NotoSansNKo-Regular"
+      ],
+      "sha256": "6368d928cbb31f9911adc99d374c89e70f0c01f4a78539879ae0e8ee3549a7bb",
+      "size": 21316,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,60c,61b,61f,66a,7c0-7fa,200c-200f,25cc,2e1c-2e1d,fd3e-fd3f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansNKo/NotoSansNKo-Regular.ttf",
+      "postscript": [
+        "NotoSansNKo-Regular"
+      ],
+      "sha256": "914e2facb47855384dbff743d3ce3da12e619add3658662a2f317bcf16d7458a",
+      "size": 35952,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,60c,61b,61f,66a,7c0-7fa,200c-200f,25cc,2e1c-2e1d,fd3e-fd3f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansNKo/NotoSansNKo-Regular.otf",
+      "postscript": [
+        "NotoSansNKo-Regular"
+      ],
+      "sha256": "7da3cd95cfd907d519581022d9afa844862f0939e37a7c67b0bec864e4124f2c",
+      "size": 13280,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Arab",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-nko",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000; ttfautohint (v1.8.2)"
+}

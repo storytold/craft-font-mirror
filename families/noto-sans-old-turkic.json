@@ -1,0 +1,136 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Old Turkic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10c00-10c48",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansOldTurkic/NotoSansOldTurkic-Regular.ttf",
+      "postscript": [
+        "NotoSansOldTurkic-Regular"
+      ],
+      "sha256": "b0265a13839be34b682116da71c157fb8386be823a520ca211ba1593d20e0b8d",
+      "size": 15044,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10c00-10c48",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansOldTurkic/NotoSansOldTurkic-Regular.ttf",
+      "postscript": [
+        "NotoSansOldTurkic-Regular"
+      ],
+      "sha256": "2c7b52e6972c0facb3d396995696f4caec5ba30e5aed2af70e9f7fab6d94fbcb",
+      "size": 8280,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10c00-10c48",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOldTurkic/NotoSansOldTurkic-Regular.ttf",
+      "postscript": [
+        "NotoSansOldTurkic-Regular"
+      ],
+      "sha256": "4d6e106f575ef52db075ee5f9d14002fceb7b346486ff7ff802297084877de90",
+      "size": 15068,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10c00-10c48",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansOldTurkic/NotoSansOldTurkic-Regular.otf",
+      "postscript": [
+        "NotoSansOldTurkic-Regular"
+      ],
+      "sha256": "39697fb9dde138d26a813f1e88d3436bf6cfaa06b69453ce24924271a7c82669",
+      "size": 6884,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10c00-10c48",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansOldTurkic/NotoSansOldTurkic-Regular.ttf",
+      "postscript": [
+        "NotoSansOldTurkic-Regular"
+      ],
+      "sha256": "3c3353396fffdbcd90a687392abdc6782431d99d6591008926c6666a5201647f",
+      "size": 8280,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,10c00-10c48",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansOldTurkic-VF.ttf",
+      "postscript": [
+        "NotoSansOldTurkic-Regular"
+      ],
+      "sha256": "d05479e48453234624ffb93a0fe77127b3a04a440b07fb60f2bcfad913775c73",
+      "size": 8716,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-old-turkic",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000; ttfautohint (v1.8.2)"
+}

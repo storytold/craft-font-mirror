@@ -1,0 +1,163 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Ogham",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1680-169c",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansOgham/NotoSansOgham-Regular.ttf",
+      "postscript": [
+        "NotoSansOgham-Regular"
+      ],
+      "sha256": "6946001a122ee8d5322ae8785660eb32b0bbc568592da1b6f90ce73538234c22",
+      "size": 4660,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1680-169c",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansOgham/NotoSansOgham-Regular.ttf",
+      "postscript": [
+        "NotoSansOgham-Regular"
+      ],
+      "sha256": "a72f8a0598342bc8212343bcf07b5d83240abe0ad16da4cc8a11c2f7d88d14fd",
+      "size": 4660,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1680-169c",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOgham/NotoSansOgham-Regular.ttf",
+      "postscript": [
+        "NotoSansOgham-Regular"
+      ],
+      "sha256": "590cc57780e9cd17ab7ee14cd335939d15839be25124c4854b37c93accb36b39",
+      "size": 4684,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1680-169c",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansOgham/NotoSansOgham-Regular.otf",
+      "postscript": [
+        "NotoSansOgham-Regular"
+      ],
+      "sha256": "f779f513a9b811b732c4dcf427fe39c9ea6b70d5a0233dc3be8ad2ad8f89294e",
+      "size": 3720,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,1680-169c",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansOgham-VF.ttf",
+      "postscript": [
+        "NotoSansOgham-Regular"
+      ],
+      "sha256": "457130bbe4c18370e81776c4d6a70e326284670f3d9b6606de31034a59beb425",
+      "size": 4888,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1680-169c",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansOgham/NotoSansOgham-Regular.ttf",
+      "postscript": [
+        "NotoSansOgham-Regular"
+      ],
+      "sha256": "c8b81bd0fcaf3a3005bca5fb8f2d1aad7bc214c87af786e00f6a5497241c49b7",
+      "size": 4660,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,1680-169c",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansOgham-VF.ttf",
+      "postscript": [
+        "NotoSansOgham-Regular"
+      ],
+      "sha256": "069ce607a945a08cedeac33f5af2b40f217f09a2fdd65607c4f28dcba3c52024",
+      "size": 4996,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-ogham",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

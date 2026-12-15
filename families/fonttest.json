@@ -1,0 +1,83 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Fonttest",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "63-65,6f-72",
+      "fstype": 0,
+      "path": "skera/test-data/expected/glyf_bug_3131/glyf_bug_3131.drop-hints-retain-gids.63,64,65,6F,70,71,72.ttf",
+      "postscript": [
+        "Fonttest"
+      ],
+      "sha256": "e0c158f6b84d12870e55e8cc2324dbc6a42635b81fa0e3395a4fd02cd1105b72",
+      "size": 1908,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "63-65,6f-72",
+      "fstype": 0,
+      "path": "skera/test-data/expected/glyf_bug_3131/glyf_bug_3131.retain-gids.63,64,65,6F,70,71,72.ttf",
+      "postscript": [
+        "Fonttest"
+      ],
+      "sha256": "f95a103fbb8871d06285c074f4f99fac6db7e52a8060511d01a618a5dc0dfd9c",
+      "size": 1928,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "63-65,6f-72",
+      "fstype": 0,
+      "path": "skera/test-data/fonts/glyf_bug_3131.ttf",
+      "postscript": [
+        "Fonttest"
+      ],
+      "sha256": "3007938c5474d3a5922cf5b675afdf71b89d7575dfd80744db46ba73ae40d156",
+      "size": 2600,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "fonttest",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "1.000"
+}

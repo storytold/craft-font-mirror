@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2011 by Lars Berggren. All rights reserved.",
+  "designer": "",
+  "family": "Wallpoet",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,48,55",
+      "fstype": 0,
+      "path": "tests/fonts/Wallpoet-subset.ttf",
+      "postscript": [
+        "Wallpoet"
+      ],
+      "sha256": "72ea6a2eaba91507b47bb918e682bb4a743226ddd0d304be2563f93a956dbb5f",
+      "size": 1604,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "size": 11324
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "wallpoet",
+  "upstream": {
+    "allowlist": "googlefonts-fontquant",
+    "commit": "f1c9e8fc86a463e91d0affbfb016a45143b154fc",
+    "kind": "git",
+    "tag": "v0.1.5",
+    "url": "https://github.com/googlefonts/fontquant"
+  },
+  "version": "1.000"
+}

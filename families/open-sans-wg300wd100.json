@@ -1,0 +1,69 @@
+{
+  "categories": [],
+  "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
+  "designer": "",
+  "family": "Open Sans wg300wd100",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "323,2126",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.downgrade_version/OpenSansHybridTest-Light_subset.layout-test.all.ttf",
+      "postscript": [
+        "Open Sans-wg300wd100-Regular"
+      ],
+      "sha256": "08dc615cdf26c2f65c281658d14169a64b5c1f6273e82ec15cee3b032ab67b8b",
+      "size": 6340,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "323,2126",
+      "fstype": 0,
+      "path": "skera/test-data/fonts/OpenSansHybridTest-Light_subset.ttf",
+      "postscript": [
+        "Open Sans-wg300wd100-Regular"
+      ],
+      "sha256": "65f3a357615ea85a12cd50de4b0e777879dc2209ffd73911fdc873e7e570e65a",
+      "size": 6344,
+      "style": "normal",
+      "weight": 300
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "open-sans-wg300wd100",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "1.000"
+}

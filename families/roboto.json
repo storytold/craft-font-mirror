@@ -1,187 +1,51 @@
 {
   "categories": [],
-  "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
   "designer": "Google",
   "family": "Roboto",
   "files": [
     {
       "axes": [],
-      "cmap": "0,2,9,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,1ab0-1abe,1d00-1df5,1dfc-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2027,202f-205f,2070-2071,2074-208e,2090-209c,20a0-20be,20db-20dc,20e3,20e8,20f0,2100-2101,2103,2105-2106,2109,2113,2116-2117,211e-2123,2125-2126,212a-212b,212e,2132,213b,214d,214f-2189,2191,2193,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2423,25ca,27e6-27ef,2b4e-2b4f,2b5a-2b5f,2c60-2c7f,2de0-2e42,a640-a69d,a69f,a700-a7ad,a7b0-a7b1,a7f7-a7ff,a92e,ab30-ab5f,ab64-ab65,ee01-ee02,f6c3,fb00-fb06,fe20-fe2d,feff,fffc-fffd,1f16a-1f16b",
+      "cmap": "0,2,d,20-7e,a0-17f,18f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,259,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2010-2011,2013-2015,2017-201e,2020-2022,2025-2027,2030,2032-2033,2039-203a,203c,2044,2074,207f,20a3-20a4,20a6-20ac,20b1,20b9-20ba,20bc-20bd,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,ee01-ee02,f6c3,fb01-fb04,feff,fffc-fffd",
       "fstype": 0,
-      "path": "src/hinted/Roboto-Black.ttf",
+      "path": "app/lib/bower_components/opentype.js/fonts/Roboto-Black.ttf",
       "postscript": [
         "Roboto-Black"
       ],
-      "sha256": "6ca9c892798579f5bf87a497bd9b9e087ecae16c75ee2209ae7bc86e27e8ff64",
-      "size": 508220,
+      "sha256": "3872e9b39760a1b59ac1e192633dbb3b58e595b4d423930ac7ded525e9ae25e0",
+      "size": 171480,
       "style": "normal",
       "weight": 900
-    },
-    {
-      "axes": [],
-      "cmap": "0,2,9,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,1ab0-1abe,1d00-1df5,1dfc-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2027,202f-205f,2070-2071,2074-208e,2090-209c,20a0-20be,20db-20dc,20e3,20e8,20f0,2100-2101,2103,2105-2106,2109,2113,2116-2117,211e-2123,2125-2126,212a-212b,212e,2132,213b,214d,214f-2189,2191,2193,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2423,25ca,27e6-27ef,2b4e-2b4f,2b5a-2b5f,2c60-2c7f,2de0-2e42,a640-a69d,a69f,a700-a7ad,a7b0-a7b1,a7f7-a7ff,a92e,ab30-ab5f,ab64-ab65,ee01-ee02,f6c3,fb00-fb06,fe20-fe2d,feff,fffc-fffd,1f16a-1f16b",
-      "fstype": 0,
-      "path": "src/hinted/Roboto-BlackItalic.ttf",
-      "postscript": [
-        "Roboto-BlackItalic"
-      ],
-      "sha256": "5ac072b1f16adecb9ab44891f756bd689b5760a02c0c1b14f9b7afe2f68ebbe9",
-      "size": 525768,
-      "style": "italic",
-      "weight": 900
-    },
-    {
-      "axes": [],
-      "cmap": "0,2,9,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,1ab0-1abe,1d00-1df5,1dfc-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2027,202f-205f,2070-2071,2074-208e,2090-209c,20a0-20be,20db-20dc,20e3,20e8,20f0,2100-2101,2103,2105-2106,2109,2113,2116-2117,211e-2123,2125-2126,212a-212b,212e,2132,213b,214d,214f-2189,2191,2193,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2423,25ca,27e6-27ef,2b4e-2b4f,2b5a-2b5f,2c60-2c7f,2de0-2e42,a640-a69d,a69f,a700-a7ad,a7b0-a7b1,a7f7-a7ff,a92e,ab30-ab5f,ab64-ab65,ee01-ee02,f6c3,fb00-fb06,fe20-fe2d,feff,fffc-fffd,1f16a-1f16b",
-      "fstype": 0,
-      "path": "src/hinted/Roboto-Bold.ttf",
-      "postscript": [
-        "Roboto-Bold"
-      ],
-      "sha256": "61f89f8db49261c2f6106e8dccc35df7b2f7ed909020db40a3fc905e95f99334",
-      "size": 514260,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "0,2,9,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,1ab0-1abe,1d00-1df5,1dfc-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2027,202f-205f,2070-2071,2074-208e,2090-209c,20a0-20be,20db-20dc,20e3,20e8,20f0,2100-2101,2103,2105-2106,2109,2113,2116-2117,211e-2123,2125-2126,212a-212b,212e,2132,213b,214d,214f-2189,2191,2193,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2423,25ca,27e6-27ef,2b4e-2b4f,2b5a-2b5f,2c60-2c7f,2de0-2e42,a640-a69d,a69f,a700-a7ad,a7b0-a7b1,a7f7-a7ff,a92e,ab30-ab5f,ab64-ab65,ee01-ee02,f6c3,fb00-fb06,fe20-fe2d,feff,fffc-fffd,1f16a-1f16b",
-      "fstype": 0,
-      "path": "src/hinted/Roboto-BoldItalic.ttf",
-      "postscript": [
-        "Roboto-BoldItalic"
-      ],
-      "sha256": "40083ed54338397cf49d2c49f59eddcd963a30fdb301813d4bd3abbb37a13d12",
-      "size": 532860,
-      "style": "italic",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "0,2,9,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,1ab0-1abe,1d00-1df5,1dfc-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2027,202f-205f,2070-2071,2074-208e,2090-209c,20a0-20be,20db-20dc,20e3,20e8,20f0,2100-2101,2103,2105-2106,2109,2113,2116-2117,211e-2123,2125-2126,212a-212b,212e,2132,213b,214d,214f-2189,2191,2193,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2423,25ca,27e6-27ef,2b4e-2b4f,2b5a-2b5f,2c60-2c7f,2de0-2e42,a640-a69d,a69f,a700-a7ad,a7b0-a7b1,a7f7-a7ff,a92e,ab30-ab5f,ab64-ab65,ee01-ee02,f6c3,fb00-fb06,fe20-fe2d,feff,fffc-fffd,1f16a-1f16b",
-      "fstype": 0,
-      "path": "src/hinted/Roboto-Italic.ttf",
-      "postscript": [
-        "Roboto-Italic"
-      ],
-      "sha256": "fa0b17bb4aaac4a1b2ee149dd4ca3b55e97d3077aa6ba9bb02541b316e7c46ce",
-      "size": 533388,
-      "style": "italic",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,2,9,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,1ab0-1abe,1d00-1df5,1dfc-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2027,202f-205f,2070-2071,2074-208e,2090-209c,20a0-20be,20db-20dc,20e3,20e8,20f0,2100-2101,2103,2105-2106,2109,2113,2116-2117,211e-2123,2125-2126,212a-212b,212e,2132,213b,214d,214f-2189,2191,2193,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2423,25ca,27e6-27ef,2b4e-2b4f,2b5a-2b5f,2c60-2c7f,2de0-2e42,a640-a69d,a69f,a700-a7ad,a7b0-a7b1,a7f7-a7ff,a92e,ab30-ab5f,ab64-ab65,ee01-ee02,f6c3,fb00-fb06,fe20-fe2d,feff,fffc-fffd,1f16a-1f16b",
-      "fstype": 0,
-      "path": "src/hinted/Roboto-Light.ttf",
-      "postscript": [
-        "Roboto-Light"
-      ],
-      "sha256": "028f843b1990ba46e2a1c4ef1b82729c4da9a946b0d9d8dbf59e623d1095e454",
-      "size": 518580,
-      "style": "normal",
-      "weight": 300
-    },
-    {
-      "axes": [],
-      "cmap": "0,2,9,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,1ab0-1abe,1d00-1df5,1dfc-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2027,202f-205f,2070-2071,2074-208e,2090-209c,20a0-20be,20db-20dc,20e3,20e8,20f0,2100-2101,2103,2105-2106,2109,2113,2116-2117,211e-2123,2125-2126,212a-212b,212e,2132,213b,214d,214f-2189,2191,2193,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2423,25ca,27e6-27ef,2b4e-2b4f,2b5a-2b5f,2c60-2c7f,2de0-2e42,a640-a69d,a69f,a700-a7ad,a7b0-a7b1,a7f7-a7ff,a92e,ab30-ab5f,ab64-ab65,ee01-ee02,f6c3,fb00-fb06,fe20-fe2d,feff,fffc-fffd,1f16a-1f16b",
-      "fstype": 0,
-      "path": "src/hinted/Roboto-LightItalic.ttf",
-      "postscript": [
-        "Roboto-LightItalic"
-      ],
-      "sha256": "9806634e00cd65bfa5665cd6c443e0be53e485a1052ce06f0476b4b13e4e62b9",
-      "size": 539560,
-      "style": "italic",
-      "weight": 300
-    },
-    {
-      "axes": [],
-      "cmap": "0,2,9,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,1ab0-1abe,1d00-1df5,1dfc-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2027,202f-205f,2070-2071,2074-208e,2090-209c,20a0-20be,20db-20dc,20e3,20e8,20f0,2100-2101,2103,2105-2106,2109,2113,2116-2117,211e-2123,2125-2126,212a-212b,212e,2132,213b,214d,214f-2189,2191,2193,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2423,25ca,27e6-27ef,2b4e-2b4f,2b5a-2b5f,2c60-2c7f,2de0-2e42,a640-a69d,a69f,a700-a7ad,a7b0-a7b1,a7f7-a7ff,a92e,ab30-ab5f,ab64-ab65,ee01-ee02,f6c3,fb00-fb06,fe20-fe2d,feff,fffc-fffd,1f16a-1f16b",
-      "fstype": 0,
-      "path": "src/hinted/Roboto-Medium.ttf",
-      "postscript": [
-        "Roboto-Medium"
-      ],
-      "sha256": "2879a5ecb7fbfa13a7fc3e2cdd7fecbf73aa45e91b541dfdfa2c442eed0aac21",
-      "size": 511592,
-      "style": "normal",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "0,2,9,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,1ab0-1abe,1d00-1df5,1dfc-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2027,202f-205f,2070-2071,2074-208e,2090-209c,20a0-20be,20db-20dc,20e3,20e8,20f0,2100-2101,2103,2105-2106,2109,2113,2116-2117,211e-2123,2125-2126,212a-212b,212e,2132,213b,214d,214f-2189,2191,2193,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2423,25ca,27e6-27ef,2b4e-2b4f,2b5a-2b5f,2c60-2c7f,2de0-2e42,a640-a69d,a69f,a700-a7ad,a7b0-a7b1,a7f7-a7ff,a92e,ab30-ab5f,ab64-ab65,ee01-ee02,f6c3,fb00-fb06,fe20-fe2d,feff,fffc-fffd,1f16a-1f16b",
-      "fstype": 0,
-      "path": "src/hinted/Roboto-MediumItalic.ttf",
-      "postscript": [
-        "Roboto-MediumItalic"
-      ],
-      "sha256": "58465c79c1b3482e201ff6ef9250a5dd1a71b01ee1acab318800ccf79512ad37",
-      "size": 533488,
-      "style": "italic",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "0,2,9,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,1ab0-1abe,1d00-1df5,1dfc-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2027,202f-205f,2070-2071,2074-208e,2090-209c,20a0-20be,20db-20dc,20e3,20e8,20f0,2100-2101,2103,2105-2106,2109,2113,2116-2117,211e-2123,2125-2126,212a-212b,212e,2132,213b,214d,214f-2189,2191,2193,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2423,25ca,27e6-27ef,2b4e-2b4f,2b5a-2b5f,2c60-2c7f,2de0-2e42,a640-a69d,a69f,a700-a7ad,a7b0-a7b1,a7f7-a7ff,a92e,ab30-ab5f,ab64-ab65,ee01-ee02,f6c3,fb00-fb06,fe20-fe2d,feff,fffc-fffd,1f16a-1f16b",
-      "fstype": 0,
-      "path": "src/hinted/Roboto-Regular.ttf",
-      "postscript": [
-        "Roboto-Regular"
-      ],
-      "sha256": "56a45233d29f11b4dfb86d248e921939d115778f87325e7ae8cc108383d6664d",
-      "size": 515100,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,2,9,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,1ab0-1abe,1d00-1df5,1dfc-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2027,202f-205f,2070-2071,2074-208e,2090-209c,20a0-20be,20db-20dc,20e3,20e8,20f0,2100-2101,2103,2105-2106,2109,2113,2116-2117,211e-2123,2125-2126,212a-212b,212e,2132,213b,214d,214f-2189,2191,2193,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2423,25ca,27e6-27ef,2b4e-2b4f,2b5a-2b5f,2c60-2c7f,2de0-2e42,a640-a69d,a69f,a700-a7ad,a7b0-a7b1,a7f7-a7ff,a92e,ab30-ab5f,ab64-ab65,ee01-ee02,f6c3,fb00-fb06,fe20-fe2d,feff,fffc-fffd,1f16a-1f16b",
-      "fstype": 0,
-      "path": "src/hinted/Roboto-Thin.ttf",
-      "postscript": [
-        "Roboto-Thin"
-      ],
-      "sha256": "4c0f29bd5bbc1097486a150894f33c547e4932db28bc09460450b1866f8ed2f3",
-      "size": 522796,
-      "style": "normal",
-      "weight": 250
-    },
-    {
-      "axes": [],
-      "cmap": "0,2,9,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,1ab0-1abe,1d00-1df5,1dfc-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2027,202f-205f,2070-2071,2074-208e,2090-209c,20a0-20be,20db-20dc,20e3,20e8,20f0,2100-2101,2103,2105-2106,2109,2113,2116-2117,211e-2123,2125-2126,212a-212b,212e,2132,213b,214d,214f-2189,2191,2193,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2423,25ca,27e6-27ef,2b4e-2b4f,2b5a-2b5f,2c60-2c7f,2de0-2e42,a640-a69d,a69f,a700-a7ad,a7b0-a7b1,a7f7-a7ff,a92e,ab30-ab5f,ab64-ab65,ee01-ee02,f6c3,fb00-fb06,fe20-fe2d,feff,fffc-fffd,1f16a-1f16b",
-      "fstype": 0,
-      "path": "src/hinted/Roboto-ThinItalic.ttf",
-      "postscript": [
-        "Roboto-ThinItalic"
-      ],
-      "sha256": "c2a8794ba3c606b86a3619c21dbe7693e707edf7ae1cd13684375ec556373dd9",
-      "size": 538660,
-      "style": "italic",
-      "weight": 250
     }
   ],
   "license": {
     "agree": false,
     "file": {
-      "path": "LICENSE",
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "size": 11357
+      "path": "app/lib/bower_components/opentype.js/LICENSE",
+      "sha256": "2db633a29122e6297185afaa2fb8e120b02fe63a5c4fb747c442a3625729ab4c",
+      "size": 1085
     },
     "name_table": {
       "id13": "Licensed under the Apache License, Version 2.0",
       "id14": "http://www.apache.org/licenses/LICENSE-2.0"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "MIT"
   },
-  "notice_files": [],
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "app/lib/bower_components/opentype.js/AUTHORS.md",
+      "sha256": "064eaeb01dd240df09a6e2b2d6b56e1d8e3e58be9f67b7acc796add5fbfa159c",
+      "size": 672
+    }
+  ],
   "primary_script": "Latn",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "allowlist expects Apache-2.0 AND CC0-1.0, found Apache-2.0",
+    "note": "app/lib/bower_components/opentype.js/fonts/Roboto-Black.ttf: name table says Apache-2.0 (ID 13/14), licence file says MIT; allowlist expects OFL-1.1, found MIT",
     "reasons": [
       "license-mismatch"
     ],
@@ -191,11 +55,11 @@
   "schema": 1,
   "slug": "roboto",
   "upstream": {
-    "allowlist": "google-roboto",
-    "commit": "ab4876f650a4aeb9b661c83fee47f908c739bb70",
+    "allowlist": "graphicore-librebarcode",
+    "commit": "f9864c42b2c467f255659c8851c124e4cd56c67a",
     "kind": "git",
-    "tag": "v2.138",
-    "url": "https://github.com/googlefonts/roboto-2"
+    "tag": "v1.008",
+    "url": "https://github.com/graphicore/librebarcode"
   },
-  "version": "2.001047; 2015"
+  "version": "2.137; 2017"
 }

@@ -1,0 +1,163 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Buhid",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1735-1736,1740-1753,200b-200d,25cc",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansBuhid/NotoSansBuhid-Regular.ttf",
+      "postscript": [
+        "NotoSansBuhid-Regular"
+      ],
+      "sha256": "3b1d4ddc8dad553fb966c16098459e0e02444aa34ecb895741bcb027d53380e9",
+      "size": 11288,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1735-1736,1740-1753,200b-200d,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansBuhid/NotoSansBuhid-Regular.ttf",
+      "postscript": [
+        "NotoSansBuhid-Regular"
+      ],
+      "sha256": "69c38d558da80d07897741bf2f426240f155df0d5e85e99654bc8a83e2b25bcd",
+      "size": 5544,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1735-1736,1740-1753,200b-200d,25cc",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansBuhid/NotoSansBuhid-Regular.ttf",
+      "postscript": [
+        "NotoSansBuhid-Regular"
+      ],
+      "sha256": "e59eea608bfbac624403d2ad5f8c8874584caa934c790428f120e674863e27ea",
+      "size": 11348,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1735-1736,1740-1753,200b-200d,25cc",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansBuhid/NotoSansBuhid-Regular.otf",
+      "postscript": [
+        "NotoSansBuhid-Regular"
+      ],
+      "sha256": "17a4c5e2699389a066fd45c3ba686acd1ae6c3c3be5e87899404ced62281f491",
+      "size": 5076,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,1735-1736,1740-1753,200b-200d,25cc",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansBuhid-VF.ttf",
+      "postscript": [
+        "NotoSansBuhid-Regular"
+      ],
+      "sha256": "3ac9d3dfd2d77fffd5f0aa52fa7ba2576b8da36092444e98489b1fee431c5ce5",
+      "size": 5808,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1735-1736,1740-1753,200b-200d,25cc",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansBuhid/NotoSansBuhid-Regular.ttf",
+      "postscript": [
+        "NotoSansBuhid-Regular"
+      ],
+      "sha256": "8523010a3127b28a3506d89723541caa6aeb8b2a33680f958d57c6663d67dcca",
+      "size": 5580,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,1735-1736,1740-1753,200b-200d,25cc",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansBuhid-VF.ttf",
+      "postscript": [
+        "NotoSansBuhid-Regular"
+      ],
+      "sha256": "05662bd798944a1bbf48c6ab7081ced941cdff9ac0c09b532784ae61ecb66f5d",
+      "size": 5936,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-buhid",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000; ttfautohint (v1.8.2)"
+}

@@ -1,0 +1,84 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "An Emoji Family",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "6b",
+      "fstype": 4,
+      "path": "skera/test-data/expected/colr_with_components/colr-table.default.6B.ttf",
+      "postscript": [
+        "AnEmojiFamily-Regular"
+      ],
+      "sha256": "1363ec81189995e5bf85c24f0872446416e061aeca523ab505703fb35d4bd286",
+      "size": 4320,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "6b",
+      "fstype": 4,
+      "path": "skera/test-data/expected/colr_with_components/colr-table.drop-hints-retain-gids.6B.ttf",
+      "postscript": [
+        "AnEmojiFamily-Regular"
+      ],
+      "sha256": "d1429cd062ac00565d52e49ddc41f7b7c56b442b99e3454c319680cbf27dc368",
+      "size": 5044,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,61-6c",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/colr-table.ttf",
+      "postscript": [
+        "AnEmojiFamily-Regular"
+      ],
+      "sha256": "fdf4fb9b107f2d13bd8f04f65d54d8170c283a72f79be295187fab0e764fa0cf",
+      "size": 27328,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/expected/colr_with_components/colr-table.default.6B.ttf: fsType 4; skera/test-data/expected/colr_with_components/colr-table.drop-hints-retain-gids.6B.ttf: fsType 4; skera/test-data/fonts/colr-table.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "an-emoji-family",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "0.000"
+}

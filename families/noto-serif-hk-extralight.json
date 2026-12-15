@@ -1,0 +1,183 @@
+{
+  "categories": [
+    "SERIF"
+  ],
+  "copyright": "(c) 2017-2023 Adobe (http://www.adobe.com/).",
+  "designer": "",
+  "family": "Noto Serif HK ExtraLight",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 200,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "41-43",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "skera/test-data/expected/instantiate_base/NotoSerifHK-subset.default.all.ttf",
+      "postscript": [
+        "NotoSerifHK-ExtraLight"
+      ],
+      "sha256": "0260619d8825e611c71a81e4493f2f6d803a4bc028066fdd65e215fdae338513",
+      "size": 3160,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 200,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "41-43",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "skera/test-data/fonts/NotoSerifHK-subset.ttf",
+      "postscript": [
+        "NotoSerifHK-ExtraLight"
+      ],
+      "sha256": "ec15dccddce14c076ac87291baf36818b1c5cbd9bc5943745297cdb4460c3a58",
+      "size": 3248,
+      "style": "normal",
+      "weight": 200
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "noto-serif-hk-extralight",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "2.002-H1;hotconv 1.1.0;makeotfexe 2.6.0"
+}

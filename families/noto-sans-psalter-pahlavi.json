@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Psalter Pahlavi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,200c-200d,25cc,10b80-10b91,10b99-10b9c,10ba9-10baf",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansPsalterPahlavi/NotoSansPsalterPahlavi-Regular.ttf",
+      "postscript": [
+        "NotoSansPsalterPahlavi-Regular"
+      ],
+      "sha256": "ade976837f48ac442b52cc07b4e3612aa6fb037bf17f211b785f04018782e08a",
+      "size": 33184,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,200c-200d,25cc,10b80-10b91,10b99-10b9c,10ba9-10baf",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansPsalterPahlavi/NotoSansPsalterPahlavi-Regular.ttf",
+      "postscript": [
+        "NotoSansPsalterPahlavi-Regular"
+      ],
+      "sha256": "08553bb6205276d6e96ecee2c31b626f3f3e5774dbfb83011fdd1095ec3d68cd",
+      "size": 21676,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,200c-200d,25cc,10b80-10b91,10b99-10b9c,10ba9-10baf",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansPsalterPahlavi/NotoSansPsalterPahlavi-Regular.ttf",
+      "postscript": [
+        "NotoSansPsalterPahlavi-Regular"
+      ],
+      "sha256": "79377f80ec044c1f363da64b94f4df78659e447c864f4f45937bfc8ea8f0f2bd",
+      "size": 33208,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,200c-200d,25cc,10b80-10b91,10b99-10b9c,10ba9-10baf",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansPsalterPahlavi/NotoSansPsalterPahlavi-Regular.otf",
+      "postscript": [
+        "NotoSansPsalterPahlavi-Regular"
+      ],
+      "sha256": "b684bd07ff232a0e1ac66b3a1ff2abaf124acddc4264124da676baa7cd4946fe",
+      "size": 12748,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,200c-200d,25cc,10b80-10b91,10b99-10b9c,10ba9-10baf",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansPsalterPahlavi/NotoSansPsalterPahlavi-Regular.ttf",
+      "postscript": [
+        "NotoSansPsalterPahlavi-Regular"
+      ],
+      "sha256": "43f6327c2b2f57a0ca1b5086dbb86692726e95fd2557d4ec43449bb5c7063d70",
+      "size": 21676,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-psalter-pahlavi",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000; ttfautohint (v1.8.2)"
+}

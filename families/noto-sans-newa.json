@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Newa",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,b7,1dfb,200c-200d,25cc,11400-11459,1145b,1145d-1145f",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansNewa/NotoSansNewa-Regular.ttf",
+      "postscript": [
+        "NotoSansNewa-Regular"
+      ],
+      "sha256": "9a68dc261b1d47706f89546aed7863b000d1bfb66dd78c15ac8907e8cb81bdf2",
+      "size": 199852,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,b7,1dfb,200c-200d,25cc,11400-11459,1145b,1145d-1145f",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansNewa/NotoSansNewa-Regular.ttf",
+      "postscript": [
+        "NotoSansNewa-Regular"
+      ],
+      "sha256": "6eb7557d0b7b40f22556c1d90afe011e628df457191830355577da6157ea443e",
+      "size": 149024,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,b7,1dfb,200c-200d,25cc,11400-11459,1145b,1145d-1145f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansNewa/NotoSansNewa-Regular.ttf",
+      "postscript": [
+        "NotoSansNewa-Regular"
+      ],
+      "sha256": "ab72290543b3ac5302a2b7923581df32742894d2c6bc79903ec710855c032680",
+      "size": 149048,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,b7,1dfb,200c-200d,25cc,11400-11459,1145b,1145d-1145f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansNewa/NotoSansNewa-Regular.otf",
+      "postscript": [
+        "NotoSansNewa-Regular"
+      ],
+      "sha256": "cf047781317f217ae0f5ab787902db278853cf33d872900c9621f31d9fc35c5c",
+      "size": 98420,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,b7,1dfb,200c-200d,25cc,11400-11459,1145b,1145d-1145f",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansNewa/NotoSansNewa-Regular.ttf",
+      "postscript": [
+        "NotoSansNewa-Regular"
+      ],
+      "sha256": "1f311946bc53e953670efb1b1c8964447d003e05e4a6e60bf3f1d3dc15b80049",
+      "size": 149024,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-newa",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.001"
+}

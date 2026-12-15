@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Khudawadi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-965,200c-200d,2013-2014,25cc,a830-a839,112b0-112ea,112f0-112f9",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansKhudawadi/NotoSansKhudawadi-Regular.ttf",
+      "postscript": [
+        "NotoSansKhudawadi-Regular"
+      ],
+      "sha256": "ffca093cd80035cb8b4faf0cb1f988bb5260515d679cb559474ef2de19b68207",
+      "size": 19032,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-965,200c-200d,2013-2014,25cc,a830-a839,112b0-112ea,112f0-112f9",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansKhudawadi/NotoSansKhudawadi-Regular.ttf",
+      "postscript": [
+        "NotoSansKhudawadi-Regular"
+      ],
+      "sha256": "37406ba2413ad4753fba389822a203e55359e32eb028ac15be587b2541d11090",
+      "size": 19032,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-965,200c-200d,2013-2014,25cc,a830-a839,112b0-112ea,112f0-112f9",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansKhudawadi/NotoSansKhudawadi-Regular.ttf",
+      "postscript": [
+        "NotoSansKhudawadi-Regular"
+      ],
+      "sha256": "858698f14d4697697b731557d56312180ff5cd6d6010257cc5e84920e8c31cf5",
+      "size": 19056,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-965,200c-200d,2013-2014,25cc,a830-a839,112b0-112ea,112f0-112f9",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansKhudawadi/NotoSansKhudawadi-Regular.otf",
+      "postscript": [
+        "NotoSansKhudawadi-Regular"
+      ],
+      "sha256": "4af584b902ef799bdcca28f052985aa04d9c21d35da110e3cbc45cf317dae4c5",
+      "size": 14764,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-965,200c-200d,2013-2014,25cc,a830-a839,112b0-112ea,112f0-112f9",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansKhudawadi/NotoSansKhudawadi-Regular.ttf",
+      "postscript": [
+        "NotoSansKhudawadi-Regular"
+      ],
+      "sha256": "3376b76c3d6f5de1d904e84cb4b78319e5462804ced2fc8bb1cfd065d48ebd86",
+      "size": 19032,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Deva",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-khudawadi",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

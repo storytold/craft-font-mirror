@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Inscriptional Parthian",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10b40-10b55,10b58-10b5f",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansInscriptionalParthian/NotoSansInscriptionalParthian-Regular.ttf",
+      "postscript": [
+        "NotoSansInscriptionalParthian-Regular"
+      ],
+      "sha256": "9251a018039ba21adf69d450a74ce406ddd40fe5282ff3eaba4b28f40fafd08e",
+      "size": 7724,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10b40-10b55,10b58-10b5f",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansInscriptionalParthian/NotoSansInscriptionalParthian-Regular.ttf",
+      "postscript": [
+        "NotoSansInscriptionalParthian-Regular"
+      ],
+      "sha256": "b78e6e71904d52de3d5a5614e18973f497b1e98cd9c00e2fb96124f5ac39ec33",
+      "size": 7724,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10b40-10b55,10b58-10b5f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansInscriptionalParthian/NotoSansInscriptionalParthian-Regular.ttf",
+      "postscript": [
+        "NotoSansInscriptionalParthian-Regular"
+      ],
+      "sha256": "1f93054cdb9de2f93bdc5f4a6d07922e662586a00f8bd0e029d16491011769c8",
+      "size": 7748,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10b40-10b55,10b58-10b5f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansInscriptionalParthian/NotoSansInscriptionalParthian-Regular.otf",
+      "postscript": [
+        "NotoSansInscriptionalParthian-Regular"
+      ],
+      "sha256": "86fc00c071e0049b10c644ec6dfe02e1c8d34c4e71763a592412a08323737bf3",
+      "size": 6788,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10b40-10b55,10b58-10b5f",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansInscriptionalParthian/NotoSansInscriptionalParthian-Regular.ttf",
+      "postscript": [
+        "NotoSansInscriptionalParthian-Regular"
+      ],
+      "sha256": "c022d9987e37b2d17159985eff869de336e2a82f24a9dd1c2008407e3554e87d",
+      "size": 7724,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-inscriptional-parthian",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

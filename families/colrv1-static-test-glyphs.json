@@ -1,0 +1,70 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "COLRv1 Static Test Glyphs",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "f0100-f0103,f0200-f0247,f0300-f0305,f0500-f0508,f0600-f0603,f0700-f0705,f0800-f0803,f0900-f0906,f0a00-f0a1b,f0b00-f0b07,f0c00-f0c0a,f0d00,f0e00-f0e01,f0f00-f0f06,f1000,f1100-f1101,f1200,f1300-f1317,f1400-f140f,fe001-fe007",
+      "fstype": 0,
+      "path": "font-test-data/test_data/ttf/test_glyphs-glyf_colr_1.ttf",
+      "postscript": [
+        "COLRv1StaticTestGlyphs-Regular"
+      ],
+      "sha256": "7a69dec6d8191cf7e3b9b59de362b1d76007c322be83b09b23e7c4b3940a5669",
+      "size": 21568,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "f0100",
+      "fstype": 0,
+      "path": "font-test-data/test_data/ttf/test_glyphs-glyf_colr_1_no_cliplist.subset.ttf",
+      "postscript": [
+        "COLRv1StaticTestGlyphs-Regular"
+      ],
+      "sha256": "e2f1703ea7168b47f25694931075d8bb4429f7c7f021653214a1490a011492c9",
+      "size": 1116,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "colrv1-static-test-glyphs",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "2024-01-18T17:57:46.814989"
+}

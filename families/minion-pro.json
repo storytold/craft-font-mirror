@@ -1,0 +1,67 @@
+{
+  "categories": [
+    "SERIF"
+  ],
+  "copyright": "© 1990, 1991, 1992, 1994, 1997, 1998, 2000, 2002, 2004 Adobe Systems Incorporated. All rights reserved.",
+  "designer": "Robert Slimbach",
+  "family": "Minion Pro",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1fa-1ff,218-21d,232-233,237,2c6-2c7,2c9,2d8-2dd,374-375,37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-3d1,3d5-3d6,3d9,3db,3dd,3e1,3f0,401-40c,40e-44f,451-45c,45e-45f,462-463,472-475,490-491,4c0,4d9,1e80-1e85,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fbf,1fc1-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fee,1ff2-1ff4,1ff6-1ffc,1ffe,2010,2012-2014,2018-201a,201c-201e,2020-2022,2024-2026,2030,2039-203a,2044,2070,2074-2079,207d-2089,208d-208e,20a1,20a3-20a4,20a7,20ab-20ac,20b9-20ba,2113,2116,2122,2126,212e,2153-2154,215b-215e,2190,2192,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25a0,25b6-25b7,25c0-25c1,25c6,25c9-25ca,2610-2611,2713,2733-2734,2766-2767,27a2,e000-e098,e09a-e09b,e09d-e0c1,e0c4-e0ce,e0d0-e0d4,e0d6,e0d9-e0fa,e0fc-e101,e106,e110-e19f,e200-e201,e203-e204,e206-e214,efed-efee,eff1-eff3,eff5,eff7,f628-f633,f635,f637-f6bd,f6c1-f6c3,f6c9-f6d8,f6dc-f6dd,f6df-f6e8,f6ea-f6ef,f6f1-f6ff,f721,f724,f726,f730-f739,f73f,f760-f77a,f7a1-f7a2,f7a8,f7af,f7b4,f7b8,f7bf,f7e0-f7f6,f7f8-f7ff,fb00-fb06",
+      "fstype": 8,
+      "path": "gf-guide/images/onboarder-workflow/package_images/Document fonts/MinionPro-Regular.otf",
+      "postscript": [
+        "MinionPro-Regular"
+      ],
+      "sha256": "4aed36c4c3eef27f66b7717e33bf3870ee27b393bf27f0cae477a6b7b28517b5",
+      "size": 218640,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "gf-guide/license-file.md",
+      "sha256": "0a9eabb194f6c2c57be8664c29ac634551666aa119af5c999a3d74ff5694211a",
+      "size": 9123
+    },
+    "name_table": {
+      "id14": "http://www.adobe.com/type/legal.html"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "gf-guide/authors.md",
+      "sha256": "aa14258355c8be115432d4f3a2124d41745e186fa3973612588e53ad4ecfcc8f",
+      "size": 4607
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects Apache-2.0, found OFL-1.1",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "minion-pro",
+  "upstream": {
+    "allowlist": "googlefonts-googlefonts-github-io",
+    "commit": "d0a04bf6e4749a01e35ce0463661421bfed6fac9",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/googlefonts/googlefonts.github.io"
+  },
+  "version": "2.112;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.5900"
+}

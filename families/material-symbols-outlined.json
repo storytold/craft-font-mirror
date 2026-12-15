@@ -1,0 +1,142 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2020-2022 Google LLC.  All Rights Reserved.",
+  "designer": "",
+  "family": "Material Symbols Outlined",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "FILL"
+        },
+        {
+          "max": 200,
+          "min": -50,
+          "tag": "GRAD"
+        },
+        {
+          "max": 48,
+          "min": 20,
+          "tag": "opsz"
+        },
+        {
+          "max": 700,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "61,69,6c-6e,e158,e4eb,eb2f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "FILL": 0,
+            "GRAD": 0,
+            "opsz": 24,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "FILL": 0,
+            "GRAD": 0,
+            "opsz": 24,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "FILL": 0,
+            "GRAD": 0,
+            "opsz": 24,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "FILL": 0,
+            "GRAD": 0,
+            "opsz": 24,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "FILL": 0,
+            "GRAD": 0,
+            "opsz": 24,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "FILL": 0,
+            "GRAD": 0,
+            "opsz": 24,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "FILL": 0,
+            "GRAD": 0,
+            "opsz": 24,
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "font-test-data/test_data/ttf/material_symbols_subset.ttf",
+      "postscript": [
+        "MaterialSymbolsOutlined-Regular"
+      ],
+      "sha256": "fdd9bade0cde742725168298e39291309c95a826acb979cef1142063f17f44ab",
+      "size": 6912,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "material-symbols-outlined",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "2.626"
+}

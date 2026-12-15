@@ -1,0 +1,119 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Amstelvar Roman",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 500,
+          "min": -300,
+          "tag": "GRAD"
+        },
+        {
+          "max": 640,
+          "min": 324,
+          "tag": "XTRA"
+        },
+        {
+          "max": 263,
+          "min": 18,
+          "tag": "XOPQ"
+        },
+        {
+          "max": 132,
+          "min": 15,
+          "tag": "YOPQ"
+        },
+        {
+          "max": 570,
+          "min": 420,
+          "tag": "YTLC"
+        },
+        {
+          "max": 1000,
+          "min": 500,
+          "tag": "YTUC"
+        },
+        {
+          "max": 983,
+          "min": 500,
+          "tag": "YTAS"
+        },
+        {
+          "max": -138,
+          "min": -500,
+          "tag": "YTDE"
+        },
+        {
+          "max": 1000,
+          "min": 425,
+          "tag": "YTFI"
+        },
+        {
+          "max": 72,
+          "min": 8,
+          "tag": "opsz"
+        },
+        {
+          "max": 125,
+          "min": 75,
+          "tag": "wdth"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "41",
+      "fstype": 4,
+      "path": "font-test-data/test_data/ttf/Amstelvar-avar2.A.ttf",
+      "postscript": [
+        "Amstelvar-Roman"
+      ],
+      "sha256": "31bb38aac3a9f94dc3ffa6d3dc87b9006c4059058fde083778255012de91db29",
+      "size": 4700,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; font-test-data/test_data/ttf/Amstelvar-avar2.A.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "amstelvar-roman",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "0.001"
+}

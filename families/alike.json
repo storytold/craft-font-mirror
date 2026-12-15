@@ -1,57 +1,61 @@
 {
   "categories": [],
-  "copyright": "Copyright (c) 2011, Cyreal (www.cyreal.org) with Reserved Font Name 'Alike'.",
-  "designer": "Cyreal (www.cyreal.org)",
+  "copyright": "Copyright 2009 The Alike Project Authors (https://github.com/cyrealtype/Alike) with Reserved Font Name \"Alike\" and \"Alike Angular\".",
+  "designer": "Sveta Sebyakina",
   "family": "Alike",
   "files": [
     {
       "axes": [],
-      "cmap": "20-7e,a0-ff,131,152-153,2c6-2c7,2da,2dc,2013-2014,2018-201a,201c-201e,2022,2039-203a,2044,2074,20ac,2212",
+      "cmap": "20-7e,a0-ac,ae-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-13e,141-148,14a-14d,150-15b,15e-161,164-165,16a-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,2074,20ac,2122,2212",
       "fstype": 0,
-      "path": "samples/MeshPages/assets/Alike-Regular.ttf",
+      "path": "tests/fonts/Alike-Regular.ttf",
       "postscript": [
         "Alike-Regular"
       ],
-      "sha256": "680edb53fb586dbea30a4959aa0e452f7c5a34af6f67700f9b165dd109b1508f",
-      "size": 97072,
+      "sha256": "accb24221880fbdcf8e8b23fc341ed43c6e0cc3cef1dfbad57ac72474dc1e512",
+      "size": 69348,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
-    "agree": true,
+    "agree": false,
     "file": {
-      "path": "OFL.txt",
-      "sha256": "e58543fde70164548d6f4b37efe95203b2ce7a2a4821f7cffde194d780fd390a",
-      "size": 4357
+      "path": "LICENSE",
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "size": 11324
     },
     "name_table": {
-      "id13": "Copyright (c) 2011, Cyreal (www.cyreal.org)\rwith Reserved Font Name \"Alike\" and \"Alike Regular\".\r\rThis Font Software is licensed under the SIL Open Font License,\rVersion 1.1. This license is available with a FAQ at:\rhttp://scripts.sil.org/OFL",
-      "id14": "http://scripts.sil.org/OFL"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
     },
-    "spdx": "OFL-1.1"
+    "spdx": "Apache-2.0"
   },
   "notice_files": [],
   "primary_script": "Latn",
   "reserved_names": [
-    "Alike"
+    "Alike",
+    "Alike Angular"
   ],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "reasons": [],
+    "note": "tests/fonts/Alike-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
     "rules": 2,
-    "state": "accepted"
+    "state": "review"
   },
   "schema": 1,
   "slug": "alike",
   "upstream": {
-    "allowlist": "chaoticbob-cinder-sdftext",
-    "commit": "9933c6d1fa100e8bc3f3ace14b77f3038ce59fa9",
+    "allowlist": "googlefonts-fontquant",
+    "commit": "f1c9e8fc86a463e91d0affbfb016a45143b154fc",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/chaoticbob/Cinder-SdfText"
+    "tag": "v0.1.5",
+    "url": "https://github.com/googlefonts/fontquant"
   },
-  "version": "1.212"
+  "version": "1.301; ttfautohint (v1.8.4.7-5d5b)"
 }

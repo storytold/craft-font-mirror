@@ -1,0 +1,62 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2017-2020 The Libre Barcode Project Authors (https://github.com/graphicore/librebarcode)",
+  "designer": "",
+  "family": "Libre Barcode 128",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0,c2-ce,200b-200c",
+      "fstype": 0,
+      "path": "fonts/LibreBarcode128-Regular.ttf",
+      "postscript": [
+        "LibreBarcode128-Regular"
+      ],
+      "sha256": "bece6b8695cf29f04ce1c706f0f508a65545f3b6240a03cef302b70f846630a7",
+      "size": 22380,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "fonts/OFL.txt",
+      "sha256": "a4b7ccd1bda3269afba7d6d9293a7161e699d2f4f1f280dd8a8535c569388de9",
+      "size": 4402
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "e0cc0e7e4768fa274ef5a37b462ffd62f4d9deb06217054c0b012ab41d847aa7",
+      "size": 472
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "libre-barcode-128",
+  "upstream": {
+    "allowlist": "graphicore-librebarcode",
+    "commit": "f9864c42b2c467f255659c8851c124e4cd56c67a",
+    "kind": "git",
+    "tag": "v1.008",
+    "url": "https://github.com/graphicore/librebarcode"
+  },
+  "version": "1.005; ttfautohint (v1.8.3)"
+}

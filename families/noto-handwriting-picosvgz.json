@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "noto_handwriting-picosvgz",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,270d,1f3fb-1f3ff",
+      "fstype": 4,
+      "path": "fonts/noto_handwriting-picosvgz.ttf",
+      "postscript": [
+        "noto_handwriting-picosvgz-Regular"
+      ],
+      "sha256": "c31a36023ce6594c551390936ddd0530b7015afc95a5f5af292d11c9cf68d3c8",
+      "size": 6296,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/noto_handwriting-picosvgz.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "noto-handwriting-picosvgz",
+  "upstream": {
+    "allowlist": "googlefonts-color-fonts",
+    "commit": "e830e042b0e93fd5b0197a7fe9f0398f6d87f467",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/googlefonts/color-fonts"
+  },
+  "version": "1.000"
+}

@@ -10,20 +10,7 @@
       "axes": [],
       "cmap": "20-7e,a0-107,10c-113,116-11b,11e-11f,122-123,12a-12b,12e-131,136-137,139-13e,141-148,14c-14d,150-15b,15e-165,16a-16b,16e-173,178-17e,192,218-21b,2c6-2c7,2c9,2d8-2dd,3c0,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2113,2122,2126,212e,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
       "fstype": 0,
-      "path": "Redacted/fonts/otf/Redacted-Regular.otf",
-      "postscript": [
-        "Redacted-Regular"
-      ],
-      "sha256": "3eddf32c79449a3b60b9b632e3dd4d554cedf0ac033413d848e8f5f615a5abbf",
-      "size": 7764,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "20-7e,a0-107,10c-113,116-11b,11e-11f,122-123,12a-12b,12e-131,136-137,139-13e,141-148,14c-14d,150-15b,15e-165,16a-16b,16e-173,178-17e,192,218-21b,2c6-2c7,2c9,2d8-2dd,3c0,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2113,2122,2126,212e,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
-      "fstype": 0,
-      "path": "Redacted/fonts/ttf/Redacted-Regular.ttf",
+      "path": "tests/fonts/Redacted-Regular.ttf",
       "postscript": [
         "Redacted-Regular"
       ],
@@ -31,75 +18,43 @@
       "size": 15920,
       "style": "normal",
       "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "20-7e,a0-107,10c-113,116-11b,11e-11f,122-123,12a-12b,12e-131,136-137,139-13e,141-148,14c-14d,150-15b,15e-165,16a-16b,16e-173,178-17e,192,218-21b,2c6-2c7,2c9,2d8-2dd,3c0,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2113,2122,2126,212e,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "Redacted/fonts/variable/Redacted[wght].ttf",
-      "postscript": [
-        "Redacted-Regular",
-        "RedactedRegular-Regular"
-      ],
-      "sha256": "02476793c080183f6f2f5524afc8931d1bccef1d5755b2c0178e07a3d6bb2103",
-      "size": 13100,
-      "style": "normal",
-      "weight": 400
     }
   ],
   "license": {
-    "agree": true,
+    "agree": false,
     "file": {
-      "path": "OFL.txt",
-      "sha256": "ed836da2ff14b9b2d04001057e03c0531afdd2626bf66a612b17124589f58efa",
-      "size": 4491
+      "path": "LICENSE",
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "size": 11324
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
       "id14": "https://scripts.sil.org/OFL"
     },
-    "spdx": "OFL-1.1"
+    "spdx": "Apache-2.0"
   },
-  "notice_files": [
-    {
-      "kind": "authors",
-      "path": "CONTRIBUTORS.txt",
-      "sha256": "a5c333adfcef248db1c9c7d633d7f801fd4461ce4510e13406938a4a9b848f62",
-      "size": 595
-    }
-  ],
+  "notice_files": [],
   "primary_script": "Latn",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "reasons": [],
+    "note": "tests/fonts/Redacted-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
     "rules": 2,
-    "state": "accepted"
+    "state": "review"
   },
   "schema": 1,
   "slug": "redacted",
   "upstream": {
-    "allowlist": "christiannaths-redacted-font",
-    "commit": "c86d607ca8531631aeff4d3aacb44de05a2ed523",
+    "allowlist": "googlefonts-fontquant",
+    "commit": "f1c9e8fc86a463e91d0affbfb016a45143b154fc",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/christiannaths/redacted-font"
+    "tag": "v0.1.5",
+    "url": "https://github.com/googlefonts/fontquant"
   },
-  "version": "1.002"
+  "version": "1.002; ttfautohint (v1.8.3)"
 }

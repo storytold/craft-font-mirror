@@ -1,0 +1,87 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2018 The Red Rose Project Authors (https://github.com/magictype/redrose)",
+  "designer": "Jaikishan Patel",
+  "family": "Red Rose",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 300,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20-7e,a0-148,14a-17e,18f,192,19d,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1f1-1f3,1fa-21b,22a-22d,230-233,237,259,272,2b9-2ba,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,321,323-324,326-328,32e,331,335-338,394,3a9,3bc,3c0,1e80-1e85,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2074,20a1,20a3-20a4,20a6-20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2113,2116,2122,212e,215b-215e,2202,2205,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca-25cb,27e8-27e9,f8ff,fb01-fb02",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "tests/fonts/RedRose[wght].ttf",
+      "postscript": [
+        "RedRose-Regular",
+        "RedRoseRoman-Light",
+        "RedRoseRoman-Regular",
+        "RedRoseRoman-Bold"
+      ],
+      "sha256": "e2811a5215647a881cf9e84c030cd81c7b452a99e567652f8531e877d7ae86da",
+      "size": 114928,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "size": 11324
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tests/fonts/RedRose[wght].ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "red-rose",
+  "upstream": {
+    "allowlist": "googlefonts-fontquant",
+    "commit": "f1c9e8fc86a463e91d0affbfb016a45143b154fc",
+    "kind": "git",
+    "tag": "v0.1.5",
+    "url": "https://github.com/googlefonts/fontquant"
+  },
+  "version": "2.000"
+}

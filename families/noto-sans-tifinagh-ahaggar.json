@@ -1,0 +1,81 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+  "designer": "JamraPatel",
+  "family": "Noto Sans Tifinagh Ahaggar",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansTifinagh/NotoSansTifinaghAhaggar-Regular.ttf",
+      "postscript": [
+        "NotoSansTifinaghAhaggar-Regular"
+      ],
+      "sha256": "24309d1c8f0d26a2803460d974ba11726d35326010a3607afba95c5167dc7f5d",
+      "size": 39868,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansTifinagh/NotoSansTifinaghAhaggar-Regular.otf",
+      "postscript": [
+        "NotoSansTifinaghAhaggar-Regular"
+      ],
+      "sha256": "320344064dd3443e9a9768cecb7f3b4b0c4cfa96d98a1f4857c08daa5bdff7c4",
+      "size": 25020,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansTifinagh/NotoSansTifinaghAhaggar-Regular.ttf",
+      "postscript": [
+        "NotoSansTifinaghAhaggar-Regular"
+      ],
+      "sha256": "3613d8b0f01802fb5c20ef31b6acc97b20a05c6efb2e059534722a7d118a1949",
+      "size": 28116,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-tifinagh-ahaggar",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.002; ttfautohint (v1.8.2)"
+}

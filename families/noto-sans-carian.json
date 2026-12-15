@@ -1,0 +1,163 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Carian",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansCarian/NotoSansCarian-Regular.ttf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "c1e86c858882ab75527a87211c810bf42b9842a72b4c10b639bdd22e6e51e28b",
+      "size": 12732,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansCarian/NotoSansCarian-Regular.ttf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "ba812bd8373e794460f4ae5b51baf09789ae59ee49c51bf9500048f4ebf79a20",
+      "size": 6596,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansCarian/NotoSansCarian-Regular.ttf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "3a6182aef62b2da5f7eef8c1de7f53d68dfd1906a8df2ce183e035114548d975",
+      "size": 12756,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansCarian/NotoSansCarian-Regular.otf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "ead0a9e94f4807f6887508d9df886473c03bce2dbba0f3f3fc37b1d1f90f85cd",
+      "size": 5592,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansCarian-VF.ttf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "7822a796c4833f2d1fcf4d550d7fd6892733640ee44df9cbf59fea762a17eaa9",
+      "size": 6820,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansCarian/NotoSansCarian-Regular.ttf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "20497aa17e1c5ccddad38652a1e30607c82846fbc10f4878e772d99f9f6c2644",
+      "size": 6596,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansCarian-VF.ttf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "a8e9d881cb2a861762fd572a9dd0157445687a97afe91a9005089c57bdcc53c5",
+      "size": 6968,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-carian",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000; ttfautohint (v1.8.2)"
+}

@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Kharoshthi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,200b-200d,2010,25cc,10a00-10a03,10a05-10a06,10a0c-10a13,10a15-10a17,10a19-10a33,10a38-10a3a,10a3f-10a47,10a50-10a58",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansKharoshthi/NotoSansKharoshthi-Regular.ttf",
+      "postscript": [
+        "NotoSansKharoshthi-Regular"
+      ],
+      "sha256": "86633bf95563149b50943dd943f408ad3f25d9f668edf7f3b9742436b8a1f2a1",
+      "size": 25320,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,200b-200d,2010,25cc,10a00-10a03,10a05-10a06,10a0c-10a13,10a15-10a17,10a19-10a33,10a38-10a3a,10a3f-10a47,10a50-10a58",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansKharoshthi/NotoSansKharoshthi-Regular.ttf",
+      "postscript": [
+        "NotoSansKharoshthi-Regular"
+      ],
+      "sha256": "a9e694a12de7d3f548d6bac1e0b3f7acf871812532ce2ed5bf15467f4233f612",
+      "size": 25320,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,200b-200d,2010,25cc,10a00-10a03,10a05-10a06,10a0c-10a13,10a15-10a17,10a19-10a35,10a38-10a3a,10a3f-10a48,10a50-10a58",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansKharoshthi/NotoSansKharoshthi-Regular.ttf",
+      "postscript": [
+        "NotoSansKharoshthi-Regular"
+      ],
+      "sha256": "39d5b4c4c3599c08575f703070616eb32795b4d8de835ca190b290b3f990064e",
+      "size": 34240,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,200b-200d,2010,25cc,10a00-10a03,10a05-10a06,10a0c-10a13,10a15-10a17,10a19-10a35,10a38-10a3a,10a3f-10a48,10a50-10a58",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansKharoshthi/NotoSansKharoshthi-Regular.otf",
+      "postscript": [
+        "NotoSansKharoshthi-Regular"
+      ],
+      "sha256": "772ae0e1f068820ec9c6e6fdb22928f0c0929ed728dd6601e4a8e71e423c366c",
+      "size": 27708,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,200b-200d,2010,25cc,10a00-10a03,10a05-10a06,10a0c-10a13,10a15-10a17,10a19-10a35,10a38-10a3a,10a3f-10a48,10a50-10a58",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansKharoshthi/NotoSansKharoshthi-Regular.ttf",
+      "postscript": [
+        "NotoSansKharoshthi-Regular"
+      ],
+      "sha256": "78f0ffccaada894abd66227febe4a6bfb64ce3a37a4e2c63c2bf052ff7c59dc4",
+      "size": 34216,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-kharoshthi",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

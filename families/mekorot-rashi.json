@@ -1,0 +1,104 @@
+{
+  "categories": [],
+  "copyright": "Based on the Rashi font from the \"Makor\" (http://www.ctan.org/tex-archive/language/hebrew/makor/) set.\nLicensed under lppl (http://www.latex-project.org/lppl/lppl-1.3c.txt).",
+  "designer": "",
+  "family": "Mekorot-Rashi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-40,5b-5d,7b,7d,5d0-5ea,5f0-5f2,fb1d",
+      "fstype": 8,
+      "path": "archive/sourceforge/Rashi/Mekorot-Rashi-Bold-Italic.ttf",
+      "postscript": [
+        "Mekorot-Rashi-Bold-Italic"
+      ],
+      "sha256": "f6fb5a9a449fa01c6916ca18fc01a4373567cb11df2c56d9cfdaf69e05dbcd49",
+      "size": 21604,
+      "style": "italic",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-40,5b-5d,7b,7d,2c6,5b9,5bf,5d0-5ea,5f0-5f2,fb1d",
+      "fstype": 0,
+      "path": "archive/sourceforge/Rashi/Mekorot-Rashi-Bold.ttf",
+      "postscript": [
+        "Mekorot-Rashi-Bold"
+      ],
+      "sha256": "eca263c7b65e28ef59839d6099e2a20da5c7cfd98a96e531ed63abf4c34b36ed",
+      "size": 20524,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-40,5b-5d,7b,7d,100-124",
+      "copyright": "Based on the Rashi font from the \"Makor\" (http://www.ctan.org/tex-archive/language/hebrew/makor/) set.\nLicensed under lppl (http://www.latex-project.org/lppl/lppl-1-3c.html).",
+      "fstype": 0,
+      "path": "archive/sourceforge/Rashi/Mekorot-Rashi-Italic.ttf",
+      "postscript": [
+        "Mekorot-Rashi-Italic"
+      ],
+      "sha256": "b04827c26f473f524065aa0c3324e154d7dcf568644266cc89d38663d88b6fc5",
+      "size": 18680,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-40,5b-5d,7b,7d,2c6,5b9,5bf,5d0-5ea,5f0-5f2,fb1d",
+      "copyright": "Based on the Rashi font from the \"Makor\" (http://www.ctan.org/tex-archive/language/hebrew/makor/) set.\nLicensed under lppl (http://www.latex-project.org/lppl/lppl-1-3c.html).",
+      "fstype": 0,
+      "path": "archive/sourceforge/Rashi/Mekorot-Rashi.ttf",
+      "postscript": [
+        "Mekorot-Rashi"
+      ],
+      "sha256": "eee23b819df071c0d5f7f7cb3d515535f963371c033f8d0cee0c5a3cc63d8d06",
+      "size": 18208,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "a451cccb1dadd5234661dc03ed4b17485821356e6280b387d6791f58bbf8b878",
+      "size": 4387
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "d0a5cf51a4f804a5a0082b3effcf6c88222ad23b79736408b6d2dbb73b597a76",
+      "size": 504
+    }
+  ],
+  "primary_script": "Hebr",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fsType differs across the family: {0, 8}",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "mekorot-rashi",
+  "upstream": {
+    "allowlist": "googlefonts-mekorot",
+    "commit": "d95ada3c3d92c08a948bff7358ae4e5104b18dcb",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/googlefonts/mekorot"
+  },
+  "version": "001.000"
+}

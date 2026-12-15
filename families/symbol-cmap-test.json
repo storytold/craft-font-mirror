@@ -1,0 +1,89 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Symbol cmap test",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "f041-f042",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/symbol-cmap12.ttf",
+      "postscript": [],
+      "sha256": "4133a24063d52f9ab879a25d4295cf84f7d48e2051b0f759f32c8074a2b58ecb",
+      "size": 680,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "f041-f042",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/symbol-cmap4.ttf",
+      "postscript": [],
+      "sha256": "860ef513bca2254d1a39bf66fbe50315f1dd49dea1eb4b238c4256d74b077bc7",
+      "size": 684,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41,f041-f042",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/symbol-direct-cmap12.ttf",
+      "postscript": [],
+      "sha256": "2ec3b26dc9ead1a06121e0361a2afe5642aea913b6976d3ef490e9662f05119f",
+      "size": 692,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41,f041-f042",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/symbol-direct-cmap4.ttf",
+      "postscript": [],
+      "sha256": "59da6caa9416cc6fe62725d98a7c219f323ab8efcceec40ad52894b4d0332c86",
+      "size": 692,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/fonts/symbol-cmap12.ttf: fsType 4; skera/test-data/fonts/symbol-cmap4.ttf: fsType 4; skera/test-data/fonts/symbol-direct-cmap12.ttf: fsType 4; skera/test-data/fonts/symbol-direct-cmap4.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "symbol-cmap-test",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": ""
+}

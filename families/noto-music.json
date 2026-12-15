@@ -1,0 +1,96 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Music",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,2669-266f,1d000-1d0f5,1d100-1d126,1d129-1d1e8,1d200-1d245",
+      "fstype": 0,
+      "path": "archive/hinted/NotoMusic/NotoMusic-Regular.ttf",
+      "postscript": [
+        "NotoMusic-Regular"
+      ],
+      "sha256": "1ce97caa140ee4020b8d21f40d2bf08c1d2767bf8d5b6410581d5bbf388403e2",
+      "size": 80960,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,2669-266f,1d000-1d0f5,1d100-1d126,1d129-1d1e8,1d200-1d245",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoMusic/NotoMusic-Regular.ttf",
+      "postscript": [
+        "NotoMusic-Regular"
+      ],
+      "sha256": "e7a6e89fbe72abe44a04ba33f80aba3ac5473901f583ba49601a3bea6283bc1e",
+      "size": 80960,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,2669-266f,1d000-1d0f5,1d100-1d126,1d129-1d1e8,1d200-1d245",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoMusic/NotoMusic-Regular.ttf",
+      "postscript": [
+        "NotoMusic-Regular"
+      ],
+      "sha256": "94f71cebcd6d5b9db80cf1d592cc6386cb0444729acd66dd1ae8f3361abba272",
+      "size": 80984,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,2669-266f,1d000-1d0f5,1d100-1d126,1d129-1d1e8,1d200-1d245",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoMusic/NotoMusic-Regular.otf",
+      "postscript": [
+        "NotoMusic-Regular"
+      ],
+      "sha256": "74a502635665e09fd7fbbb3d1ee65d3e231bcbfcd71f76e474834fcd0df469e4",
+      "size": 60824,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-music",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000"
+}

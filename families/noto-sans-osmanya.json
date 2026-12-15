@@ -1,0 +1,163 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Osmanya",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansOsmanya/NotoSansOsmanya-Regular.ttf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "4ec903293f5dc7355b35e68df37d740120b67e83db811552c9e440e053deb528",
+      "size": 16892,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansOsmanya/NotoSansOsmanya-Regular.ttf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "23c39b51c92db08032a33f1727150e1dd8a07adf4e380f99ec7763fdb39414d7",
+      "size": 8512,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOsmanya/NotoSansOsmanya-Regular.ttf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "0b306cdceca2bb523f7bf735e1ce1612696c23d9df26ca570c84d3e6370bbcc6",
+      "size": 16916,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansOsmanya/NotoSansOsmanya-Regular.otf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "ec25393139cdc4510daa88f43602a6dfe95096263165001b04ae17b6ae7d62fb",
+      "size": 6784,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansOsmanya-VF.ttf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "77e36b7e3aa3713b3e3b8d92b47528669cccca2cb29eb86c9c57b193f050be0d",
+      "size": 8744,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansOsmanya/NotoSansOsmanya-Regular.ttf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "b698b3846b4c1034f952f28a33a446e1e7c9dcda3552043fa1bbda22862d4c31",
+      "size": 8512,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansOsmanya-VF.ttf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "6205cf2ecb8532a95d2fff2f5a003be5821be716e82374cd0f62cb2d0f6bf526",
+      "size": 8872,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-osmanya",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000; ttfautohint (v1.8.2)"
+}

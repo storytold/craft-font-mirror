@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Osage",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,301,304,30b,358,25cc,104b0-104d3,104d8-104fb",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansOsage/NotoSansOsage-Regular.ttf",
+      "postscript": [
+        "NotoSansOsage-Regular"
+      ],
+      "sha256": "bfb5638d3a1c2b2add170854cbe934531c6917b54f1be171549429440811608a",
+      "size": 20920,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,301,304,30b,358,25cc,104b0-104d3,104d8-104fb",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansOsage/NotoSansOsage-Regular.ttf",
+      "postscript": [
+        "NotoSansOsage-Regular"
+      ],
+      "sha256": "93b97cbfe440cdedc69014b775faab9b44f9cf4a3cf801851278486d15e9cfe3",
+      "size": 12512,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,301,304,30b,358,25cc,104b0-104d3,104d8-104fb",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOsage/NotoSansOsage-Regular.ttf",
+      "postscript": [
+        "NotoSansOsage-Regular"
+      ],
+      "sha256": "86b08a7b420d51f1a47b2ac0956f2928df3399884094cda21c52a8819a2e99cc",
+      "size": 20944,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,301,304,30b,358,25cc,104b0-104d3,104d8-104fb",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansOsage/NotoSansOsage-Regular.otf",
+      "postscript": [
+        "NotoSansOsage-Regular"
+      ],
+      "sha256": "d7a72daacfea2df3d3a18f2958ca4d61907fdd157a53bae948327099cf2e8abc",
+      "size": 9292,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,301,304,30b,358,25cc,104b0-104d3,104d8-104fb",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansOsage/NotoSansOsage-Regular.ttf",
+      "postscript": [
+        "NotoSansOsage-Regular"
+      ],
+      "sha256": "0e9d34d591a282c908c1204c840f41618123d0a24864b11f12d11df2a76cbb17",
+      "size": 12512,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-osage",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000; ttfautohint (v1.8.2)"
+}

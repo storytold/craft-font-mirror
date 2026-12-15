@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2018 Unicode, Inc.",
+  "designer": "Sascha Brawer",
+  "family": "TestMORXThirtyfour",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,30-39,61,68",
+      "fstype": 8,
+      "path": "font-test-data/test_data/ttf/TestMORXThirtyfour.ttf",
+      "postscript": [
+        "TestMORXThirtyfour-Regular"
+      ],
+      "sha256": "5c71476aeb3c53ae370bd422969e964c524cbf0dd5494b5675054bb750c1cddc",
+      "size": 3608,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "testmorxthirtyfour",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": ""
+}

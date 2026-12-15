@@ -1,0 +1,62 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2018 The Staatliches Project Authors (https://github.com/googlefonts/staatliches)",
+  "designer": "Brian LaRossa & Erica Carras",
+  "family": "Staatliches",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-a3,a5-b4,b6-137,139-148,14a-168,16a-17e,192,1fa-1ff,218-21b,21e-21f,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,394,3c0,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,220f,2212,2215,221a,221e,2248,2260,2264-2265,25ca,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/Staatliches-Regular.ttf",
+      "postscript": [
+        "Staatliches-Regular"
+      ],
+      "sha256": "8395212aa4c6c3534bd39a745d956305ff080c3f3ed73ba61e4fbaae951e55cc",
+      "size": 63316,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "72afba97d1ac9409a9fd3bb91a02a639427ca1988977909dad273e293a508d7e",
+      "size": 4386
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "734aca036cab9ec02fb9e5fab9cacf0be958f072c821d8d900c996d5be72f0b7",
+      "size": 579
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "staatliches",
+  "upstream": {
+    "allowlist": "googlefonts-staatliches",
+    "commit": "0d69eea1ad9a6312fbfdf9afa54fa38933a21b42",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/googlefonts/staatliches"
+  },
+  "version": "1.000; ttfautohint (v1.8.2) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\""
+}

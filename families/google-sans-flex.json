@@ -1,0 +1,533 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2015 Google LLC. All Rights Reserved.",
+  "designer": "",
+  "family": "Google Sans Flex",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 6,
+          "tag": "opsz"
+        },
+        {
+          "max": 151,
+          "min": 25,
+          "tag": "wdth"
+        },
+        {
+          "max": 1000,
+          "min": 1,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "GRAD"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "ROND"
+        },
+        {
+          "max": 0,
+          "min": -10,
+          "tag": "slnt"
+        }
+      ],
+      "cmap": "d,41-43",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        }
+      ],
+      "path": "skera/test-data/expected/instantiate_gvar_padding/googlesansflex_subset.default.all.ttf",
+      "postscript": [
+        "GoogleSansFlex-Regular"
+      ],
+      "sha256": "16fbb879294c24c606ac43188aad3c12eb9bb2dcda81b276c9ac1475cbcad730",
+      "size": 51600,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 6,
+          "tag": "opsz"
+        },
+        {
+          "max": 151,
+          "min": 25,
+          "tag": "wdth"
+        },
+        {
+          "max": 1000,
+          "min": 1,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "GRAD"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "ROND"
+        },
+        {
+          "max": 0,
+          "min": -10,
+          "tag": "slnt"
+        }
+      ],
+      "cmap": "d,41-43",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "GRAD": 0,
+            "ROND": 0,
+            "opsz": 18,
+            "slnt": -10,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        }
+      ],
+      "path": "skera/test-data/fonts/googlesansflex_subset.ttf",
+      "postscript": [
+        "GoogleSansFlex-Regular"
+      ],
+      "sha256": "382680666585b513bf2592cbe14faceb9c7430107175c04e59cca65b55104a75",
+      "size": 51604,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "google-sans-flex",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "2.003;[8fdf84be0]"
+}

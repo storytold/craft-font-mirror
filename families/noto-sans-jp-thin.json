@@ -1,0 +1,86 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+  "designer": "",
+  "family": "Noto Sans JP Thin",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "42,44-45",
+      "fstype": 0,
+      "path": "skera/test-data/expected/subset_base_v1/NotoSansJP_subset.retain-base-table-filter-scripts.all.ttf",
+      "postscript": [
+        "NotoSansJP-Thin"
+      ],
+      "sha256": "87db5aa21256f3dfd223f46d3b00ecc06750b23d0fefef5f0ceb7a4a8c2f7263",
+      "size": 1668,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "42,44-45",
+      "fstype": 0,
+      "path": "skera/test-data/expected/subset_base_v1/NotoSansJP_subset.retain-base-table.all.ttf",
+      "postscript": [
+        "NotoSansJP-Thin"
+      ],
+      "sha256": "88d5220f42a863595dfe4d0558f25ed74cd848d83d26ed28b1d8ca2ec29e8bf4",
+      "size": 1804,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "42,44-45",
+      "fstype": 0,
+      "path": "skera/test-data/fonts/NotoSansJP_subset.ttf",
+      "postscript": [
+        "NotoSansJP-Thin"
+      ],
+      "sha256": "06a59cf59f698bdded965c120228a456e61c4ce003cc7770b25e53a5d07802eb",
+      "size": 1808,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Source"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "noto-sans-jp-thin",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "2.004-H2;hotconv 1.0.118;makeotfexe 2.5.65603"
+}

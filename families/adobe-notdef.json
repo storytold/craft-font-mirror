@@ -10,20 +10,7 @@
       "axes": [],
       "cmap": "0-d7ff,e000-fdcf,fdf0-fffd,10000-1fffd,20000-2fffd,30000-3fffd,40000-4fffd,50000-5fffd,60000-6fffd,70000-7fffd,80000-8fffd,90000-9fffd,a0000-afffd,b0000-bfffd,c0000-cfffd,d0000-dfffd,e0000-efffd,f0000-ffffd,100000-10fffd",
       "fstype": 0,
-      "path": "AND-Regular.otf",
-      "postscript": [
-        "AND-Regular"
-      ],
-      "sha256": "494bfaeeea8993a8f6fc8d21d2a9f4c6036dc51fb6e4938ff6f34ce5ad9dd7f2",
-      "size": 20896,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0-d7ff,e000-fdcf,fdf0-fffd,10000-1fffd,20000-2fffd,30000-3fffd,40000-4fffd,50000-5fffd,60000-6fffd,70000-7fffd,80000-8fffd,90000-9fffd,a0000-afffd,b0000-bfffd,c0000-cfffd,d0000-dfffd,e0000-efffd,f0000-ffffd,100000-10fffd",
-      "fstype": 0,
-      "path": "AND-Regular.ttf",
+      "path": "web_assets/adobe-notdef/AND-Regular.ttf",
       "postscript": [
         "AND-Regular"
       ],
@@ -36,7 +23,7 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.md",
+      "path": "web_assets/adobe-notdef/LICENSE.md",
       "sha256": "220e12af6c449359581057d304c4e0c3389a8192411778a1d084d6081d0402df",
       "size": 4353
     },
@@ -46,7 +33,14 @@
     },
     "spdx": "OFL-1.1"
   },
-  "notice_files": [],
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "e0cc0e7e4768fa274ef5a37b462ffd62f4d9deb06217054c0b012ab41d847aa7",
+      "size": 472
+    }
+  ],
   "primary_script": "Hani",
   "reserved_names": [],
   "retrieved": "2026-12-15",
@@ -60,11 +54,11 @@
   "schema": 1,
   "slug": "adobe-notdef",
   "upstream": {
-    "allowlist": "adobe-fonts-adobe-notdef",
-    "commit": "c731c022f87fa1c6bbb82a796adfd6957b932d1d",
+    "allowlist": "graphicore-librebarcode",
+    "commit": "f9864c42b2c467f255659c8851c124e4cd56c67a",
     "kind": "git",
-    "tag": "1.001",
-    "url": "https://github.com/adobe-fonts/adobe-notdef"
+    "tag": "v1.008",
+    "url": "https://github.com/graphicore/librebarcode"
   },
   "version": "1.001;hotconv 1.0.111;makeotfexe 2.5.65597"
 }

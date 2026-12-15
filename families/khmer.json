@@ -1,0 +1,136 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright (c) 2013, Danh Hong (khmertype.org)",
+  "designer": "",
+  "family": "Khmer",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "1780",
+      "fstype": 8,
+      "path": "skera/test-data/expected/layout.khmer/Khmer.default.1780.ttf",
+      "postscript": [
+        "Khmer"
+      ],
+      "sha256": "8d4f0d5613435cffb2a583f36aa2e6e0f600e0132f3325e6759ca1f0524ef471",
+      "size": 4200,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "1789,1793-1794,1798,17b6,17bb,17be,17c6",
+      "fstype": 8,
+      "path": "skera/test-data/expected/layout.khmer/Khmer.default.1789,17BB,17C6,1794,17B6,1793,1798,17BE.ttf",
+      "postscript": [
+        "Khmer"
+      ],
+      "sha256": "68aaf5984a01e336c9a04e9159e2032f72a006f4fdf887274d489968e7b1b28a",
+      "size": 6408,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "31",
+      "fstype": 8,
+      "path": "skera/test-data/expected/layout.khmer/Khmer.default.31.ttf",
+      "postscript": [
+        "Khmer"
+      ],
+      "sha256": "2987b95167a03eb6e3152f3d249d6f888b0977a71190deb3a674fa5bbe29eeb2",
+      "size": 4136,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "1780",
+      "fstype": 8,
+      "path": "skera/test-data/expected/layout.khmer/Khmer.retain-gids.1780.ttf",
+      "postscript": [
+        "Khmer"
+      ],
+      "sha256": "db70ad1109a174ec769a2ec49cf97600a1f66a9bea71f869d96b527fdfad4f3a",
+      "size": 4460,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "1789,1793-1794,1798,17b6,17bb,17be,17c6",
+      "fstype": 8,
+      "path": "skera/test-data/expected/layout.khmer/Khmer.retain-gids.1789,17BB,17C6,1794,17B6,1793,1798,17BE.ttf",
+      "postscript": [
+        "Khmer"
+      ],
+      "sha256": "4369c9b86f92c6ca0cee299e70e3cdb30bf8e8458599c860bc15680ffaa92bc7",
+      "size": 7844,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "31",
+      "fstype": 8,
+      "path": "skera/test-data/expected/layout.khmer/Khmer.retain-gids.31.ttf",
+      "postscript": [
+        "Khmer"
+      ],
+      "sha256": "b7267204a0434866e1c1998d6c1cb33a1bf5310ec6da4db285bb85f372d0eeb8",
+      "size": 4252,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-40,7b-7e,ab,ad,bb,1780-17b3,17b6-17db,17e0-17e9,200b",
+      "fstype": 8,
+      "path": "skera/test-data/fonts/Khmer.ttf",
+      "postscript": [
+        "Khmer"
+      ],
+      "sha256": "a542f42b5828834912e14a349afa3f23e830c915ef731105db9a3a22da5e322f",
+      "size": 75368,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "khmer",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "2.00 February 8, 2013"
+}

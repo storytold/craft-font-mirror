@@ -7,19 +7,9 @@
     {
       "axes": [
         {
-          "max": 144,
-          "min": 8,
-          "tag": "opsz"
-        },
-        {
           "max": 1000,
           "min": 100,
           "tag": "wght"
-        },
-        {
-          "max": 150,
-          "min": -200,
-          "tag": "GRAD"
         },
         {
           "max": 151,
@@ -27,9 +17,24 @@
           "tag": "wdth"
         },
         {
+          "max": 144,
+          "min": 8,
+          "tag": "opsz"
+        },
+        {
+          "max": 150,
+          "min": -200,
+          "tag": "GRAD"
+        },
+        {
           "max": 0,
           "min": -10,
           "tag": "slnt"
+        },
+        {
+          "max": 603,
+          "min": 323,
+          "tag": "XTRA"
         },
         {
           "max": 175,
@@ -42,19 +47,14 @@
           "tag": "YOPQ"
         },
         {
-          "max": 603,
-          "min": 323,
-          "tag": "XTRA"
+          "max": 570,
+          "min": 416,
+          "tag": "YTLC"
         },
         {
           "max": 760,
           "min": 528,
           "tag": "YTUC"
-        },
-        {
-          "max": 570,
-          "min": 416,
-          "tag": "YTLC"
         },
         {
           "max": 854,
@@ -436,12 +436,32 @@
           "name": "ExtraBlack Italic"
         }
       ],
-      "path": "CharacterMap/CharacterMap/Assets/RobotoFlex.ttf",
+      "path": "tests/fonts/RobotoFlex-Var.ttf",
       "postscript": [
-        "RobotoFlex-Regular"
+        "RobotoFlex-Regular",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Thin",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ExtraLight",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Light",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Regular",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Medium",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-SemiBold",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Bold",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ExtraBold",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Black",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ExtraBlack",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ThinItalic",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ExtraLightItalic",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-LightItalic",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Italic",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-MediumItalic",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-SemiBoldItalic",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-BoldItalic",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ExtraBoldItalic",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-BlackItalic",
+        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ExtraBlackItalic"
       ],
-      "sha256": "6adcfe619c4ff33c186700c035e275e0b983c0f83a84b2f15288a810207586c4",
-      "size": 1684624,
+      "sha256": "aacc203a71696369450859703a7149531b057e286cf352b050ae8a65d718726c",
+      "size": 1654412,
       "style": "normal",
       "weight": 400
     }
@@ -450,14 +470,14 @@
     "agree": false,
     "file": {
       "path": "LICENSE",
-      "sha256": "aff184fc2274bdda893a0e99aac6d9a34040a2373c136be75dc835bb889f851d",
-      "size": 1065
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "size": 11324
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
       "id14": "https://scripts.sil.org/OFL"
     },
-    "spdx": "MIT"
+    "spdx": "Apache-2.0"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -466,7 +486,7 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "CharacterMap/CharacterMap/Assets/RobotoFlex.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+    "note": "tests/fonts/RobotoFlex-Var.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
     "reasons": [
       "license-mismatch"
     ],
@@ -476,11 +496,11 @@
   "schema": 1,
   "slug": "roboto-flex",
   "upstream": {
-    "allowlist": "character-map-uwp-character-map-uwp",
-    "commit": "7ada6ef5ffedb98b3bb34c805c60c80ddbab2b32",
+    "allowlist": "googlefonts-fontquant",
+    "commit": "f1c9e8fc86a463e91d0affbfb016a45143b154fc",
     "kind": "git",
-    "tag": "v2025.1.1",
-    "url": "https://github.com/character-map-uwp/Character-Map-UWP"
+    "tag": "v0.1.5",
+    "url": "https://github.com/googlefonts/fontquant"
   },
-  "version": "3.200;gftools[0.9.32]"
+  "version": "3.100"
 }

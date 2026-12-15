@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Mahajani",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-96f,200c-200d,25cc,a830-a839,11150-11176",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansMahajani/NotoSansMahajani-Regular.ttf",
+      "postscript": [
+        "NotoSansMahajani-Regular"
+      ],
+      "sha256": "b4d8bacfd5e754732c2551a81b726a38735bcbcbb9f5e480e453fc2cd58da342",
+      "size": 22736,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-96f,200c-200d,25cc,a830-a839,11150-11176",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMahajani/NotoSansMahajani-Regular.ttf",
+      "postscript": [
+        "NotoSansMahajani-Regular"
+      ],
+      "sha256": "87b29271c0485e5ded2b65e15bea5ff205e4a2e12b61c0c9678cb41d45c790a9",
+      "size": 14144,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-96f,200c-200d,25cc,a830-a839,11150-11176",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMahajani/NotoSansMahajani-Regular.ttf",
+      "postscript": [
+        "NotoSansMahajani-Regular"
+      ],
+      "sha256": "ac1f80de1c39ed268ea663f7bf6a31b31882f00a0c0d3dc31c7b9ce3ddfd5f44",
+      "size": 22760,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-96f,200c-200d,25cc,a830-a839,11150-11176",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMahajani/NotoSansMahajani-Regular.otf",
+      "postscript": [
+        "NotoSansMahajani-Regular"
+      ],
+      "sha256": "4b3cf08361930bf676531c33f7c26d864c0c9eb7903d2c719aa00e8b2ac45251",
+      "size": 10136,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-96f,200c-200d,25cc,a830-a839,11150-11176",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMahajani/NotoSansMahajani-Regular.ttf",
+      "postscript": [
+        "NotoSansMahajani-Regular"
+      ],
+      "sha256": "701738a85792cac0f6c4b6866ebb3b424f38be579799a532ce19f7c3baa291c9",
+      "size": 14144,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Deva",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-mahajani",
+  "upstream": {
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "kind": "git",
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
+  },
+  "version": "2.000; ttfautohint (v1.8.2)"
+}

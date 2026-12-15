@@ -1,0 +1,103 @@
+{
+  "categories": [],
+  "copyright": "Copyright .51 2002-2004 by Maxim Iorsh (iorsh@math.technion.ac.il). Distributed under the terms of GNU General Public License version 2(http://www.gnu.org/licenses/gpl.html). \nLatin glyphs, digits and punctuation Copyright (URW)++,Copyright 1999 by (URW)++ Design & Development.\nBolded (even more...) and slanted by Moshe Wagner (moshe.wagner@gmail.com) For use in the mekorot project (mekorot.sf.net)\nAll rights reserved.",
+  "designer": "",
+  "family": "Mekorot-Vilna",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,591-5a1,5a3-5b9,5bb-5c4,5d0-5ea,5f0-5f2,200c-200f,2502,25cc,e801-e803,fb1d-fb20,fb29-fb4f",
+      "fstype": 0,
+      "path": "archive/sourceforge/Vilna/Mekorot-Vilna-Bold-Italic.ttf",
+      "postscript": [
+        "Mekorot-Vilna-Bold-Italic"
+      ],
+      "sha256": "2956c96bae7b93fd2ceb4c11711495884533bf6505da3629f83ec595bf940fa5",
+      "size": 48288,
+      "style": "italic",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,591-5a1,5a3-5b9,5bb-5c4,5d0-5ea,5f0-5f2,200c-200f,2502,25cc,e801-e803,fb1d-fb20,fb29-fb4f",
+      "copyright": "Copyright .51 2002-2004 by Maxim Iorsh (iorsh@math.technion.ac.il). Distributed under the terms of GNU General Public License version 2(http://www.gnu.org/licenses/gpl.html). \nLatin glyphs, digits and punctuation Copyright (URW)++,Copyright 1999 by (URW)++ Design & Development.\nBolded (even more...) by Moshe Wagner (moshe.wagner@gmail.com) For use in the mekorot project (mekorot.sf.net)\nAll rights reserved.",
+      "fstype": 0,
+      "path": "archive/sourceforge/Vilna/Mekorot-Vilna-Bold.ttf",
+      "postscript": [
+        "Mekorot-Vilna-Bold"
+      ],
+      "sha256": "41ae19b428efb1aa5396ec43bd94be4a692d83a7ec3793e923a6a3fb11590e74",
+      "size": 45800,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,591-5a1,5a3-5b9,5bb-5c4,5d0-5ea,5f0-5f2,200c-200f,2502,25cc,e801-e803,fb1d-fb20,fb29-fb4f",
+      "copyright": "Copyright .51 2002-2004 by Maxim Iorsh (iorsh@math.technion.ac.il). Distributed under the terms of GNU General Public License version 2(http://www.gnu.org/licenses/gpl.html). \nLatin glyphs, digits and punctuation Copyright (URW)++,Copyright 1999 by (URW)++ Design & Development.\nSlightly modified and slanted by Moshe Wagner (moshe.wagner@gmail.com) for the mekorot project (mekorot.sf.net)\nAll rights reserved.",
+      "fstype": 0,
+      "path": "archive/sourceforge/Vilna/Mekorot-Vilna-Italic.ttf",
+      "postscript": [
+        "Mekorot-Vilna-Italic"
+      ],
+      "sha256": "23ca99b28f804f309461816abc284715be337ec8cb55efb33743cdffa500383c",
+      "size": 41072,
+      "style": "italic",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,591-5a1,5a3-5b9,5bb-5c4,5d0-5ea,5f0-5f2,200c-200f,2502,25cc,e801-e803,fb1d-fb20,fb29-fb4f",
+      "copyright": "Copyright .51 2002-2004 by Maxim Iorsh (iorsh@math.technion.ac.il). Distributed under the terms of GNU General Public License version 2(http://www.gnu.org/licenses/gpl.html). \nLatin glyphs, digits and punctuation Copyright (URW)++,Copyright 1999 by (URW)++ Design & Development.\nSlightly modified by Moshe Wagner (moshe.wagner@gmail.com) for the mekorot project (mekorot.sf.net)\nAll rights reserved.",
+      "fstype": 0,
+      "path": "archive/sourceforge/Vilna/Mekorot-Vilna.ttf",
+      "postscript": [
+        "Mekorot-Vilna"
+      ],
+      "sha256": "9d4f5a71eda34bd4da879d9e325a646a8eb085f2124c2c2de0a0b66da2f0e86c",
+      "size": 38184,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "a451cccb1dadd5234661dc03ed4b17485821356e6280b387d6791f58bbf8b878",
+      "size": 4387
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "d0a5cf51a4f804a5a0082b3effcf6c88222ad23b79736408b6d2dbb73b597a76",
+      "size": 504
+    }
+  ],
+  "primary_script": "Hebr",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "mekorot-vilna",
+  "upstream": {
+    "allowlist": "googlefonts-mekorot",
+    "commit": "d95ada3c3d92c08a948bff7358ae4e5104b18dcb",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/googlefonts/mekorot"
+  },
+  "version": "0.100"
+}

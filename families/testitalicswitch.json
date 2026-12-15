@@ -1,0 +1,183 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Monotype Imaging Inc. All rights reserved.",
+  "designer": "Monotype Imaging Inc.",
+  "family": "TestItalicSwitch",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 300,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 75,
+          "tag": "wdth"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "ital"
+        }
+      ],
+      "cmap": "0,d,20-23,25-7a,a0,b2-b3,b9,bc-bd,132-133,149,2030,fb01-fb02",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": ""
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": ""
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": ""
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": ""
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": ""
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": ""
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": ""
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": ""
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": ""
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": ""
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": ""
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": ""
+        }
+      ],
+      "path": "app/lib/bower_components/opentype.js/fonts/TestItalicSwitch.ttf",
+      "postscript": [
+        "TestItalicSwitch"
+      ],
+      "sha256": "306bd0562472295a62b0979a64e3e16fcbd6826f4e04207d8276b3a917a8f63c",
+      "size": 106132,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "app/lib/bower_components/opentype.js/LICENSE",
+      "sha256": "2db633a29122e6297185afaa2fb8e120b02fe63a5c4fb747c442a3625729ab4c",
+      "size": 1085
+    },
+    "name_table": {
+      "id13": "This font software is the property of Monotype Imaging Inc., one of its affiliated entities, or its licensors (collectively, Monotype) and its use by you is covered under the terms of a license agreement. You have obtained this font software either directly from Monotype or from the Unicode Consortium. Monotype has granted the Consortium and recipients of the this font distributed by the Consortium, permission, free of charge, to use, copy modify, publish, distribute, sublicense, and/or sell copies of the font, and to permit persons to whom the font is distributed to do so. In addition, Monotype grants to the Consortium the worldwide, nonexclusive, royalty-free, paid-up, and irrevocable rights under Monotype's copyright rights to reproduce, publicly display, publicly perform, prepare derivative works of, and distribute copies of the font, and the right to sublicense others who legally receive copies of the font.  You can learn more about Monotype here:  www.monotype.com",
+      "id14": "http://www.monotype.com"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "app/lib/bower_components/opentype.js/AUTHORS.md",
+      "sha256": "064eaeb01dd240df09a6e2b2d6b56e1d8e3e58be9f67b7acc796add5fbfa159c",
+      "size": 672
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "app/lib/bower_components/opentype.js/fonts/TestItalicSwitch.ttf: fsType 4; allowlist expects OFL-1.1, found MIT",
+    "reasons": [
+      "fstype",
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "testitalicswitch",
+  "upstream": {
+    "allowlist": "graphicore-librebarcode",
+    "commit": "f9864c42b2c467f255659c8851c124e4cd56c67a",
+    "kind": "git",
+    "tag": "v1.008",
+    "url": "https://github.com/graphicore/librebarcode"
+  },
+  "version": "1.00"
+}

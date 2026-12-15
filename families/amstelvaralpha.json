@@ -1,0 +1,143 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "AmstelvarAlpha",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 72,
+          "min": 10,
+          "tag": "opsz"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 250,
+          "min": 38,
+          "tag": "PWGT"
+        },
+        {
+          "max": 100,
+          "min": 35,
+          "tag": "wdth"
+        },
+        {
+          "max": 402,
+          "min": 60,
+          "tag": "PWDT"
+        },
+        {
+          "max": 150,
+          "min": 88,
+          "tag": "GRAD"
+        },
+        {
+          "max": 500,
+          "min": 5,
+          "tag": "XOPQ"
+        },
+        {
+          "max": 402,
+          "min": 42,
+          "tag": "XTRA"
+        },
+        {
+          "max": 85,
+          "min": 4,
+          "tag": "YOPQ"
+        },
+        {
+          "max": 950,
+          "min": 650,
+          "tag": "YTUC"
+        },
+        {
+          "max": 600,
+          "min": 445,
+          "tag": "YTLC"
+        },
+        {
+          "max": 850,
+          "min": 650,
+          "tag": "YTAS"
+        },
+        {
+          "max": 350,
+          "min": 150,
+          "tag": "YTDE"
+        },
+        {
+          "max": 48,
+          "min": 0,
+          "tag": "YTSE"
+        },
+        {
+          "max": 1200,
+          "min": 800,
+          "tag": "YTRA"
+        },
+        {
+          "max": 1200,
+          "min": 800,
+          "tag": "XTCH"
+        },
+        {
+          "max": 1200,
+          "min": 800,
+          "tag": "YTCH"
+        }
+      ],
+      "cmap": "20-7e,4e00,4e2a,4e45,4ee5,524d,5728,5927,5f81,5f88,6211,661f,662f,6d77,7684,7cfb,8fb0,8fdc,9014,9065",
+      "fstype": 4,
+      "path": "docs/assets/fonts/AmstelvarAlpha-VF.ttf",
+      "postscript": [
+        "AmstelvarAlpha-Default"
+      ],
+      "sha256": "2c6b9616d2328a116eaf74c6e03ac4a7c6ccf13ced99205b0992a229084b7fd8",
+      "size": 148820,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "docs/assets/fonts/AmstelvarAlpha-VF.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "amstelvaralpha",
+  "upstream": {
+    "allowlist": "googlefonts-fluid",
+    "commit": "ad7fc960779f0bcb3a905ec3c7e8f2a3041098de",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/googlefonts/fluid"
+  },
+  "version": "0.000"
+}

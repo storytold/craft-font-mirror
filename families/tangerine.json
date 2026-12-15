@@ -1,0 +1,107 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2010 The Tangerine Project Authors (https://github.com/googlefonts/TangerineFont)",
+  "designer": "Toshi Omagari",
+  "family": "Tangerine",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-ac,ae,b0-ff,131,141-142,152-153,160-161,178,17d-17e,192,2c6-2c7,2d8-2dd,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2212,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/ttf/Tangerine-Bold.ttf",
+      "postscript": [
+        "Tangerine-Bold"
+      ],
+      "sha256": "0e88134566a8d7c7edc4388e3956e900f87aefd39e54e1a0c4f06bd84457b174",
+      "size": 55728,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-ac,ae,b0-ff,131,141-142,152-153,160-161,178,17d-17e,192,2c6-2c7,2d8-2dd,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2212,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/ttf/Tangerine-Regular.ttf",
+      "postscript": [
+        "Tangerine-Regular"
+      ],
+      "sha256": "42c38e05ea658d4e55d363654ecda72806ede96b1585202740b423b78305aee5",
+      "size": 57088,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae,b0-ff,131,141-142,152-153,160-161,178,17d-17e,192,2c6-2c7,2d8-2dd,3bc,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2212,fb01-fb02",
+      "copyright": "Copyright (c) 2010 by Toshi Omagari. All rights reserved.",
+      "fstype": 4,
+      "path": "old/version-1.000/Tangerine_Bold.ttf",
+      "postscript": [
+        "Tangerine-Bold"
+      ],
+      "sha256": "3b42996808598b1e744e4309e546ac006bfe517dd35019cbd16a1b6758afb372",
+      "size": 66492,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae,b0-ff,131,141-142,152-153,160-161,178,17d-17e,192,2c6-2c7,2d8-2dd,3bc,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2212,fb01-fb02",
+      "copyright": "Copyright (c) 2010 by Toshi Omagari. All rights reserved.",
+      "fstype": 4,
+      "path": "old/version-1.000/Tangerine_Regular.ttf",
+      "postscript": [
+        "Tangerine"
+      ],
+      "sha256": "06d1a6ab6f5f109c92dd3fed128ec77dd45e56454e07d61a4a4345e9769241ba",
+      "size": 61484,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "ddb5d51058a4e82c05c82276c91cfcbdfb773951ff6e31512bd9cf5d15816835",
+      "size": 4395
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "f2ea1f77e51e2776f837be442f3ba5edbee8500856129a0712987bae6b1095c3",
+      "size": 536
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fsType differs across the family: {0, 4}; old/version-1.000/Tangerine_Bold.ttf: fsType 4; old/version-1.000/Tangerine_Regular.ttf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "tangerine",
+  "upstream": {
+    "allowlist": "googlefonts-tangerinefont",
+    "commit": "3bfe14987b3691db98d71d4addc235b0225ba2a6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/googlefonts/TangerineFont"
+  },
+  "version": "1.400"
+}

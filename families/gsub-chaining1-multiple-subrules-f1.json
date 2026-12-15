@@ -1,0 +1,125 @@
+{
+  "categories": [
+    "SERIF"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "gsub_chaining1_multiple_subrules_f1",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "30-33",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gsub6/gsub_chaining1_multiple_subrules_f1.layout-test-retain-gids.30,31,32,33.otf",
+      "postscript": [
+        "gsub_chaining1_multiple_subrules_f1"
+      ],
+      "sha256": "a3b85aaee43e10110d25bbbb9c72cc0936dbae1b87ecd79568362601a5e6ae10",
+      "size": 2380,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-43",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gsub6/gsub_chaining1_multiple_subrules_f1.layout-test-retain-gids.41,42,43.otf",
+      "postscript": [
+        "gsub_chaining1_multiple_subrules_f1"
+      ],
+      "sha256": "185ae748d1fcf3aa61dec88bdfad535c951b20fd9ac273edc5e050b09341524b",
+      "size": 2036,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "1-63",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gsub6/gsub_chaining1_multiple_subrules_f1.layout-test-retain-gids.all.otf",
+      "postscript": [
+        "gsub_chaining1_multiple_subrules_f1"
+      ],
+      "sha256": "9a51afbdbf51de75b29215de1de9363bf6999983153709e7db37eb4144fa38f3",
+      "size": 3992,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "30-33",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gsub6/gsub_chaining1_multiple_subrules_f1.layout-test.30,31,32,33.otf",
+      "postscript": [
+        "gsub_chaining1_multiple_subrules_f1"
+      ],
+      "sha256": "8ef74650c8b3fb969660922a94bb256995f2cb1a7b724c97b906ccca542970c8",
+      "size": 1904,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-43",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gsub6/gsub_chaining1_multiple_subrules_f1.layout-test.41,42,43.otf",
+      "postscript": [
+        "gsub_chaining1_multiple_subrules_f1"
+      ],
+      "sha256": "d5e313628b971fd086e99d77938c90b754d5de047599c4931ddad3fa29a6f508",
+      "size": 1328,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "1-63",
+      "fstype": 12,
+      "path": "skera/test-data/fonts/gsub_chaining1_multiple_subrules_f1.otf",
+      "postscript": [
+        "gsub_chaining1_multiple_subrules_f1"
+      ],
+      "sha256": "1b6b2c41950c1c50cddafdc5acd309251b228511c5e22ca456bb1e5d6e709468",
+      "size": 4700,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/expected/layout.gsub6/gsub_chaining1_multiple_subrules_f1.layout-test-retain-gids.30,31,32,33.otf: fsType 12; skera/test-data/expected/layout.gsub6/gsub_chaining1_multiple_subrules_f1.layout-test-retain-gids.41,42,43.otf: fsType 12; skera/test-data/expected/layout.gsub6/gsub_chaining1_multiple_subrules_f1.layout-test-retain-gids.all.otf: fsType 12; skera/test-data/expected/layout.gsub6/gsub_chaining1_multiple_subrules_f1.layout-test.30,31,32,33.otf: fsType 12; skera/test-data/expected/layout.gsub6/gsub_chaining1_multiple_subrules_f1.layout-test.41,42,43.otf: fsType 12; skera/test-data/fonts/gsub_chaining1_multiple_subrules_f1.otf: fsType 12; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "gsub-chaining1-multiple-subrules-f1",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "Version1.0"
+}

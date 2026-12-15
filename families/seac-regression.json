@@ -1,0 +1,67 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Seac regression",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "41,b4,c1",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/cff1_seac_dotsection.otf",
+      "postscript": [],
+      "sha256": "d1dbb2c2f19fcc020ae1faab87b7bf0ee39bab08ae7dfeabc59fc8f03f6a50a2",
+      "size": 728,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41,b4,c1",
+      "fstype": 4,
+      "path": "skera/test-data/fonts/cff1_seac_subr_endchar.otf",
+      "postscript": [],
+      "sha256": "b8f28898cf582bc282b5795cfb9d3e7293059a3ce462759b8cfe9e9b1ab1a26e",
+      "size": 736,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/fonts/cff1_seac_dotsection.otf: fsType 4; skera/test-data/fonts/cff1_seac_subr_endchar.otf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "seac-regression",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": ""
+}

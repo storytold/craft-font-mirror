@@ -1,0 +1,125 @@
+{
+  "categories": [
+    "SERIF"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "gpos_chaining3_simple_f1",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "30-33",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gpos8/gpos_chaining3_simple_f1.layout-test-retain-gids.30,31,32,33.otf",
+      "postscript": [
+        "gpos_chaining3_simple_f1"
+      ],
+      "sha256": "686805d7b34b35ab0f3804ef9e27823a90fd67ff6799f98315b5e3bb5020ac7f",
+      "size": 2400,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-43",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gpos8/gpos_chaining3_simple_f1.layout-test-retain-gids.41,42,43.otf",
+      "postscript": [
+        "gpos_chaining3_simple_f1"
+      ],
+      "sha256": "602705877ed2556487b8bef74069d335477775788dce1a27edfbb40fb304dee4",
+      "size": 2000,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "1-63",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gpos8/gpos_chaining3_simple_f1.layout-test-retain-gids.all.otf",
+      "postscript": [
+        "gpos_chaining3_simple_f1"
+      ],
+      "sha256": "51ac58988f266fc3736e21ecb6ac36aeca95c1f4feff6d1f59553798c92656e3",
+      "size": 3988,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "30-33",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gpos8/gpos_chaining3_simple_f1.layout-test.30,31,32,33.otf",
+      "postscript": [
+        "gpos_chaining3_simple_f1"
+      ],
+      "sha256": "3fb61198456a3df05806ca85acd84bae066818ddeec21888c9b882bfa845d62e",
+      "size": 1924,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-43",
+      "fstype": 12,
+      "path": "skera/test-data/expected/layout.gpos8/gpos_chaining3_simple_f1.layout-test.41,42,43.otf",
+      "postscript": [
+        "gpos_chaining3_simple_f1"
+      ],
+      "sha256": "83d6fa3b78c999ddead0baa8e130a2a090a279588ce9ec372f7fb8a1d0074a6a",
+      "size": 1292,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "1-63",
+      "fstype": 12,
+      "path": "skera/test-data/fonts/gpos_chaining3_simple_f1.otf",
+      "postscript": [
+        "gpos_chaining3_simple_f1"
+      ],
+      "sha256": "8cbcbb17935eaf7c1571d77671825f549968e56da70c9c2e300fb8690ce2057a",
+      "size": 4740,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/expected/layout.gpos8/gpos_chaining3_simple_f1.layout-test-retain-gids.30,31,32,33.otf: fsType 12; skera/test-data/expected/layout.gpos8/gpos_chaining3_simple_f1.layout-test-retain-gids.41,42,43.otf: fsType 12; skera/test-data/expected/layout.gpos8/gpos_chaining3_simple_f1.layout-test-retain-gids.all.otf: fsType 12; skera/test-data/expected/layout.gpos8/gpos_chaining3_simple_f1.layout-test.30,31,32,33.otf: fsType 12; skera/test-data/expected/layout.gpos8/gpos_chaining3_simple_f1.layout-test.41,42,43.otf: fsType 12; skera/test-data/fonts/gpos_chaining3_simple_f1.otf: fsType 12; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "gpos-chaining3-simple-f1",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "Version1.0"
+}
