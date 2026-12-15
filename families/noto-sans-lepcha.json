@@ -2,48 +2,72 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Lepcha",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,1c00-1c37,1c3b-1c49,1c4d-1c4f,25cc,feff",
+      "cmap": "0,d,20,a0,1c00-1c37,1c3b-1c49,1c4d-1c4f,200b-200d,25cc",
       "fstype": 0,
-      "path": "unhinted/Lepcha/font-v1x-ttf/NotoSansLepcha-Regular.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLepcha/NotoSansLepcha-Regular.otf",
       "postscript": [
-        "NotoSansLepcha"
+        "NotoSansLepcha-Regular"
       ],
-      "sha256": "48394ed3c685355b9b71e623686aaab77c63767db9b4df2a6fc0ba37cb24e1ee",
-      "size": 102072,
+      "sha256": "caf07532c1f644c60ef47912da5bb4f64bc670e0d8e5240afd7224714abcf37f",
+      "size": 18948,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,1c00-1c37,1c3b-1c49,1c4d-1c4f,200b-200d,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lepcha/otf/NotoSansLepcha/NotoSansLepcha-Regular.otf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLepcha/NotoSansLepcha-Regular.ttf",
       "postscript": [
         "NotoSansLepcha-Regular"
       ],
-      "sha256": "42327b791cb444f5f35f1d389102f14fca5fb9655f2d7d65aaec47588f7f22ca",
-      "size": 18832,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1c00-1c37,1c3b-1c49,1c4d-1c4f,200b-200d,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lepcha/ttf/NotoSansLepcha/NotoSansLepcha-Regular.ttf",
-      "postscript": [
-        "NotoSansLepcha-Regular"
-      ],
-      "sha256": "4deefb3f164c58da9e1cdcc19fc2338d5926b917b4222ba9b564a50bfcf19b0c",
+      "sha256": "13fcdd69c1dbf51948c7a1790c3556b32f7ff5f92d554fa3ab36450d7e4ec66a",
       "size": 24432,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,1c00-1c37,1c3b-1c49,1c4d-1c4f,200b-200d,25cc",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansLepcha-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansLepcha-Regular"
+      ],
+      "sha256": "902a97ffcaa0ed184b4427091a03cc4faa191d2342e8f17b7d3e45fe956c987a",
+      "size": 25252,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -75,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-lepcha",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.03 uh"
+  "version": "1.900"
 }

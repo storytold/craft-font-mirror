@@ -1,7 +1,5 @@
 {
-  "categories": [
-    "SANS_SERIF"
-  ],
+  "categories": [],
   "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Soyombo",
@@ -10,11 +8,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,11a50-11aa2",
       "fstype": 0,
-      "path": "unhinted/Soyombo/otf/NotoSansSoyombo/NotoSansSoyombo-Regular.otf",
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansSoyombo-Regular.otf",
       "postscript": [
         "NotoSansSoyombo-Regular"
       ],
-      "sha256": "465d94e85998965676645d7523f0ef5607a5d9ffe3f43ef5c3cf4f2aee20e767",
+      "sha256": "226de283680982f5d232835496bec47e290c395d2f1d7c0d97d2475cb567b6be",
       "size": 52036,
       "style": "normal",
       "weight": 400
@@ -23,11 +21,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,11a50-11aa2",
       "fstype": 0,
-      "path": "unhinted/Soyombo/ttf/NotoSansSoyombo/NotoSansSoyombo-Regular.ttf",
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansSoyombo-Regular.ttf",
       "postscript": [
         "NotoSansSoyombo-Regular"
       ],
-      "sha256": "bcba7ec42efb6dbc35fb24380d5c217ee9e0260cac7de6e6e438c671d40011fc",
+      "sha256": "57453d8a082f0675bb1b5293909bebfa62afe1731949234470aee66a075587a1",
       "size": 66944,
       "style": "normal",
       "weight": 400
@@ -37,8 +35,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -60,11 +58,11 @@
   "schema": 1,
   "slug": "noto-sans-soyombo",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-notosanssoyombo",
+    "commit": "7176c12efa5829e4b48db3335806ebbf66073534",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/NotoSansSoyombo"
   },
   "version": "2.000"
 }

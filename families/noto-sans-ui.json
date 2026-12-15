@@ -2,75 +2,569 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans UI",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20-7e,a0-36f,374-375,37a-37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-527,1d00-1dca,1dfe-1e9b,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-200f,2012-2022,2026,202a-2030,2032-2034,2039-203a,203c,203e,2044,205e,206a-2070,2074-2079,207f,2090-2094,20a0-20a9,20ab-20b5,20b9-20ba,20f0,2105,2113,2116-2117,2122,2126,212e,214d-214e,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c6d,2c71-2c77,2e17,a717-a721,a788-a78c,fb01-fb04,fe20-fe23,feff,fffc-fffd",
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
       "fstype": 0,
-      "path": "Noto/Noto Sans UI/TTF/NotoSansUI-Bold.ttf",
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-Black.ttf",
+      "postscript": [
+        "NotoSansUI-Black"
+      ],
+      "sha256": "b3183b1f2025859f21ab37fbebf5e61762617db9326c7a6f204b3029211d16a1",
+      "size": 345832,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-BlackItalic.ttf",
+      "postscript": [
+        "NotoSansUI-BlackItalic"
+      ],
+      "sha256": "636937ec34de17b65010214ed8e53eaa918d3e91c9c3fc6ac0ff2a9261518b9e",
+      "size": 358168,
+      "style": "italic",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-Bold.ttf",
       "postscript": [
         "NotoSansUI-Bold"
       ],
-      "sha256": "7b1f86f2aba0dff1f541fb63d8e7c4b316f141df5d22d7572b45358349f92976",
-      "size": 310508,
+      "sha256": "9a82bae0b20a037de966c41f2428ba22b4406e8ea6ea55f4c8b76bf100695ac6",
+      "size": 344304,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "0,d,20-7e,a0-36f,374-375,37a-37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-527,1d00-1dca,1dfe-1e9b,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-200f,2012-2022,2026,202a-2030,2032-2034,2039-203a,203c,203e,2044,205e,206a-2070,2074-2079,207f,2090-2094,20a0-20a9,20ab-20b5,20b9-20ba,20f0,2105,2113,2116-2117,2122,2126,212e,214d-214e,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c6d,2c71-2c77,2e17,a717-a721,a788-a78c,fb01-fb04,fe20-fe23,feff,fffc-fffd",
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
       "fstype": 0,
-      "path": "Noto/Noto Sans UI/TTF/NotoSansUI-BoldItalic.ttf",
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-BoldItalic.ttf",
       "postscript": [
         "NotoSansUI-BoldItalic"
       ],
-      "sha256": "e47a19fa5fbb29ceae1f8a2dc04e40045b2edfc641ee9af134a7462ecd1980bf",
-      "size": 289496,
+      "sha256": "24eb63d8fef74e0ccc6fdb87b4e16abe38f3516c55bd1ce453730a701f968362",
+      "size": 356560,
       "style": "italic",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "0,d,20-7e,a0-36f,374-375,37a-37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-527,1d00-1dca,1dfe-1e9b,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-200f,2012-2022,2026,202a-2030,2032-2034,2039-203a,203c,203e,2044,205e,206a-2070,2074-2079,207f,2090-2094,20a0-20a9,20ab-20b5,20b9-20ba,20f0,2105,2113,2116-2117,2122,2126,212e,214d-214e,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c6d,2c71-2c77,2e17,a717-a721,a788-a78c,fb01-fb04,fe20-fe23,feff,fffc-fffd",
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
       "fstype": 0,
-      "path": "Noto/Noto Sans UI/TTF/NotoSansUI-Italic.ttf",
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-CondBlack.ttf",
+      "postscript": [
+        "NotoSansUI-CondBlack"
+      ],
+      "sha256": "2ba6b5cbf920015aeb8a23986ac18886814d38c63efbe87517d2e56d79e9a548",
+      "size": 341556,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-CondBlackItalic.ttf",
+      "postscript": [
+        "NotoSansUI-CondBlackItalic"
+      ],
+      "sha256": "b841b5b7d045a7640d5998dc4b1b1dd76b420cddb49d1737bfed453762666060",
+      "size": 356804,
+      "style": "italic",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-CondBold.ttf",
+      "postscript": [
+        "NotoSansUI-CondBold"
+      ],
+      "sha256": "42c4c2d57853c0fc3180a3533338a2ca29921ce917db8164e3d78695be576687",
+      "size": 341784,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-CondBoldItalic.ttf",
+      "postscript": [
+        "NotoSansUI-CondBoldItalic"
+      ],
+      "sha256": "c4ec7a12187d66b1ae4ce61088239b5121876443549d5a1ff01d9cc9199916d2",
+      "size": 357436,
+      "style": "italic",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-CondExtraBold.ttf",
+      "postscript": [
+        "NotoSansUI-CondExtraBold"
+      ],
+      "sha256": "a06dd112e06236ec508ed41f4f7f8d1d5391b0f1ae681de85987a2764fa0d5e5",
+      "size": 341796,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-CondExtraBoldItalic.ttf",
+      "postscript": [
+        "NotoSansUI-CondExtraBoldItalic"
+      ],
+      "sha256": "8590333c4620d29f67b5a0d97ba3a9a8c113a71d1790bfbfbebc310c07754305",
+      "size": 357024,
+      "style": "italic",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-CondItalic.ttf",
+      "postscript": [
+        "NotoSansUI-CondItalic"
+      ],
+      "sha256": "751ba73776dd4941fcbfdaa00f9a772e780f1698b1170479250722a2101fddc7",
+      "size": 356576,
+      "style": "italic",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-CondLight.ttf",
+      "postscript": [
+        "NotoSansUI-CondLight"
+      ],
+      "sha256": "4bf2cb2e146196b0277d6c0a98df689ef2c531fcdef40c56f314551a3d3474ec",
+      "size": 342480,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-CondLightItalic.ttf",
+      "postscript": [
+        "NotoSansUI-CondLightItalic"
+      ],
+      "sha256": "d0bb8c3e58928e10c0fd7d152c5d4e9721ad49e983022456482db11f3e6445a7",
+      "size": 356848,
+      "style": "italic",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-CondMedium.ttf",
+      "postscript": [
+        "NotoSansUI-CondMedium"
+      ],
+      "sha256": "ac36d6e837ef398aa39e6a4e7a778fc36f324b7238a1f573ee5b711a057f4aa3",
+      "size": 341416,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-CondMediumItalic.ttf",
+      "postscript": [
+        "NotoSansUI-CondMediumItalic"
+      ],
+      "sha256": "344adcca67d29a64697a5eaa2aa17d8ef8657854d4595f6f437a7c2a1de00d17",
+      "size": 357152,
+      "style": "italic",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-CondThin.ttf",
+      "postscript": [
+        "NotoSansUI-CondThin"
+      ],
+      "sha256": "e587b30acb8448c9a668575f17191a4362859b83c88dfc7c8404e8bc93898c01",
+      "size": 343752,
+      "style": "normal",
+      "weight": 250,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-CondThinItalic.ttf",
+      "postscript": [
+        "NotoSansUI-CondThinItalic"
+      ],
+      "sha256": "5c946dd16d1a526134e95f1c542cced07fafb798d30b94985c71888eda21a0bd",
+      "size": 357848,
+      "style": "italic",
+      "weight": 250,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansUI-ExtraBold"
+      ],
+      "sha256": "fd8e9469e56139638aa2012d958d10ee2a00e41f16b74e3fd5154e66fabcc5e5",
+      "size": 344332,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-ExtraBoldItalic.ttf",
+      "postscript": [
+        "NotoSansUI-ExtraBoldItalic"
+      ],
+      "sha256": "7338f096f3406f226a7df1c7b97df2b51e9191a065bc5e691b3692f5a481379e",
+      "size": 356464,
+      "style": "italic",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-Italic.ttf",
       "postscript": [
         "NotoSansUI-Italic"
       ],
-      "sha256": "24a24783514945b18b090481134fdf7bdb27d92868ff32857dc5a9d7e310ffaa",
-      "size": 278560,
+      "sha256": "6e020dcbc9ab9e4cfebffb6908692d5588fbfe453ef67017dbb7df3df5e92a2d",
+      "size": 357868,
       "style": "italic",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20-7e,a0-36f,374-375,37a-37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-527,1d00-1dca,1dfe-1e9b,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-200f,2012-2022,2026,202a-2030,2032-2034,2039-203a,203c,203e,2044,205e,206a-2070,2074-2079,207f,2090-2094,20a0-20a9,20ab-20b5,20b9-20ba,20f0,2105,2113,2116-2117,2122,2126,212e,214d-214e,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c6d,2c71-2c77,2e17,a717-a721,a788-a78c,fb01-fb04,fe20-fe23,feff,fffc-fffd",
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
       "fstype": 0,
-      "path": "Noto/Noto Sans UI/TTF/NotoSansUI-Regular.ttf",
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-Light.ttf",
       "postscript": [
-        "NotoSansUI"
+        "NotoSansUI-Light"
       ],
-      "sha256": "70c91d721f6aaf855a5bb97293a62cc33dc7b145e4038d9c6bee27b8f2dfcb46",
-      "size": 305816,
+      "sha256": "a3a3124719668921c6cf5a1f6ca5b1725e758df664779524647ca770c552f5e2",
+      "size": 344608,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-LightItalic.ttf",
+      "postscript": [
+        "NotoSansUI-LightItalic"
+      ],
+      "sha256": "e6932c845e4d47198cb7a6ece367640037ae40287896b007f42c4415c27d642e",
+      "size": 360156,
+      "style": "italic",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-Medium.ttf",
+      "postscript": [
+        "NotoSansUI-Medium"
+      ],
+      "sha256": "d145efd69fddbd02c78a46941eee270d4a2dc29a45b6e8b6b52f88e0e70db7ea",
+      "size": 344160,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-MediumItalic.ttf",
+      "postscript": [
+        "NotoSansUI-MediumItalic"
+      ],
+      "sha256": "b65fc9e3c2778f2594facc32be2f87908dc4b161da1524116eba83428e4e4f9b",
+      "size": 357444,
+      "style": "italic",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-NarrowBlack.ttf",
+      "postscript": [
+        "NotoSansUI-NarrowBlack"
+      ],
+      "sha256": "9310df75ceadcdf5860a51c179c80f9f4b43dc0e94665ef54c4f14d13acdc882",
+      "size": 344496,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-NarrowBlackItalic.ttf",
+      "postscript": [
+        "NotoSansUI-NarrowBlackItalic"
+      ],
+      "sha256": "994e451873f8fc97b4c4c1adb0914df0b71972fc95bdb89b5debc7479e6a718b",
+      "size": 358212,
+      "style": "italic",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-NarrowBold.ttf",
+      "postscript": [
+        "NotoSansUI-NarrowBold"
+      ],
+      "sha256": "666fbaa6a6ad4f8f953f0692efaba065bdace5e4ddb430c1c0302ad2e0fe3d32",
+      "size": 343112,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-NarrowBoldItalic.ttf",
+      "postscript": [
+        "NotoSansUI-NarrowBoldItalic"
+      ],
+      "sha256": "fab93fbf276ed7dd0758f9bfb57ffbff1a2b6fcc013654d89c49e0d6a9fac826",
+      "size": 358228,
+      "style": "italic",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-NarrowExtraBold.ttf",
+      "postscript": [
+        "NotoSansUI-NarrowExtraBold"
+      ],
+      "sha256": "13d4a1bd50c75f77e8718f311ec856edf8071f088e2ec8889c970bccf1781e44",
+      "size": 343516,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-NarrowExtraBoldItalic.ttf",
+      "postscript": [
+        "NotoSansUI-NarrowExtraBoldItalic"
+      ],
+      "sha256": "85fb2cdcce6f902118ceff383140425029383c65ef02de00108e54decb247213",
+      "size": 357292,
+      "style": "italic",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-NarrowItalic.ttf",
+      "postscript": [
+        "NotoSansUI-NarrowItalic"
+      ],
+      "sha256": "46f4f5f53d48156d7d29f6bb8193c38f0089d671cae74d2d06b7fdc8c3b4d9d9",
+      "size": 358568,
+      "style": "italic",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-NarrowLight.ttf",
+      "postscript": [
+        "NotoSansUI-NarrowLight"
+      ],
+      "sha256": "e1b06de140bcdfede55a92693c673605b81df18b36ef240b97e318202136da17",
+      "size": 343660,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-NarrowLightItalic.ttf",
+      "postscript": [
+        "NotoSansUI-NarrowLightItalic"
+      ],
+      "sha256": "4eb842ade114f6baf0d8d6566167839691d37b23ec08acd57da0f2ca941baf83",
+      "size": 360296,
+      "style": "italic",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-NarrowMedium.ttf",
+      "postscript": [
+        "NotoSansUI-NarrowMedium"
+      ],
+      "sha256": "106efc6a0cc2b3a3ea93a247972bb59b50ce14e8dfe126537b3fd388cbd11c34",
+      "size": 342688,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-NarrowMediumItalic.ttf",
+      "postscript": [
+        "NotoSansUI-NarrowMediumItalic"
+      ],
+      "sha256": "b8a9a9b9fbbeedae70bd42463b964ec4939823bfb95f9a07ebd7381cc6330a9c",
+      "size": 358880,
+      "style": "italic",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-NarrowThin.ttf",
+      "postscript": [
+        "NotoSansUI-NarrowThin"
+      ],
+      "sha256": "1b936c42f7a4943b5fe36896bb75c61c400e5c25c32aafffac23435f84026bff",
+      "size": 346044,
+      "style": "normal",
+      "weight": 250,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-NarrowThinItalic.ttf",
+      "postscript": [
+        "NotoSansUI-NarrowThinItalic"
+      ],
+      "sha256": "c975b0892628a9db0178acbdb70013961323a15bc47e626e8ab7908950011633",
+      "size": 361572,
+      "style": "italic",
+      "weight": 250,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-Regular.ttf",
+      "postscript": [
+        "NotoSansUI-Regular"
+      ],
+      "sha256": "c99c3ed601428d42fbf7000fa8b8bc48d294f007fe373400df827a8d27ae2235",
+      "size": 343928,
       "style": "normal",
       "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-Thin.ttf",
+      "postscript": [
+        "NotoSansUI-Thin"
+      ],
+      "sha256": "470878ba71f4f9a0abafa9de49842dcd8c8b74bfd9beb384a3b1abeda843ae36",
+      "size": 346788,
+      "style": "normal",
+      "weight": 250
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,29f5,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,f6d7-f6d8,fb01-fb04,fe20-fe2f,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUI-ThinItalic.ttf",
+      "postscript": [
+        "NotoSansUI-ThinItalic"
+      ],
+      "sha256": "75f4b0770bab693bffba2a8f76cc53a6d136c412bc8cd01f58564e2671c242e1",
+      "size": 341568,
+      "style": "italic",
+      "weight": 250
     }
   ],
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -86,11 +580,11 @@
   "schema": 1,
   "slug": "noto-sans-ui",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.05"
+  "version": "1.001; ttfautohint (v1.6)"
 }

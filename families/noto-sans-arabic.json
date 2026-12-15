@@ -2,1126 +2,1586 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
-  "designer": "Mohamad Dakak (based on work by Nadine Chahine - Monotype Design Team)",
+  "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
+  "designer": "Nadine Chahine - Monotype Design Team",
   "family": "Noto Sans Arabic",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-Black.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-Black.otf",
       "postscript": [
         "NotoSansArabic-Black"
       ],
-      "sha256": "53f47b6443bec5888ee72412734c08562d92035e59aa6e64b087b24932c56a45",
-      "size": 109812,
+      "sha256": "af3a63df63bb7dcc6339f6b26e47bc6701bd5382321b954e50b20bbb241eba96",
+      "size": 132060,
       "style": "normal",
       "weight": 900
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-Bold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-Bold.otf",
       "postscript": [
         "NotoSansArabic-Bold"
       ],
-      "sha256": "c6a6f383fa9db0018d29e70d663c90eb53c054c617d0c2cff42df5e4a85e56be",
-      "size": 135276,
+      "sha256": "f17acfffde8f452661fe5e3805af7aa0bf797037ab180d976d4e3ca54b9a34fd",
+      "size": 132004,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-Condensed.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-Condensed.otf",
       "postscript": [
         "NotoSansArabic-Condensed"
       ],
-      "sha256": "b0786907b3c0df749eff22447957836443774186f72fbb05658ebd70207a0cba",
-      "size": 124920,
+      "sha256": "d0139d1fd9a1b9978c8801822a90df7ad2a35d0f55aa5e4571e22b2b52ca2310",
+      "size": 131340,
       "style": "normal",
       "weight": 400,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-CondensedBlack.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-CondensedBlack.otf",
       "postscript": [
         "NotoSansArabic-CondensedBlack"
       ],
-      "sha256": "2585052c4ac5552e24c3310651c2b4a8ca43360ad1e57350e8b81c064f05d126",
-      "size": 126316,
+      "sha256": "b7c27d088ea38cf16b8aee9b8c04e235e8b28df3d062cce251dc6045e9b89e19",
+      "size": 135528,
       "style": "normal",
       "weight": 900,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-CondensedBold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-CondensedBold.otf",
       "postscript": [
         "NotoSansArabic-CondensedBold"
       ],
-      "sha256": "1f1bd85ea9da9c39d6437c054c5b8eb1915c7ec20e8797fe53af1e478b215599",
-      "size": 136768,
+      "sha256": "4c139bb8d9f0ac75bb44bda0bc3cf59a19271a656f1cafb6dd0a1e78bea30860",
+      "size": 134440,
       "style": "normal",
       "weight": 700,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-CondensedExtraBold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-CondensedExtraBold.otf",
       "postscript": [
         "NotoSansArabic-CondensedExtraBold"
       ],
-      "sha256": "9b64ef959502822b414557cb1e0c2d06b3fe055649849d8b65d4e8600d0bf857",
-      "size": 136752,
+      "sha256": "542c7d8e66f319c99af81345dbc24d2b659ff0df10938181b0692b5eb57bcb52",
+      "size": 134236,
       "style": "normal",
       "weight": 800,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-CondensedExtraLight.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-CondensedExtraLight.otf",
       "postscript": [
         "NotoSansArabic-CondensedExtraLight"
       ],
-      "sha256": "8e50dfaec4235fd057e68520b4a4eec783ac5e3a72aa985965cfd1fa9ac421a3",
-      "size": 134108,
+      "sha256": "cbe4fe26b63ab58122c6c1815dd1503da9c9ab95c5b6418955af2e8b65b9a4ed",
+      "size": 131444,
       "style": "normal",
       "weight": 200,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-CondensedLight.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-CondensedLight.otf",
       "postscript": [
         "NotoSansArabic-CondensedLight"
       ],
-      "sha256": "bbfbd626371c673ca67fdf5f5a4ed05f397fdc7f1fffcdc4ae2ddbd4f80b5ac9",
-      "size": 136612,
+      "sha256": "60dca1c6b31884f35f853cc0d62103e549c5bbcd3cd44233c9f9b583a436ea49",
+      "size": 133828,
       "style": "normal",
       "weight": 300,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-CondensedMedium.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-CondensedMedium.otf",
       "postscript": [
         "NotoSansArabic-CondensedMedium"
       ],
-      "sha256": "bc9d6d3dbc168ffecfcdfea15d32d5211a249d30fa909262c70a67b169474d47",
-      "size": 136688,
+      "sha256": "8af6012552c7df8c0eed087ed74bd5a0dfd0b1b780ea140c57d75a2fd1297df3",
+      "size": 133372,
       "style": "normal",
       "weight": 500,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-CondensedRegular.otf",
-      "postscript": [
-        "NotoSansArabic-CondensedRegular"
-      ],
-      "sha256": "f4b694fd9e33d63d6af93868538d60dd1573cb7beddc057a820bbf788f813aa4",
-      "size": 127208,
-      "style": "normal",
-      "weight": 400,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-CondensedSemiBold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-CondensedSemiBold.otf",
       "postscript": [
         "NotoSansArabic-CondensedSemiBold"
       ],
-      "sha256": "5c0d2d8c02204283ee6dca5261b47c08f6be07d588cdb7b39415a5f81782ef1b",
-      "size": 136860,
+      "sha256": "5839a8046ef4d2b75fa26dd8d53b19d472e5f0fe38e61a792b6850009d5d8de3",
+      "size": 134528,
       "style": "normal",
       "weight": 600,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-CondensedThin.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-CondensedThin.otf",
       "postscript": [
         "NotoSansArabic-CondensedThin"
       ],
-      "sha256": "a669741bccef46d821a3fdb9df5e2de7c2dca3b95bc23ed3a748df1863e2abef",
-      "size": 119748,
+      "sha256": "f357ef93b0b26190b933ba0f6773fa759eb6dd0d6d916b7c412232e5ae9b54d3",
+      "size": 132408,
       "style": "normal",
       "weight": 100,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-ExtraBold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-ExtraBold.otf",
       "postscript": [
         "NotoSansArabic-ExtraBold"
       ],
-      "sha256": "430e387a975873d35245cb34efd1e3253ef57672691d64b2a9c39605d36f3bb8",
-      "size": 135976,
+      "sha256": "5de4731f043f6ba78a43d4fb9eef5d484a49f99a3912a19ffd2687d2a098d97f",
+      "size": 133340,
       "style": "normal",
       "weight": 800
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-ExtraCondensed.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-ExtraCondensed.otf",
       "postscript": [
         "NotoSansArabic-ExtraCondensed"
       ],
-      "sha256": "d11c1a3071c511981f6d2690d860e6333dae5f8630127ec6be26a0c63317548a",
-      "size": 108796,
+      "sha256": "7e8343e6677a2fd6559022048db0da14a74a7e8486c4f9f67ba42ad2b2fb96b2",
+      "size": 130808,
       "style": "normal",
       "weight": 400,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedBlack.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-ExtraCondensedBlack.otf",
       "postscript": [
         "NotoSansArabic-ExtraCondensedBlack"
       ],
-      "sha256": "25f96396f0b904582e83f1e52d06e80e85cfe97a1f9d2b8c87162c23a7507ed8",
-      "size": 110568,
+      "sha256": "03aafa070d851497dfddc5f1b46b347f9d57d50cac75fa219187037f1f4d856f",
+      "size": 131700,
       "style": "normal",
       "weight": 900,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedBold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-ExtraCondensedBold.otf",
       "postscript": [
         "NotoSansArabic-ExtraCondensedBold"
       ],
-      "sha256": "3780864a7aebbb241668b96b89fe6d588609f23b9a44208684b147fe5dc11cf0",
-      "size": 135940,
+      "sha256": "58fd1a77789b2f064ef20808c0f7bed1a51e63ff8d5d5aa5ddc97b0d0903b1de",
+      "size": 135372,
       "style": "normal",
       "weight": 700,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedExtraBold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-ExtraCondensedExtraBold.otf",
       "postscript": [
         "NotoSansArabic-ExtraCondensedExtraBold"
       ],
-      "sha256": "0a768ac9ff6719dfa2965f3b1ad70a25bf32d43f892cfbf507c3034a8c08bec7",
-      "size": 134576,
+      "sha256": "0494acf77f3971a4857376d845e10e64edceeb7307772d2633633ecf87614ab6",
+      "size": 133052,
       "style": "normal",
       "weight": 800,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedExtraLight.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-ExtraCondensedExtraLight.otf",
       "postscript": [
         "NotoSansArabic-ExtraCondensedExtraLight"
       ],
-      "sha256": "91c33b13b0ad5002b63f886a87b4dbb70cc22d6e0809708c0d8c549c8ff48664",
-      "size": 134340,
+      "sha256": "a31ef50a17df857b6b6f54503b17cb49b4cdce2fc760e10f925a1bd817da7f6c",
+      "size": 133884,
       "style": "normal",
       "weight": 200,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedLight.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-ExtraCondensedLight.otf",
       "postscript": [
         "NotoSansArabic-ExtraCondensedLight"
       ],
-      "sha256": "89d5f122c3ee02e4ade5ab36959a69bf88e8d68ef5c1071a59322928d70c0c56",
-      "size": 135976,
+      "sha256": "0fa8bae75cf9e4f28a15874288308ccdc179a4220615e99e8eccc8c4ac4bc52c",
+      "size": 133792,
       "style": "normal",
       "weight": 300,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedMedium.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-ExtraCondensedMedium.otf",
       "postscript": [
         "NotoSansArabic-ExtraCondensedMedium"
       ],
-      "sha256": "576c073570f26834eca49ddb0347d759321275ec15a6b8926a3a0487234992d4",
-      "size": 136112,
+      "sha256": "6ac72a6b601a316ab09ef96006dea0a1aa1aeaa937dde5068f4df0c32aa18324",
+      "size": 131568,
       "style": "normal",
       "weight": 500,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedRegular.otf",
-      "postscript": [
-        "NotoSansArabic-ExtraCondensedRegular"
-      ],
-      "sha256": "2038c64877f4b118969bce3f06068a1dcd03a3751f6851c5bdaaccb6e723f21f",
-      "size": 111104,
-      "style": "normal",
-      "weight": 400,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedSemiBold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-ExtraCondensedSemiBold.otf",
       "postscript": [
         "NotoSansArabic-ExtraCondensedSemiBold"
       ],
-      "sha256": "a2183d10fd1beb9d9fecde24ae6fbe05aa9930d3d70e2c116015825e7906d2ab",
-      "size": 135788,
+      "sha256": "8d334637cda38e3fe8c94df2157b730e51a365189a3be01eba0861983d14475f",
+      "size": 134236,
       "style": "normal",
       "weight": 600,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedThin.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-ExtraCondensedThin.otf",
       "postscript": [
         "NotoSansArabic-ExtraCondensedThin"
       ],
-      "sha256": "f9dac6b44fea37a112c406b93e0c3580b70bbd415b66621536edb823aee524a9",
-      "size": 108980,
+      "sha256": "93155762e0d0a55c2e5c198c5c4559d686d80d69e2056cecdd23f46e9831c33a",
+      "size": 129960,
       "style": "normal",
       "weight": 100,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-ExtraLight.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-ExtraLight.otf",
       "postscript": [
         "NotoSansArabic-ExtraLight"
       ],
-      "sha256": "277eb278b2cbf8339ca8663ccfb517c3ce329d6af4aeab548d42840e818aede5",
-      "size": 133944,
+      "sha256": "4a8fa1fc1b4f70ced527665065a859f8b73cf130a7898c3d9716679eef1c24f3",
+      "size": 135224,
       "style": "normal",
       "weight": 200
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-Light.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-Light.otf",
       "postscript": [
         "NotoSansArabic-Light"
       ],
-      "sha256": "15ec6c24a6fbc3927b5157a263ddadd1525f87406c8d3b42525521c25a193fce",
-      "size": 136768,
+      "sha256": "07e79be445d23cb77e08a4eeb4914c3b1fd4f0048a41fbc822e15c5396a447f3",
+      "size": 131276,
       "style": "normal",
       "weight": 300
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-Medium.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-Medium.otf",
       "postscript": [
         "NotoSansArabic-Medium"
       ],
-      "sha256": "3b05246dbc149185a23ba1a980eb1824b05a66866b2eddd1fd26f9187f59aea6",
-      "size": 135760,
+      "sha256": "6e367223d6ffb06c73c9861d74544e914c8190b67109232e51f4d156aea2de11",
+      "size": 132272,
       "style": "normal",
       "weight": 500
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-Regular.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-Regular.otf",
       "postscript": [
         "NotoSansArabic-Regular"
       ],
-      "sha256": "389e8cc438cc349738862bf1a5cd4b85f87632fc9fd6ad5f754146133962a8ec",
-      "size": 110992,
+      "sha256": "215bbd38120ea5070f5df4589f9e6a8df78ae5bcd43fd9992b30580edfd806b8",
+      "size": 127244,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-SemiBold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-SemiBold.otf",
       "postscript": [
         "NotoSansArabic-SemiBold"
       ],
-      "sha256": "d0abab7dc4675c63f4e398d0e5c5d513273305cdadcef7d92bd54a79f3a1e8c7",
-      "size": 135468,
+      "sha256": "489354cef219c5e1e03accdedf55d83a8a60e5bdd5f9428b728f9731cd57a494",
+      "size": 132040,
       "style": "normal",
       "weight": 600
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-SemiCondensed.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-SemiCondensed.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensed"
       ],
-      "sha256": "71f6f0907c50ffaed5801ea51884d0b1365e5cb987878c545aa4d83d0c9a5ba0",
-      "size": 126028,
+      "sha256": "c9512c19ced63246f93dda786f8389bd9785db108079fe14de4a7247d3830210",
+      "size": 133336,
       "style": "normal",
       "weight": 400,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-SemiCondensedBlack.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-SemiCondensedBlack.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedBlack"
       ],
-      "sha256": "8e4f0eaf8308954eaa25c86499b41a916b9f1eb2616b27dfe8f46a08a92857f4",
-      "size": 127008,
+      "sha256": "646fac113e4b67a442a0c015708b547a5fcd0aa28ec708037be2604309a77589",
+      "size": 135040,
       "style": "normal",
       "weight": 900,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-SemiCondensedBold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-SemiCondensedBold.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedBold"
       ],
-      "sha256": "a4014bfe4736ab3350ef4b87c23e0e4c61f3bdb04453f62bd21e9690ba622d3a",
-      "size": 136560,
+      "sha256": "c35f5eeee25aa4f7de728945ebdfbaf4b6098103f9ce1e42b00df3eb54c73664",
+      "size": 132952,
       "style": "normal",
       "weight": 700,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-SemiCondensedExtraBold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-SemiCondensedExtraBold.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedExtraBold"
       ],
-      "sha256": "4f43cec835229d69dd34addb16354ece3058aee8ce578e026514cf7140e8207f",
-      "size": 136564,
+      "sha256": "88f99cd50346c44e383e551924a7899b2e5d2e87fabd26b48b14969cbd40fb3d",
+      "size": 134972,
       "style": "normal",
       "weight": 800,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-SemiCondensedExtraLight.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-SemiCondensedExtraLight.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedExtraLight"
       ],
-      "sha256": "946d50c12db4945dc22b8b6f974893b7916740cadeafce96bb44711c9fb67e28",
-      "size": 136120,
+      "sha256": "57a2f8c26881b1ccca709441af55babad01a059cca55af7802450f89865740ef",
+      "size": 134708,
       "style": "normal",
       "weight": 200,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-SemiCondensedLight.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-SemiCondensedLight.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedLight"
       ],
-      "sha256": "d309c08599b258f866982687b9ea5857df9064eecb79aff41ed98b69c942f5c3",
-      "size": 136880,
+      "sha256": "b078011f9ba59a43ab7a974b944e73795699cf395ee12f6ba0860bae858705c5",
+      "size": 133244,
       "style": "normal",
       "weight": 300,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-SemiCondensedMedium.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-SemiCondensedMedium.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedMedium"
       ],
-      "sha256": "6f78fbf93b043d39c84450aadfdc0e5c0c1ee04aa41dd4ec28525d61412da4d8",
-      "size": 137080,
+      "sha256": "b04973e6488463962ad3bd312c7f4e6275d4faa337f218526858a54d3795f49d",
+      "size": 133044,
       "style": "normal",
       "weight": 500,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-SemiCondensedRegular.otf",
-      "postscript": [
-        "NotoSansArabic-SemiCondensedRegular"
-      ],
-      "sha256": "f0c12eed662ae74f79a0b9656c48ff0d9eb4856b9432ea30f84a73b18dcbdd43",
-      "size": 128320,
-      "style": "normal",
-      "weight": 400,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-SemiCondensedSemiBold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-SemiCondensedSemiBold.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedSemiBold"
       ],
-      "sha256": "29e5c077b0b671aca54a729e15b293b9f8cedb4d3eccc7dd0046a3d1cae55eaf",
-      "size": 137896,
+      "sha256": "9a92eccf3fecae434f448c451c2c0a17f76d335b9e64efdb42004d5c55f7e33d",
+      "size": 133916,
       "style": "normal",
       "weight": 600,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-SemiCondensedThin.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-SemiCondensedThin.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedThin"
       ],
-      "sha256": "a7fcf9b23dce4991eb95e39e671ccdca1f7a3d060c9334c6dd15f6bcd9c4782b",
-      "size": 119772,
+      "sha256": "4a05f8bf3bc5c9950780b9d882a574f170308a3086e17f983afbdf844f806700",
+      "size": 133220,
       "style": "normal",
       "weight": 100,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/otf/NotoSansArabic/NotoSansArabic-Thin.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansArabic-Thin.otf",
       "postscript": [
         "NotoSansArabic-Thin"
       ],
-      "sha256": "559ca48d3b962a7d7365be463042aad998e1f62e30e198f10023cd895ee2f0e6",
-      "size": 108128,
+      "sha256": "3a1bac1daa9d94137143d297b3c84d0520da689917fee0a9638d74c44123669d",
+      "size": 134832,
       "style": "normal",
       "weight": 100
     },
     {
-      "axes": [
-        {
-          "max": 700,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        },
-        {
-          "coordinates": {
-            "wght": 500
-          },
-          "name": "Medium"
-        },
-        {
-          "coordinates": {
-            "wght": 600
-          },
-          "name": "SemiBold"
-        },
-        {
-          "coordinates": {
-            "wght": 700
-          },
-          "name": "Bold"
-        }
-      ],
-      "path": "unhinted/Arabic/slim-variable-ttf/NotoSansArabic-VF.ttf",
-      "postscript": [
-        "NotoSansArabic-Regular"
-      ],
-      "sha256": "4f9fa0c63a37d27ffcbe0cf3de60177b07374fcbd2cd5661cbc8922d9bf2e83e",
-      "size": 252820,
-      "style": "normal",
-      "weight": 400
-    },
-    {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c,2e,30-3a,a0,ab,bb,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d5-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc,feff",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-Black.ttf",
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansArabic-Black.ttf",
       "postscript": [
         "NotoSansArabic-Black"
       ],
-      "sha256": "f4d11c549420981dab489fe7c7c9d24a7b5eecc531dad9d1e81b93d5f26e766f",
-      "size": 160000,
+      "sha256": "4995c40441adb347dbabaf4381bd946293601f617a25a2f906dbcb805b85354c",
+      "size": 294264,
       "style": "normal",
       "weight": 900
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c,2e,30-3a,a0,ab,bb,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d5-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc,feff",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-Bold.ttf",
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansArabic-Bold.ttf",
       "postscript": [
         "NotoSansArabic-Bold"
       ],
-      "sha256": "e248d5018c4e4e89ddbb4d7eaccca03457ac133200012c24bfdf7082b4a2299d",
-      "size": 161044,
+      "sha256": "c2379212353142a9fa88be453fe245a30dffc168c6a33026f02271a1dc1996a8",
+      "size": 276388,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c,2e,30-3a,a0,ab,bb,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d5-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc,feff",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-Condensed.ttf",
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansArabic-CondBlack.ttf",
       "postscript": [
-        "NotoSansArabic-Condensed"
+        "NotoSansArabic-CondBlack"
       ],
-      "sha256": "04b93e22f4075d3c5a16f010033b0d9deb3d0ba4919bde8f36cfce16c98cf8de",
-      "size": 159888,
-      "style": "normal",
-      "weight": 400,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-CondensedBlack.ttf",
-      "postscript": [
-        "NotoSansArabic-CondensedBlack"
-      ],
-      "sha256": "7edcb5679346abbbe815b4f608c9fbd1c3e25fbb7efa7291d52bb94a08214935",
-      "size": 159940,
+      "sha256": "faf029861c81438f055b932c64eeb001829104308e91f888064741113c7d980c",
+      "size": 289940,
       "style": "normal",
       "weight": 900,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c,2e,30-3a,a0,ab,bb,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d5-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc,feff",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-CondensedBold.ttf",
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansArabic-CondBold.ttf",
       "postscript": [
-        "NotoSansArabic-CondensedBold"
+        "NotoSansArabic-CondBold"
       ],
-      "sha256": "d6d3dd1e9c1c9bc84f083d9c87264cc92d684761f45c6b795b012ee5371b3630",
-      "size": 160868,
+      "sha256": "75b4f09f1c2941ecadd6592b387a255f5708f127c007de9ce2c11dc187008233",
+      "size": 292612,
       "style": "normal",
       "weight": 700,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c,2e,30-3a,a0,ab,bb,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d5-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc,feff",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-CondensedExtraBold.ttf",
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansArabic-CondThin.ttf",
       "postscript": [
-        "NotoSansArabic-CondensedExtraBold"
+        "NotoSansArabic-CondThin"
       ],
-      "sha256": "746e553d135f34596e715ae538a91dd23147268a8249a64cf9c689f540c145f8",
-      "size": 160604,
+      "sha256": "248c65888e803fd56274c94d2bff2f8ee40a3490815649ce621306934e8617ce",
+      "size": 297736,
       "style": "normal",
-      "weight": 800,
+      "weight": 250,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c,2e,30-3a,a0,ab,bb,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d5-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc,feff",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-CondensedExtraLight.ttf",
-      "postscript": [
-        "NotoSansArabic-CondensedExtraLight"
-      ],
-      "sha256": "c4648579fa02481b432e40cb2c5f4bad722134be34f569d10d3dcc2bb472762f",
-      "size": 163340,
-      "style": "normal",
-      "weight": 200,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-CondensedLight.ttf",
-      "postscript": [
-        "NotoSansArabic-CondensedLight"
-      ],
-      "sha256": "9356c700dea49149a31789bf9d088d6d7fe6e68738bc0a38518b4269cf8c6f43",
-      "size": 162888,
-      "style": "normal",
-      "weight": 300,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-CondensedMedium.ttf",
-      "postscript": [
-        "NotoSansArabic-CondensedMedium"
-      ],
-      "sha256": "aa9f9fc888f53ae93cd063f882d3c3bbb1348f74dc787fe32b5a3c81bc3887c9",
-      "size": 161760,
-      "style": "normal",
-      "weight": 500,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-CondensedRegular.ttf",
-      "postscript": [
-        "NotoSansArabic-CondensedRegular"
-      ],
-      "sha256": "126aaf6547c2c5e38f846bed04d160128f3696d5b891575671d15f0c0fe2dfc5",
-      "size": 162188,
-      "style": "normal",
-      "weight": 400,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-CondensedSemiBold.ttf",
-      "postscript": [
-        "NotoSansArabic-CondensedSemiBold"
-      ],
-      "sha256": "9c0175e97d5689f2e5488338919457aab69d860984a2cce0581417ecd5db237c",
-      "size": 160800,
-      "style": "normal",
-      "weight": 600,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-CondensedThin.ttf",
-      "postscript": [
-        "NotoSansArabic-CondensedThin"
-      ],
-      "sha256": "3a3bd1daccd8581d72b73b8cc11e522448c331075cafda6b2592de27bb610179",
-      "size": 162676,
-      "style": "normal",
-      "weight": 100,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-ExtraBold.ttf",
-      "postscript": [
-        "NotoSansArabic-ExtraBold"
-      ],
-      "sha256": "42e57eb0cb71c23d415c2b0139e9c06bbb85f677e75fa95b646475c0da1cc88d",
-      "size": 160828,
-      "style": "normal",
-      "weight": 800
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-ExtraCondensed.ttf",
-      "postscript": [
-        "NotoSansArabic-ExtraCondensed"
-      ],
-      "sha256": "e2e378542955a0866e5cf70c0df4ecb327b8ec997cfca9b9c350251207843b94",
-      "size": 159568,
-      "style": "normal",
-      "weight": 400,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-ExtraCondensedBlack.ttf",
-      "postscript": [
-        "NotoSansArabic-ExtraCondensedBlack"
-      ],
-      "sha256": "36ed0a21f90004660b8cc1bb1415b04c375957ab3c2558f78305a5cbbb222f89",
-      "size": 158968,
-      "style": "normal",
-      "weight": 900,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-ExtraCondensedBold.ttf",
-      "postscript": [
-        "NotoSansArabic-ExtraCondensedBold"
-      ],
-      "sha256": "7b6a71f41afbaa3abbd427ce2cd1b4953e1ca0c12b58b1c94cf94297aa7be188",
-      "size": 160500,
-      "style": "normal",
-      "weight": 700,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-ExtraCondensedExtraBold.ttf",
-      "postscript": [
-        "NotoSansArabic-ExtraCondensedExtraBold"
-      ],
-      "sha256": "79002592670b7df18e90298b9a4c9cbf1ce57369679f093a638566bc276048c5",
-      "size": 160100,
-      "style": "normal",
-      "weight": 800,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-ExtraCondensedExtraLight.ttf",
-      "postscript": [
-        "NotoSansArabic-ExtraCondensedExtraLight"
-      ],
-      "sha256": "be39f0be8668a390b0181b5a28e26b82509cf91e73f64d506321bc5957c5e5bf",
-      "size": 163148,
-      "style": "normal",
-      "weight": 200,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-ExtraCondensedLight.ttf",
-      "postscript": [
-        "NotoSansArabic-ExtraCondensedLight"
-      ],
-      "sha256": "5f014027fbf9de3f9a2956edf1c597badc4761b952f77edceb945943e8bc229e",
-      "size": 162684,
-      "style": "normal",
-      "weight": 300,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-ExtraCondensedMedium.ttf",
-      "postscript": [
-        "NotoSansArabic-ExtraCondensedMedium"
-      ],
-      "sha256": "55c414fb85b9bfe3cbd4728e21233982237f708a1690b3f85578abedd8153373",
-      "size": 161444,
-      "style": "normal",
-      "weight": 500,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-ExtraCondensedRegular.ttf",
-      "postscript": [
-        "NotoSansArabic-ExtraCondensedRegular"
-      ],
-      "sha256": "de862b76e74fb57a5b7dcf50d3c9c9bb7f966fc92f7be1ebf6e36181fdcf9a3d",
-      "size": 161876,
-      "style": "normal",
-      "weight": 400,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-ExtraCondensedSemiBold.ttf",
-      "postscript": [
-        "NotoSansArabic-ExtraCondensedSemiBold"
-      ],
-      "sha256": "380c29ef0bab63a42ab7e08a660b0e096e0c615b6c4ca5256fd2c0156ce8ab47",
-      "size": 160812,
-      "style": "normal",
-      "weight": 600,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-ExtraCondensedThin.ttf",
-      "postscript": [
-        "NotoSansArabic-ExtraCondensedThin"
-      ],
-      "sha256": "ce522b8826267018fb03b8f5bb9457d14cfe2f788407034a4e099511d6a468c8",
-      "size": 161940,
-      "style": "normal",
-      "weight": 100,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-ExtraLight.ttf",
-      "postscript": [
-        "NotoSansArabic-ExtraLight"
-      ],
-      "sha256": "3890965ec33fa6bc86902334e84254ec7754073bd4e82d9f36c9939e1c76f724",
-      "size": 163756,
-      "style": "normal",
-      "weight": 200
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-Light.ttf",
-      "postscript": [
-        "NotoSansArabic-Light"
-      ],
-      "sha256": "f1581091a01ee059c3719cdb7fdec71a1f76fea230f256b683a1f1c9c36fb8c9",
-      "size": 163088,
-      "style": "normal",
-      "weight": 300
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-Medium.ttf",
-      "postscript": [
-        "NotoSansArabic-Medium"
-      ],
-      "sha256": "0df589fdf114d8168f219b0eeec3d8a1ac7a0970c62000eaa18e5764c9780448",
-      "size": 161812,
-      "style": "normal",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-Regular.ttf",
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansArabic-Regular.ttf",
       "postscript": [
         "NotoSansArabic-Regular"
       ],
-      "sha256": "33d3c5c298928b9996ed1df7cb25281dd140d58c05f9f44ed057af730204611f",
-      "size": 161976,
+      "sha256": "eca8aae684a15b82b67d707d1d8467cff57699b30417c741ca8e1e391c028242",
+      "size": 294288,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c,2e,30-3a,a0,ab,bb,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d5-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc,feff",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-SemiBold.ttf",
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansArabic-Thin.ttf",
+      "postscript": [
+        "NotoSansArabic-Thin"
+      ],
+      "sha256": "758ac1c297ee4908ddf7771f0600c30ecf1ff90e62ec94ba9a26776886051563",
+      "size": 281216,
+      "style": "normal",
+      "weight": 250
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-Black.otf",
+      "postscript": [
+        "NotoSansArabic-Black"
+      ],
+      "sha256": "4da4a2a8cdb3e160820455a986d7d5d49ea4b801578b9b2363c1f53b5843691c",
+      "size": 121164,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-Bold.otf",
+      "postscript": [
+        "NotoSansArabic-Bold"
+      ],
+      "sha256": "59b6d5ee3f11ce5d7e70673daae08ef696124841be99632dfabb2b13693332d0",
+      "size": 121768,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-Condensed.otf",
+      "postscript": [
+        "NotoSansArabic-Condensed"
+      ],
+      "sha256": "87a2699ba1d82f56eb556f24c39425fcbad6b2a01abf241b97d079509f186832",
+      "size": 146956,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-CondensedBlack.otf",
+      "postscript": [
+        "NotoSansArabic-CondensedBlack"
+      ],
+      "sha256": "ca1742aec67bb1967769bdf48cb8c3622bf0c468e7c6caa0748621d5bec9122f",
+      "size": 142592,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-CondensedBold.otf",
+      "postscript": [
+        "NotoSansArabic-CondensedBold"
+      ],
+      "sha256": "f126c5c34e64173f3316348234a1c2b1f956512a716ba77c950d3aa9dacf135c",
+      "size": 151728,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-CondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansArabic-CondensedExtraBold"
+      ],
+      "sha256": "dfef8b68aa53a692a2f7c34b70f72e4f9cb0ac46efdb67cccf5805c22de6d0ff",
+      "size": 158948,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-CondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansArabic-CondensedExtraLight"
+      ],
+      "sha256": "bef4ff7b1ad185ac46683b5b22be997a501b160db83042a684f6d175cd4feffd",
+      "size": 146764,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-CondensedLight.otf",
+      "postscript": [
+        "NotoSansArabic-CondensedLight"
+      ],
+      "sha256": "f6e18f4362f3f69af71cf9d197bedd76bc411bbdac71d2cacdaa9716b7106574",
+      "size": 148656,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-CondensedMedium.otf",
+      "postscript": [
+        "NotoSansArabic-CondensedMedium"
+      ],
+      "sha256": "36121694391c02da0f90760502ac6ba4ca45ac224d6b0a6569c1442a5ae7328d",
+      "size": 152412,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-CondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansArabic-CondensedSemiBold"
+      ],
+      "sha256": "80e95eba10c2780724678d5200eb43db7e9edd1080395c6793131ac5af931c3c",
+      "size": 154840,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-CondensedThin.otf",
+      "postscript": [
+        "NotoSansArabic-CondensedThin"
+      ],
+      "sha256": "003ca61ef6a75ff2160d983315e22cdd2d23ab02e2a20b3e2e557cf0a72dd85e",
+      "size": 133192,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-ExtraBold.otf",
+      "postscript": [
+        "NotoSansArabic-ExtraBold"
+      ],
+      "sha256": "86e8b0127144461d7be4724ef1acb49257a3fcf2ec661c351e6f424a81f26ffe",
+      "size": 149896,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-ExtraCondensed.otf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensed"
+      ],
+      "sha256": "a4805452b17f316cf80697b7f53d930c9d2780b328d7679317a1fb45a8c4df33",
+      "size": 121256,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedBlack.otf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedBlack"
+      ],
+      "sha256": "83c849dec7596e3bd339af5cc510d870092008941c517b214346eb5568a78253",
+      "size": 121660,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedBold.otf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedBold"
+      ],
+      "sha256": "4c1d62c30c391d4ead49e9b33b68c46bdec0962a549c5fec2f5b0505bac8c571",
+      "size": 123940,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedExtraBold"
+      ],
+      "sha256": "1d4f01749d38c1efb88bbe62ec3c1cf11d709adb47c1ae82d793e43395891561",
+      "size": 152300,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedExtraLight"
+      ],
+      "sha256": "b339e14571cd49854eea57a2139f632e7eabc7e4d46def0900436b4b8ba34f46",
+      "size": 144480,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedLight.otf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedLight"
+      ],
+      "sha256": "b35c442ffd8f7416be01b82430636b8befe3004fa3dc842ac5c9ca4640e148e3",
+      "size": 144576,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedMedium.otf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedMedium"
+      ],
+      "sha256": "1c57fc7c3849daa45622321bf803de718c5b5bb9389f6cc6922e7f6b0aec9756",
+      "size": 148824,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedSemiBold"
+      ],
+      "sha256": "6b02bf28f784fed7c749a9c382684e7928e308a0d84c213c8e1fd659322da6af",
+      "size": 152584,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-ExtraCondensedThin.otf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedThin"
+      ],
+      "sha256": "978677da5dc7c10b76efd68a3439cd7ea1884a9efd15d8fcc221e311a2f2652f",
+      "size": 119284,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-ExtraLight.otf",
+      "postscript": [
+        "NotoSansArabic-ExtraLight"
+      ],
+      "sha256": "e6773ee8a4688f1529c9444fa514effe9c09b5ace59fa9bcb62900ea70c8c9b4",
+      "size": 144760,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-Light.otf",
+      "postscript": [
+        "NotoSansArabic-Light"
+      ],
+      "sha256": "91cdfa71248400d2cd404cb64d0701cb30812c7e624a3db2421e178c4a9b7c6a",
+      "size": 138220,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-Medium.otf",
+      "postscript": [
+        "NotoSansArabic-Medium"
+      ],
+      "sha256": "cc98531fb66bbeb0d00555314822f4af20faa9348f5c0d6092ab6500039d49b1",
+      "size": 147868,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-Regular.otf",
+      "postscript": [
+        "NotoSansArabic-Regular"
+      ],
+      "sha256": "65f2ddb8906992eaeca83fbe67796dcbb207e004f69380dccad5530d77f0518d",
+      "size": 121308,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-SemiBold.otf",
       "postscript": [
         "NotoSansArabic-SemiBold"
       ],
-      "sha256": "9b6bc8bd10f5ca3d9bc1dfbcfe6d99e9461f17a90ab5c38ffcf9dd7dbf277d75",
-      "size": 161296,
+      "sha256": "2bff9480c69cbf930dd26e2ba7a2be77bc5cfb2d6db5d293cad7206b93614598",
+      "size": 150316,
       "style": "normal",
       "weight": 600
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-SemiCondensed.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-SemiCondensed.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensed"
       ],
-      "sha256": "e9d3a1135db933be0d423b233eaca49fb7874d9a9d84b3d830df498d47cf3383",
-      "size": 160204,
+      "sha256": "5d85f740f975e247658b12b97ee11939c9eba54d77dad6aefa3b71cff7ace2a7",
+      "size": 145664,
       "style": "normal",
       "weight": 400,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-SemiCondensedBlack.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-SemiCondensedBlack.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedBlack"
       ],
-      "sha256": "5dc9a0f41a716ae302449be8aa51f12b6f91e2c38fb8edb734ca01973010cb68",
-      "size": 160500,
+      "sha256": "559e74a249739f05a1d245d4b37c8e783372c9fa6d13b833aae07f7b65aa7025",
+      "size": 141040,
       "style": "normal",
       "weight": 900,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-SemiCondensedBold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-SemiCondensedBold.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedBold"
       ],
-      "sha256": "2bf66d1cecf3a4c5f9c285acc05f401eb061c6170bbe0ad5dcdba3c6321a005d",
-      "size": 161460,
+      "sha256": "8f947084d808be20a2f2a33bfa46b8b2267113d831e0b76c3e7b6ae2157d1404",
+      "size": 151540,
       "style": "normal",
       "weight": 700,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-SemiCondensedExtraBold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-SemiCondensedExtraBold.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedExtraBold"
       ],
-      "sha256": "49aee36e2b87eb01450cc22f5f67496ffbde43cd87d57a508717752bcdcd1418",
-      "size": 161176,
+      "sha256": "fd2c6898c7ea1f4880e37d90388b7626358442d90b96ad048b34a8ec76557729",
+      "size": 151276,
       "style": "normal",
       "weight": 800,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-SemiCondensedExtraLight.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-SemiCondensedExtraLight.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedExtraLight"
       ],
-      "sha256": "6d354c7cf4b851b5d6a64ede1a42a4d7a118b8cd302823f6eec2ed5620e9c775",
-      "size": 163784,
+      "sha256": "cd8cde36ddde69caff2d5e7d26e171fe2c3e5567a328f8f401ac53eac4b5d147",
+      "size": 147072,
       "style": "normal",
       "weight": 200,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-SemiCondensedLight.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-SemiCondensedLight.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedLight"
       ],
-      "sha256": "18e30c518df88f4ce44518c45cb1610d9064f470ff74911226bbdb783826a9c7",
-      "size": 163236,
+      "sha256": "8ffe9add4279391ccb859630ac46c0d7e6fcdbb36bea0083b94416500ede3b60",
+      "size": 148116,
       "style": "normal",
       "weight": 300,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-SemiCondensedMedium.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-SemiCondensedMedium.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedMedium"
       ],
-      "sha256": "d390c2d7fe61f7ce128f619575da5ebcb7c7b9229cf36e33bca03dd33367a1ab",
-      "size": 162124,
+      "sha256": "9ac0e3b6db1026e7b77f0ab5ff331ddc8e7dcff90cf964d1b55523b9147b1181",
+      "size": 153096,
       "style": "normal",
       "weight": 500,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-SemiCondensedRegular.ttf",
-      "postscript": [
-        "NotoSansArabic-SemiCondensedRegular"
-      ],
-      "sha256": "f70e4350a0d07387edf953234f4eb7c57481d97351f37b5f35ad36ea6fc98403",
-      "size": 162528,
-      "style": "normal",
-      "weight": 400,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
-      "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-SemiCondensedSemiBold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-SemiCondensedSemiBold.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedSemiBold"
       ],
-      "sha256": "a5a78114f60c55376d426699d1d5498ce5b261f798d6a49eb32a2c1a707ff4a5",
-      "size": 161484,
+      "sha256": "55ea780f6a293eaec92ee5ea8882a342227858e9c046d9cdb2a0c8cd9c7dbe7d",
+      "size": 152312,
       "style": "normal",
       "weight": 600,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-SemiCondensedThin.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-SemiCondensedThin.otf",
       "postscript": [
         "NotoSansArabic-SemiCondensedThin"
       ],
-      "sha256": "d387ccc8075d1aff4a785748e9adc36a07c89987b1b390f865fc3a1412210d82",
-      "size": 162984,
+      "sha256": "1a83dfe09c94e86c2affab67e731c332331b0c0b5b66632546880a7f2f4195ea",
+      "size": 137652,
       "style": "normal",
       "weight": 100,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
-      "path": "unhinted/Arabic/ttf/NotoSansArabic/NotoSansArabic-Thin.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansArabic/NotoSansArabic-Thin.otf",
       "postscript": [
         "NotoSansArabic-Thin"
       ],
-      "sha256": "166322fc882c5ecf638c5ed382bb266671ffda3d402ecde90d6c9f773ab0ff3a",
-      "size": 162808,
+      "sha256": "0437ab1136c63579ccc30dc3c8fb92d10bba68b4e0f610937b0fd87fbb59b870",
+      "size": 118940,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-Black.ttf",
+      "postscript": [
+        "NotoSansArabic-Black"
+      ],
+      "sha256": "91dce7cd45f8dc3de21408ee8dbc4de30ac8ada327793356356160e46056bc36",
+      "size": 140920,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-Bold.ttf",
+      "postscript": [
+        "NotoSansArabic-Bold"
+      ],
+      "sha256": "f96ce08a7663aa19b0dd65efd4105e9a572533b3d3d35044aa123578655a6543",
+      "size": 140676,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-Condensed.ttf",
+      "postscript": [
+        "NotoSansArabic-Condensed"
+      ],
+      "sha256": "54f8f8b6562387c220f2f2f13fd446b52a75351d452e7d2d099b65ff4a8d6260",
+      "size": 140640,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSansArabic-CondensedBlack"
+      ],
+      "sha256": "1616725614f151d6dcce05240f71ce09f51ab397082075e11c0b0f66406e03e5",
+      "size": 140920,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-CondensedBold.ttf",
+      "postscript": [
+        "NotoSansArabic-CondensedBold"
+      ],
+      "sha256": "a64fff6f7603e9ec3c1eecfe3a490751e06962ef9579cfaf9b93b2fa7d8ab2e7",
+      "size": 141008,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-CondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansArabic-CondensedExtraBold"
+      ],
+      "sha256": "26b6bedbe1640343597f19908bebec78897ba8f664ad78ee111a77d6a1b1dd05",
+      "size": 141140,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-CondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansArabic-CondensedExtraLight"
+      ],
+      "sha256": "0c0747de7065154af36100734fed15324582043bfe8a3bd885679b9d8077779c",
+      "size": 141112,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-CondensedLight.ttf",
+      "postscript": [
+        "NotoSansArabic-CondensedLight"
+      ],
+      "sha256": "3ca858fcfc895cbdc16dffe82697cef7b0e79c69cad2ecc1faae90cd9a0751fa",
+      "size": 140756,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-CondensedMedium.ttf",
+      "postscript": [
+        "NotoSansArabic-CondensedMedium"
+      ],
+      "sha256": "b917667da94e87e81440277aaef0d1bdebecd452ab2abfe79900f5c991b54973",
+      "size": 141116,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-CondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansArabic-CondensedSemiBold"
+      ],
+      "sha256": "1dbf04959e760cf82a3bd645f5d08dc3027373672509f516b186868c88e58a99",
+      "size": 141044,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-CondensedThin.ttf",
+      "postscript": [
+        "NotoSansArabic-CondensedThin"
+      ],
+      "sha256": "c8b732a23380f4febb743f348c317bdceeec97d884288f2b2c5b46da8df6c5cc",
+      "size": 141012,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansArabic-ExtraBold"
+      ],
+      "sha256": "a8d0344e1dde1602728060d430f649b53c266d839a49884e09be25536bcc1cde",
+      "size": 141040,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensed"
+      ],
+      "sha256": "de2d2e0ec4863f2f1f77e09178bc0f948e735e2c173dc2f38935d91c6fd583d3",
+      "size": 140400,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedBlack"
+      ],
+      "sha256": "16fe182c255933c9abcb5a3bfe9cc1ec29f6c930961cf54963117328674ca80d",
+      "size": 140596,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedBold"
+      ],
+      "sha256": "089f4680ee37a14b009cb42d174e2109d31fc96f50003e969eb13f20a0753dca",
+      "size": 140640,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-ExtraCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedExtraBold"
+      ],
+      "sha256": "61ca3347d75c809c637bc19ae4617c33ba40d62bb9e1244fbb9e8cf4141f3ffb",
+      "size": 140708,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-ExtraCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedExtraLight"
+      ],
+      "sha256": "c6d197fbf906df7be37650045acf59724ae47db9ab08e7ac2e55835fcbf2c218",
+      "size": 140800,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-ExtraCondensedLight.ttf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedLight"
+      ],
+      "sha256": "fa54fa0e17fd3428cffae6d288c91c5311668c20d0b6375f922ffe06d99cc060",
+      "size": 140712,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-ExtraCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedMedium"
+      ],
+      "sha256": "b41c0d3631e7ac736ae67ed9a1ff8333aca5671b20b8e1d44de55667c0ded356",
+      "size": 140976,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-ExtraCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedSemiBold"
+      ],
+      "sha256": "093f99c26d472886f79348ce29b42977a308b32e26bea7eb4e3ca4e7cc6530da",
+      "size": 140760,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSansArabic-ExtraCondensedThin"
+      ],
+      "sha256": "d6755b327d895ba972bf57cb794e971c572090a7af5c7bd7c161099534f200fe",
+      "size": 140656,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-ExtraLight.ttf",
+      "postscript": [
+        "NotoSansArabic-ExtraLight"
+      ],
+      "sha256": "a8c4b146f4eca335074758ff07a6346497faf88c0461cb6b611957ab06ae11b3",
+      "size": 141024,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-Light.ttf",
+      "postscript": [
+        "NotoSansArabic-Light"
+      ],
+      "sha256": "a679149e7ac1c962787e7ee53c597dbc9f5c830ea2ff28b2f4408d8de40e9422",
+      "size": 140936,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-Medium.ttf",
+      "postscript": [
+        "NotoSansArabic-Medium"
+      ],
+      "sha256": "7bde04d9b740df36fc47b9858237ffd80ccf780f751f7de55d9b61ccffff14ec",
+      "size": 140812,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-Regular.ttf",
+      "postscript": [
+        "NotoSansArabic-Regular"
+      ],
+      "sha256": "df735c0535c6b39d20daab75a02f552e5b5b56613a4f99636e88250befc52a1e",
+      "size": 140316,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-SemiBold.ttf",
+      "postscript": [
+        "NotoSansArabic-SemiBold"
+      ],
+      "sha256": "08fa1ac8ab724e3ae81b6d1796571ab550ff255eecb0645d02344e5688f694f5",
+      "size": 140892,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSansArabic-SemiCondensed"
+      ],
+      "sha256": "cf9ea839b144f359965943517d67f7dada529072463bc3900be7627331fae9b5",
+      "size": 140904,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-SemiCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansArabic-SemiCondensedBlack"
+      ],
+      "sha256": "246f1c5a5cdd9a90525f0d1fb2605846efd8d1d4cf6dabe9c7c4eb7a2f181605",
+      "size": 140944,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-SemiCondensedBold.ttf",
+      "postscript": [
+        "NotoSansArabic-SemiCondensedBold"
+      ],
+      "sha256": "4035c0f263e28385567f27746c45ae3fec05fc357a0ffc92402155cdfce187e4",
+      "size": 141156,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-SemiCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansArabic-SemiCondensedExtraBold"
+      ],
+      "sha256": "988dd3dbc5a73f2870c323da8e9dfc397b91322e7cb1dbcca8a9b68f70b64605",
+      "size": 141320,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-SemiCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansArabic-SemiCondensedExtraLight"
+      ],
+      "sha256": "4bf6e4a5ba56b99cb4b197ad7cca8e41088d275f3ad7bef46e39343a92e8fd92",
+      "size": 141312,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-SemiCondensedLight.ttf",
+      "postscript": [
+        "NotoSansArabic-SemiCondensedLight"
+      ],
+      "sha256": "cbf8645c8b52843ab42045987c78c3e3b460f446e89e5dc60f9309a44fb009bd",
+      "size": 141288,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-SemiCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansArabic-SemiCondensedMedium"
+      ],
+      "sha256": "09f3f204dc90a236e68395ab53bdfa5f49bc9f30f815de1e93ebdc34c69d3f69",
+      "size": 141268,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-SemiCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansArabic-SemiCondensedSemiBold"
+      ],
+      "sha256": "bd3d2bd606c1b2243cada4e7d60579d3df1f72c510982af156b4fc3b8ff4bc5f",
+      "size": 141132,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-SemiCondensedThin.ttf",
+      "postscript": [
+        "NotoSansArabic-SemiCondensedThin"
+      ],
+      "sha256": "97363c78ad57de85821ac7fed360100f072488ff71c59438b07d270b2a47622a",
+      "size": 141132,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansArabic/NotoSansArabic-Thin.ttf",
+      "postscript": [
+        "NotoSansArabic-Thin"
+      ],
+      "sha256": "f35f9cff89ffaedbeb23ec07529c222144a85659b4d0da2fb6f40a193925a466",
+      "size": 140960,
       "style": "normal",
       "weight": 100
     },
@@ -1134,15 +1594,21 @@
         },
         {
           "max": 100,
-          "min": 62.5,
+          "min": 70,
           "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
         }
       ],
-      "cmap": "0,d,20-21,28-29,2c-2e,30-3a,a0,ab,bb,34f,600-619,61b-61c,61e-6d5,6db-6e4,6e6-6ff,750-77f,8a0-8b4,8b6-8bd,8d8-8d9,8e3-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fbe9,fbf9-fbfa,fbfc-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc35-fc36,fc3d-fc3e,fc4f-fc50,fc5b-fc61,fc63-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf0-fdf2,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "cmap": "0,d,20-21,2c-2e,30-3a,a0,ab,bb,34f,600-61c,61e-6ff,750-77f,8a0-8b4,8b6-8bd,8d4-8ff,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc",
       "fstype": 0,
       "instances": [
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 100
           },
@@ -1150,6 +1616,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 200
           },
@@ -1157,6 +1624,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 300
           },
@@ -1164,6 +1632,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 400
           },
@@ -1171,6 +1640,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 500
           },
@@ -1178,6 +1648,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 600
           },
@@ -1185,6 +1656,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 700
           },
@@ -1192,6 +1664,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 800
           },
@@ -1199,6 +1672,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 900
           },
@@ -1206,200 +1680,227 @@
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 100
           },
           "name": "Condensed Thin"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 200
           },
           "name": "Condensed ExtraLight"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 300
           },
           "name": "Condensed Light"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 400
           },
           "name": "Condensed"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 500
           },
           "name": "Condensed Medium"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 600
           },
           "name": "Condensed SemiBold"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 700
           },
           "name": "Condensed Bold"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 800
           },
           "name": "Condensed ExtraBold"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 900
           },
           "name": "Condensed Black"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 100
           },
           "name": "SemiCondensed Thin"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 200
           },
           "name": "SemiCondensed ExtraLight"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 300
           },
           "name": "SemiCondensed Light"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 400
           },
           "name": "SemiCondensed"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 500
           },
           "name": "SemiCondensed Medium"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 600
           },
           "name": "SemiCondensed SemiBold"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 700
           },
           "name": "SemiCondensed Bold"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 800
           },
           "name": "SemiCondensed ExtraBold"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 900
           },
           "name": "SemiCondensed Black"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 100
           },
           "name": "ExtraCondensed Thin"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 200
           },
           "name": "ExtraCondensed ExtraLight"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 300
           },
           "name": "ExtraCondensed Light"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 400
           },
           "name": "ExtraCondensed"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 500
           },
           "name": "ExtraCondensed Medium"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 600
           },
           "name": "ExtraCondensed SemiBold"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 700
           },
           "name": "ExtraCondensed Bold"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 800
           },
           "name": "ExtraCondensed ExtraBold"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 900
           },
           "name": "ExtraCondensed Black"
         }
       ],
-      "path": "unhinted/Arabic/variable-ttf/NotoSansArabic-VF.ttf",
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansArabic-VF.ttf",
       "postscript": [
         "NotoSansArabic-Regular"
       ],
-      "sha256": "469a19b9f7a43a7a8a38bb7b23ac8d99dcf651d45e3378bfcd5f0c2798b45e10",
-      "size": 488036,
+      "sha256": "332f5d20238f3ce6d84dc81a50d8d71b14877b90c738a3774d89b85d21a228f2",
+      "size": 774632,
       "style": "normal",
       "weight": 400
     }
@@ -1408,11 +1909,11 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
       "id14": "http://scripts.sil.org/OFL"
     },
     "spdx": "OFL-1.1"
@@ -1431,11 +1932,11 @@
   "schema": 1,
   "slug": "noto-sans-arabic",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "2.500"
+  "version": "1.902"
 }

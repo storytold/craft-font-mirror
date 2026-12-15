@@ -2,7 +2,7 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Nabataean",
   "files": [
@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10880-1089e,108a7-108af",
       "fstype": 0,
-      "path": "unhinted/Nabataean/otf/NotoSansNabataean/NotoSansNabataean-Regular.otf",
+      "path": "from-pipeline/unhinted/otf/NotoSansNabataean/NotoSansNabataean-Regular.otf",
       "postscript": [
         "NotoSansNabataean-Regular"
       ],
-      "sha256": "d93977c4ae4a06f943e8f487a36b04d75d1aeac119b63325bc2c61f675eaa091",
-      "size": 6448,
+      "sha256": "869c85215e873298b95fae8df59efd871d97fdc535310f9b954d20fb21c157b4",
+      "size": 6624,
       "style": "normal",
       "weight": 400
     },
@@ -23,12 +23,51 @@
       "axes": [],
       "cmap": "0,d,20,a0,10880-1089e,108a7-108af",
       "fstype": 0,
-      "path": "unhinted/Nabataean/ttf/NotoSansNabataean/NotoSansNabataean-Regular.ttf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansNabataean/NotoSansNabataean-Regular.ttf",
       "postscript": [
         "NotoSansNabataean-Regular"
       ],
-      "sha256": "137c4c22e11aae53dd0414903583e3c298eadbb05f42d61d3e788d230f2ce417",
-      "size": 8304,
+      "sha256": "54526e566d83f44cabc8f586cce2d8a85ea8c7aaad2c4991f53ff7610771ae37",
+      "size": 8424,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,10880-1089e,108a7-108af",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansNabataean-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansNabataean-Regular"
+      ],
+      "sha256": "2d5f1348608f722d43b08e69f80ad4ff6cd713fd678bb9ba20fc8ee8dfbff75d",
+      "size": 9092,
       "style": "normal",
       "weight": 400
     }
@@ -37,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -60,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-nabataean",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
   "version": "2.000"
 }

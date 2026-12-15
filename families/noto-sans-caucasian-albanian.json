@@ -10,11 +10,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,304,331,25cc,fe20-fe2f,10530-10563,1056f",
       "fstype": 0,
-      "path": "unhinted/CaucasianAlbanian/otf/NotoSansCaucasianAlbanian/NotoSansCaucasianAlbanian-Regular.otf",
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansCaucasianAlbanian-Regular.otf",
       "postscript": [
         "NotoSansCaucasianAlbanian-Regular"
       ],
-      "sha256": "7024aed4cf3c05ed53aebcc9b8134e32c92be3bc028d5f3baf2f17253de9c8b5",
+      "sha256": "e550a80834fdcb1870262c4c65d291fc40c18e9ece56942d56eaecfb33a9344b",
       "size": 17388,
       "style": "normal",
       "weight": 400
@@ -23,12 +23,39 @@
       "axes": [],
       "cmap": "0,d,20,a0,304,331,25cc,fe20-fe2f,10530-10563,1056f",
       "fstype": 0,
-      "path": "unhinted/CaucasianAlbanian/ttf/NotoSansCaucasianAlbanian/NotoSansCaucasianAlbanian-Regular.ttf",
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansCaucasianAlbanian-Regular.ttf",
       "postscript": [
         "NotoSansCaucasianAlbanian-Regular"
       ],
-      "sha256": "8766bd84fe4f7fa25173d506743cf93f556748a63a285e7cbefc0b8605ff9d3d",
+      "sha256": "f1ce70a6db03838f6d617fadecd1ffba06cd60a12a475e7aed6232573f8e2b7c",
       "size": 26828,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,304,331,25cc,fe20-fe2f,10530-10563,1056f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansCaucasianAlbanian-VF.ttf",
+      "postscript": [
+        "NotoSansCaucasianAlbanian-Regular"
+      ],
+      "sha256": "ea69c882f62d5eba516f745fd86e347c3a771aebf066c3069299b66992e4ef6d",
+      "size": 28212,
       "style": "normal",
       "weight": 400
     }
@@ -37,8 +64,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -60,11 +87,11 @@
   "schema": 1,
   "slug": "noto-sans-caucasian-albanian",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-notosanscaucasianalbanian",
+    "commit": "62bd6b16b76d135a40f8ca878992fabe4c2fed3a",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/NotoSansCaucasianAlbanian"
   },
   "version": "2.001"
 }

@@ -10,11 +10,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,10f00-10f27",
       "fstype": 0,
-      "path": "unhinted/OldSogdian/otf/NotoSansOldSogdian/NotoSansOldSogdian-Regular.otf",
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansOldSogdian-Regular.otf",
       "postscript": [
         "NotoSansOldSogdian-Regular"
       ],
-      "sha256": "1ea76ddd5bcd82703f545f9a350056981733269af5d59725e7bc25527080d839",
+      "sha256": "0b33fb0382a557546a0cd0fe5824d5e8f797511c888f91daa2d0ba77e1fb70c0",
       "size": 12260,
       "style": "normal",
       "weight": 400
@@ -23,12 +23,39 @@
       "axes": [],
       "cmap": "0,d,20,a0,10f00-10f27",
       "fstype": 0,
-      "path": "unhinted/OldSogdian/ttf/NotoSansOldSogdian/NotoSansOldSogdian-Regular.ttf",
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOldSogdian-Regular.ttf",
       "postscript": [
         "NotoSansOldSogdian-Regular"
       ],
-      "sha256": "e3b09de9a93fc5e6ed40c6e624eab0874a8eb99ee2414e7991b221d340716820",
+      "sha256": "0662ee8956accba37fd5cb5e526c05e05127fe3e798862f47dc3736e6976b885",
       "size": 15516,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,10f00-10f27",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansOldSogdian-VF.ttf",
+      "postscript": [
+        "NotoSansOldSogdian-Regular"
+      ],
+      "sha256": "4da0df98d882139375e26e3d5ff4103c81790d9b20196aa9adf30ba463e54cc6",
+      "size": 15864,
       "style": "normal",
       "weight": 400
     }
@@ -37,8 +64,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -60,11 +87,11 @@
   "schema": 1,
   "slug": "noto-sans-old-sogdian",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-notosansoldsogdian",
+    "commit": "d68ca6a20e763f920df210980c234bdf45d0cee5",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/NotoSansOldSogdian"
   },
   "version": "2.000"
 }

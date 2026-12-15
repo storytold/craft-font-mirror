@@ -1,0 +1,96 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Ahom",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11700-11719,1171d-1172b,11730-1173f",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansAhom/NotoSansAhom-Regular.ttf",
+      "postscript": [
+        "NotoSansAhom-Regular"
+      ],
+      "sha256": "37754ff5b1d0c42444d9f29c3430e15c78b754b7e8ee18cabbb4fa5bbf763cc3",
+      "size": 19072,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,25cc,11700-11719,1171d-1172b,11730-1173f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansAhom-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansAhom-Regular"
+      ],
+      "sha256": "9c3c45ded3f20a6663c2f1072e9264a4d2a80bf56c467f4a317f082152122393",
+      "size": 19892,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-ahom",
+  "upstream": {
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
+  },
+  "version": "2.000"
+}

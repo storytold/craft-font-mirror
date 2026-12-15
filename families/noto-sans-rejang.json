@@ -2,48 +2,72 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Rejang",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,a930-a953,a95f,feff",
+      "cmap": "0,d,20,a0,200b-200d,25cc,a930-a953,a95f",
       "fstype": 0,
-      "path": "unhinted/Rejang/font-v1x-ttf/NotoSansRejang-Regular.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansRejang/NotoSansRejang-Regular.otf",
       "postscript": [
-        "NotoSansRejang"
+        "NotoSansRejang-Regular"
       ],
-      "sha256": "da1402c04235ce347c4fa7ea72bf8ed9dd730bf95d206a4cf9e6d1a3f685b896",
-      "size": 6876,
+      "sha256": "d5ef2598783a0c8b4d86c29fc999b9241f2d795536cc09b27519e0fbe6d7d43c",
+      "size": 6564,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,200b-200d,25cc,a930-a953,a95f",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Rejang/otf/NotoSansRejang/NotoSansRejang-Regular.otf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansRejang/NotoSansRejang-Regular.ttf",
       "postscript": [
         "NotoSansRejang-Regular"
       ],
-      "sha256": "b4a6e5c6ba2688406c8841c680e956ecddb65952c19eb3f338a883fc9dcf0b6a",
-      "size": 6488,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,200b-200d,25cc,a930-a953,a95f",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Rejang/ttf/NotoSansRejang/NotoSansRejang-Regular.ttf",
-      "postscript": [
-        "NotoSansRejang-Regular"
-      ],
-      "sha256": "500f73dadf5e9a004aeba3ca11dadb7b68b31136eb2694f783ff25e6f32659f9",
+      "sha256": "6a22465588de308125bfb2b44a55246ef3becd8c6b670b20fe090c5d3743bf10",
       "size": 7552,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a930-a953,a95f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansRejang-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansRejang-Regular"
+      ],
+      "sha256": "66a3ec2a2fd931cb9d6d0c08bf28b76337aa929257473ce4824d6b4ae0415394",
+      "size": 8188,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -75,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-rejang",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.05 uh"
+  "version": "1.900"
 }

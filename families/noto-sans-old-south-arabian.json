@@ -2,48 +2,104 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Old South Arabian",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,feff,10a60-10a7f",
+      "cmap": "0,d,20,a0,10a60-10a7f",
       "fstype": 0,
-      "path": "unhinted/OldSouthArabian/font-v1x-ttf/NotoSansOldSouthArabian-Regular.ttf",
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansOldSouthArabian-Regular.ttf",
       "postscript": [
-        "NotoSansOldSouthArabian"
+        "NotoSansOldSouthArabian-Regular"
       ],
-      "sha256": "3891fe86e38b5219cde71d1e2a1780e7d70c2ca9b797744273fa464a9c7e26f2",
-      "size": 4724,
+      "sha256": "1e176585eb75d28f87dbfa155f93e32cb22d8ec6002da71b42986e03dc25858f",
+      "size": 6252,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,10a60-10a7f",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/OldSouthArabian/otf/NotoSansOldSouthArabian/NotoSansOldSouthArabian-Regular.otf",
+      "instances": [
+        {
+          "coordinates": {},
+          "name": "Regular"
+        }
+      ],
+      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansOldSouthArabianGX.ttf",
       "postscript": [
         "NotoSansOldSouthArabian-Regular"
       ],
-      "sha256": "06a1b51099fde2c2929d8c12267723308261ba887575b1ca0b988a90ef8ae324",
-      "size": 4624,
+      "sha256": "c1ba8fde605a959f135c683d59bda23874cb98fb4f3f868199a8f30bc87729a2",
+      "size": 7172,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,10a60-10a7f",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/OldSouthArabian/ttf/NotoSansOldSouthArabian/NotoSansOldSouthArabian-Regular.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansOldSouthArabian/NotoSansOldSouthArabian-Regular.otf",
       "postscript": [
         "NotoSansOldSouthArabian-Regular"
       ],
-      "sha256": "87bc26d85485145cc8b0c237dfe3e0edabe5fe29c635ddb9c0d8f38231af4956",
-      "size": 5252,
+      "sha256": "6bc3769ffa6d81a28b1cc0a8428598d87d31fccf097b3531b0da199f90dfbebb",
+      "size": 4424,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10a60-10a7f",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansOldSouthArabian/NotoSansOldSouthArabian-Regular.ttf",
+      "postscript": [
+        "NotoSansOldSouthArabian-Regular"
+      ],
+      "sha256": "e809bd7b8e85b36ed2ad8ae9411b2d5ce1abd4af212805acb6f2bd0bf6912073",
+      "size": 5164,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,10a60-10a7f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansOldSouthArabian-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansOldSouthArabian-Regular"
+      ],
+      "sha256": "56ac479704e9bca232453926a93d7cb19766f14545474a0d56719b8cd3a29ac4",
+      "size": 5724,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +108,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -75,11 +131,11 @@
   "schema": 1,
   "slug": "noto-sans-old-south-arabian",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.03 uh"
+  "version": "1.900; ttfautohint (v1.6)"
 }

@@ -2,48 +2,85 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Glagolitic",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,2c00-2c2e,2c30-2c5e,feff",
+      "cmap": "0,d,20,a0,303,305,484,487,2c00-2c2e,2c30-2c5e,a66f,1e000-1e006,1e008-1e018,1e01b-1e021,1e023-1e024,1e026-1e02a",
       "fstype": 0,
-      "path": "unhinted/Glagolitic/font-v1x-ttf/NotoSansGlagolitic-Regular.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansGlagolitic/NotoSansGlagolitic-Regular.otf",
       "postscript": [
-        "NotoSansGlagolitic"
+        "NotoSansGlagolitic-Regular"
       ],
-      "sha256": "303f3cb7ce9fabc2c46f907d12dd1015b80e84b78fa7f0c3c587e3215f47a497",
-      "size": 15676,
+      "sha256": "9438fd4c9cf6b000f8fade40aac1e1ee62316527c356e3229b650b478b30ec18",
+      "size": 17384,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,303,305,484,487,2c00-2c2e,2c30-2c5e,a66f,1e000-1e006,1e008-1e018,1e01b-1e021,1e023-1e024,1e026-1e02a",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Glagolitic/otf/NotoSansGlagolitic/NotoSansGlagolitic-Regular.otf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansGlagolitic/NotoSansGlagolitic-Regular.ttf",
       "postscript": [
         "NotoSansGlagolitic-Regular"
       ],
-      "sha256": "80114a10f3835e6d8fa14d3be552eacc2f99e0ddade7bcbf9817ed1b3cf1876e",
-      "size": 17252,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,303,305,484,487,2c00-2c2e,2c30-2c5e,a66f,1e000-1e006,1e008-1e018,1e01b-1e021,1e023-1e024,1e026-1e02a",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Glagolitic/ttf/NotoSansGlagolitic/NotoSansGlagolitic-Regular.ttf",
-      "postscript": [
-        "NotoSansGlagolitic-Regular"
-      ],
-      "sha256": "41c7ce0aa619c42d1c448f51d06b15626142c22832410893798fb0d790a866b9",
+      "sha256": "209f8864b13088026cd02179c15222cd26eefacfe7182d6848a645927cb4db55",
       "size": 23196,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,303,305,484,487,2c00-2c2e,2c30-2c5e,a66f,1e000-1e006,1e008-1e018,1e01b-1e021,1e023-1e024,1e026-1e02a",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansGlagolitic-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansGlagolitic-Regular"
+      ],
+      "sha256": "7e9a86453ab5f1bf809e661975ecb8f5d329a0e3115040d8310e83d1d17e5099",
+      "size": 24004,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,303,305,484,487,2c00-2c2e,2c30-2c5e,a66f,1e000-1e006,1e008-1e018,1e01b-1e021,1e023-1e024,1e026-1e02a",
+      "fstype": 0,
+      "path": "from-thirdparty/unhinted/otf/sans/NotoSansGlagolitic-Regular.otf",
+      "postscript": [
+        "NotoSansGlagolitic-Regular"
+      ],
+      "sha256": "fc93418ff5879660235af286ddfade5348afdc3efcf59a27ed60c554cb9eefd6",
+      "size": 20860,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +89,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -62,7 +99,7 @@
     "spdx": "OFL-1.1"
   },
   "notice_files": [],
-  "primary_script": "Latn",
+  "primary_script": "Cyrl",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
@@ -75,11 +112,11 @@
   "schema": 1,
   "slug": "noto-sans-glagolitic",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.04 uh"
+  "version": "2.000"
 }

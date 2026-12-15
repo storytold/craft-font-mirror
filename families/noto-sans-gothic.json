@@ -2,48 +2,72 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Gothic",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,3a,a0,b7,304-305,308,331,feff,10330-1034a",
+      "cmap": "0,d,20,a0,304-305,308,331,10330-1034a",
       "fstype": 0,
-      "path": "unhinted/Gothic/font-v1x-ttf/NotoSansGothic-Regular.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansGothic/NotoSansGothic-Regular.otf",
       "postscript": [
-        "NotoSansGothic"
+        "NotoSansGothic-Regular"
       ],
-      "sha256": "0c903d797325af318b92d882c57914f0b837c40ffc18b4cb63c28c12a69c91a5",
-      "size": 6032,
+      "sha256": "28c77d95b2224f2de7be2eff61bbbed1730f94d7fd153683b46d6e024090005d",
+      "size": 5572,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,304-305,308,331,10330-1034a",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Gothic/otf/NotoSansGothic/NotoSansGothic-Regular.otf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansGothic/NotoSansGothic-Regular.ttf",
       "postscript": [
         "NotoSansGothic-Regular"
       ],
-      "sha256": "a79d25d13b4b282947e68c9c7a302a9a7c7f6d76aa0742d4f6b75e2788689cdc",
-      "size": 5416,
+      "sha256": "f26a0f8b43a301f7eb7112027ea5a2c1cb59378e6c6037d98413786af9f96be3",
+      "size": 6156,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [],
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
       "cmap": "0,d,20,a0,304-305,308,331,10330-1034a",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Gothic/ttf/NotoSansGothic/NotoSansGothic-Regular.ttf",
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansGothic-Regular-VF.ttf",
       "postscript": [
         "NotoSansGothic-Regular"
       ],
-      "sha256": "04f353eba0b6363a477ddedf71c417175ffe0deae5ab6f9f4ad242a52cf185f3",
-      "size": 6052,
+      "sha256": "019a737e37a36e1ef41f56b45acc41c24d188854d09bb62d5faa683f8e9368e0",
+      "size": 6756,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -75,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-gothic",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.03 uh"
+  "version": "2.000"
 }

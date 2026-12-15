@@ -1,7 +1,5 @@
 {
-  "categories": [
-    "SANS_SERIF"
-  ],
+  "categories": [],
   "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Wancho",
@@ -10,11 +8,11 @@
       "axes": [],
       "cmap": "0,d,20,22,27-29,2c-2f,5b-5d,7b,7d,a0,201c-201d,25cc,1e2c0-1e2f9,1e2ff",
       "fstype": 0,
-      "path": "unhinted/Wancho/otf/NotoSansWancho/NotoSansWancho-Regular.otf",
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansWancho-Regular.otf",
       "postscript": [
         "NotoSansWancho-Regular"
       ],
-      "sha256": "5763d45cb9f2bcea03df25f318380fc85dc23a4c6164082df2c33e8b9ff1d67b",
+      "sha256": "36219b935af410e8cd93aac4161f58fbd64a902acb2d6eba75410207d0b7ffb2",
       "size": 15140,
       "style": "normal",
       "weight": 400
@@ -23,11 +21,11 @@
       "axes": [],
       "cmap": "0,d,20,22,27-29,2c-2f,5b-5d,7b,7d,a0,201c-201d,25cc,1e2c0-1e2f9,1e2ff",
       "fstype": 0,
-      "path": "unhinted/Wancho/ttf/NotoSansWancho/NotoSansWancho-Regular.ttf",
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansWancho-Regular.ttf",
       "postscript": [
         "NotoSansWancho-Regular"
       ],
-      "sha256": "cd74bf6471c9763d260ac577863f09f342de7347b0809646303b7c250a2a08fc",
+      "sha256": "77fe10d2f2a0f274e117250a11778b6055719cc907ff7c9ec1a25e7be0114c03",
       "size": 18916,
       "style": "normal",
       "weight": 400
@@ -37,8 +35,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -60,11 +58,11 @@
   "schema": 1,
   "slug": "noto-sans-wancho",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-notosanswancho",
+    "commit": "ac7a61f71110c79543577f058ddb1b1f39b9a996",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/NotoSansWancho"
   },
   "version": "2.000"
 }

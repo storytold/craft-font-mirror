@@ -2,48 +2,72 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Cuneiform",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,feff,12000-1236e,12400-12462,12470-12473",
+      "cmap": "0,d,20,a0,12000-12399,12400-1246e,12470-12474,12480-12543",
       "fstype": 0,
-      "path": "unhinted/Cuneiform/font-v1x-ttf/NotoSansCuneiform-Regular.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansCuneiform/NotoSansCuneiform-Regular.otf",
       "postscript": [
-        "NotoSansCuneiform"
+        "NotoSansCuneiform-Regular"
       ],
-      "sha256": "5e6fc6c0d4ceee2dd772ef4256bff2efc00eae96fbc213f1508b3c91d2251a72",
-      "size": 500380,
+      "sha256": "1b7e2b99e98e31e686c5b346cd82e3c56244f3caa5b359e5d20dc0e885b22481",
+      "size": 416856,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,12000-12399,12400-1246e,12470-12474,12480-12543",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Cuneiform/otf/NotoSansCuneiform/NotoSansCuneiform-Regular.otf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansCuneiform/NotoSansCuneiform-Regular.ttf",
       "postscript": [
         "NotoSansCuneiform-Regular"
       ],
-      "sha256": "c55fec8c786fde2fab9713f4b8b092c374d0d87fa7aaa4a1b0ec70e3d7e69a2c",
-      "size": 416284,
+      "sha256": "c2b2109d71a4ee4588c5a24ad908254ce4a48fbf27b944f2eca9a7c1d5b32357",
+      "size": 820160,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [],
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
       "cmap": "0,d,20,a0,12000-12399,12400-1246e,12470-12474,12480-12543",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Cuneiform/ttf/NotoSansCuneiform/NotoSansCuneiform-Regular.ttf",
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansCuneiform-Regular-VF.ttf",
       "postscript": [
         "NotoSansCuneiform-Regular"
       ],
-      "sha256": "79e9356da8610608ed94ca7bfbfca3de5480ed03694624ee6c67bb104e333488",
-      "size": 820236,
+      "sha256": "3111c7ed8ee32eca168ab8f876af55b90a1e0cde1c7ac83fad37c499039ca039",
+      "size": 822928,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -75,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-cuneiform",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.05 uh"
+  "version": "2.000"
 }

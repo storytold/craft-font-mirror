@@ -8,11 +8,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
       "fstype": 0,
-      "path": "unhinted/Tifinagh/otf/NotoSansTifinagh/NotoSansTifinaghTawellemmet-Regular.otf",
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansTifinaghTawellemmet-Regular.otf",
       "postscript": [
         "NotoSansTifinaghTawellemmet-Regular"
       ],
-      "sha256": "65f5c9a2bab84c38c1a595922bf12193cbeeb0d44d0d2f9854b3a803a3c51cf7",
+      "sha256": "d36c730852678fc6d7fee28ad61ca6a2f01e02f900138171879e49d1c17be12f",
       "size": 25152,
       "style": "normal",
       "weight": 400
@@ -21,11 +21,24 @@
       "axes": [],
       "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
       "fstype": 0,
-      "path": "unhinted/Tifinagh/ttf/NotoSansTifinagh/NotoSansTifinaghTawellemmet-Regular.ttf",
+      "path": "fonts/ttf/hinted/instance_ttf/NotoSansTifinaghTawellemmet-Regular.ttf",
       "postscript": [
         "NotoSansTifinaghTawellemmet-Regular"
       ],
-      "sha256": "5b64183c16288bfadb8ac7194a30e762b41be54ef2bfadd0927bbc51fbecb615",
+      "sha256": "b44ad8f2f9148c1838faefcb002dc429f82132966f7e688769cf59c9e2bed1d2",
+      "size": 40072,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansTifinaghTawellemmet-Regular.ttf",
+      "postscript": [
+        "NotoSansTifinaghTawellemmet-Regular"
+      ],
+      "sha256": "313001ecc28d6d8c5edfcfc277745e4edc81cdbd3795215346b2afbe48b680dc",
       "size": 28312,
       "style": "normal",
       "weight": 400
@@ -35,8 +48,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -58,11 +71,11 @@
   "schema": 1,
   "slug": "noto-sans-tifinagh-tawellemmet",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-notosanstifinagh",
+    "commit": "a61422a2d9b9811d72bc6028dfec82157649fad3",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/NotoSansTifinagh"
   },
   "version": "2.002"
 }

@@ -2,15 +2,1006 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Hebrew",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,591-5c7,5d0-5ea,5f0-5f4,200c-200f,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,feff",
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
       "fstype": 0,
-      "path": "unhinted/Hebrew/font-v1x-ttf/NotoSansHebrew-Bold.ttf",
+      "path": "instance_otf/NotoSansHebrew-Black.otf",
+      "postscript": [
+        "NotoSansHebrew-Black"
+      ],
+      "sha256": "f95d186d6e59e4cb105dd2eb1c60e876e4a64af3909dac6ea88d5ad7f26d5fa9",
+      "size": 12084,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-Bold.otf",
+      "postscript": [
+        "NotoSansHebrew-Bold"
+      ],
+      "sha256": "b0347d5cc48a059a48a1b79fa4451a7a26dc4801032356c50cc03eefe07145ce",
+      "size": 11972,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-Condensed.otf",
+      "postscript": [
+        "NotoSansHebrew-Condensed"
+      ],
+      "sha256": "7d60f72171a5572c79732abe23619f17a91fb65b1887e1e97b2f0dcc43124a5d",
+      "size": 12648,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-CondensedBlack.otf",
+      "postscript": [
+        "NotoSansHebrew-CondensedBlack"
+      ],
+      "sha256": "3d8ee0d224e6fb0d677340472f914aed4503552f5736bc1825b5620eab88f523",
+      "size": 12736,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-CondensedBold.otf",
+      "postscript": [
+        "NotoSansHebrew-CondensedBold"
+      ],
+      "sha256": "1688e4ff1ba59524a16cab8ca9b73dbe8b7af114ab2bc781516074633bf6106c",
+      "size": 12572,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-CondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansHebrew-CondensedExtraBold"
+      ],
+      "sha256": "bdafa2f17936c2d3a24c09066c74760314fd0cad97ce9db359cca7d8bcd7432f",
+      "size": 13372,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-CondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansHebrew-CondensedExtraLight"
+      ],
+      "sha256": "83153c7840be1a8f73ae951b2a4162585e5b667cf6b294ef893d7b68aa3ff285",
+      "size": 12892,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-CondensedLight.otf",
+      "postscript": [
+        "NotoSansHebrew-CondensedLight"
+      ],
+      "sha256": "2f1d5582aad68501f21e7991da126a704e462f08420cf72c7f0f4887827ed9ca",
+      "size": 12952,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-CondensedMedium.otf",
+      "postscript": [
+        "NotoSansHebrew-CondensedMedium"
+      ],
+      "sha256": "466d0357e0729f2b409e06e3d669921e91590ae94915458ef68f9a5fcf093989",
+      "size": 12864,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-CondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansHebrew-CondensedSemiBold"
+      ],
+      "sha256": "c6270983a183afed7b46ba8c135a5a6a34233551e050c55cc825fc49dffc8e96",
+      "size": 12928,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-CondensedThin.otf",
+      "postscript": [
+        "NotoSansHebrew-CondensedThin"
+      ],
+      "sha256": "72f0e05e696f063360f022a511622428f1ec7daf699207ab9dc548d933e9144e",
+      "size": 12232,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-ExtraBold.otf",
+      "postscript": [
+        "NotoSansHebrew-ExtraBold"
+      ],
+      "sha256": "ecb5a3864b4760feba2fb0135ba6fb95cbc6eea5541843ee0526e7df96a1063f",
+      "size": 12816,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-ExtraCondensed.otf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensed"
+      ],
+      "sha256": "06a679352f169aed2118fd0c777b7772b51f6b45274ae1b47f135d5dd48e12ec",
+      "size": 12220,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-ExtraCondensedBlack.otf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedBlack"
+      ],
+      "sha256": "6ad644e42acd06a9779ec2f1b04d7f720a718a5abb84c8350ab9daeb8cc9f09a",
+      "size": 12480,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-ExtraCondensedBold.otf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedBold"
+      ],
+      "sha256": "75ccbb4708d00678444b096cfbe0b2112df6b06770886b1dd8099731edd29b47",
+      "size": 12276,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-ExtraCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedExtraBold"
+      ],
+      "sha256": "948556738636aa6f478dc4864ce01fb3211ac7f9125eec33ec0efc610807d1ac",
+      "size": 12924,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-ExtraCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedExtraLight"
+      ],
+      "sha256": "b247d96855c7a8d12e9aed88f7438d2485beb24ddaf81296d29574efcca9608b",
+      "size": 12808,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-ExtraCondensedLight.otf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedLight"
+      ],
+      "sha256": "17258436038c4bd6d950b2af43e26bbe16a8f432f3db1be09e5bf283d7bad59b",
+      "size": 12580,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-ExtraCondensedMedium.otf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedMedium"
+      ],
+      "sha256": "57a5ed895feb7962da75f6e585cacbcffe08251fdd81a9461dbae57862c804cc",
+      "size": 12748,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-ExtraCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedSemiBold"
+      ],
+      "sha256": "801f0858de6d388fb5e3f4049f6e106bb3ccbd52b7220fe3b6b14602c7be94d8",
+      "size": 12924,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-ExtraCondensedThin.otf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedThin"
+      ],
+      "sha256": "77746c29530a27ee8f13cb076b2dc81f70170cb0de3ba5039982a15c4f8bb5ab",
+      "size": 12088,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-ExtraLight.otf",
+      "postscript": [
+        "NotoSansHebrew-ExtraLight"
+      ],
+      "sha256": "b57718bcca6d33c98bd186e8bba8c26d8d0b536b680cce3342b9b293c5cd7eb9",
+      "size": 12736,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-Light.otf",
+      "postscript": [
+        "NotoSansHebrew-Light"
+      ],
+      "sha256": "1e5cf6314d122be0378a77464bec57c7f56dc56d46526f18f7f30866de244447",
+      "size": 12528,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-Medium.otf",
+      "postscript": [
+        "NotoSansHebrew-Medium"
+      ],
+      "sha256": "fef5088f63373cacb73a7e00e13daa05996248cfc188fab770ea7e6792a4dbd8",
+      "size": 12600,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-Regular.otf",
+      "postscript": [
+        "NotoSansHebrew-Regular"
+      ],
+      "sha256": "e32c8b4571ae456a8c55e7eda43e10083f650904e559b2aa031c539f76d25f1f",
+      "size": 12040,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-SemiBold.otf",
+      "postscript": [
+        "NotoSansHebrew-SemiBold"
+      ],
+      "sha256": "e8cb31642316c18f62c8c703fdd17cc2ed7a3809f46300c0e5f85a43ddf373f9",
+      "size": 12756,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-SemiCondensed.otf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensed"
+      ],
+      "sha256": "bd1b7db43868e377c71f0d0e07db2639873b2c7109b04c0f5fea19c63c4f6639",
+      "size": 12600,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-SemiCondensedBlack.otf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedBlack"
+      ],
+      "sha256": "7801cc97649f4b3429269cb2c489ce1c7d087c0688ee51bd92e5c0489b6c58c2",
+      "size": 12828,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-SemiCondensedBold.otf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedBold"
+      ],
+      "sha256": "a2b87f0ace8572e55e700f0525f0707e37f5a4a2ad472e2bf77daac0e2aa9153",
+      "size": 12896,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-SemiCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedExtraBold"
+      ],
+      "sha256": "f694747b754a2753273f2947fb9df6424cb78018303e290eeb73cd7972442e97",
+      "size": 13300,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-SemiCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedExtraLight"
+      ],
+      "sha256": "655ba342de9738563e2e2f02ae3786375545d5301d4d5f5cbc29778d999e4a89",
+      "size": 12984,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-SemiCondensedLight.otf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedLight"
+      ],
+      "sha256": "85c47fda524578d986c739a52c7dbc319b3d7831ce27e88ab1cd0abd002f006f",
+      "size": 12952,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-SemiCondensedMedium.otf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedMedium"
+      ],
+      "sha256": "816da2b072c121b502ec85929baa6199367ab7098fd9c17505f1b1e125032bf9",
+      "size": 13012,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-SemiCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedSemiBold"
+      ],
+      "sha256": "a40ad2890a4f80fbcf8510f3595acd136e52d6c32e7a8eba75efa6695aa2caaa",
+      "size": 13144,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-SemiCondensedThin.otf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedThin"
+      ],
+      "sha256": "6e810d0d04f57352d46426c0fa3f4344f12a1d165d8612e5823be39c27bdc867",
+      "size": 12400,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_otf/NotoSansHebrew-Thin.otf",
+      "postscript": [
+        "NotoSansHebrew-Thin"
+      ],
+      "sha256": "e908f5c6ad178394702c4628d6cc0a7d757affafa5fc855ab0f19936492d7f12",
+      "size": 12016,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-Black.ttf",
+      "postscript": [
+        "NotoSansHebrew-Black"
+      ],
+      "sha256": "ce215a4a7ad110ffbd7339f2d9085358ec0ff4e8c2513b255c0aa83b93a93feb",
+      "size": 17148,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-Bold.ttf",
+      "postscript": [
+        "NotoSansHebrew-Bold"
+      ],
+      "sha256": "aec1c898cfad60f6cfa4cd0c0052d30325a7f67dffbe625d6cfe4ddd9915a8ce",
+      "size": 17124,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-Condensed.ttf",
+      "postscript": [
+        "NotoSansHebrew-Condensed"
+      ],
+      "sha256": "0e18eaca272bf44f20d21ea3aef39e8277a1c18337947d7fbcfcce2dbce1ee3b",
+      "size": 17176,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSansHebrew-CondensedBlack"
+      ],
+      "sha256": "06f8d8bfda193e0493c4cd1b4f3637de834275c575d30edd9aebcad95529c6c1",
+      "size": 17336,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-CondensedBold.ttf",
+      "postscript": [
+        "NotoSansHebrew-CondensedBold"
+      ],
+      "sha256": "6bbc9ef86a521fb8c0711095d40f7992be9f522d3cd6be93f2a5fc8078e46e62",
+      "size": 17264,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-CondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansHebrew-CondensedExtraBold"
+      ],
+      "sha256": "f6abb4e2d52d862cd9002a28bfaa3f0797488088446acdb9a6190ba95ae52683",
+      "size": 17708,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-CondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansHebrew-CondensedExtraLight"
+      ],
+      "sha256": "32cb9a70825b43d03ff0733de2133ea9e29988cf072eabd3b132f3048aab79e3",
+      "size": 17536,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-CondensedLight.ttf",
+      "postscript": [
+        "NotoSansHebrew-CondensedLight"
+      ],
+      "sha256": "04f90e959f860c053955b1b1d18993d9272cf5721aefcaf98431816c4551ef4b",
+      "size": 17064,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-CondensedMedium.ttf",
+      "postscript": [
+        "NotoSansHebrew-CondensedMedium"
+      ],
+      "sha256": "741f6fda3e479ab36fe95c452182d1585f62be050a37b4c92e7857335dde3862",
+      "size": 17536,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-CondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansHebrew-CondensedSemiBold"
+      ],
+      "sha256": "c80af18d1820acb30979f7661a8d0392025912f38761979e3ed42e364ddd61a6",
+      "size": 17648,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-CondensedThin.ttf",
+      "postscript": [
+        "NotoSansHebrew-CondensedThin"
+      ],
+      "sha256": "eaca1c8e144faa44b5543f982f497a63c7f9c5d6d849825a03818d4da240944c",
+      "size": 17332,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansHebrew-ExtraBold"
+      ],
+      "sha256": "dc4b6decc9c1a46c393e54a9febec6d8e5cc65617369a2fdb0fad9072da323df",
+      "size": 17420,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensed"
+      ],
+      "sha256": "cb46b5153a5fb971b8b1a63c390d20521acf8f659f603c391d8f262459e5b8c2",
+      "size": 17132,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedBlack"
+      ],
+      "sha256": "8265a2323598542ad4f227056d77de219f263dd046034dd02eb1cfdad0f7b854",
+      "size": 17280,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedBold"
+      ],
+      "sha256": "5bfe0ec7dc66f19187e28d9caf6ef184702cc90a964d033164d046a5acc52de8",
+      "size": 17168,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-ExtraCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedExtraBold"
+      ],
+      "sha256": "d97549b883bb0b59f06057804dbe724c86af98397ddac4a6b604b6c9c10bd23e",
+      "size": 17356,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-ExtraCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedExtraLight"
+      ],
+      "sha256": "3f9f2e0743c8ba990fd7cd35f65f4b4d59581cadd00a7a2938fff2d007f44afa",
+      "size": 17368,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-ExtraCondensedLight.ttf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedLight"
+      ],
+      "sha256": "c8be2e6b62a8b3d0b678befc4512538341a3f517a10f69e2ae44aa4fa5892211",
+      "size": 16964,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-ExtraCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedMedium"
+      ],
+      "sha256": "66ff2165b1b34b9918c041d5412dba98350daf6d131f5062a5e483e822facd1f",
+      "size": 17356,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-ExtraCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedSemiBold"
+      ],
+      "sha256": "1872c912600747c3382b9aabefbcbaea383b9956a9ffb0bb2ce9c23a51a1a798",
+      "size": 17420,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSansHebrew-ExtraCondensedThin"
+      ],
+      "sha256": "edc2233763e0643d718f05027d8bc663f3a91bcd7890f4551861db57ba0051ed",
+      "size": 17180,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-ExtraLight.ttf",
+      "postscript": [
+        "NotoSansHebrew-ExtraLight"
+      ],
+      "sha256": "983cc1d5ee312a29f976fcc40592b5aa63da496aa61aa057289550401b201a65",
+      "size": 17436,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-Light.ttf",
+      "postscript": [
+        "NotoSansHebrew-Light"
+      ],
+      "sha256": "1988579b57205d91a423ddf06687a04527eed4f911b6ddb99939e1d5b9b61d91",
+      "size": 16908,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-Medium.ttf",
+      "postscript": [
+        "NotoSansHebrew-Medium"
+      ],
+      "sha256": "7b7f375b07313b086bf341c40b97152ed72de4a7e43d45ccf536e0f9d178c4d1",
+      "size": 17448,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-Regular.ttf",
+      "postscript": [
+        "NotoSansHebrew-Regular"
+      ],
+      "sha256": "d8bed6ed8ddf3e0fc4c981185f728f6c8ff0885b5d022fc1f0fe7ed5f65c1973",
+      "size": 17068,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-SemiBold.ttf",
+      "postscript": [
+        "NotoSansHebrew-SemiBold"
+      ],
+      "sha256": "d94556b35ada9b3960f30ce7e49f626f7274048b932c0ae490e9989380cc96ee",
+      "size": 17572,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensed"
+      ],
+      "sha256": "968ed26b0b90fec09ed8f69b2bf2c823a9b8f43b92bb07d589e4c83b93998aea",
+      "size": 17284,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-SemiCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedBlack"
+      ],
+      "sha256": "5b90c333fa5509963b618046fce5a45fec9fc1ee6cba6558f6ef164ef387ec6f",
+      "size": 17368,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-SemiCondensedBold.ttf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedBold"
+      ],
+      "sha256": "ba56c710f5c9bab28f3eca11bbbcb150e185ecc29b75a0d56bcba9c39ff52747",
+      "size": 17372,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-SemiCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedExtraBold"
+      ],
+      "sha256": "bd3c09df5392735ade9f55adfdb7d49e77963f94c196f640d00a9e9790d186df",
+      "size": 17692,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-SemiCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedExtraLight"
+      ],
+      "sha256": "3aecabdd6eee519650cd571e78fe46ea37ebaaff4544a80b96d4f0dc884c2b26",
+      "size": 17636,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-SemiCondensedLight.ttf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedLight"
+      ],
+      "sha256": "51f89e7c93c0d2bf03d9474e7b3987de7b225d7f54902a964821a8a0483fe25d",
+      "size": 17136,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-SemiCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedMedium"
+      ],
+      "sha256": "9f2d6aa758f295b02e9dea02fc5fbb25296ee07342064f074c5be014891f620a",
+      "size": 17736,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-SemiCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedSemiBold"
+      ],
+      "sha256": "5e751e973f154dd799cc7cc6361011adf5a2a2c940f193639c65c69998b1bbde",
+      "size": 17736,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-SemiCondensedThin.ttf",
+      "postscript": [
+        "NotoSansHebrew-SemiCondensedThin"
+      ],
+      "sha256": "12874e0c711feed654f0036c92fee5bb89d1f5916156631f556ce5b317962f59",
+      "size": 17472,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "instance_ttf/NotoSansHebrew-Thin.ttf",
+      "postscript": [
+        "NotoSansHebrew-Thin"
+      ],
+      "sha256": "d6d9035b747d90e113fe2bae680e363c67f76c5b59ec274d6ea420e8717686d8",
+      "size": 17200,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,591-5c7,5d0-5ea,5f0-5f4,200c-200f,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,feff",
+      "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "released_fonts/unhinted/v1_instance_ttf/NotoSansHebrew-Bold.ttf",
       "postscript": [
         "NotoSansHebrew-Bold"
       ],
@@ -22,8 +1013,9 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,591-5c7,5d0-5ea,5f0-5f4,200c-200f,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,feff",
+      "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Hebrew/font-v1x-ttf/NotoSansHebrew-Regular.ttf",
+      "path": "released_fonts/unhinted/v1_instance_ttf/NotoSansHebrew-Regular.ttf",
       "postscript": [
         "NotoSansHebrew"
       ],
@@ -31,1114 +1023,6 @@
       "size": 17352,
       "style": "normal",
       "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-Black.otf",
-      "postscript": [
-        "NotoSansHebrew-Black"
-      ],
-      "sha256": "9e9461da1128f29b2e35e38e8345b1293e4b6d633586ccbfc5bac0606bb2ade6",
-      "size": 13244,
-      "style": "normal",
-      "weight": 900
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-Bold.otf",
-      "postscript": [
-        "NotoSansHebrew-Bold"
-      ],
-      "sha256": "aa5068d2aa1d8adf31e9e517032b6e8527b5fba08555a0dfdade83662cb7bc5c",
-      "size": 13920,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-Condensed.otf",
-      "postscript": [
-        "NotoSansHebrew-Condensed"
-      ],
-      "sha256": "878b13c8738b3c24ce4a55008633624c5f7ca130d561384c1f1259e9192889e4",
-      "size": 14124,
-      "style": "normal",
-      "weight": 400,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-CondensedBlack.otf",
-      "postscript": [
-        "NotoSansHebrew-CondensedBlack"
-      ],
-      "sha256": "829db04af7dd976b6a6599e4e4fd82d492a21f793c8fda46c342e9f79a0a86ed",
-      "size": 13588,
-      "style": "normal",
-      "weight": 900,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-CondensedBold.otf",
-      "postscript": [
-        "NotoSansHebrew-CondensedBold"
-      ],
-      "sha256": "eab5e7432c7e52ee56ac0c2e7e881b3e2b9bbb81dca0f9287e3f77aded28b31e",
-      "size": 14284,
-      "style": "normal",
-      "weight": 700,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-CondensedExtraBold.otf",
-      "postscript": [
-        "NotoSansHebrew-CondensedExtraBold"
-      ],
-      "sha256": "5e6d3531a103f8a50e957b7023b58cebaf20d6a9dceb4e2aa7692a0431fee34b",
-      "size": 14260,
-      "style": "normal",
-      "weight": 800,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-CondensedExtraLight.otf",
-      "postscript": [
-        "NotoSansHebrew-CondensedExtraLight"
-      ],
-      "sha256": "b77a64a48b9ef24f4aaa1de747cfd046fbba159b744d19e868a12788f6d389cc",
-      "size": 14212,
-      "style": "normal",
-      "weight": 200,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-CondensedLight.otf",
-      "postscript": [
-        "NotoSansHebrew-CondensedLight"
-      ],
-      "sha256": "fbb4774d6690c2167cbd2f8f019588f96ff90bc11f34541434136e21f0ac94ae",
-      "size": 14144,
-      "style": "normal",
-      "weight": 300,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-CondensedMedium.otf",
-      "postscript": [
-        "NotoSansHebrew-CondensedMedium"
-      ],
-      "sha256": "8245f06b96dbac99c2da6b62046341eb81af5ed757c0eb659f340a1d324590e6",
-      "size": 13940,
-      "style": "normal",
-      "weight": 500,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-CondensedSemiBold.otf",
-      "postscript": [
-        "NotoSansHebrew-CondensedSemiBold"
-      ],
-      "sha256": "f880670633846245619b7e2cf0b7c2401b620a64ac56c8e36b4d5c47597dc181",
-      "size": 14372,
-      "style": "normal",
-      "weight": 600,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-CondensedThin.otf",
-      "postscript": [
-        "NotoSansHebrew-CondensedThin"
-      ],
-      "sha256": "1db99b3017464355587a6eb1742e609dc939415277a3fd4fb2d8f46a76c5dc3a",
-      "size": 13292,
-      "style": "normal",
-      "weight": 100,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-ExtraBold.otf",
-      "postscript": [
-        "NotoSansHebrew-ExtraBold"
-      ],
-      "sha256": "5af38d8c52c819e11e221e7159d1eae8e76a399761d180a552f0d5afacff3958",
-      "size": 14104,
-      "style": "normal",
-      "weight": 800
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-ExtraCondensed.otf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensed"
-      ],
-      "sha256": "52755282efd7faad32be7e8a184505dd105ef518bc5b045aea5bb5fbeda939fb",
-      "size": 13912,
-      "style": "normal",
-      "weight": 400,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedBlack.otf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedBlack"
-      ],
-      "sha256": "91025521a4627fb8d502cd367197fef1f35c08586056e63ed58bdf86301b5f55",
-      "size": 13392,
-      "style": "normal",
-      "weight": 900,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedBold.otf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedBold"
-      ],
-      "sha256": "5bfbdd873a8717dba38c4ccc2d69d016af97515e3ce8505aab41b20cdbcdacbb",
-      "size": 14000,
-      "style": "normal",
-      "weight": 700,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedExtraBold.otf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedExtraBold"
-      ],
-      "sha256": "9c033885ae10a8b62183d1e5ea544745e88a5e1283939d792d3a9cf20300dc2f",
-      "size": 14136,
-      "style": "normal",
-      "weight": 800,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedExtraLight.otf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedExtraLight"
-      ],
-      "sha256": "b8654fcb2a26ddac286a99500a41038580de15e36a8c467531634b7b2aad72c3",
-      "size": 14000,
-      "style": "normal",
-      "weight": 200,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedLight.otf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedLight"
-      ],
-      "sha256": "fbe653f52b82c61fc1c605bbbb3c503b1a7d35a89747a7204a1d1641da36908d",
-      "size": 13916,
-      "style": "normal",
-      "weight": 300,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedMedium.otf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedMedium"
-      ],
-      "sha256": "ade6cc4f47a015c5c637e97cab0852759ac4bc33a71a730a26b27371be3b730d",
-      "size": 13624,
-      "style": "normal",
-      "weight": 500,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedSemiBold.otf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedSemiBold"
-      ],
-      "sha256": "97ca4a68f963a9829d2ab3593adc530d7eb87daba4899b62e712fcb61b92768f",
-      "size": 14052,
-      "style": "normal",
-      "weight": 600,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedThin.otf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedThin"
-      ],
-      "sha256": "57029f1626e45c9d5c351acad636b706c95394a77d9fad2011e8328502f9d411",
-      "size": 13096,
-      "style": "normal",
-      "weight": 100,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-ExtraLight.otf",
-      "postscript": [
-        "NotoSansHebrew-ExtraLight"
-      ],
-      "sha256": "0117ee111a3d4af3c562b1f5c1a5a991d3de3ceb147b6776b87b2f37289297ba",
-      "size": 14004,
-      "style": "normal",
-      "weight": 200
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-Light.otf",
-      "postscript": [
-        "NotoSansHebrew-Light"
-      ],
-      "sha256": "fa0b44b69c6310c20e6079f40542a79387bf42eaec184fe2fb88a66288176e3c",
-      "size": 13936,
-      "style": "normal",
-      "weight": 300
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-Medium.otf",
-      "postscript": [
-        "NotoSansHebrew-Medium"
-      ],
-      "sha256": "1e9aa6d7e12e55c9d32ae381a909b072c0c745164cb085ea81d38c440f13e6dd",
-      "size": 13712,
-      "style": "normal",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-Regular.otf",
-      "postscript": [
-        "NotoSansHebrew-Regular"
-      ],
-      "sha256": "26e9bd72e3d8885db8480a5c2897347f23860de98d62b3bbaab4eb977beb5830",
-      "size": 13908,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-SemiBold.otf",
-      "postscript": [
-        "NotoSansHebrew-SemiBold"
-      ],
-      "sha256": "f4109eb9790cb2e88415d21a086087b030773a9db52d67d55e42c731206e470d",
-      "size": 14080,
-      "style": "normal",
-      "weight": 600
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-SemiCondensed.otf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensed"
-      ],
-      "sha256": "de04f2f2165cdc49d6ac8546b0d594cf58bee63e47555991d28de94b352d0504",
-      "size": 14200,
-      "style": "normal",
-      "weight": 400,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-SemiCondensedBlack.otf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedBlack"
-      ],
-      "sha256": "ed8f7f0382d7968f77b1eff54002d909288dbac44c04ca6bbf60299085653b1e",
-      "size": 13660,
-      "style": "normal",
-      "weight": 900,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-SemiCondensedBold.otf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedBold"
-      ],
-      "sha256": "1810e084b6214ff003976e8cd9d9abbda4b5f05a3ff665728b1652d3aab9f381",
-      "size": 14344,
-      "style": "normal",
-      "weight": 700,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-SemiCondensedExtraBold.otf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedExtraBold"
-      ],
-      "sha256": "fa1e59d343472fb91595f4b92f00344edc063dc5578039d831a41aef6f524efd",
-      "size": 14320,
-      "style": "normal",
-      "weight": 800,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-SemiCondensedExtraLight.otf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedExtraLight"
-      ],
-      "sha256": "854c1aab9662e6afde8c6706ab56b8d9e089bd6bddc39f3c1e5be7fc9f35b43f",
-      "size": 14292,
-      "style": "normal",
-      "weight": 200,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-SemiCondensedLight.otf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedLight"
-      ],
-      "sha256": "b97ddf29fc006770d5e3be7483d1a19c5e0b53aec3fc5216ac914c8cc6de15c1",
-      "size": 14280,
-      "style": "normal",
-      "weight": 300,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-SemiCondensedMedium.otf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedMedium"
-      ],
-      "sha256": "81198894ba2f028dadf122efeafe9d875e67f4d2d7e65209fba09345afc89930",
-      "size": 14024,
-      "style": "normal",
-      "weight": 500,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-SemiCondensedSemiBold.otf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedSemiBold"
-      ],
-      "sha256": "5a7f71ad8c6722c1a6bafc002a01bfe80abec2de7c5ba0b3e32b55802cef5f4b",
-      "size": 14396,
-      "style": "normal",
-      "weight": 600,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-SemiCondensedThin.otf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedThin"
-      ],
-      "sha256": "1eb0790863cea5c7c956816fb457970d37dd775a947b61e74fbd966cfe008066",
-      "size": 13352,
-      "style": "normal",
-      "weight": 100,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/otf/NotoSansHebrew/NotoSansHebrew-Thin.otf",
-      "postscript": [
-        "NotoSansHebrew-Thin"
-      ],
-      "sha256": "a2899f8c9a8c4b2a63afff3c3f805bf153e2b7acaacd0072b2ec5125d615b6fb",
-      "size": 13040,
-      "style": "normal",
-      "weight": 100
-    },
-    {
-      "axes": [
-        {
-          "max": 700,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        },
-        {
-          "coordinates": {
-            "wght": 500
-          },
-          "name": "Medium"
-        },
-        {
-          "coordinates": {
-            "wght": 600
-          },
-          "name": "SemiBold"
-        },
-        {
-          "coordinates": {
-            "wght": 700
-          },
-          "name": "Bold"
-        }
-      ],
-      "path": "unhinted/Hebrew/slim-variable-ttf/NotoSansHebrew-VF.ttf",
-      "postscript": [
-        "NotoSansHebrew-Regular"
-      ],
-      "sha256": "ed4c74e9409c73b9f23cc485f30a620db79d7c155607a1df80a0bc66e945925f",
-      "size": 24468,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-Black.ttf",
-      "postscript": [
-        "NotoSansHebrew-Black"
-      ],
-      "sha256": "052d375010a9ddb5f5dc211670f5cea20451b12fbb83dd9315d3b72e09d765a4",
-      "size": 16768,
-      "style": "normal",
-      "weight": 900
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-Bold.ttf",
-      "postscript": [
-        "NotoSansHebrew-Bold"
-      ],
-      "sha256": "f561b992623575936abd7007eee73c06c0de3bb7c664bc00b8b5240aad71fd2d",
-      "size": 16864,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-Condensed.ttf",
-      "postscript": [
-        "NotoSansHebrew-Condensed"
-      ],
-      "sha256": "226c3f5fbe1bde46f5cc96975c00d3bc75bc235a483b96a662078c8d6bc82057",
-      "size": 16964,
-      "style": "normal",
-      "weight": 400,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-CondensedBlack.ttf",
-      "postscript": [
-        "NotoSansHebrew-CondensedBlack"
-      ],
-      "sha256": "202e5e4ebeb261ca889202e3ccb925a448a656577e5b633ec2b5b31142d9e2f6",
-      "size": 16848,
-      "style": "normal",
-      "weight": 900,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-CondensedBold.ttf",
-      "postscript": [
-        "NotoSansHebrew-CondensedBold"
-      ],
-      "sha256": "5849873ed73e2ccd386f761e47af640e9ac6ffe8d4c9789441c477c097836637",
-      "size": 17104,
-      "style": "normal",
-      "weight": 700,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-CondensedExtraBold.ttf",
-      "postscript": [
-        "NotoSansHebrew-CondensedExtraBold"
-      ],
-      "sha256": "322e40e816d228cf5523426a79de8ca82c9fe2d376263a26b75f68950835f8f4",
-      "size": 17184,
-      "style": "normal",
-      "weight": 800,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-CondensedExtraLight.ttf",
-      "postscript": [
-        "NotoSansHebrew-CondensedExtraLight"
-      ],
-      "sha256": "124f59bd9e474ad03cda1764d89cf6ff9944d5819ba8934b5a33b923155d662e",
-      "size": 17140,
-      "style": "normal",
-      "weight": 200,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-CondensedLight.ttf",
-      "postscript": [
-        "NotoSansHebrew-CondensedLight"
-      ],
-      "sha256": "a8a41a5d21669e3c0ced24d13239c86ac6059d042ffb31dec2b3daf367e7dfc5",
-      "size": 17064,
-      "style": "normal",
-      "weight": 300,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-CondensedMedium.ttf",
-      "postscript": [
-        "NotoSansHebrew-CondensedMedium"
-      ],
-      "sha256": "32e017a29fa3a2c1e15921c9a63cda856eb987777442f685b84398cbf40f26e3",
-      "size": 17052,
-      "style": "normal",
-      "weight": 500,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-CondensedSemiBold.ttf",
-      "postscript": [
-        "NotoSansHebrew-CondensedSemiBold"
-      ],
-      "sha256": "853013a8e2d93e2405276b5a1339fffde41fad62988491aec199d268e77cad2d",
-      "size": 17116,
-      "style": "normal",
-      "weight": 600,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-CondensedThin.ttf",
-      "postscript": [
-        "NotoSansHebrew-CondensedThin"
-      ],
-      "sha256": "8f06c73d4cf1bac8ebf817117b28e2a4fb6268c09e982384abdb72ccd6c4dd23",
-      "size": 16904,
-      "style": "normal",
-      "weight": 100,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-ExtraBold.ttf",
-      "postscript": [
-        "NotoSansHebrew-ExtraBold"
-      ],
-      "sha256": "289a38f6fb49c7f341321b27f77fcd91fc2cd54f7909fd346b07810bcf22809d",
-      "size": 17032,
-      "style": "normal",
-      "weight": 800
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-ExtraCondensed.ttf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensed"
-      ],
-      "sha256": "57350f55ae6d26a8d9ec040164b05712f94b95c85dad68bc8982a09912c4f5f6",
-      "size": 16756,
-      "style": "normal",
-      "weight": 400,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedBlack.ttf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedBlack"
-      ],
-      "sha256": "77f070ecafe9592c174c6fe825b5716650d7921b200a7a2bb53c25ac96acc51a",
-      "size": 16700,
-      "style": "normal",
-      "weight": 900,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedBold.ttf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedBold"
-      ],
-      "sha256": "eea25514843c407c8d0b33438b6915b63fdef460ce64297261f515eab3b2ad8b",
-      "size": 16792,
-      "style": "normal",
-      "weight": 700,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedExtraBold.ttf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedExtraBold"
-      ],
-      "sha256": "002b7d0211bf9c696a3cd9eb7d3de260a1cbe24befc04076ea36a6453c7e5fea",
-      "size": 16904,
-      "style": "normal",
-      "weight": 800,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedExtraLight.ttf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedExtraLight"
-      ],
-      "sha256": "291e4f7f107969d634febbab6b3fa448b51546b13efc30ee8a7219077358c634",
-      "size": 16880,
-      "style": "normal",
-      "weight": 200,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedLight.ttf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedLight"
-      ],
-      "sha256": "1a4d03363709bfbd8d7c7250a2fc84bd3a7de882002eb77d0b13b87d52006224",
-      "size": 16792,
-      "style": "normal",
-      "weight": 300,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedMedium.ttf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedMedium"
-      ],
-      "sha256": "82971fac5e4d7844a6ee6d97dc5f094bbdb2859d7511c82ee19b44cec840465a",
-      "size": 16748,
-      "style": "normal",
-      "weight": 500,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedSemiBold.ttf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedSemiBold"
-      ],
-      "sha256": "1d4fa7f791ed9141b4b8027bd358ab1d757b4ce512aca473710680928bc52ba2",
-      "size": 16772,
-      "style": "normal",
-      "weight": 600,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-ExtraCondensedThin.ttf",
-      "postscript": [
-        "NotoSansHebrew-ExtraCondensedThin"
-      ],
-      "sha256": "be88819d1bd098f8946a26f8b60446951b0c1ec105b0884a3b3229aa9a7b2969",
-      "size": 16692,
-      "style": "normal",
-      "weight": 100,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-ExtraLight.ttf",
-      "postscript": [
-        "NotoSansHebrew-ExtraLight"
-      ],
-      "sha256": "723ed97ff28e144539becfb48a1f0bceb59d5e735083c895fc9b1e38e5bdd90e",
-      "size": 16968,
-      "style": "normal",
-      "weight": 200
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-Light.ttf",
-      "postscript": [
-        "NotoSansHebrew-Light"
-      ],
-      "sha256": "a66d57d53903f1dedde4e39920398d9414fc235b4d21351527e1a324fd8e1c38",
-      "size": 16868,
-      "style": "normal",
-      "weight": 300
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-Medium.ttf",
-      "postscript": [
-        "NotoSansHebrew-Medium"
-      ],
-      "sha256": "c58467a3175d016f44a76bcd3767cb7dea26366a0bb705b728fd40101501b592",
-      "size": 16904,
-      "style": "normal",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-Regular.ttf",
-      "postscript": [
-        "NotoSansHebrew-Regular"
-      ],
-      "sha256": "a1aafebfb7a7cdcbb421a2327de3ba9f086422d9424575ec330288fc21190611",
-      "size": 16780,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-SemiBold.ttf",
-      "postscript": [
-        "NotoSansHebrew-SemiBold"
-      ],
-      "sha256": "e981345c0fe56d370ad9d27b86b36d37bb94dc7d45b1c8c78b659359915fb353",
-      "size": 16948,
-      "style": "normal",
-      "weight": 600
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-SemiCondensed.ttf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensed"
-      ],
-      "sha256": "e7d82eeae4b65c93901d5663fe78e192724a15ee54baa230d7f9e0347353ae45",
-      "size": 17008,
-      "style": "normal",
-      "weight": 400,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-SemiCondensedBlack.ttf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedBlack"
-      ],
-      "sha256": "680881e62d41b00deb86d83110bcaab8dbbee539e33aa7bfa32714580becc74a",
-      "size": 16952,
-      "style": "normal",
-      "weight": 900,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-SemiCondensedBold.ttf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedBold"
-      ],
-      "sha256": "55f6111b4732960e67d6f8a180a497c0584a9d3c8fec1d5d5f56388cd4af809a",
-      "size": 17176,
-      "style": "normal",
-      "weight": 700,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-SemiCondensedExtraBold.ttf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedExtraBold"
-      ],
-      "sha256": "b866cc96b5b0f419828885b3661a4e966f332adb74d8a57da8bf9b9163baef4c",
-      "size": 17260,
-      "style": "normal",
-      "weight": 800,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-SemiCondensedExtraLight.ttf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedExtraLight"
-      ],
-      "sha256": "f318bc5c3ea3cdf074343bd2f288af1d7939303ca764fd1426aca9b7c7843a80",
-      "size": 17224,
-      "style": "normal",
-      "weight": 200,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-SemiCondensedLight.ttf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedLight"
-      ],
-      "sha256": "48640a9b4ed5ad6214982177bd85bb71a31300681909331f496ec28b70156d0a",
-      "size": 17080,
-      "style": "normal",
-      "weight": 300,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-SemiCondensedMedium.ttf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedMedium"
-      ],
-      "sha256": "9c2a22ef0a7b780fe59cd06979445c13c3572605c268ddd4ce70ec53308dcd16",
-      "size": 17120,
-      "style": "normal",
-      "weight": 500,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-SemiCondensedSemiBold.ttf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedSemiBold"
-      ],
-      "sha256": "f722bcb6603e1a1aac1d478b4052e6ca70d204725274dd6d147e2aa1ad967c0c",
-      "size": 17172,
-      "style": "normal",
-      "weight": 600,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-SemiCondensedThin.ttf",
-      "postscript": [
-        "NotoSansHebrew-SemiCondensedThin"
-      ],
-      "sha256": "313a3b84722c13fb5f65d94eafd4f12a5291c070560f938575a22ad7975cdaff",
-      "size": 16948,
-      "style": "normal",
-      "weight": 100,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hebrew/ttf/NotoSansHebrew/NotoSansHebrew-Thin.ttf",
-      "postscript": [
-        "NotoSansHebrew-Thin"
-      ],
-      "sha256": "1a7872e2bea52151987f28905b902779e36676bb6ffed678c5aa7c72e150a34f",
-      "size": 16772,
-      "style": "normal",
-      "weight": 100
     },
     {
       "axes": [
@@ -1149,12 +1033,11 @@
         },
         {
           "max": 100,
-          "min": 62.5,
+          "min": 70,
           "tag": "wdth"
         }
       ],
       "cmap": "0,d,20,2d,a0,591-5c7,5d0-5ea,5f0-5f4,200c-2010,20aa,25cc,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
-      "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
       "fstype": 0,
       "instances": [
         {
@@ -1222,216 +1105,216 @@
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "wdth": 79,
             "wght": 100
           },
           "name": "Condensed Thin"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "wdth": 79,
             "wght": 200
           },
           "name": "Condensed ExtraLight"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "wdth": 79,
             "wght": 300
           },
           "name": "Condensed Light"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "wdth": 79,
             "wght": 400
           },
           "name": "Condensed"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "wdth": 79,
             "wght": 500
           },
           "name": "Condensed Medium"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "wdth": 79,
             "wght": 600
           },
           "name": "Condensed SemiBold"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "wdth": 79,
             "wght": 700
           },
           "name": "Condensed Bold"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "wdth": 79,
             "wght": 800
           },
           "name": "Condensed ExtraBold"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "wdth": 79,
             "wght": 900
           },
           "name": "Condensed Black"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "wdth": 89,
             "wght": 100
           },
           "name": "SemiCondensed Thin"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "wdth": 89,
             "wght": 200
           },
           "name": "SemiCondensed ExtraLight"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "wdth": 89,
             "wght": 300
           },
           "name": "SemiCondensed Light"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "wdth": 89,
             "wght": 400
           },
           "name": "SemiCondensed"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "wdth": 89,
             "wght": 500
           },
           "name": "SemiCondensed Medium"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "wdth": 89,
             "wght": 600
           },
           "name": "SemiCondensed SemiBold"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "wdth": 89,
             "wght": 700
           },
           "name": "SemiCondensed Bold"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "wdth": 89,
             "wght": 800
           },
           "name": "SemiCondensed ExtraBold"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "wdth": 89,
             "wght": 900
           },
           "name": "SemiCondensed Black"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "wdth": 70,
             "wght": 100
           },
           "name": "ExtraCondensed Thin"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "wdth": 70,
             "wght": 200
           },
           "name": "ExtraCondensed ExtraLight"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "wdth": 70,
             "wght": 300
           },
           "name": "ExtraCondensed Light"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "wdth": 70,
             "wght": 400
           },
           "name": "ExtraCondensed"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "wdth": 70,
             "wght": 500
           },
           "name": "ExtraCondensed Medium"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "wdth": 70,
             "wght": 600
           },
           "name": "ExtraCondensed SemiBold"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "wdth": 70,
             "wght": 700
           },
           "name": "ExtraCondensed Bold"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "wdth": 70,
             "wght": 800
           },
           "name": "ExtraCondensed ExtraBold"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "wdth": 70,
             "wght": 900
           },
           "name": "ExtraCondensed Black"
         }
       ],
-      "path": "unhinted/Hebrew/variable-ttf/NotoSansHebrew-VF.ttf",
+      "path": "released_fonts/unhinted/variable_ttf/NotoSansHebrew-VF.ttf",
       "postscript": [
         "NotoSansHebrew-Regular"
       ],
-      "sha256": "14af8412ff21cad080388a10c0ad9d8811527a830ad6d2c5f4f200186f2077ee",
-      "size": 63656,
+      "sha256": "d65be0c19695b2a2446773f7ea839413d34a06ee58b65c863a59ff3d13c05ff9",
+      "size": 67028,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
-    "agree": true,
+    "agree": false,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
       "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "OFL-1.1"
+    "spdx": "Apache-2.0"
   },
   "notice_files": [],
   "primary_script": "Hebr",
@@ -1440,18 +1323,21 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "reasons": [],
+    "note": "LICENSE names Apache-2.0 but LICENSE-fonts.txt names OFL-1.1; instance_otf/NotoSansHebrew-Black.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-Bold.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-Condensed.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-CondensedBlack.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-CondensedBold.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-CondensedExtraBold.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-CondensedExtraLight.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-CondensedLight.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-CondensedMedium.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-CondensedSemiBold.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-CondensedThin.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-ExtraBold.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-ExtraCondensed.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-ExtraCondensedBlack.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-ExtraCondensedBold.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-ExtraCondensedExtraBold.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-ExtraCondensedExtraLight.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-ExtraCondensedLight.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-ExtraCondensedMedium.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-ExtraCondensedSemiBold.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-ExtraCondensedThin.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-ExtraLight.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-Light.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-Medium.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-Regular.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-SemiBold.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-SemiCondensed.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-SemiCondensedBlack.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-SemiCondensedBold.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-SemiCondensedExtraBold.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-SemiCondensedExtraLight.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-SemiCondensedLight.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-SemiCondensedMedium.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-SemiCondensedSemiBold.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-SemiCondensedThin.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_otf/NotoSansHebrew-Thin.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-Black.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-Bold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-Condensed.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-CondensedBlack.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-CondensedBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-CondensedExtraBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-CondensedExtraLight.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-CondensedLight.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-CondensedMedium.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-CondensedSemiBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-CondensedThin.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-ExtraBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-ExtraCondensed.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-ExtraCondensedBlack.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-ExtraCondensedBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-ExtraCondensedExtraBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-ExtraCondensedExtraLight.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-ExtraCondensedLight.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-ExtraCondensedMedium.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-ExtraCondensedSemiBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-ExtraCondensedThin.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-ExtraLight.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-Light.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-Medium.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-SemiBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-SemiCondensed.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-SemiCondensedBlack.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-SemiCondensedBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-SemiCondensedExtraBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-SemiCondensedExtraLight.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-SemiCondensedLight.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-SemiCondensedMedium.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-SemiCondensedSemiBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-SemiCondensedThin.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; instance_ttf/NotoSansHebrew-Thin.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; released_fonts/unhinted/v1_instance_ttf/NotoSansHebrew-Bold.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; released_fonts/unhinted/v1_instance_ttf/NotoSansHebrew-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; released_fonts/unhinted/variable_ttf/NotoSansHebrew-VF.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
     "rules": 2,
-    "state": "accepted"
+    "state": "review"
   },
   "schema": 1,
   "slug": "noto-sans-hebrew",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-sans-hebrew",
+    "commit": "a8c864f84fa0967d319b70a56d62f417d3142c67",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-sans-hebrew"
   },
-  "version": "1.04 uh"
+  "version": "2.000"
 }

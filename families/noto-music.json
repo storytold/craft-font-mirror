@@ -8,11 +8,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,2669-266f,1d000-1d0f5,1d100-1d126,1d129-1d1e8,1d200-1d245",
       "fstype": 0,
-      "path": "unhinted/Music/otf/NotoMusic/NotoMusic-Regular.otf",
+      "path": "fonts/otf/unhinted/instance_otf/NotoMusic-Regular.otf",
       "postscript": [
         "NotoMusic-Regular"
       ],
-      "sha256": "74a502635665e09fd7fbbb3d1ee65d3e231bcbfcd71f76e474834fcd0df469e4",
+      "sha256": "4ab6bd44f70877f25c09a2a735e0c15eb1e5e4b370798f3b0b1347a65b612fec",
       "size": 60824,
       "style": "normal",
       "weight": 400
@@ -21,12 +21,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,2669-266f,1d000-1d0f5,1d100-1d126,1d129-1d1e8,1d200-1d245",
       "fstype": 0,
-      "path": "unhinted/Music/ttf/NotoMusic/NotoMusic-Regular.ttf",
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoMusic-Regular.ttf",
       "postscript": [
         "NotoMusic-Regular"
       ],
-      "sha256": "e7a6e89fbe72abe44a04ba33f80aba3ac5473901f583ba49601a3bea6283bc1e",
-      "size": 80960,
+      "sha256": "6e1cc5a7551a40cdc36e2f1105591aa3dfc023df85d586ae1dd203f09e5b8ce5",
+      "size": 80964,
       "style": "normal",
       "weight": 400
     }
@@ -35,8 +35,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -58,11 +58,11 @@
   "schema": 1,
   "slug": "noto-music",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-notomusic",
+    "commit": "c440855386e89c990f21b60856c4448ab7964ef8",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/NotoMusic"
   },
   "version": "2.000"
 }

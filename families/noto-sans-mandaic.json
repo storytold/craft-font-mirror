@@ -2,48 +2,72 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Mandaic",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,640,840-85b,85e,feff",
+      "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
       "fstype": 0,
-      "path": "unhinted/Mandaic/font-v1x-ttf/NotoSansMandaic-Regular.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansMandaic/NotoSansMandaic-Regular.otf",
       "postscript": [
-        "NotoSansMandaic"
+        "NotoSansMandaic-Regular"
       ],
-      "sha256": "f2fb404c8c997168f1f474792590fe0111e2747cc3258fd966bcb66e00ecb1c5",
-      "size": 15328,
+      "sha256": "9beca1d53c867731b20e5100d6683d24188c5fb0928a9684eb27815dcd141818",
+      "size": 13228,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
-      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Mandaic/otf/NotoSansMandaic/NotoSansMandaic-Regular.otf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansMandaic/NotoSansMandaic-Regular.ttf",
       "postscript": [
         "NotoSansMandaic-Regular"
       ],
-      "sha256": "3c0fe036773d074b6482002d9a63a59f44d246c11063c66ac4cd69095af2e447",
-      "size": 13160,
+      "sha256": "32ff337d298a588a199934cc5757cb362d0280a4a3fbf4e7cfcfc7e0c2301e33",
+      "size": 18864,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [],
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
       "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
-      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Mandaic/ttf/NotoSansMandaic/NotoSansMandaic-Regular.ttf",
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansMandaic-Regular-VF.ttf",
       "postscript": [
         "NotoSansMandaic-Regular"
       ],
-      "sha256": "5bdbffa174039ce0493730952d162bff5f1c617b21134729b1e7a38d84dd9872",
-      "size": 18884,
+      "sha256": "90ae851e83c0a68491e69b3329378040a16cb2d3ae9a3b25a4e4592b86c526a4",
+      "size": 19716,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -75,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-mandaic",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.02 uh"
+  "version": "2.000"
 }

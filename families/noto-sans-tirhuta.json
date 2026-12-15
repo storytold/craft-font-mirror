@@ -10,11 +10,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,951-952,964-965,9f4-9f7,1cf2,200c-200d,25cc,a830-a839,11480-114c7,114d0-114d9",
       "fstype": 0,
-      "path": "unhinted/Tirhuta/otf/NotoSansTirhuta/NotoSansTirhuta-Regular.otf",
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansTirhuta-Regular.otf",
       "postscript": [
         "NotoSansTirhuta-Regular"
       ],
-      "sha256": "eab87331d63a35b242c52092605c1ddc59d369e6fc922df1059f67ea9338a6b0",
+      "sha256": "5847aab7aef35ee41ac9250fb5973e6fcc52905543ec7c6da8f5cb1165165ce5",
       "size": 52436,
       "style": "normal",
       "weight": 400
@@ -23,12 +23,79 @@
       "axes": [],
       "cmap": "0,d,20,a0,951-952,964-965,9f4-9f7,1cf2,200c-200d,25cc,a830-a839,11480-114c7,114d0-114d9",
       "fstype": 0,
-      "path": "unhinted/Tirhuta/ttf/NotoSansTirhuta/NotoSansTirhuta-Regular.ttf",
+      "path": "fonts/ttf/hinted/instance_ttf/NotoSansTirhuta-Regular.ttf",
       "postscript": [
         "NotoSansTirhuta-Regular"
       ],
-      "sha256": "45ab7f8cb6fade45c5d73203ac2d08c8715eab5bead1a61d4318647368148812",
+      "sha256": "517c1869954bd5eadd74344b99843387d4c7387036403bd0ef21764b82bb45e5",
+      "size": 96736,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,951-952,964-965,9f4-9f7,1cf2,200c-200d,25cc,a830-a839,11480-114c7,114d0-114d9",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/hinted/variable_ttf/NotoSansTirhuta-VF.ttf",
+      "postscript": [
+        "NotoSansTirhuta-Regular"
+      ],
+      "sha256": "c6da56916ac64e26021d096f257cba87ab1a89f341bdcceb32bc9a6ec393ecba",
+      "size": 98636,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,951-952,964-965,9f4-9f7,1cf2,200c-200d,25cc,a830-a839,11480-114c7,114d0-114d9",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansTirhuta-Regular.ttf",
+      "postscript": [
+        "NotoSansTirhuta-Regular"
+      ],
+      "sha256": "3aebdbb694fa3522772efc044ea47683a6ce8045a3e9ec144387d12f7eb4c875",
       "size": 69944,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,951-952,964-965,9f4-9f7,1cf2,200c-200d,25cc,a830-a839,11480-114c7,114d0-114d9",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansTirhuta-VF.ttf",
+      "postscript": [
+        "NotoSansTirhuta-Regular"
+      ],
+      "sha256": "d76aa6a4d962dc1e20dd7d7b3521e2c19a3a9026d06188a066afd99162a16bf8",
+      "size": 71308,
       "style": "normal",
       "weight": 400
     }
@@ -37,8 +104,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -60,11 +127,11 @@
   "schema": 1,
   "slug": "noto-sans-tirhuta",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-notosanstirhuta",
+    "commit": "dc69520c71252899b5477a69964984cbdeab1b83",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/NotoSansTirhuta"
   },
   "version": "2.001"
 }

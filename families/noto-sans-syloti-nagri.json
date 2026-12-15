@@ -2,48 +2,72 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Syloti Nagri",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,964-965,9e6-9ef,200b-200d,2010-2011,2055,25cc,a800-a82b,feff",
+      "cmap": "0,d,20,a0,964-965,9e6-9ef,200b-200d,2010-2011,2055,25cc,a800-a82b",
       "fstype": 0,
-      "path": "unhinted/SylotiNagri/font-v1x-ttf/NotoSansSylotiNagri-Regular.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansSylotiNagri/NotoSansSylotiNagri-Regular.otf",
       "postscript": [
-        "NotoSansSylotiNagri"
+        "NotoSansSylotiNagri-Regular"
       ],
-      "sha256": "ddbd4c9f44ecc88bd520ea14cab132c5144b9e94b3b0222481315144a4ccf98f",
-      "size": 14912,
+      "sha256": "1b30a1d4d62c243a2211834c299e8f5482d743e1a803e4623255ce2d84014cce",
+      "size": 13124,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,964-965,9e6-9ef,200b-200d,2010-2011,2055,25cc,a800-a82b",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/SylotiNagri/otf/NotoSansSylotiNagri/NotoSansSylotiNagri-Regular.otf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansSylotiNagri/NotoSansSylotiNagri-Regular.ttf",
       "postscript": [
         "NotoSansSylotiNagri-Regular"
       ],
-      "sha256": "d2d2ee710e036c035f5a0e3c247745acf7f0ab573db761e07bb6690b78c3296c",
-      "size": 13016,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,964-965,9e6-9ef,200b-200d,2010-2011,2055,25cc,a800-a82b",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/SylotiNagri/ttf/NotoSansSylotiNagri/NotoSansSylotiNagri-Regular.ttf",
-      "postscript": [
-        "NotoSansSylotiNagri-Regular"
-      ],
-      "sha256": "a43226fd27ba4304db590128a87aeef81bc2921f59da29ff880e558ae31bbcd2",
+      "sha256": "a882e77c9d10b3bd079ed25ed4963ff56c9bdb14a8852aaa54c8080174ee41d2",
       "size": 16720,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,964-965,9e6-9ef,200b-200d,2010-2011,2055,25cc,a800-a82b",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansSylotiNagri-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansSylotiNagri-Regular"
+      ],
+      "sha256": "a32aed2c23750a6e04f9fcd17df07a4d983952b1ad6042c137ee07c34a42d7f6",
+      "size": 17440,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -75,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-syloti-nagri",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.04 uh"
+  "version": "1.900"
 }

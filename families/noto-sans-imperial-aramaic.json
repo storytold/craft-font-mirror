@@ -2,48 +2,117 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Imperial Aramaic",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,feff,10840-10855,10857-1085f",
+      "cmap": "0,d,20,a0,10840-10855,10857-1085f",
       "fstype": 0,
-      "path": "unhinted/ImperialAramaic/font-v1x-ttf/NotoSansImperialAramaic-Regular.ttf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansImperialAramaic-Regular.otf",
       "postscript": [
-        "NotoSansImperialAramaic"
+        "NotoSansImperialAramaic-Regular"
       ],
-      "sha256": "29b20cc724a54a9ad0def2c0bb99ab85ca9caccc66465752f799aab0f763bf2c",
-      "size": 5632,
+      "sha256": "989a80c499a495efdc07cd6c287099418355fc241da835571f643e076c90d535",
+      "size": 6548,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,10840-10855,10857-1085f",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ImperialAramaic/otf/NotoSansImperialAramaic/NotoSansImperialAramaic-Regular.otf",
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansImperialAramaic-Regular.ttf",
       "postscript": [
         "NotoSansImperialAramaic-Regular"
       ],
-      "sha256": "b6641a636d68d76f7171cfba4a4aeecf99d0952ee2196c81d3b09c6537ca5afe",
-      "size": 5436,
+      "sha256": "a3dd52f187c8697b2fbf297d5573ff3550bb0262538d3f75ad3df11b47d69b6e",
+      "size": 7116,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,10840-10855,10857-1085f",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ImperialAramaic/ttf/NotoSansImperialAramaic/NotoSansImperialAramaic-Regular.ttf",
+      "instances": [
+        {
+          "coordinates": {},
+          "name": "Regular"
+        }
+      ],
+      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansImperialAramaicGX.ttf",
       "postscript": [
         "NotoSansImperialAramaic-Regular"
       ],
-      "sha256": "60e26c6715191f93c96df7d1a380c4cef5666ab313dfa620f213dc74bb585987",
-      "size": 6408,
+      "sha256": "6ed9dba2de6877a7ba4ea3e08fd2622b5ccf0d74a628692903119e4bb163158d",
+      "size": 8104,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10840-10855,10857-1085f",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansImperialAramaic/NotoSansImperialAramaic-Regular.otf",
+      "postscript": [
+        "NotoSansImperialAramaic-Regular"
+      ],
+      "sha256": "75f80cddbad3e11cca050e953ef522ea0f3365c7aab534d8d671f163e368eb07",
+      "size": 5516,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10840-10855,10857-1085f",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansImperialAramaic/NotoSansImperialAramaic-Regular.ttf",
+      "postscript": [
+        "NotoSansImperialAramaic-Regular"
+      ],
+      "sha256": "5b8d83ade90020e63a0135d81c64b369a5d7d6d6f096a531cb0b558196cbdb34",
+      "size": 6432,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,10840-10855,10857-1085f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansImperialAramaic-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansImperialAramaic-Regular"
+      ],
+      "sha256": "5d9c159807a72991bfa938907e2c39f721750f294ae0db85ad90fcd3a451837f",
+      "size": 7000,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +121,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -75,11 +144,11 @@
   "schema": 1,
   "slug": "noto-sans-imperial-aramaic",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.03 uh"
+  "version": "1.900"
 }

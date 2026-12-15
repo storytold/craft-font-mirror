@@ -2,48 +2,72 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Hanunoo",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,1720-1736,feff",
+      "cmap": "0,d,20,a0,1720-1736,200b-200d,25cc",
       "fstype": 0,
-      "path": "unhinted/Hanunoo/font-v1x-ttf/NotoSansHanunoo-Regular.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansHanunoo/NotoSansHanunoo-Regular.otf",
       "postscript": [
-        "NotoSansHanunoo"
+        "NotoSansHanunoo-Regular"
       ],
-      "sha256": "177c0d32f3e8e4b12f84a4c5ff6b11045cf828d2ab1e3b3ab35c8242ad565d0a",
-      "size": 6768,
+      "sha256": "76edccc2a723e18a7a16b7f6fda6c8bcf942abd1bed6bfa3d15d3d03f5b9f939",
+      "size": 6668,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,1720-1736,200b-200d,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Hanunoo/otf/NotoSansHanunoo/NotoSansHanunoo-Regular.otf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansHanunoo/NotoSansHanunoo-Regular.ttf",
       "postscript": [
         "NotoSansHanunoo-Regular"
       ],
-      "sha256": "7e0d1b662bdfc5c698bbdf9109faaaeed184650bc2a8019cbb6c75532997a837",
-      "size": 6596,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1720-1736,200b-200d,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Hanunoo/ttf/NotoSansHanunoo/NotoSansHanunoo-Regular.ttf",
-      "postscript": [
-        "NotoSansHanunoo-Regular"
-      ],
-      "sha256": "63757a9473057f83a2724530d9374879c987c230a7ca1bd7c702a7c1e06710aa",
+      "sha256": "4f52b3129c568ba060a8f71da7e682b8f0cfb90eae8e8abf67024940a262c267",
       "size": 7828,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,1720-1736,200b-200d,25cc",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansHanunoo-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansHanunoo-Regular"
+      ],
+      "sha256": "cfe787730574790ec5b0a94fa1d15da6688e354e1903040a8f8af8a24ff92a1c",
+      "size": 8460,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -75,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-hanunoo",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.04 uh"
+  "version": "2.000"
 }

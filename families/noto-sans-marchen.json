@@ -2,7 +2,7 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Marchen",
   "files": [
@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,11c70-11c8f,11c92-11ca7,11ca9-11cb6",
       "fstype": 0,
-      "path": "unhinted/Marchen/otf/NotoSansMarchen/NotoSansMarchen-Regular.otf",
+      "path": "from-pipeline/unhinted/otf/NotoSansMarchen/NotoSansMarchen-Regular.otf",
       "postscript": [
         "NotoSansMarchen-Regular"
       ],
-      "sha256": "3baebc7267cac7caee3b8b84cbfa39ca2995465e89812c703e16a0fee9bc0ee3",
-      "size": 68772,
+      "sha256": "79a150005b111f748b5ba3ea26bd98a7be6e2c659a997a596c677b764678df13",
+      "size": 63992,
       "style": "normal",
       "weight": 400
     },
@@ -23,12 +23,51 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,11c70-11c8f,11c92-11ca7,11ca9-11cb6",
       "fstype": 0,
-      "path": "unhinted/Marchen/ttf/NotoSansMarchen/NotoSansMarchen-Regular.ttf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansMarchen/NotoSansMarchen-Regular.ttf",
       "postscript": [
         "NotoSansMarchen-Regular"
       ],
-      "sha256": "6c6e9ec4f3d0759bed5f903cae8ef80f74ebf3f81417b99bac7f40242304c14f",
-      "size": 131152,
+      "sha256": "8c68e7222806c5424b6ef89704cce18506123f55ea0b7a02977a60c645368a50",
+      "size": 126016,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,25cc,11c70-11c8f,11c92-11ca7,11ca9-11cb6",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansMarchen-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansMarchen-Regular"
+      ],
+      "sha256": "c10d2c00394b39a4a0fab6d68acd75d5c5a72e6315ba555be0d4e66b69856459",
+      "size": 128528,
       "style": "normal",
       "weight": 400
     }
@@ -37,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -60,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-marchen",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "3.000"
+  "version": "2.000"
 }

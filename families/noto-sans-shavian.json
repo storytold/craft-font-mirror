@@ -2,48 +2,117 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Shavian",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,feff,10450-1047f",
+      "cmap": "0,d,20,a0,10450-1047f",
       "fstype": 0,
-      "path": "unhinted/Shavian/font-v1x-ttf/NotoSansShavian-Regular.ttf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansShavian-Regular.otf",
       "postscript": [
-        "NotoSansShavian"
+        "NotoSansShavian-Regular"
       ],
-      "sha256": "844a7d9d35523b77d1268c0210d72ef4e85eb323df2d3a64375c8189487d97bc",
-      "size": 6020,
+      "sha256": "29862b8bc5bdda0e4663f60b5d647d9567fa1c88a6d4c8aeca78354916d394ee",
+      "size": 6580,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,10450-1047f",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Shavian/otf/NotoSansShavian/NotoSansShavian-Regular.otf",
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansShavian-Regular.ttf",
       "postscript": [
         "NotoSansShavian-Regular"
       ],
-      "sha256": "92d14749385b8a00bbf8060dd37646195fe41db5214f451fb04be971eac8c424",
-      "size": 5468,
+      "sha256": "cf90e72ca012ed412da64db9bd3597252bef121799ca77dfb0aef999fa705e2f",
+      "size": 7628,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,10450-1047f",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Shavian/ttf/NotoSansShavian/NotoSansShavian-Regular.ttf",
+      "instances": [
+        {
+          "coordinates": {},
+          "name": "Regular"
+        }
+      ],
+      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansShavianGX.ttf",
       "postscript": [
         "NotoSansShavian-Regular"
       ],
-      "sha256": "d18a8fbc4f0d86150f01f175abf8db19d01062e07f773408ebae70bf5658a0f6",
-      "size": 6636,
+      "sha256": "a021a2ba44816f0ec45b3b06f57b556cd2285d62d26447233480922bea6ed532",
+      "size": 8556,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10450-1047f",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansShavian/NotoSansShavian-Regular.otf",
+      "postscript": [
+        "NotoSansShavian-Regular"
+      ],
+      "sha256": "a23c7c7801a03a9d0631fe39784f79c590759568e3bbe14079ccf0a4d3f5f86c",
+      "size": 5560,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10450-1047f",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansShavian/NotoSansShavian-Regular.ttf",
+      "postscript": [
+        "NotoSansShavian-Regular"
+      ],
+      "sha256": "7b31ee2cedcad022318b29f54718729eb7da250ad90ae337dd52fb8a9420ec50",
+      "size": 6660,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,10450-1047f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansShavian-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansShavian-Regular"
+      ],
+      "sha256": "cd841d93db7621d7e408805f87c2f6368e25693b4fc8a6260edf41e8014aeaea",
+      "size": 7312,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +121,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -75,11 +144,11 @@
   "schema": 1,
   "slug": "noto-sans-shavian",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.03 uh"
+  "version": "1.900"
 }

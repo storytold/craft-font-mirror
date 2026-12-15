@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,1801-1803,1805,200b-200f,2025-2026,25cc,3001-3002,3007-3011,3014-301b,a840-a877,fe00",
       "fstype": 0,
-      "path": "unhinted/PhagsPa/otf/NotoSansPhagsPa/NotoSansPhagsPa-Regular.otf",
+      "path": "from-pipeline/unhinted/otf/NotoSansPhagsPa/NotoSansPhagsPa-Regular.otf",
       "postscript": [
         "NotoSansPhagsPa-Regular"
       ],
-      "sha256": "af21f79f4b6ae7de2b47a82fa594f3df8a5810d587a39f2a9a454a75f019a3c9",
-      "size": 24036,
+      "sha256": "5b54824984914d40ce5c820d653838342a07d50850aa506f93c3864669e771ae",
+      "size": 24324,
       "style": "normal",
       "weight": 400
     },
@@ -23,12 +23,51 @@
       "axes": [],
       "cmap": "0,d,20,a0,1801-1803,1805,200b-200f,2025-2026,25cc,3001-3002,3007-3011,3014-301b,a840-a877,fe00",
       "fstype": 0,
-      "path": "unhinted/PhagsPa/ttf/NotoSansPhagsPa/NotoSansPhagsPa-Regular.ttf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansPhagsPa/NotoSansPhagsPa-Regular.ttf",
       "postscript": [
         "NotoSansPhagsPa-Regular"
       ],
-      "sha256": "f00c364546eb6a973445940fa39e8b266be4f9c599e035cd6343fe22a19ed99b",
-      "size": 39268,
+      "sha256": "ca6c79a4a04098df7a84be2ec30687111a16a005e0e26331aa494cfbbf34a9e8",
+      "size": 34104,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,1801-1803,1805,200b-200f,2025-2026,25cc,3001-3002,3007-3011,3014-301b,a840-a877,fe00",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansPhagsPa-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansPhagsPa-Regular"
+      ],
+      "sha256": "9712c38fb69410f727eaa4f2ee3ef80226508b224b1b8f196f59f3af8b3fae9b",
+      "size": 35404,
       "style": "normal",
       "weight": 400
     }
@@ -37,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -60,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-phagspa",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
   "version": "2.000"
 }

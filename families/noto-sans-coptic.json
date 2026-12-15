@@ -2,48 +2,72 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Coptic",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,300-302,304-305,307-308,323,33f,361,374-375,3e2-3ef,1dcd,25cc,2c80-2cf3,2cf9-2cff,fe24-fe26,feff",
+      "cmap": "0,d,20,2d,a0,300-302,304-305,307-308,323,33f,361,374-375,3e2-3ef,1dcd,2010,25cc,2c80-2cf3,2cf9-2cff,fe24-fe26,102e0-102fb",
       "fstype": 0,
-      "path": "unhinted/Coptic/font-v1x-ttf/NotoSansCoptic-Regular.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansCoptic/NotoSansCoptic-Regular.otf",
       "postscript": [
-        "NotoSansCoptic"
+        "NotoSansCoptic-Regular"
       ],
-      "sha256": "574e5303bf30137808bf75dcfe1881d4467880a1832bf488b4f35148c2f81d79",
-      "size": 26436,
+      "sha256": "0e4fa20d9d46f91643308f0a0db174d7610ab2ee346f3277752d5d46a2927bde",
+      "size": 21620,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,2d,a0,300-302,304-305,307-308,323,33f,361,374-375,3e2-3ef,1dcd,2010,25cc,2c80-2cf3,2cf9-2cff,fe24-fe26,102e0-102fb",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Coptic/otf/NotoSansCoptic/NotoSansCoptic-Regular.otf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansCoptic/NotoSansCoptic-Regular.ttf",
       "postscript": [
         "NotoSansCoptic-Regular"
       ],
-      "sha256": "8381ba8d7dd43697006d76a54dc8a61b703ad8b669164a5f8efb06e5f50815f9",
-      "size": 21428,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,300-302,304-305,307-308,323,33f,361,374-375,3e2-3ef,1dcd,2010,25cc,2c80-2cf3,2cf9-2cff,fe24-fe26,102e0-102fb",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Coptic/ttf/NotoSansCoptic/NotoSansCoptic-Regular.ttf",
-      "postscript": [
-        "NotoSansCoptic-Regular"
-      ],
-      "sha256": "f754d25781397e6c30d921c883f84c2ad4efe998dec7d68da95ee4cb8d587673",
+      "sha256": "21201954ff3d16f2cddff835079755d612bb3489b251ab29e353552bf257948b",
       "size": 28016,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,2d,a0,300-302,304-305,307-308,323,33f,361,374-375,3e2-3ef,1dcd,2010,25cc,2c80-2cf3,2cf9-2cff,fe24-fe26,102e0-102fb",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansCoptic-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansCoptic-Regular"
+      ],
+      "sha256": "15ce4c12e65cb1f23f191ad124f48b19a0c788608787cfb065b955613385e9ca",
+      "size": 29004,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -75,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-coptic",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.03 uh"
+  "version": "1.900"
 }

@@ -8,11 +8,11 @@
       "axes": [],
       "cmap": "0,d,11fc0-11ff1,11fff",
       "fstype": 0,
-      "path": "unhinted/Tamil/otf/NotoSansTamilSupplement/NotoSansTamilSupplement-Regular.otf",
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansTamilSupplement-Regular.otf",
       "postscript": [
         "NotoSansTamilSupplement-Regular"
       ],
-      "sha256": "191ed6d5c138c5a417401c9108ba5fca7cc1b4991f3080261a117d02639929b2",
+      "sha256": "a2b573eda3d561659a8eda04f3116d427a3f87cfbeae0bf8c99c94348963085a",
       "size": 10936,
       "style": "normal",
       "weight": 400
@@ -21,11 +21,11 @@
       "axes": [],
       "cmap": "0,d,11fc0-11ff1,11fff",
       "fstype": 0,
-      "path": "unhinted/Tamil/ttf/NotoSansTamilSupplement/NotoSansTamilSupplement-Regular.ttf",
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansTamilSupplement-Regular.ttf",
       "postscript": [
         "NotoSansTamilSupplement-Regular"
       ],
-      "sha256": "02928c6184a3cd8973440edb55c1fbc9c69ea6516049da336f83c8eb7e9b448b",
+      "sha256": "1005b3696d85d22eeb04d5fe6c724dfed9799f097bb3871cb73fd9d253d15ae4",
       "size": 15780,
       "style": "normal",
       "weight": 400
@@ -35,8 +35,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -58,11 +58,11 @@
   "schema": 1,
   "slug": "noto-sans-tamil-supplement",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-notosanstamilsupplement",
+    "commit": "2ba5611bf5a3c38b40d4d3894f02d859228d4b33",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/NotoSansTamilSupplement"
   },
   "version": "1.002"
 }

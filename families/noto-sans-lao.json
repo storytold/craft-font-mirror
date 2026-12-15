@@ -1,651 +1,356 @@
 {
-  "categories": [],
-  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
-  "designer": "Danh Hong",
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Lao",
   "files": [
     {
       "axes": [],
-      "cmap": "1-f,20-40,a0,ad,37e,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b,25cc",
-      "fstype": 0,
-      "path": "unhinted/Lao/font-v1x-ttf/NotoSansLao-Bold.ttf",
-      "postscript": [
-        "NotoSansLao-Bold"
-      ],
-      "sha256": "871dd148eeb093340140f8f601303cbfaa98bde7a8ecdb2f156a24c9699e0474",
-      "size": 29176,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "1-f,20-40,a0,ad,37e,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b,25cc",
-      "fstype": 0,
-      "path": "unhinted/Lao/font-v1x-ttf/NotoSansLao-Regular.ttf",
-      "postscript": [
-        "NotoSansLao"
-      ],
-      "sha256": "df8f154afdf94f26dc0932b98bc4a826e22ced3fa2c874859f7d78203f68f35b",
-      "size": 30564,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-Black.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansLao-Black.otf",
       "postscript": [
         "NotoSansLao-Black"
       ],
-      "sha256": "c2711da3f310a4086abd113af458154a85324427ed79e788d22217305f78f2b2",
-      "size": 14680,
+      "sha256": "6a028a2209c94605c190b712a93990bd5b1b23191afce5c8a0f200c962e0c753",
+      "size": 13672,
       "style": "normal",
       "weight": 900
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-Bold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansLao-Bold.otf",
       "postscript": [
         "NotoSansLao-Bold"
       ],
-      "sha256": "40628360f99ddfa4beee60a683215076be4749617c839e7f2fd992eb5cddfa53",
-      "size": 15236,
+      "sha256": "ea81b9d94215b45e4c6fdc4d470d88d19c8ab3fabfdeb20063d6c5f5647f3099",
+      "size": 13900,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-Condensed.otf",
-      "postscript": [
-        "NotoSansLao-Condensed"
-      ],
-      "sha256": "3f6f14b70146f1940e78743b3a84ad637db5c325605ad0078e61628fe8354e2e",
-      "size": 15308,
-      "style": "normal",
-      "weight": 400,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-CondensedBlack.otf",
-      "postscript": [
-        "NotoSansLao-CondensedBlack"
-      ],
-      "sha256": "1f6d0cabbe26c3a2016061f188c95a7c780893fe345fbc05bd9d67b79f926aea",
-      "size": 15664,
-      "style": "normal",
-      "weight": 900,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-CondensedBold.otf",
-      "postscript": [
-        "NotoSansLao-CondensedBold"
-      ],
-      "sha256": "82cb8da710a20181332beac89d054d011882ffa72e4e978e11e43661738ef4cf",
-      "size": 15520,
-      "style": "normal",
-      "weight": 700,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-CondensedExtraBold.otf",
-      "postscript": [
-        "NotoSansLao-CondensedExtraBold"
-      ],
-      "sha256": "8dc1f435bd3f5b3be3af71baff900c5124a0ef314847a51ead35f75b79290c68",
-      "size": 15684,
-      "style": "normal",
-      "weight": 800,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-CondensedExtraLight.otf",
-      "postscript": [
-        "NotoSansLao-CondensedExtraLight"
-      ],
-      "sha256": "1236ed016a05beea911bb6201edbae4e7c586fec8cdfb7ad8bc2a7a280b520dc",
-      "size": 15352,
-      "style": "normal",
-      "weight": 200,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-CondensedLight.otf",
-      "postscript": [
-        "NotoSansLao-CondensedLight"
-      ],
-      "sha256": "c5ec198d8a9728b188b862974d878dfb1de885f8f440082e59b88d43a83cd85a",
-      "size": 15468,
-      "style": "normal",
-      "weight": 300,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-CondensedMedium.otf",
-      "postscript": [
-        "NotoSansLao-CondensedMedium"
-      ],
-      "sha256": "d56851f4befcf72705044d9b4d4e872bb98ad2e3dc58aba95675413089278fd8",
-      "size": 15428,
-      "style": "normal",
-      "weight": 500,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-CondensedSemiBold.otf",
-      "postscript": [
-        "NotoSansLao-CondensedSemiBold"
-      ],
-      "sha256": "44da5705606c57f429232a524e1bef51da850c457e8229295bd4235b2e7d8ee7",
-      "size": 15504,
-      "style": "normal",
-      "weight": 600,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-CondensedThin.otf",
-      "postscript": [
-        "NotoSansLao-CondensedThin"
-      ],
-      "sha256": "08401140cce61b0c2e2ca3640c0fb85847588f553167220f620fd9ac2140cbe7",
-      "size": 14988,
-      "style": "normal",
-      "weight": 100,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-ExtraBold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansLao-ExtraBold.otf",
       "postscript": [
         "NotoSansLao-ExtraBold"
       ],
-      "sha256": "e886114bacbb2b180be020e180f05630b677cae02f847e9f9dd8776d8a2dda31",
-      "size": 15400,
+      "sha256": "7e875de0fa93ee2564b0681e2c671bcd590587aeb2b17be0e8ceb0c84c4dd97f",
+      "size": 14112,
       "style": "normal",
       "weight": 800
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-ExtraCondensed.otf",
-      "postscript": [
-        "NotoSansLao-ExtraCondensed"
-      ],
-      "sha256": "0fdd6c93cdce7b3eddbb570503ee01be83b1d1dc4d8ea4e472af3240405ee7f6",
-      "size": 14968,
-      "style": "normal",
-      "weight": 400,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-ExtraCondensedBlack.otf",
-      "postscript": [
-        "NotoSansLao-ExtraCondensedBlack"
-      ],
-      "sha256": "a8c06fc3059447734006590239c632f30d8b16b9e8e7f427a5135e30583110a4",
-      "size": 15120,
-      "style": "normal",
-      "weight": 900,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-ExtraCondensedBold.otf",
-      "postscript": [
-        "NotoSansLao-ExtraCondensedBold"
-      ],
-      "sha256": "12d877723ba323a963c2ac945ecd4de08f9f2aa486de468fba1785701e76d12d",
-      "size": 15664,
-      "style": "normal",
-      "weight": 700,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-ExtraCondensedExtraBold.otf",
-      "postscript": [
-        "NotoSansLao-ExtraCondensedExtraBold"
-      ],
-      "sha256": "3e621aa02dbfe1c7f30d1d16cf84f931f001a6b0a1e34ad284523a5e31bcf107",
-      "size": 15564,
-      "style": "normal",
-      "weight": 800,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-ExtraCondensedExtraLight.otf",
-      "postscript": [
-        "NotoSansLao-ExtraCondensedExtraLight"
-      ],
-      "sha256": "cf405808ffd030bf71612a6cde0a165c525778f1c8c939f75e00b44f140ce765",
-      "size": 15212,
-      "style": "normal",
-      "weight": 200,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-ExtraCondensedLight.otf",
-      "postscript": [
-        "NotoSansLao-ExtraCondensedLight"
-      ],
-      "sha256": "20689b2cba5a5b5eec2604526b416b1ea0e6fe6ef1c27df9438c3def7ba8e21f",
-      "size": 15228,
-      "style": "normal",
-      "weight": 300,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-ExtraCondensedMedium.otf",
-      "postscript": [
-        "NotoSansLao-ExtraCondensedMedium"
-      ],
-      "sha256": "392f8bf83ca88e24af59f7e23695d6d02bb0536206bb97f4f8be6d7177fd6472",
-      "size": 15596,
-      "style": "normal",
-      "weight": 500,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-ExtraCondensedSemiBold.otf",
-      "postscript": [
-        "NotoSansLao-ExtraCondensedSemiBold"
-      ],
-      "sha256": "91b6845c21b9dd320fd2b45ae939d23637abbc3339ec61acd37298d33dc94b4f",
-      "size": 15700,
-      "style": "normal",
-      "weight": 600,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-ExtraCondensedThin.otf",
-      "postscript": [
-        "NotoSansLao-ExtraCondensedThin"
-      ],
-      "sha256": "a89335c5565687e254550d8c95f078d25430a4638912125d33a4ed497f64786f",
-      "size": 14548,
-      "style": "normal",
-      "weight": 100,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-ExtraLight.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansLao-ExtraLight.otf",
       "postscript": [
         "NotoSansLao-ExtraLight"
       ],
-      "sha256": "82902958edbe7960d6e0d49b225573e6d03b807fbf247ce0c0f25fa8bcb05fc5",
-      "size": 15228,
+      "sha256": "d36ce01a69f44410484b1368b819c17a792a92945f1ceea2e75aa565182d77e5",
+      "size": 13980,
       "style": "normal",
       "weight": 200
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-Light.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansLao-Light.otf",
       "postscript": [
         "NotoSansLao-Light"
       ],
-      "sha256": "55696433daa6ddadeadfc9c58d97a4364aacbc0744596af432eeabc930d0790b",
-      "size": 15016,
+      "sha256": "7940ecae4c395a1647fa782ab8f6f0e2d8d575b04f10f47df9f74cfa736e4b01",
+      "size": 13880,
       "style": "normal",
       "weight": 300
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-Medium.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansLao-Medium.otf",
       "postscript": [
         "NotoSansLao-Medium"
       ],
-      "sha256": "3b97e2c58b2157c5477cb5dc3f3e6867cddf17c6b9d8b67637fb4ae67531a541",
-      "size": 15204,
+      "sha256": "0bd36825bc408478bc459495d5a089457f9b23875c080a6951b11c339555aeaf",
+      "size": 13868,
       "style": "normal",
       "weight": 500
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-Regular.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansLao-Regular.otf",
       "postscript": [
         "NotoSansLao-Regular"
       ],
-      "sha256": "5d6e9ab48942ff3be47ec7003965fd3149a0df7953059f8889c195c6d1f84bf6",
-      "size": 14232,
+      "sha256": "3ff6394c011d668f6a8203257fe36df115d9824f91c774c67846737634197cf5",
+      "size": 13316,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-SemiBold.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansLao-SemiBold.otf",
       "postscript": [
         "NotoSansLao-SemiBold"
       ],
-      "sha256": "1dbb71abca42cb769a987e4f5806706852b772b630cd09445444439af9788fd1",
-      "size": 15324,
+      "sha256": "d8a6d0b1e05c338933aaf0a9315cb6bdead105457acb4ccd6f6c52d2086daad3",
+      "size": 14064,
       "style": "normal",
       "weight": 600
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-SemiCondensed.otf",
-      "postscript": [
-        "NotoSansLao-SemiCondensed"
-      ],
-      "sha256": "30366bea7d733e3502371b1e01fff95bc19cc8e4304d8894124cac97e73261a9",
-      "size": 15448,
-      "style": "normal",
-      "weight": 400,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-SemiCondensedBlack.otf",
-      "postscript": [
-        "NotoSansLao-SemiCondensedBlack"
-      ],
-      "sha256": "d3f008b545048d3c2ffab019e5fcab73db23cdbee3b5a516763fb224ebb8b458",
-      "size": 15580,
-      "style": "normal",
-      "weight": 900,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-SemiCondensedBold.otf",
-      "postscript": [
-        "NotoSansLao-SemiCondensedBold"
-      ],
-      "sha256": "6d36fc61ffb114a2924c219ba37ab71338e5ba21c44d1b152f3a1ce0d3f62132",
-      "size": 15736,
-      "style": "normal",
-      "weight": 700,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-SemiCondensedExtraBold.otf",
-      "postscript": [
-        "NotoSansLao-SemiCondensedExtraBold"
-      ],
-      "sha256": "d93b0cb603ccd1a974b4e0bb5839e3182f5bb927143322701501692a975c9c9e",
-      "size": 15708,
-      "style": "normal",
-      "weight": 800,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-SemiCondensedExtraLight.otf",
-      "postscript": [
-        "NotoSansLao-SemiCondensedExtraLight"
-      ],
-      "sha256": "0058f31ef49ac3ffef56c1005e52f7984ce4f317ec03e78ecef2045ba1aaa737",
-      "size": 15412,
-      "style": "normal",
-      "weight": 200,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-SemiCondensedLight.otf",
-      "postscript": [
-        "NotoSansLao-SemiCondensedLight"
-      ],
-      "sha256": "93195ba6a417f6a67d707cc297207369825dacb6e2110cc6caf3f2f2d502a64e",
-      "size": 15512,
-      "style": "normal",
-      "weight": 300,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-SemiCondensedMedium.otf",
-      "postscript": [
-        "NotoSansLao-SemiCondensedMedium"
-      ],
-      "sha256": "16b7a9b1dc2dd1e634541a9348c5dc77f6dd7b2c83c88d98bad0ee45959b0446",
-      "size": 15444,
-      "style": "normal",
-      "weight": 500,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-SemiCondensedSemiBold.otf",
-      "postscript": [
-        "NotoSansLao-SemiCondensedSemiBold"
-      ],
-      "sha256": "b19fdb55111f77e3ab1d84940588067cdcc52008c25b71b3340d03df6403e3c5",
-      "size": 15596,
-      "style": "normal",
-      "weight": 600,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-SemiCondensedThin.otf",
-      "postscript": [
-        "NotoSansLao-SemiCondensedThin"
-      ],
-      "sha256": "c341b37b92a49848de7729ebfbdc8453ce55a11af853334ae8d154a6151bf132",
-      "size": 15084,
-      "style": "normal",
-      "weight": 100,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Lao/otf/NotoSansLao/NotoSansLao-Thin.otf",
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansLao-Thin.otf",
       "postscript": [
         "NotoSansLao-Thin"
       ],
-      "sha256": "c7d1278b8c8dddd46fd752e75a88e8a08ed70c91f645c8c4355a15c7d71396b2",
-      "size": 14144,
+      "sha256": "4553154f6f8f1f86dad7518e631b0823e9793a768d9741babb2931ea70ee6d1a",
+      "size": 13336,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansLao-Black.ttf",
+      "postscript": [
+        "NotoSansLao-Black"
+      ],
+      "sha256": "cfb213026652589bedac97c7b8f469e6ca1360dd835aedd0c2fd6ac14b4c22e4",
+      "size": 17548,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansLao-Bold.ttf",
+      "postscript": [
+        "NotoSansLao-Bold"
+      ],
+      "sha256": "357b72c9376cd27df7830e362a5ca882d3a0870a2658c074e5fb494108ad8c62",
+      "size": 17468,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansLao-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansLao-ExtraBold"
+      ],
+      "sha256": "27e32aaf6d2309459a0b02b840dcc22aecb478ff7e40fcfa597f95db165bf2fc",
+      "size": 17596,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansLao-ExtraLight.ttf",
+      "postscript": [
+        "NotoSansLao-ExtraLight"
+      ],
+      "sha256": "9774ce53c5359eca33afa418a3985dcb055fddf8cd78e88692462cf6dd2c065a",
+      "size": 17760,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansLao-Light.ttf",
+      "postscript": [
+        "NotoSansLao-Light"
+      ],
+      "sha256": "b947d1379faf9ef2d42e43ff290e6ddb261875e5d3ba3d10cb354ae937cbf310",
+      "size": 17592,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansLao-Medium.ttf",
+      "postscript": [
+        "NotoSansLao-Medium"
+      ],
+      "sha256": "8a7813134a088e280aa63162a4b9b42965ed6d7da1a593241cf0a46c8e16c591",
+      "size": 17484,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansLao-Regular.ttf",
+      "postscript": [
+        "NotoSansLao-Regular"
+      ],
+      "sha256": "f2c32948fae0817180b4d08aba47a3ee6dd48c91ab505c4dfe74de4e2733316f",
+      "size": 17464,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansLao-SemiBold.ttf",
+      "postscript": [
+        "NotoSansLao-SemiBold"
+      ],
+      "sha256": "7b8f2df7eaaf98e096c30f0a45ed5b7e26328e7c72ab3d2cda80ea58e78d16c6",
+      "size": 17616,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansLao-Thin.ttf",
+      "postscript": [
+        "NotoSansLao-Thin"
+      ],
+      "sha256": "dd543dde771a8fc15df8252928153e7f3d66a764dfc7547433a924f7a8e58cdf",
+      "size": 17740,
       "style": "normal",
       "weight": 100
     },
     {
       "axes": [
         {
-          "max": 700,
-          "min": 400,
+          "max": 190,
+          "min": 26,
           "tag": "wght"
         }
       ],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
       "instances": [
         {
           "coordinates": {
-            "wght": 400
+            "wght": 26
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 39
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 58
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 90
           },
           "name": "Regular"
         },
         {
           "coordinates": {
-            "wght": 500
+            "wght": 108
           },
           "name": "Medium"
         },
         {
           "coordinates": {
-            "wght": 600
+            "wght": 128
           },
           "name": "SemiBold"
         },
         {
           "coordinates": {
-            "wght": 700
+            "wght": 151
           },
           "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 169
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wght": 190
+          },
+          "name": "Black"
         }
       ],
-      "path": "unhinted/Lao/slim-variable-ttf/NotoSansLao-VF.ttf",
+      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansLaoGX.ttf",
       "postscript": [
         "NotoSansLao-Regular"
       ],
-      "sha256": "fa65fc750bb054cf4da508801d7979b9bb01187cb1bfa2d2f2cb7e50ec2a6781",
-      "size": 29916,
+      "sha256": "59633b03647ce5241d754f233851eeb82e857a4fcbf2dbf8ee07558c431ee50c",
+      "size": 37804,
       "style": "normal",
-      "weight": 400
+      "weight": 26
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-Black.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-Black.otf",
       "postscript": [
         "NotoSansLao-Black"
       ],
-      "sha256": "fe1a8b65a5fe7fb2eb2a030795815a23a723a6eab1a8e93144c58b35ccd1c626",
-      "size": 18576,
+      "sha256": "52bc66c538a8ad384325c08582d04b403637370d943cff5d4441f93899d0737a",
+      "size": 14484,
       "style": "normal",
       "weight": 900
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-Bold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-Bold.otf",
       "postscript": [
         "NotoSansLao-Bold"
       ],
-      "sha256": "fcc8a5263539540f25f7898a17f3353f0d7de181dea3439b0b911683bdde2216",
-      "size": 18656,
+      "sha256": "621dc4fe23e1e41e6943986902ab3ae5ad239e5158861fd137a2d4967a38e86c",
+      "size": 15024,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-Condensed.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-Condensed.otf",
       "postscript": [
         "NotoSansLao-Condensed"
       ],
-      "sha256": "9e83b38819d59b7d2ce688cdef8a9ebe39dbb5dc3a4682bcd7cf6ced6d555905",
-      "size": 18764,
+      "sha256": "7d516b597a388f7335f5a12bd82f8ce3e2d3654af0727ddda1b6afce3053cb45",
+      "size": 15104,
       "style": "normal",
       "weight": 400,
       "width": 75
@@ -653,14 +358,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-CondensedBlack.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-CondensedBlack.otf",
       "postscript": [
         "NotoSansLao-CondensedBlack"
       ],
-      "sha256": "caf5d8ac9af96f9c56cdcafddbf236a594d94fda97da3073374fced0e6fe019a",
-      "size": 18532,
+      "sha256": "10e7aa9381bb17b3a010c5c57fc47200d8a2c1aa54fe59c0e0c08c52c46b2501",
+      "size": 15484,
       "style": "normal",
       "weight": 900,
       "width": 75
@@ -668,14 +372,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-CondensedBold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-CondensedBold.otf",
       "postscript": [
         "NotoSansLao-CondensedBold"
       ],
-      "sha256": "8a70bbe68ae3158c5b51e218d62f17217688a5d4794bea69639c92385e695a92",
-      "size": 18588,
+      "sha256": "77bcb103e4f325e20101ed336174437dea18443891edfaa92ddcdefd46085535",
+      "size": 15328,
       "style": "normal",
       "weight": 700,
       "width": 75
@@ -683,14 +386,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-CondensedExtraBold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-CondensedExtraBold.otf",
       "postscript": [
         "NotoSansLao-CondensedExtraBold"
       ],
-      "sha256": "733a31f05127cfb5abd94b449e58c59d56a54001d4e06cdab310915130304ad8",
-      "size": 18616,
+      "sha256": "f12ada25b28c8b21ffa60a2b56056dbab820da259f5c746f42a5eb2dc3d58c33",
+      "size": 15524,
       "style": "normal",
       "weight": 800,
       "width": 75
@@ -698,14 +400,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-CondensedExtraLight.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-CondensedExtraLight.otf",
       "postscript": [
         "NotoSansLao-CondensedExtraLight"
       ],
-      "sha256": "1b8964fb2f74ce4e8d93c271059521aff37fbf1807e7b2eaa5626833133e6dbb",
-      "size": 18980,
+      "sha256": "763a42e33aa4b0b03033706b9cce56970a010cdc27fd2abe0118851a114dd169",
+      "size": 15156,
       "style": "normal",
       "weight": 200,
       "width": 75
@@ -713,14 +414,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-CondensedLight.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-CondensedLight.otf",
       "postscript": [
         "NotoSansLao-CondensedLight"
       ],
-      "sha256": "9f6b14474d7208f99a92b7e740b44a411d4ac52b1c4f6bad970edccc6ce05cae",
-      "size": 18828,
+      "sha256": "a6aee25e6945e43baaec02ae7277c677dedf752de4df10404570f5338f83e3a0",
+      "size": 15280,
       "style": "normal",
       "weight": 300,
       "width": 75
@@ -728,14 +428,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-CondensedMedium.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-CondensedMedium.otf",
       "postscript": [
         "NotoSansLao-CondensedMedium"
       ],
-      "sha256": "f60fadd8803a9948d86dafbab4a67f7bca05b2823022241b73ea93b33f30f62b",
-      "size": 18740,
+      "sha256": "ba3dae4f3ae83b11d73fa84e5793e6dfd2f8a4f30d466936f6d81516c66fd7ec",
+      "size": 15272,
       "style": "normal",
       "weight": 500,
       "width": 75
@@ -743,14 +442,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-CondensedSemiBold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-CondensedSemiBold.otf",
       "postscript": [
         "NotoSansLao-CondensedSemiBold"
       ],
-      "sha256": "a7b5730e6c68c1704dcbb5b21267bf44f1b4b2bae0537c921e48106cda77c9e9",
-      "size": 18684,
+      "sha256": "177f71449d681adcd307733e1d507dfa9340f16e40778fd8c4a45be8bb89a26a",
+      "size": 15352,
       "style": "normal",
       "weight": 600,
       "width": 75
@@ -758,14 +456,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-CondensedThin.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-CondensedThin.otf",
       "postscript": [
         "NotoSansLao-CondensedThin"
       ],
-      "sha256": "c7d168697898de46c99db7468dada2c1dff6013fa36431aaaff5b720e861095d",
-      "size": 19020,
+      "sha256": "e750b985e6328a875dcf46af7276a226e12f152cb8ad1c2643089fc636fa6c0f",
+      "size": 14772,
       "style": "normal",
       "weight": 100,
       "width": 75
@@ -773,28 +470,26 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-ExtraBold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-ExtraBold.otf",
       "postscript": [
         "NotoSansLao-ExtraBold"
       ],
-      "sha256": "3d62c631db50fe46d27907b18d9ad336b2ca2f96a11324677d2086317a1211af",
-      "size": 18708,
+      "sha256": "9bfd6465dde1285d1fccf93eabe10beff5ffa7575a505d8b53f1cbf1e12bc16f",
+      "size": 15216,
       "style": "normal",
       "weight": 800
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-ExtraCondensed.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-ExtraCondensed.otf",
       "postscript": [
         "NotoSansLao-ExtraCondensed"
       ],
-      "sha256": "240134466341c8cb9c39c777ad12d0d35cc5542c2aabf4ac45f01810079cfb9e",
-      "size": 18700,
+      "sha256": "c4917bcaa8f5d1102afc72667577f654709bb928c15a7f258ee3ddd1f971edd3",
+      "size": 14792,
       "style": "normal",
       "weight": 400,
       "width": 62.5
@@ -802,14 +497,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-ExtraCondensedBlack.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-ExtraCondensedBlack.otf",
       "postscript": [
         "NotoSansLao-ExtraCondensedBlack"
       ],
-      "sha256": "85a99e9f25b9b8159d02b3ea1b1693c0c5c1cdd972aa25fdbaadf836a2c3d9da",
-      "size": 18568,
+      "sha256": "e716a2abe25e66bdd6b28a8e6d37e1cf937261a5e2ec2cd950bc4963824555ce",
+      "size": 14936,
       "style": "normal",
       "weight": 900,
       "width": 62.5
@@ -817,14 +511,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-ExtraCondensedBold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-ExtraCondensedBold.otf",
       "postscript": [
         "NotoSansLao-ExtraCondensedBold"
       ],
-      "sha256": "669d084cb4659aae82373fba92e7478a1bd34d1f375612e40e83e3b6161ebcf2",
-      "size": 18592,
+      "sha256": "aebddefc01f828455eee15691f69fb669d9376136a262092268a65b5ad254975",
+      "size": 15492,
       "style": "normal",
       "weight": 700,
       "width": 62.5
@@ -832,14 +525,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-ExtraCondensedExtraBold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-ExtraCondensedExtraBold.otf",
       "postscript": [
         "NotoSansLao-ExtraCondensedExtraBold"
       ],
-      "sha256": "6b4827a97fedec0593d3f6856d8a81e10fbeae90549fc0d657b3b355520379d6",
-      "size": 18612,
+      "sha256": "d51ad06490c269980ef1a8b9418e224a604cafd64ccbbe3f5a3da95d6553a96c",
+      "size": 15420,
       "style": "normal",
       "weight": 800,
       "width": 62.5
@@ -847,14 +539,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-ExtraCondensedExtraLight.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-ExtraCondensedExtraLight.otf",
       "postscript": [
         "NotoSansLao-ExtraCondensedExtraLight"
       ],
-      "sha256": "91fc29ac681aca5aa4d7a0361efe22cd489b38f79eafadca966be380ca0f89b5",
-      "size": 18908,
+      "sha256": "30ec9e14a9c83a1bf2d0568c223c565ccef7e938a77a216066df17f4a32d1829",
+      "size": 15056,
       "style": "normal",
       "weight": 200,
       "width": 62.5
@@ -862,14 +553,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-ExtraCondensedLight.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-ExtraCondensedLight.otf",
       "postscript": [
         "NotoSansLao-ExtraCondensedLight"
       ],
-      "sha256": "e0e231ee25710516b4027dc28578a9a56922a9c8fe90ef096654d8e9475c31ee",
-      "size": 18768,
+      "sha256": "ef4098f972b465a12edee82b40031a48a996b8f1dd756d88a5f79830ffd8f031",
+      "size": 15524,
       "style": "normal",
       "weight": 300,
       "width": 62.5
@@ -877,14 +567,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-ExtraCondensedMedium.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-ExtraCondensedMedium.otf",
       "postscript": [
         "NotoSansLao-ExtraCondensedMedium"
       ],
-      "sha256": "ad69e6262176ab794cb694627abdba19fafeda8c2252a98c9d4d3122fc5e85ff",
-      "size": 18736,
+      "sha256": "f0129d69869a7a9530fa3cf88b34b68ba01dead2aca6946453df9ca5e85015ec",
+      "size": 15428,
       "style": "normal",
       "weight": 500,
       "width": 62.5
@@ -892,14 +581,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-ExtraCondensedSemiBold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-ExtraCondensedSemiBold.otf",
       "postscript": [
         "NotoSansLao-ExtraCondensedSemiBold"
       ],
-      "sha256": "e3d4311658e13ff664e1663446c43dce2c71f991ba0b6a7cf3cb7dd1cd509238",
-      "size": 18684,
+      "sha256": "0d961db1a05b82cb298c046de00d56c1cf78853341438eb8596aaf74514cd31c",
+      "size": 15548,
       "style": "normal",
       "weight": 600,
       "width": 62.5
@@ -907,14 +595,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-ExtraCondensedThin.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-ExtraCondensedThin.otf",
       "postscript": [
         "NotoSansLao-ExtraCondensedThin"
       ],
-      "sha256": "8eaabb9f1e2490c7b69176960376501fe5998bcb0c5dd35e4f9aa3fa6670b729",
-      "size": 18904,
+      "sha256": "ea862b0751190f610e5fd249b39b3096a6efb8f18e53ad901a386934e111adc3",
+      "size": 14380,
       "style": "normal",
       "weight": 100,
       "width": 62.5
@@ -922,84 +609,78 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-ExtraLight.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-ExtraLight.otf",
       "postscript": [
         "NotoSansLao-ExtraLight"
       ],
-      "sha256": "55ae9467d6846646e6255c5d089f35058b3c56463ff4d36de74a9c101cfa85c8",
-      "size": 19112,
+      "sha256": "48eaee97dd2c8715dd2188d5acd6fcb14fc4cc38b3ed3f6b0df11ab0f3602961",
+      "size": 15072,
       "style": "normal",
       "weight": 200
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-Light.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-Light.otf",
       "postscript": [
         "NotoSansLao-Light"
       ],
-      "sha256": "6a136167a3ca3766fc694fe2339dfbb6a49583a10cbd85b59e8bc7b793d28d26",
-      "size": 18900,
+      "sha256": "7c2cb11d4af65a048ad5b87b62cc660b2e06d48e2ad66bc2ba6e941867330dc4",
+      "size": 14916,
       "style": "normal",
       "weight": 300
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-Medium.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-Medium.otf",
       "postscript": [
         "NotoSansLao-Medium"
       ],
-      "sha256": "f2db24f62b2bd255537dfd72b2becc08f9a145804e108ca7b44d4dba67be5433",
-      "size": 18820,
+      "sha256": "be7d2c5cde97db53e091a766cd58c7e4fa18485a635cde3a8a1df6d7f936ae69",
+      "size": 15032,
       "style": "normal",
       "weight": 500
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-Regular.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-Regular.otf",
       "postscript": [
         "NotoSansLao-Regular"
       ],
-      "sha256": "3a6c14c310974d92076c46c5d14eb1e52da285566c97ebd0b140a3ca8239d148",
-      "size": 18760,
+      "sha256": "099f241ef9363f470132580738d0396d5fc0c36b82eb5179b5dc2fa9607617ef",
+      "size": 14048,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-SemiBold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-SemiBold.otf",
       "postscript": [
         "NotoSansLao-SemiBold"
       ],
-      "sha256": "3134724a477c344abc895de5f4870d607436ca28d1d12723ae39df811f1690e6",
-      "size": 18764,
+      "sha256": "e11ccb3cf46bc734c6fff5f494cc67171e9e8efc4dae4ada795d62c62958c73f",
+      "size": 15212,
       "style": "normal",
       "weight": 600
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-SemiCondensed.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-SemiCondensed.otf",
       "postscript": [
         "NotoSansLao-SemiCondensed"
       ],
-      "sha256": "6f5b5bba6379d116b10ce5074191e0472f6d48938f2305bea5ca12ca9b9e08a4",
-      "size": 18868,
+      "sha256": "ddd0edc81537fa847b891bf48aab07680941ce6149746715684112ceba45ddfd",
+      "size": 15312,
       "style": "normal",
       "weight": 400,
       "width": 87.5
@@ -1007,14 +688,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-SemiCondensedBlack.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-SemiCondensedBlack.otf",
       "postscript": [
         "NotoSansLao-SemiCondensedBlack"
       ],
-      "sha256": "ea980d6bb9e7146f019b2479167c3410b017bc5f8128070da4360efb2df14c9f",
-      "size": 18648,
+      "sha256": "66f06569cac2d8d99f81055b11562ef40fabf4b2ed97260c0a9cd41ff2eeb732",
+      "size": 15392,
       "style": "normal",
       "weight": 900,
       "width": 87.5
@@ -1022,14 +702,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-SemiCondensedBold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-SemiCondensedBold.otf",
       "postscript": [
         "NotoSansLao-SemiCondensedBold"
       ],
-      "sha256": "3df9f5ad70beff5bd4f6f8e7ee0df18be2724151fc1f15d14d2f6eb9953e70e6",
-      "size": 18748,
+      "sha256": "753d2ca50da252a32a1421369355ced03b462cb68c65d54d7db4a8cf32d20d10",
+      "size": 15508,
       "style": "normal",
       "weight": 700,
       "width": 87.5
@@ -1037,14 +716,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-SemiCondensedExtraBold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-SemiCondensedExtraBold.otf",
       "postscript": [
         "NotoSansLao-SemiCondensedExtraBold"
       ],
-      "sha256": "26a17e20fbe9e10daf63f749b71a39c7df97f7c326c863d48eea19b5edcd606d",
-      "size": 18752,
+      "sha256": "040538b3dfdb12ab772b94545a29205119643bee08e4e916df8c23159b796b8a",
+      "size": 15548,
       "style": "normal",
       "weight": 800,
       "width": 87.5
@@ -1052,14 +730,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-SemiCondensedExtraLight.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-SemiCondensedExtraLight.otf",
       "postscript": [
         "NotoSansLao-SemiCondensedExtraLight"
       ],
-      "sha256": "4a5946139d46e95ef5a7f5e3f65dbb77c5606f2ce372f2c920ffbbc858ae53c4",
-      "size": 19112,
+      "sha256": "b55c83ec01f2a8f789d61eb7f96dcaed4a7e7746a787785994b3963fc75721c2",
+      "size": 15244,
       "style": "normal",
       "weight": 200,
       "width": 87.5
@@ -1067,14 +744,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-SemiCondensedLight.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-SemiCondensedLight.otf",
       "postscript": [
         "NotoSansLao-SemiCondensedLight"
       ],
-      "sha256": "117249c7831210944de3cf1a3f9850e254ab7c9288876a336f51b03394fafd87",
-      "size": 18984,
+      "sha256": "2f9ebae690f15bdfeff3e45f7b88f5a920381672df6d0912925bf1cc36366317",
+      "size": 15332,
       "style": "normal",
       "weight": 300,
       "width": 87.5
@@ -1082,14 +758,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-SemiCondensedMedium.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-SemiCondensedMedium.otf",
       "postscript": [
         "NotoSansLao-SemiCondensedMedium"
       ],
-      "sha256": "50b14496ce6acfd9439c3d19b7cf6d9dbbba343e06a02e06be5a2c110fde194b",
-      "size": 18872,
+      "sha256": "510de6a7cb516210a7d0e2bcf38b2eefd23667ac2d53c86fd95a93d147c566a1",
+      "size": 15268,
       "style": "normal",
       "weight": 500,
       "width": 87.5
@@ -1097,14 +772,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-SemiCondensedSemiBold.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-SemiCondensedSemiBold.otf",
       "postscript": [
         "NotoSansLao-SemiCondensedSemiBold"
       ],
-      "sha256": "302cbf01a42c287c887e1f3ad6f8ef67a3bbe3af7f44c66d1eabb384524a3337",
-      "size": 18848,
+      "sha256": "29175c9864610878556052a2fdcf2c8ea5957831f0ddf0b5ce88d7d41514dca1",
+      "size": 15404,
       "style": "normal",
       "weight": 600,
       "width": 87.5
@@ -1112,14 +786,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-SemiCondensedThin.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-SemiCondensedThin.otf",
       "postscript": [
         "NotoSansLao-SemiCondensedThin"
       ],
-      "sha256": "4eb84d0ab436372dc1b6b9063b7c945d90fc4bfa827f9089f66f4d09ff2c811c",
-      "size": 19212,
+      "sha256": "24a78015c497986d4063c9e69c07928ab1f769057068e56b8a2016a7cfb39197",
+      "size": 14960,
       "style": "normal",
       "weight": 100,
       "width": 87.5
@@ -1127,14 +800,508 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Lao/ttf/NotoSansLao/NotoSansLao-Thin.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLao/NotoSansLao-Thin.otf",
       "postscript": [
         "NotoSansLao-Thin"
       ],
-      "sha256": "f66d8334013caa99e35bab4f90aaa083b697d72219a8ec6217f7e98d378f73c0",
-      "size": 19120,
+      "sha256": "eca18102914dd98b3eedfaf7328bac551aed40d7bf7d660a02093223156f2aee",
+      "size": 13956,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-Black.ttf",
+      "postscript": [
+        "NotoSansLao-Black"
+      ],
+      "sha256": "2f8fe492394f25736e35c9e0c400836c65c64a5cb28034523eaa0711b4f7698f",
+      "size": 19024,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-Bold.ttf",
+      "postscript": [
+        "NotoSansLao-Bold"
+      ],
+      "sha256": "bbf9c404689e35ddfa983262f51089706e73e1cd6b9ce49e81e8188ddc61a5d0",
+      "size": 19100,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-Condensed.ttf",
+      "postscript": [
+        "NotoSansLao-Condensed"
+      ],
+      "sha256": "386791f60008c30926a84451a3da20da77b365b3d02e6f20f3cefcc5957b8c9e",
+      "size": 19208,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSansLao-CondensedBlack"
+      ],
+      "sha256": "8655a3b0af569c8abf4ec1a0a835b6f40ac9523ba6e13a0f457c56bad7cfb015",
+      "size": 18988,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-CondensedBold.ttf",
+      "postscript": [
+        "NotoSansLao-CondensedBold"
+      ],
+      "sha256": "1838efd706fc177327a8547bf8bff96f190710610891bff0c79b5c0e9ca93449",
+      "size": 19032,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-CondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansLao-CondensedExtraBold"
+      ],
+      "sha256": "5194276ef1f21d277e440079292a2c3bbacc894635f629bdf484334c65ad07eb",
+      "size": 19068,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-CondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansLao-CondensedExtraLight"
+      ],
+      "sha256": "5e75bfc1ae3e746ce9c9608784e1a1839069998a0daa85a6fad1b2ddd495565f",
+      "size": 19400,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-CondensedLight.ttf",
+      "postscript": [
+        "NotoSansLao-CondensedLight"
+      ],
+      "sha256": "9424b98f27bd39c11c51ae0f6fc6bb81255904a03126b3dd537bfec3d2d4b339",
+      "size": 19284,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-CondensedMedium.ttf",
+      "postscript": [
+        "NotoSansLao-CondensedMedium"
+      ],
+      "sha256": "cc9ce028d12fe35ca0dc1ec0274fa5eb2b564b42eeffa95638b16e5877bec28c",
+      "size": 19212,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-CondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansLao-CondensedSemiBold"
+      ],
+      "sha256": "5b6b0f27d1de925501dc888a61c5c82da01033d161c9fa170faefc7f3720f6e3",
+      "size": 19152,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-CondensedThin.ttf",
+      "postscript": [
+        "NotoSansLao-CondensedThin"
+      ],
+      "sha256": "eee8d82023f040ef4f108b492e1738f5a6b5d883449f7e9b32981db1949a017a",
+      "size": 19448,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansLao-ExtraBold"
+      ],
+      "sha256": "377168d9550b39272275d02ba010a157531491852e6253a560cedfc7738c8d96",
+      "size": 19152,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansLao-ExtraCondensed"
+      ],
+      "sha256": "529f970d038755a4e67ee5a5aea1ebcef176fd1d8feac6dfb4d004c1c318e784",
+      "size": 19148,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansLao-ExtraCondensedBlack"
+      ],
+      "sha256": "15350a390ac16dc9936e379a52591da5435466d501cb20b23e6aede976ff415b",
+      "size": 19016,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSansLao-ExtraCondensedBold"
+      ],
+      "sha256": "d1e8ef4c390ecee28a00b93b0708140c28d48fa80d588f707438ae0404cda6f9",
+      "size": 19024,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-ExtraCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansLao-ExtraCondensedExtraBold"
+      ],
+      "sha256": "94da3c16d88169d63dc4382e74f7925221477d165b3a918cc80117070d10ed92",
+      "size": 19068,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-ExtraCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansLao-ExtraCondensedExtraLight"
+      ],
+      "sha256": "8974f7fc0a25efda3fc00e0af03905a56b75453049e80ad28301d2cb3245d172",
+      "size": 19364,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-ExtraCondensedLight.ttf",
+      "postscript": [
+        "NotoSansLao-ExtraCondensedLight"
+      ],
+      "sha256": "6fef5cf4193961b2857c84b5d7397b3f0228183f91bf3c9c422aae5b9e130afc",
+      "size": 19208,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-ExtraCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansLao-ExtraCondensedMedium"
+      ],
+      "sha256": "8abb9d7fe300c046df0cab34ae6e9a4825e87660f622005b9a5515a34f5c20d6",
+      "size": 19212,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-ExtraCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansLao-ExtraCondensedSemiBold"
+      ],
+      "sha256": "af07f2c25d42087d7b777b66e5f43dacf15d2b7d40a4b5b6edc1b07b94671f24",
+      "size": 19140,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSansLao-ExtraCondensedThin"
+      ],
+      "sha256": "519f75508a676fb2e607c75a75736ccb66565e2fe79a091abbdeb09d7dc83cc3",
+      "size": 19356,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-ExtraLight.ttf",
+      "postscript": [
+        "NotoSansLao-ExtraLight"
+      ],
+      "sha256": "5d2d82eecfc4a82711d8e7c0b62990f6c637184126703dde2e06523fedbfe368",
+      "size": 19568,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-Light.ttf",
+      "postscript": [
+        "NotoSansLao-Light"
+      ],
+      "sha256": "e94142612068bcd254249f9b6bf9b56a7249626a57a8c25c76a0fa335fefb1ca",
+      "size": 19344,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-Medium.ttf",
+      "postscript": [
+        "NotoSansLao-Medium"
+      ],
+      "sha256": "11a02b3b4081139bfbcdce9ce99f18ddb4131336a38edefa7e2c2c183feb6da0",
+      "size": 19264,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-Regular.ttf",
+      "postscript": [
+        "NotoSansLao-Regular"
+      ],
+      "sha256": "9a1c91739e1bc021a0ec8596abe67ba36176dac88bedcc0fa6f8ea6438a19d90",
+      "size": 19212,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-SemiBold.ttf",
+      "postscript": [
+        "NotoSansLao-SemiBold"
+      ],
+      "sha256": "8a196faf61c33da5f0a327446da8e1ed440bcd37fc6cca81cfd274fdc5b4ca19",
+      "size": 19256,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSansLao-SemiCondensed"
+      ],
+      "sha256": "123457aaf2f0a358e0f3e4a78ca7dcf0ae249c4e7e9ffe83aaa567b16e09b9be",
+      "size": 19324,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-SemiCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansLao-SemiCondensedBlack"
+      ],
+      "sha256": "e5be289002cd5a1ea52ffe66c8e23bf77741a216b4b44846730c91435f6071c5",
+      "size": 19076,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-SemiCondensedBold.ttf",
+      "postscript": [
+        "NotoSansLao-SemiCondensedBold"
+      ],
+      "sha256": "75ad8c5bdb8968a416fdbf0bf69679f8db4772a4202e8e00ee01804eebba44cc",
+      "size": 19152,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-SemiCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansLao-SemiCondensedExtraBold"
+      ],
+      "sha256": "adf828be702762ae03ed1b46208fd6f50622dc68a452f41de5e26a21c39fafa6",
+      "size": 19212,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-SemiCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansLao-SemiCondensedExtraLight"
+      ],
+      "sha256": "db1f295a2eeadb3df04e04a15219377ab089731fd75bd25d0a8307da75cc358b",
+      "size": 19556,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-SemiCondensedLight.ttf",
+      "postscript": [
+        "NotoSansLao-SemiCondensedLight"
+      ],
+      "sha256": "905feedc735d45ad2c05b726d5ef0de857d90bbe393b289a18b3409b9ca5c281",
+      "size": 19428,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-SemiCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansLao-SemiCondensedMedium"
+      ],
+      "sha256": "92049cf1bef9f7ac287593801eb2e6465d9bd17a3910e9d28a723601174ee1bb",
+      "size": 19324,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-SemiCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansLao-SemiCondensedSemiBold"
+      ],
+      "sha256": "fc81b11999781bdf6ea7c1e69199cef6dea82ce53648ab5ed6b8347cda5d9c43",
+      "size": 19272,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-SemiCondensedThin.ttf",
+      "postscript": [
+        "NotoSansLao-SemiCondensedThin"
+      ],
+      "sha256": "e6d750e0c5c24fa8bed983ea2a089eefa69ed52cceb0eafc22cd91eb4ee2354b",
+      "size": 19652,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLao/NotoSansLao-Thin.ttf",
+      "postscript": [
+        "NotoSansLao-Thin"
+      ],
+      "sha256": "571643a866140ffb81cc1f0321afeafa803cc4ad6bbb023853c23bcbdf7c836e",
+      "size": 19568,
       "style": "normal",
       "weight": 100
     },
@@ -1147,16 +1314,21 @@
         },
         {
           "max": 100,
-          "min": 62.5,
+          "min": 70,
           "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,e81-e82,e84,e87-e88,e8a,e8d,e94-e97,e99-e9f,ea1-ea3,ea5,ea7,eaa-eab,ead-eb9,ebb-ebd,ec0-ec4,ec6,ec8-ecd,ed0-ed9,edc-edf,200b-200d,20ad,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
       "instances": [
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 100
           },
@@ -1164,6 +1336,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 200
           },
@@ -1171,6 +1344,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 300
           },
@@ -1178,6 +1352,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 400
           },
@@ -1185,6 +1360,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 500
           },
@@ -1192,6 +1368,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 600
           },
@@ -1199,6 +1376,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 700
           },
@@ -1206,6 +1384,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 800
           },
@@ -1213,6 +1392,7 @@
         },
         {
           "coordinates": {
+            "XXXX": 0,
             "wdth": 100,
             "wght": 900
           },
@@ -1220,200 +1400,227 @@
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 100
           },
           "name": "SemiCondensed Thin"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 200
           },
           "name": "SemiCondensed ExtraLight"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 300
           },
           "name": "SemiCondensed Light"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 400
           },
           "name": "SemiCondensed"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 500
           },
           "name": "SemiCondensed Medium"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 600
           },
           "name": "SemiCondensed SemiBold"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 700
           },
           "name": "SemiCondensed Bold"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 800
           },
           "name": "SemiCondensed ExtraBold"
         },
         {
           "coordinates": {
-            "wdth": 87.5,
+            "XXXX": 0,
+            "wdth": 89,
             "wght": 900
           },
           "name": "SemiCondensed Black"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 100
           },
           "name": "Condensed Thin"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 200
           },
           "name": "Condensed ExtraLight"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 300
           },
           "name": "Condensed Light"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 400
           },
           "name": "Condensed"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 500
           },
           "name": "Condensed Medium"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 600
           },
           "name": "Condensed SemiBold"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 700
           },
           "name": "Condensed Bold"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 800
           },
           "name": "Condensed ExtraBold"
         },
         {
           "coordinates": {
-            "wdth": 75,
+            "XXXX": 0,
+            "wdth": 79,
             "wght": 900
           },
           "name": "Condensed Black"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 100
           },
           "name": "ExtraCondensed Thin"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 200
           },
           "name": "ExtraCondensed ExtraLight"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 300
           },
           "name": "ExtraCondensed Light"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 400
           },
           "name": "ExtraCondensed"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 500
           },
           "name": "ExtraCondensed Medium"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 600
           },
           "name": "ExtraCondensed SemiBold"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 700
           },
           "name": "ExtraCondensed Bold"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 800
           },
           "name": "ExtraCondensed ExtraBold"
         },
         {
           "coordinates": {
-            "wdth": 62.5,
+            "XXXX": 0,
+            "wdth": 70,
             "wght": 900
           },
           "name": "ExtraCondensed Black"
         }
       ],
-      "path": "unhinted/Lao/variable-ttf/NotoSansLao-VF.ttf",
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansLao-VF.ttf",
       "postscript": [
         "NotoSansLao-Regular"
       ],
-      "sha256": "946d00a4474543c3c86d9a3b17f96d8def25035863ecfc5214aa2b3962c20e09",
-      "size": 66820,
+      "sha256": "d7189b05e98e0998240ca1a81a8d5f057e628b2daa6d460a87c7a90804f01e9c",
+      "size": 72376,
       "style": "normal",
       "weight": 400
     }
@@ -1422,8 +1629,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -1445,11 +1652,11 @@
   "schema": 1,
   "slug": "noto-sans-lao",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.03 uh"
+  "version": "0.900"
 }

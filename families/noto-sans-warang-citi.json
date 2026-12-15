@@ -2,33 +2,33 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design Team",
+  "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
+  "designer": "Mangu Purty",
   "family": "Noto Sans Warang Citi",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,200c-200d,118a0-118f2,118ff",
+      "cmap": "20,27,a0,200c-200d,118a0-118f2,118ff",
       "fstype": 0,
-      "path": "unhinted/WarangCiti/otf/NotoSansWarangCiti/NotoSansWarangCiti-Regular.otf",
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansWarangCiti-Regular.otf",
       "postscript": [
-        "NotoSansWarangCiti-Regular"
+        "Noto Sans Warang Citi-Regular"
       ],
-      "sha256": "293ac2d863939a551e528c442af54887da2d54172044a48f17d45892c293e730",
-      "size": 20532,
+      "sha256": "3ba0ebd754bbe92cc1060f6809ba748a6efa81e0dfe35f86bee444b286a92f23",
+      "size": 23452,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20,a0,200c-200d,118a0-118f2,118ff",
+      "cmap": "20,27,a0,200c-200d,118a0-118f2,118ff",
       "fstype": 0,
-      "path": "unhinted/WarangCiti/ttf/NotoSansWarangCiti/NotoSansWarangCiti-Regular.ttf",
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansWarangCiti-Regular.ttf",
       "postscript": [
-        "NotoSansWarangCiti-Regular"
+        "Noto Sans Warang Citi-Regular"
       ],
-      "sha256": "a3abdeddf1b79d6aca593d0daa15a6191fa6fc320935b7da0e1a08a5222f0e3d",
-      "size": 25828,
+      "sha256": "596c7ca3df97e346919fcc2440e58004c377e72b527a9f976eeb13e1d7e90b75",
+      "size": 25264,
       "style": "normal",
       "weight": 400
     }
@@ -37,8 +37,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -60,11 +60,11 @@
   "schema": 1,
   "slug": "noto-sans-warang-citi",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-notosanswarangciti",
+    "commit": "3b4211225c2db76491cb63cec5447fdf85dc671e",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/NotoSansWarangCiti"
   },
-  "version": "2.000"
+  "version": "3.000"
 }

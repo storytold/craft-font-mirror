@@ -2,48 +2,72 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Batak",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,feff",
+      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
       "fstype": 0,
-      "path": "unhinted/Batak/font-v1x-ttf/NotoSansBatak-Regular.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansBatak/NotoSansBatak-Regular.otf",
       "postscript": [
-        "NotoSansBatak"
+        "NotoSansBatak-Regular"
       ],
-      "sha256": "536462a433183ea120090ce8acae20c0f6ca6970c9b65444e053fa04f454e4b4",
-      "size": 12808,
+      "sha256": "dfc4aa78c63567661b595303ad9f9210a9e915733e8a637ef1c9b65738ced5c0",
+      "size": 11184,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Batak/otf/NotoSansBatak/NotoSansBatak-Regular.otf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansBatak/NotoSansBatak-Regular.ttf",
       "postscript": [
         "NotoSansBatak-Regular"
       ],
-      "sha256": "49a2bbb0a3cbe61a9a47ab657c1617b7b731d87fd7287831308fcf6c7ce2ae20",
-      "size": 11108,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/Batak/ttf/NotoSansBatak/NotoSansBatak-Regular.ttf",
-      "postscript": [
-        "NotoSansBatak-Regular"
-      ],
-      "sha256": "9d49a7fb9f31182510f230ccac0fe9d5b1edfbfc8099b516470559db70e1210e",
+      "sha256": "b0aa735eda9328fe9de6fd5dc7e14e0bac1637a2816c7790367e5ab4a0676f8a",
       "size": 15080,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansBatak-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansBatak-Regular"
+      ],
+      "sha256": "31fc7e9410a8f27daf22975f814b061aed1ff932ad72df4a24a4c7d6b2a0f754",
+      "size": 15784,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -75,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-batak",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.05 uh"
+  "version": "2.000"
 }

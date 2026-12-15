@@ -2,48 +2,72 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Sundanese",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,1b80-1bbf,1cc0-1cc7,feff",
+      "cmap": "0,d,20,2d,a0,1b80-1bbf,1cc0-1cc7,200b-200d,2010,25cc",
       "fstype": 0,
-      "path": "unhinted/Sundanese/font-v1x-ttf/NotoSansSundanese-Regular.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansSundanese/NotoSansSundanese-Regular.otf",
       "postscript": [
-        "NotoSansSundanese"
+        "NotoSansSundanese-Regular"
       ],
-      "sha256": "49b9abe77405d6313bc0549142e4e3fb2273508fd9c87cdb7eb4902c874ddcbb",
-      "size": 11144,
+      "sha256": "49dcb92ae5df97bcc0690e32dbd6c9e4cfe5286c5440a2e09637bf37e98dcb0d",
+      "size": 9416,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,2d,a0,1b80-1bbf,1cc0-1cc7,200b-200d,2010,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Sundanese/otf/NotoSansSundanese/NotoSansSundanese-Regular.otf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansSundanese/NotoSansSundanese-Regular.ttf",
       "postscript": [
         "NotoSansSundanese-Regular"
       ],
-      "sha256": "630119e90b52d186a5df296396619f8f59722d57eb4d8ab0b653079befbc6e29",
-      "size": 9332,
+      "sha256": "88a6d0fab4d4f83707b1723819df025a1a7d968fa2f00b2f82b62c22d87ebebd",
+      "size": 11444,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [],
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
       "cmap": "0,d,20,2d,a0,1b80-1bbf,1cc0-1cc7,200b-200d,2010,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Sundanese/ttf/NotoSansSundanese/NotoSansSundanese-Regular.ttf",
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansSundanese-Regular-VF.ttf",
       "postscript": [
         "NotoSansSundanese-Regular"
       ],
-      "sha256": "eb8d10d3b6fab3110a510bf2040f4785ed7ac46dbfc527c601ecf8ef2b534b3b",
-      "size": 11468,
+      "sha256": "0d9c1b0e77a1e3268fe8faf8b0dc993e6c716e2427b4eee571a6bc444705ccd8",
+      "size": 12132,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -75,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-sundanese",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.05 uh"
+  "version": "1.900"
 }

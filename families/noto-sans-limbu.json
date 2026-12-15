@@ -2,48 +2,72 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Limbu",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,964-965,1900-191c,1920-192b,1930-193b,1940,1944-194f,feff",
+      "cmap": "0,d,20,a0,965,1900-191e,1920-192b,1930-193b,1940,1944-194f,200b-200d,25cc",
       "fstype": 0,
-      "path": "unhinted/Limbu/font-v1x-ttf/NotoSansLimbu-Regular.ttf",
+      "path": "from-pipeline/unhinted/otf/NotoSansLimbu/NotoSansLimbu-Regular.otf",
       "postscript": [
-        "NotoSansLimbu"
+        "NotoSansLimbu-Regular"
       ],
-      "sha256": "3618549f819830214c0f256ef7cf751cb7c237f62fc0b6eaea13d3ef0e79a671",
-      "size": 11820,
+      "sha256": "5bce5ce29b17d715330b9bc6a63b7280190c15fffd53126e540e91255cd72e56",
+      "size": 10140,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,965,1900-191e,1920-192b,1930-193b,1940,1944-194f,200b-200d,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Limbu/otf/NotoSansLimbu/NotoSansLimbu-Regular.otf",
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLimbu/NotoSansLimbu-Regular.ttf",
       "postscript": [
         "NotoSansLimbu-Regular"
       ],
-      "sha256": "1fa79fcdb1473b4a462bb223759ef399c33645387309eaf0bfef1cd5b12008c2",
-      "size": 10040,
+      "sha256": "882f7c9bfe9c80de91a265839d7f9fc948437ba89c6020ce0b34e292db38b4b2",
+      "size": 12840,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [],
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
       "cmap": "0,d,20,a0,965,1900-191e,1920-192b,1930-193b,1940,1944-194f,200b-200d,25cc",
-      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/Limbu/ttf/NotoSansLimbu/NotoSansLimbu-Regular.ttf",
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansLimbu-Regular-VF.ttf",
       "postscript": [
         "NotoSansLimbu-Regular"
       ],
-      "sha256": "dd941725108eafbf8753a4a7700b6e3394b2e3ea594286436cf615c28ed366a5",
-      "size": 12844,
+      "sha256": "f0ef655b0f4b944806a216b339f708b7973c6bb2c9f7d06127e255de5614ee59",
+      "size": 13552,
       "style": "normal",
       "weight": 400
     }
@@ -52,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -62,7 +86,7 @@
     "spdx": "OFL-1.1"
   },
   "notice_files": [],
-  "primary_script": "Deva",
+  "primary_script": "Latn",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
@@ -75,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-limbu",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
   },
-  "version": "1.05 uh"
+  "version": "1.900"
 }
