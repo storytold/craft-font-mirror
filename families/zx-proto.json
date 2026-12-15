@@ -102,13 +102,11 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "fonts/ZxProto/ZxProto-Bold.otf: fsType 8; fonts/ZxProto/ZxProto-Bold.ttf: fsType 8; fonts/ZxProto/ZxProto-Italic.otf: fsType 8; fonts/ZxProto/ZxProto-Italic.ttf: fsType 8; fonts/ZxProto/ZxProto-Regular.otf: fsType 8; fonts/ZxProto/ZxProto-Regular.ttf: fsType 8",
     "reasons": [
-      "fstype",
-      "name-table-license-missing"
+      "name-table-license-absent"
     ],
-    "rules": 1,
-    "state": "review"
+    "rules": 2,
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "zx-proto",

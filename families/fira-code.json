@@ -142,28 +142,37 @@
     }
   ],
   "license": {
-    "agree": false,
-    "file": null,
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "1d41e10031ab125302780a05ec4c91d218e47db0c7e37cf315cce5e608cdc25c",
+      "size": 4389,
+      "source": "repository at tag"
+    },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
       "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": null
+    "spdx": "OFL-1.1"
   },
-  "notice_files": [],
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS",
+      "sha256": "bce848bf648020ae5c7cbcafe938d796e318afed3945ea009c3300bb08911220",
+      "size": 374,
+      "source": "repository at tag"
+    }
+  ],
   "primary_script": "Latn",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "ttf/FiraCode-Bold.ttf: name table says OFL-1.1 (ID 13/14), licence file says nothing; ttf/FiraCode-Light.ttf: name table says OFL-1.1 (ID 13/14), licence file says nothing; ttf/FiraCode-Medium.ttf: name table says OFL-1.1 (ID 13/14), licence file says nothing; ttf/FiraCode-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says nothing; ttf/FiraCode-Retina.ttf: name table says OFL-1.1 (ID 13/14), licence file says nothing; ttf/FiraCode-SemiBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says nothing; variable_ttf/FiraCode-VF.ttf: name table says OFL-1.1 (ID 13/14), licence file says nothing",
-    "reasons": [
-      "no-license-file",
-      "license-mismatch"
-    ],
-    "rules": 1,
-    "state": "rejected"
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "fira-code",

@@ -162,7 +162,7 @@
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
       "path": "LICENSE.txt",
       "sha256": "c6b0b6376b9aa4290f1d4841f3fb12fae229710b3834fc9a77207d3f5ed9381a",
@@ -181,12 +181,9 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "fonts/Halibut-CondensedRegular.otf: fsType 8; fonts/Halibut-CondensedThin.otf: fsType 8; fonts/Halibut-ExpandedRegular.otf: fsType 8; fonts/Halibut-ExpandedThin.otf: fsType 8; fonts/Halibut-Regular.otf: fsType 8; fonts/Halibut-Thin.otf: fsType 8; fonts/HalibutVF.ttf: fsType 8",
-    "reasons": [
-      "fstype"
-    ],
-    "rules": 1,
-    "state": "review"
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "halibut",
