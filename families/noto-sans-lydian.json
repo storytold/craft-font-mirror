@@ -3,19 +3,47 @@
     "SANS_SERIF"
   ],
   "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Lydian",
   "files": [
     {
       "axes": [],
       "cmap": "0,d,20,a0,feff,10920-10939,1093f",
-      "fstype": 8,
-      "path": "Noto/Noto Sans Lydian/TTF/NotoSansLydian-Regular.ttf",
+      "fstype": 0,
+      "path": "unhinted/Lydian/font-v1x-ttf/NotoSansLydian-Regular.ttf",
       "postscript": [
         "NotoSansLydian"
       ],
-      "sha256": "02eb67239148fca4a54bff0a29895b19e2c8b55f42d8b8be75cb5636467c128a",
-      "size": 3972,
+      "sha256": "7e2cc09db954487bac4658813261b00abf2e1aa3c0a2c9b1bf64e69c7b963640",
+      "size": 4268,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10920-10939,1093f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Lydian/otf/NotoSansLydian/NotoSansLydian-Regular.otf",
+      "postscript": [
+        "NotoSansLydian-Regular"
+      ],
+      "sha256": "94d6d031a17a760a146801bc602a6ec8686768fc0b96c3e0228892c4e7928c73",
+      "size": 4088,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10920-10939,1093f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Lydian/ttf/NotoSansLydian/NotoSansLydian-Regular.ttf",
+      "postscript": [
+        "NotoSansLydian-Regular"
+      ],
+      "sha256": "d544b9eb3a3b9a6aa43ecbbc06a26e0117fb8b26edb233e46d4f7c4423a9c2c9",
+      "size": 4500,
       "style": "normal",
       "weight": 400
     }
@@ -23,15 +51,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -47,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-lydian",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.01"
+  "version": "1.03 uh"
 }

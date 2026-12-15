@@ -2,33 +2,1320 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
+  "designer": "Jelle Bosma - Monotype Design Team",
   "family": "Noto Sans Devanagari",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,af,d7,f7,2bc,900-97f,1cd0-1cf6,200b-200d,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a839,a8e0-a8fb,feff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
       "fstype": 0,
-      "path": "Noto/Noto Sans Devanagari/TTF/NotoSansDevanagari-Bold.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-Black.otf",
+      "postscript": [
+        "NotoSansDevanagari-Black"
+      ],
+      "sha256": "f2473578eeecc80a5e0c028f61f0ce2d3e879c0adb324e7ddc5b2d520a0113e8",
+      "size": 116660,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-Bold.otf",
       "postscript": [
         "NotoSansDevanagari-Bold"
       ],
-      "sha256": "9e1a8fc53f57f535e24d4c80cb487e666ad0fef6580709fc03792e6df1d2e741",
-      "size": 207016,
+      "sha256": "824e774ad1f62f5432622e63777b03d9245372f36737db67c6d644454bcd9161",
+      "size": 118180,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,af,d7,f7,2bc,900-97f,1cd0-1cf6,200b-200d,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a839,a8e0-a8fb,feff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
       "fstype": 0,
-      "path": "Noto/Noto Sans Devanagari/TTF/NotoSansDevanagari-Regular.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-Condensed.otf",
       "postscript": [
-        "NotoSansDevanagari"
+        "NotoSansDevanagari-Condensed"
       ],
-      "sha256": "7649b122fe3231a4f5bd9320cc3d2aab8076dbe61720edd8536576046be37bec",
-      "size": 209752,
+      "sha256": "ab64a16bf6e452adcf590ea094ec44e6094a8752618aa627776e60b33b1c6bbc",
+      "size": 121404,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-CondensedBlack.otf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedBlack"
+      ],
+      "sha256": "92bb871c093a92731ee55281717a632f54739245c5f8d2684d50ba33e2121f19",
+      "size": 123976,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-CondensedBold.otf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedBold"
+      ],
+      "sha256": "a20bf7fbc556d704bd90cd3edb0a16f351f5dbce29e2e9576a83c5aa6d52f290",
+      "size": 126092,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-CondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedExtraBold"
+      ],
+      "sha256": "9f40034cc1f71d67722bc88fc847cb680d584820f58a799d905c24318ba86caa",
+      "size": 126500,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-CondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedExtraLight"
+      ],
+      "sha256": "e1ccf5c2ad0b0e39924bf4c15da0761c85b3e6ba43567985ba7c342779323113",
+      "size": 122768,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-CondensedLight.otf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedLight"
+      ],
+      "sha256": "f6ab46d51309afc2c6b337bb66b4b31f1104ecd18e80985cd9ec68b9d2d914ae",
+      "size": 123096,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-CondensedMedium.otf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedMedium"
+      ],
+      "sha256": "2ce8500ee5ddd0f6c7ffddd27762e73d470adb5de10ffd15337734018505966e",
+      "size": 123348,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-CondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedSemiBold"
+      ],
+      "sha256": "ec082239de1ef1241b40902e618e9bceab157fc931d672d2ef4ff35db8cab3ec",
+      "size": 125660,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-CondensedThin.otf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedThin"
+      ],
+      "sha256": "7f5291032aced7c2afd2b0a28962e5bcda1366c9d9d62434f82e05d045dc9930",
+      "size": 119168,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-ExtraBold.otf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraBold"
+      ],
+      "sha256": "c31f926f8fb18a07fb78e286ad3f17a6bb5271008dfe57d972927e9945062a21",
+      "size": 126016,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensed.otf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensed"
+      ],
+      "sha256": "dfedaeaec1e6de7f6af02da83b6ac905bce86b74df9443f5c912f8f49f175864",
+      "size": 112780,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedBlack.otf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedBlack"
+      ],
+      "sha256": "12c4929614a51291b77b2e7bc13440caee32fb0e1a6ffc66a748d6c7d9e87918",
+      "size": 115344,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedBold.otf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedBold"
+      ],
+      "sha256": "056693d19a969b8392fd912f9eff13f9db4b3c1fcf8b368506e19a4290512e99",
+      "size": 119200,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedExtraBold"
+      ],
+      "sha256": "b2ea738a48849d1a0e700d55a47043ab533e17d3c1ab10c9f6c54ac188863d8d",
+      "size": 125856,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedExtraLight"
+      ],
+      "sha256": "32f9af78c6a2afb5f472b38f064c69cd9ee598170bbcf207e37d80b45db2378d",
+      "size": 120920,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedLight.otf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedLight"
+      ],
+      "sha256": "3925ff439a3903a637efaa142b4adacfc72b6d2c50ec85568e301be948d184fc",
+      "size": 117912,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedMedium.otf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedMedium"
+      ],
+      "sha256": "0646d03b043adc7f1b247777ed61d7dca2ec8d3d59bc87690e35b4e56a136fa8",
+      "size": 122464,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedSemiBold"
+      ],
+      "sha256": "ca24add678c6898c95ee990f43e166412a77bf6dd361455127078b1fbe6b2970",
+      "size": 124920,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedThin.otf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedThin"
+      ],
+      "sha256": "d36459e2cd4d6d5cc76028f8b76f7f7767e19d046b22cf371204ea5bc476a928",
+      "size": 111648,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-ExtraLight.otf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraLight"
+      ],
+      "sha256": "d776d4fc054bb74594ab255e05013fd94d29c4561f02e7d834a0fd70d132f57f",
+      "size": 122428,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-Light.otf",
+      "postscript": [
+        "NotoSansDevanagari-Light"
+      ],
+      "sha256": "54eee1d52356fc1c25b46d70851c68d6a1f2c0e437e43c59f4faaf566e0dad4c",
+      "size": 119908,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-Medium.otf",
+      "postscript": [
+        "NotoSansDevanagari-Medium"
+      ],
+      "sha256": "07dda63f7665c65d9b7878236fca500cfaaabf857c7d50e0c614df3610c4e638",
+      "size": 122664,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-Regular.otf",
+      "postscript": [
+        "NotoSansDevanagari-Regular"
+      ],
+      "sha256": "16eaeef4c029d26ba2e8f05ddd8dd4cedba66cd67315c386edba0fa70f943e9c",
+      "size": 114812,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-SemiBold.otf",
+      "postscript": [
+        "NotoSansDevanagari-SemiBold"
+      ],
+      "sha256": "fcc89ff68e04eba00edb8fec324aba2af2311aa382137ec0ba7b3ecc1ad405da",
+      "size": 124428,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensed.otf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensed"
+      ],
+      "sha256": "924e8861e5cd6840c29e70a61468a27cbb19f6f50cc2dba5dd6894663cf2fa8c",
+      "size": 121868,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedBlack.otf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedBlack"
+      ],
+      "sha256": "2565f256c0c5fce762b6f173f987f93c276ee43c36ccf1bd470d9d05754359c1",
+      "size": 124272,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedBold.otf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedBold"
+      ],
+      "sha256": "b7dea2583b9c27d5f582b26ee4c3cbde8e051b73613fddaa6e7306f56d62f20f",
+      "size": 125600,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedExtraBold"
+      ],
+      "sha256": "a755acec18f343895a222194a922ada676cf4b2b3a39b38eaf29d19427bf3a7c",
+      "size": 127144,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedExtraLight"
+      ],
+      "sha256": "c098e41f3444a4b28074e94e8477e00a0e6bc72054039a7001cdb88133079c9d",
+      "size": 123096,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedLight.otf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedLight"
+      ],
+      "sha256": "4d706d7cfa27750222109abffb8db456c15525ca995e7775ba8bda23e8f3a74e",
+      "size": 123660,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedMedium.otf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedMedium"
+      ],
+      "sha256": "704ca55c33518ce05a03c180bdcfdf45861227505a9d36048ae403e28ff2853d",
+      "size": 124112,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedSemiBold"
+      ],
+      "sha256": "7361e13c3dcf29e286f844006c2ce6aaf181fb2f44d59fc369ce4a83b73a8cfe",
+      "size": 125576,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedThin.otf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedThin"
+      ],
+      "sha256": "8b1d5c1aabe366a1571073ef081bf71d2f1536c2c85ad20afcbd1fd08522fc3b",
+      "size": 119492,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/otf/NotoSansDevanagari/NotoSansDevanagari-Thin.otf",
+      "postscript": [
+        "NotoSansDevanagari-Thin"
+      ],
+      "sha256": "58ec339b73761866da7297538e820a252c32298e684451345f61dcb8537ef67d",
+      "size": 112672,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "unhinted/Devanagari/slim-variable-ttf/NotoSansDevanagari-VF.ttf",
+      "postscript": [
+        "NotoSansDevanagari-Regular"
+      ],
+      "sha256": "4d3dc977b444667bc8c5af0193d963f95ca86629a117f02e02bfb86495a928fe",
+      "size": 253156,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-Black.ttf",
+      "postscript": [
+        "NotoSansDevanagari-Black"
+      ],
+      "sha256": "1f5ea8064255c792c32ba800ddf730a48905225c526a7ea555b20a11ba9b71e9",
+      "size": 163952,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-Bold.ttf",
+      "postscript": [
+        "NotoSansDevanagari-Bold"
+      ],
+      "sha256": "c72dbc622c2649f8e4876bc29b321848a6e1f1c2c8f1d32c47bba6b3ceee8c57",
+      "size": 166236,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-Condensed.ttf",
+      "postscript": [
+        "NotoSansDevanagari-Condensed"
+      ],
+      "sha256": "3f33f52f31189cf2de8729178839add408766e9af5693320b4765d9023d3dd36",
+      "size": 163612,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedBlack"
+      ],
+      "sha256": "6e21c25c2059bca918ebe37f89ece7340e34970cd84cabfd03564f5d9b637a7f",
+      "size": 162552,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-CondensedBold.ttf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedBold"
+      ],
+      "sha256": "1514710f1e558860c8a9ab9925e7789b870adc2ac7eda461240bff2aec355a7f",
+      "size": 163872,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-CondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedExtraBold"
+      ],
+      "sha256": "cebd54746d6751c6d9b741d85c4d17f417b4f2c576c039ab032bc66b42be6871",
+      "size": 163232,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-CondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedExtraLight"
+      ],
+      "sha256": "f14be35b62b29f3a8dbda05a098932a86ea4e6c47299265ba9c94072cdc1d498",
+      "size": 165028,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-CondensedLight.ttf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedLight"
+      ],
+      "sha256": "b8dd1b58feafe3bf8e277c9f5129d5a8f2f7ebf281036b00697968fa5fe8588c",
+      "size": 164336,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-CondensedMedium.ttf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedMedium"
+      ],
+      "sha256": "1663fcb6326c52fdd980a7b4967a2b4d5fbe02d9c31d6aa5a45d04e6ce5794c7",
+      "size": 163064,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-CondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedSemiBold"
+      ],
+      "sha256": "b4dce82ee15a88ab0a0e0a6051e56efde555bf1880d65aeb2015fa79de987981",
+      "size": 164472,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-CondensedThin.ttf",
+      "postscript": [
+        "NotoSansDevanagari-CondensedThin"
+      ],
+      "sha256": "18c75f4921c0646c9e017bbeba806d503582f095897c19c55fbcb65d39a44cab",
+      "size": 165584,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraBold"
+      ],
+      "sha256": "f61ee4c6274a1f9bd05416eba1c0afae251eefb5acac41ad4f563a0a0c6fa0c0",
+      "size": 165704,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensed"
+      ],
+      "sha256": "95b3bd8106b1da7562ab46b7e38bc2582700cb99a07de0400bb6442672816f5b",
+      "size": 163436,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedBlack"
+      ],
+      "sha256": "5ea4307497645a63ccacb4be3cf001e9e9aa53b5ad29f09d7c02e3d6da31a8ea",
+      "size": 162232,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedBold"
+      ],
+      "sha256": "3d58034b1afae42c7e5ababd7dcd106f9473a8c3e23e9e67ec31f79e1ba195eb",
+      "size": 163484,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedExtraBold"
+      ],
+      "sha256": "5ea07bf62be26aea9da493b630a83685a40def90483118302e42a1756a041330",
+      "size": 163388,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedExtraLight"
+      ],
+      "sha256": "b8b956530ff601a7d8ca100a7b164cbdb75b454510f44534a2a9449cae963a6b",
+      "size": 164116,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedLight.ttf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedLight"
+      ],
+      "sha256": "6f831ccbddbdf7ae42cbbb7db61e9dda108841c1d11834a6dbcc9dc738193460",
+      "size": 163504,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedMedium"
+      ],
+      "sha256": "499c4c416309be6c2cef5b9a283f431667120de7464af5cc0668cc002cd17a57",
+      "size": 162788,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedSemiBold"
+      ],
+      "sha256": "4ef1ab50a67aa3b84a98793a527efab672366c8315c4249569e5f71b292a6992",
+      "size": 164224,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraCondensedThin"
+      ],
+      "sha256": "e5b9e4583648c3881536a76dc827cbe1a71c2a26310b80eb22730b8815c6a3ec",
+      "size": 165224,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-ExtraLight.ttf",
+      "postscript": [
+        "NotoSansDevanagari-ExtraLight"
+      ],
+      "sha256": "91362bd6ea1b0f7571fa0fb751213f089e2bd12ee778b9e752b02c1a512a1054",
+      "size": 167332,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-Light.ttf",
+      "postscript": [
+        "NotoSansDevanagari-Light"
+      ],
+      "sha256": "b286e9e0d70249d50b6238231b7ba733be09032db8c74acbf084e68f0da77eff",
+      "size": 166696,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-Medium.ttf",
+      "postscript": [
+        "NotoSansDevanagari-Medium"
+      ],
+      "sha256": "984ff75be346de3a2e8b7128c4f71214bc8d414f9cd557902305944b231c84d7",
+      "size": 164988,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-Regular.ttf",
+      "postscript": [
+        "NotoSansDevanagari-Regular"
+      ],
+      "sha256": "c6aee411c286329b1dcc16f0d6f9bc84436040324ec68315bff3c9fbefdb6b92",
+      "size": 165424,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-SemiBold.ttf",
+      "postscript": [
+        "NotoSansDevanagari-SemiBold"
+      ],
+      "sha256": "1805ac9bfa514b23ce64e8b5ede9ebe4778fda0332870e96a8908fb9e0f99faf",
+      "size": 166428,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensed"
+      ],
+      "sha256": "412825d2556db88b15eef376be58e2bbca7e0e9475d6f75eff1262c45e7fa0ef",
+      "size": 164880,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedBlack"
+      ],
+      "sha256": "43b34fed3ad575a58d5d0f5f6f4dcb6251dded6a9cc7a3d74884d8845aa812d8",
+      "size": 162760,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedBold.ttf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedBold"
+      ],
+      "sha256": "7e27b5e99a1540ba83b168137727255e50786fbd7b5ed570af0a673619185005",
+      "size": 165004,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedExtraBold"
+      ],
+      "sha256": "143a3e68abfb6d985200edd665fb3e3effe4ceeebffb055f6f58fb145f0d585f",
+      "size": 164120,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedExtraLight"
+      ],
+      "sha256": "8a1bf50b18db1a9eacc3666973d84bc5a372a91003b5b21b630f7a7c748bacea",
+      "size": 166064,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedLight.ttf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedLight"
+      ],
+      "sha256": "64609d27650495f098d02919ef392cad8258e0272c7a7a8f0f590d08328946df",
+      "size": 165412,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedMedium"
+      ],
+      "sha256": "a703a2638b55dd1145927c8474f30d52f8075689d0576738b3e8cec6b4165173",
+      "size": 164160,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedSemiBold"
+      ],
+      "sha256": "f434afd22d8d53c86f3cbb9b49f2de069935939f209cf450dc8fb8d3c290a50c",
+      "size": 165244,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-SemiCondensedThin.ttf",
+      "postscript": [
+        "NotoSansDevanagari-SemiCondensedThin"
+      ],
+      "sha256": "2c6347b46ea416b738452dd24bc07df5159cb0e30d7bbb7ba6a30fb92e7937dd",
+      "size": 166392,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "path": "unhinted/Devanagari/ttf/NotoSansDevanagari/NotoSansDevanagari-Thin.ttf",
+      "postscript": [
+        "NotoSansDevanagari-Thin"
+      ],
+      "sha256": "c52b8427c17f856ee25312233a4810a5e8f5214c60b9b4b91a0f6ebae3396bb7",
+      "size": 167808,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 70,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 100
+          },
+          "name": "SemiCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 200
+          },
+          "name": "SemiCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 300
+          },
+          "name": "SemiCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 400
+          },
+          "name": "SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 500
+          },
+          "name": "SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 600
+          },
+          "name": "SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 700
+          },
+          "name": "SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 800
+          },
+          "name": "SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 900
+          },
+          "name": "SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 400
+          },
+          "name": "Condensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 100
+          },
+          "name": "ExtraCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 200
+          },
+          "name": "ExtraCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 300
+          },
+          "name": "ExtraCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 400
+          },
+          "name": "ExtraCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 500
+          },
+          "name": "ExtraCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 600
+          },
+          "name": "ExtraCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 700
+          },
+          "name": "ExtraCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 800
+          },
+          "name": "ExtraCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 900
+          },
+          "name": "ExtraCondensed Black"
+        }
+      ],
+      "path": "unhinted/Devanagari/variable-ttf/NotoSansDevanagari-VF.ttf",
+      "postscript": [
+        "NotoSansDevanagari-Regular"
+      ],
+      "sha256": "3c7caf74444cb7b9d51ae5af2ed1a2c0a56d7d14beba0105a85385a0bfa82d05",
+      "size": 728284,
       "style": "normal",
       "weight": 400
     }
@@ -36,15 +1323,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Deva",
@@ -60,11 +1347,11 @@
   "schema": 1,
   "slug": "noto-sans-devanagari",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.05"
+  "version": "2.000"
 }

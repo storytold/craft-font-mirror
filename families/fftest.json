@@ -1,0 +1,99 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) FontFreeze test",
+  "designer": "FontFreeze test generator",
+  "family": "FFTest",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "TEST"
+        }
+      ],
+      "cmap": "20,2e,30-31,4f,51,61,66-67,69,6c,6f,a0,1f600",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "TEST": 0,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "TEST": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "TEST": 0,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "TEST": 100,
+            "wght": 400
+          },
+          "name": "Tested"
+        }
+      ],
+      "path": "test/fonts/FFTest-Var.ttf",
+      "postscript": [
+        "FFTestVar-Regular"
+      ],
+      "sha256": "694db4b3d7ab686c7cbd62a086699515cf8316e012b02b0caf9d74fa9ad8c68e",
+      "size": 10672,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.md",
+      "sha256": "8f812fb9939a95fc9cbba7313af4e1ec706b4356df2af325526ff4709b9ae5c3",
+      "size": 1087
+    },
+    "name_table": {
+      "id13": "MIT License",
+      "id14": "https://opensource.org/licenses/MIT"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "test/fonts/FFTest-Var.ttf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "fftest",
+  "upstream": {
+    "allowlist": "mutsuntsai-fontfreeze",
+    "commit": "44778f5b9bd7d8afba7a2adc78346555d398453e",
+    "kind": "git",
+    "tag": "2.0.1",
+    "url": "https://github.com/MuTsunTsai/fontfreeze"
+  },
+  "version": "1.000"
+}

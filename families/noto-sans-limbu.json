@@ -2,58 +2,33 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Limbu",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,965,1900-191e,1920-192b,1930-193b,1940,1944-194f,200b-200d,25cc",
+      "cmap": "0,d,20,a0,964-965,1900-191c,1920-192b,1930-193b,1940,1944-194f,feff",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansLimbu/NotoSansLimbu-Regular.ttf",
+      "path": "unhinted/Limbu/font-v1x-ttf/NotoSansLimbu-Regular.ttf",
       "postscript": [
-        "NotoSansLimbu-Regular"
+        "NotoSansLimbu"
       ],
-      "sha256": "db9ec745b6dd3abc6d8815d5158b30f11e335c11322a27286210020d68a9dc1f",
-      "size": 12844,
+      "sha256": "3618549f819830214c0f256ef7cf751cb7c237f62fc0b6eaea13d3ef0e79a671",
+      "size": 11820,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,965,1900-191e,1920-192b,1930-193b,1940,1944-194f,200b-200d,25cc",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansLimbu/NotoSansLimbu-Regular.ttf",
+      "path": "unhinted/Limbu/otf/NotoSansLimbu/NotoSansLimbu-Regular.otf",
       "postscript": [
         "NotoSansLimbu-Regular"
       ],
-      "sha256": "9a59d9f50b4e5687a64e696fd6e3e4e33ab93103ad2f30ef545f94ce9eca0ab7",
-      "size": 12844,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,965,1900-191e,1920-192b,1930-193b,1940,1944-194f,200b-200d,25cc",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansLimbu/NotoSansLimbu-Regular.ttf",
-      "postscript": [
-        "NotoSansLimbu-Regular"
-      ],
-      "sha256": "0a9dcd9e9cc8341c4f74c7ff6d5468d36a6a3343e84723acf3f9b99d81e8de06",
-      "size": 12868,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,965,1900-191e,1920-192b,1930-193b,1940,1944-194f,200b-200d,25cc",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansLimbu/NotoSansLimbu-Regular.otf",
-      "postscript": [
-        "NotoSansLimbu-Regular"
-      ],
-      "sha256": "54a74820fdd7f89861284faa1280db82ea500edcfabe55fd5273526cd9a9d481",
+      "sha256": "1fa79fcdb1473b4a462bb223759ef399c33645387309eaf0bfef1cd5b12008c2",
       "size": 10040,
       "style": "normal",
       "weight": 400
@@ -61,12 +36,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,965,1900-191e,1920-192b,1930-193b,1940,1944-194f,200b-200d,25cc",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansLimbu/NotoSansLimbu-Regular.ttf",
+      "path": "unhinted/Limbu/ttf/NotoSansLimbu/NotoSansLimbu-Regular.ttf",
       "postscript": [
         "NotoSansLimbu-Regular"
       ],
-      "sha256": "81a04399f83848bdf6c94ceffd4ddf255903156f83a5d5d05c3bb18e0344498e",
+      "sha256": "dd941725108eafbf8753a4a7700b6e3394b2e3ea594286436cf615c28ed366a5",
       "size": 12844,
       "style": "normal",
       "weight": 400
@@ -76,8 +52,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -86,7 +62,7 @@
     "spdx": "OFL-1.1"
   },
   "notice_files": [],
-  "primary_script": "Latn",
+  "primary_script": "Deva",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
@@ -99,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-limbu",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000"
+  "version": "1.05 uh"
 }

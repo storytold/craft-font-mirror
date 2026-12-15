@@ -10,50 +10,11 @@
       "axes": [],
       "cmap": "0,d,20,3a,a0,2026,205d,10980-109b7,109bc-109cf,109d2-109ff",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansMeroitic/NotoSansMeroitic-Regular.ttf",
+      "path": "unhinted/Meroitic/otf/NotoSansMeroitic/NotoSansMeroitic-Regular.otf",
       "postscript": [
         "NotoSansMeroitic-Regular"
       ],
-      "sha256": "dab00e8783d81b3187f167c63150378a9f3717e1d110b23c5523ee74ac6fa9ea",
-      "size": 33644,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,3a,a0,2026,205d,10980-109b7,109bc-109cf,109d2-109ff",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansMeroitic/NotoSansMeroitic-Regular.ttf",
-      "postscript": [
-        "NotoSansMeroitic-Regular"
-      ],
-      "sha256": "b3158127a35076b87deac06b13a29df6c397fb2d2562f5d40f7e47a389b43be1",
-      "size": 33644,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,3a,a0,2026,205d,10980-109b7,109bc-109cf,109d2-109ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansMeroitic/NotoSansMeroitic-Regular.ttf",
-      "postscript": [
-        "NotoSansMeroitic-Regular"
-      ],
-      "sha256": "7da6148d37b7db34b03c2b1620e1b00ff113a90f9a49c448560bc0f2d3398588",
-      "size": 33668,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,3a,a0,2026,205d,10980-109b7,109bc-109cf,109d2-109ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansMeroitic/NotoSansMeroitic-Regular.otf",
-      "postscript": [
-        "NotoSansMeroitic-Regular"
-      ],
-      "sha256": "560fd625471ecba372b21561e4b356cd8bf3ba4f0d4ffd6a1b3b626f1f664184",
+      "sha256": "65d2f17039d8d4611152b0911b87b21af46ace995f33b176b2bbe064fed175d1",
       "size": 19960,
       "style": "normal",
       "weight": 400
@@ -62,11 +23,11 @@
       "axes": [],
       "cmap": "0,d,20,3a,a0,2026,205d,10980-109b7,109bc-109cf,109d2-109ff",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansMeroitic/NotoSansMeroitic-Regular.ttf",
+      "path": "unhinted/Meroitic/ttf/NotoSansMeroitic/NotoSansMeroitic-Regular.ttf",
       "postscript": [
         "NotoSansMeroitic-Regular"
       ],
-      "sha256": "b12c608fa27e5b1e5938b9742ae189053c25f7ba7f8d3779d17ddf6d2eff7f10",
+      "sha256": "7d1887262e7d46ea6746c41f8713456cbebe5012e6dd4c09745a7bd876be208d",
       "size": 33644,
       "style": "normal",
       "weight": 400
@@ -76,8 +37,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +60,11 @@
   "schema": 1,
   "slug": "noto-sans-meroitic",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
   "version": "2.000"
 }

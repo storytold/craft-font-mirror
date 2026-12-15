@@ -2,58 +2,33 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Rejang",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,200b-200d,25cc,a930-a953,a95f",
+      "cmap": "0,d,20,a0,a930-a953,a95f,feff",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansRejang/NotoSansRejang-Regular.ttf",
+      "path": "unhinted/Rejang/font-v1x-ttf/NotoSansRejang-Regular.ttf",
       "postscript": [
-        "NotoSansRejang-Regular"
+        "NotoSansRejang"
       ],
-      "sha256": "779dc207c692c35a2f20794904b7e0f02295e595c1412c1765803159744400d2",
-      "size": 7552,
+      "sha256": "da1402c04235ce347c4fa7ea72bf8ed9dd730bf95d206a4cf9e6d1a3f685b896",
+      "size": 6876,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,200b-200d,25cc,a930-a953,a95f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansRejang/NotoSansRejang-Regular.ttf",
+      "path": "unhinted/Rejang/otf/NotoSansRejang/NotoSansRejang-Regular.otf",
       "postscript": [
         "NotoSansRejang-Regular"
       ],
-      "sha256": "17e75ff673998ff60fe177c7c3205a2bff54c18b33f69c54221cfd4b007ff5d8",
-      "size": 7552,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,200b-200d,25cc,a930-a953,a95f",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansRejang/NotoSansRejang-Regular.ttf",
-      "postscript": [
-        "NotoSansRejang-Regular"
-      ],
-      "sha256": "e8c71059d72b2bfa24d4f7db2c3462bcc1bb15a90c8d456074c3b5e6e3332163",
-      "size": 7576,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,200b-200d,25cc,a930-a953,a95f",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansRejang/NotoSansRejang-Regular.otf",
-      "postscript": [
-        "NotoSansRejang-Regular"
-      ],
-      "sha256": "cb0925b64ca3cb14b70278865108e67c26090cc4067f24736d1a88eb473baea9",
+      "sha256": "b4a6e5c6ba2688406c8841c680e956ecddb65952c19eb3f338a883fc9dcf0b6a",
       "size": 6488,
       "style": "normal",
       "weight": 400
@@ -61,12 +36,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,200b-200d,25cc,a930-a953,a95f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansRejang/NotoSansRejang-Regular.ttf",
+      "path": "unhinted/Rejang/ttf/NotoSansRejang/NotoSansRejang-Regular.ttf",
       "postscript": [
         "NotoSansRejang-Regular"
       ],
-      "sha256": "4cc4b1162e9e67372a67ee9932638f26987c3f999f8546c3052212b99e750e43",
+      "sha256": "500f73dadf5e9a004aeba3ca11dadb7b68b31136eb2694f783ff25e6f32659f9",
       "size": 7552,
       "style": "normal",
       "weight": 400
@@ -76,8 +52,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-rejang",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000"
+  "version": "1.05 uh"
 }

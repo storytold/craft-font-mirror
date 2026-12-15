@@ -2,20 +2,48 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Imperial Aramaic",
   "files": [
     {
       "axes": [],
       "cmap": "0,d,20,a0,feff,10840-10855,10857-1085f",
-      "fstype": 8,
-      "path": "Noto/Noto Sans Imperial Aramaic/TTF/NotoSansImperialAramaic-Regular.ttf",
+      "fstype": 0,
+      "path": "unhinted/ImperialAramaic/font-v1x-ttf/NotoSansImperialAramaic-Regular.ttf",
       "postscript": [
         "NotoSansImperialAramaic"
       ],
-      "sha256": "c982065da75a128a1c519e7faa9a0b7a637e44aef04cd9f555bfefe6a9bad99d",
-      "size": 5328,
+      "sha256": "29b20cc724a54a9ad0def2c0bb99ab85ca9caccc66465752f799aab0f763bf2c",
+      "size": 5632,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10840-10855,10857-1085f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/ImperialAramaic/otf/NotoSansImperialAramaic/NotoSansImperialAramaic-Regular.otf",
+      "postscript": [
+        "NotoSansImperialAramaic-Regular"
+      ],
+      "sha256": "b6641a636d68d76f7171cfba4a4aeecf99d0952ee2196c81d3b09c6537ca5afe",
+      "size": 5436,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10840-10855,10857-1085f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/ImperialAramaic/ttf/NotoSansImperialAramaic/NotoSansImperialAramaic-Regular.ttf",
+      "postscript": [
+        "NotoSansImperialAramaic-Regular"
+      ],
+      "sha256": "60e26c6715191f93c96df7d1a380c4cef5666ab313dfa620f213dc74bb585987",
+      "size": 6408,
       "style": "normal",
       "weight": 400
     }
@@ -23,15 +51,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -47,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-imperial-aramaic",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.01"
+  "version": "1.03 uh"
 }

@@ -1,6 +1,6 @@
 {
   "categories": [],
-  "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
   "designer": "Ek Type",
   "family": "Noto Sans Gunjala Gondi",
   "files": [
@@ -8,54 +8,25 @@
       "axes": [],
       "cmap": "0,d,20-21,25,27-2f,3a,3c-3f,d7,f7,200c-200d,2018-2019,201c-201d,2026,2212,25cc,11d60-11d65,11d67-11d68,11d6a-11d8e,11d90-11d91,11d93-11d98,11da0-11da9",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansGunjalaGondi/NotoSansGunjalaGondi-Regular.ttf",
+      "path": "unhinted/GunjalaGondi/otf/NotoSansGunjalaGondi/NotoSansGunjalaGondi-Regular.otf",
       "postscript": [
         "NotoSansGunjalaGondi-Regular"
       ],
-      "sha256": "c0e6ee2d306e2a951657b3aefc5135f5b68a773cbbd1a5f6fd076ecc43b21e98",
-      "size": 62564,
+      "sha256": "80090bb49877745557254ede11dcb76be7e622f268187caf77239cc5ee9bf211",
+      "size": 32336,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20-21,25,27-2f,3a,3c-3f,a0,d7,f7,200c-200d,2018-2019,201c-201d,2026,2212,25cc,11d60-11d65,11d67-11d68,11d6a-11d8e,11d90-11d91,11d93-11d98,11da0-11da9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "cmap": "0,d,20-21,25,27-2f,3a,3c-3f,d7,f7,200c-200d,2018-2019,201c-201d,2026,2212,25cc,11d60-11d65,11d67-11d68,11d6a-11d8e,11d90-11d91,11d93-11d98,11da0-11da9",
       "fstype": 0,
-      "path": "hinted/ttf/NotoSansGunjalaGondi/NotoSansGunjalaGondi-Regular.ttf",
+      "path": "unhinted/GunjalaGondi/ttf/NotoSansGunjalaGondi/NotoSansGunjalaGondi-Regular.ttf",
       "postscript": [
         "NotoSansGunjalaGondi-Regular"
       ],
-      "sha256": "3152837f40966db22272aeaef1dc5f8f9c62a055e74296f03c80301aadd88663",
-      "size": 62592,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,25,27-2f,3a,3c-3f,a0,d7,f7,200c-200d,2018-2019,201c-201d,2026,2212,25cc,11d60-11d65,11d67-11d68,11d6a-11d8e,11d90-11d91,11d93-11d98,11da0-11da9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansGunjalaGondi/NotoSansGunjalaGondi-Regular.otf",
-      "postscript": [
-        "NotoSansGunjalaGondi-Regular"
-      ],
-      "sha256": "c754e9dd7d9542d7cf8caeb227fb1448840fa9abd1448c29a6c4624a3f1196d8",
-      "size": 32372,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-21,25,27-2f,3a,3c-3f,a0,d7,f7,200c-200d,2018-2019,201c-201d,2026,2212,25cc,11d60-11d65,11d67-11d68,11d6a-11d8e,11d90-11d91,11d93-11d98,11da0-11da9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansGunjalaGondi/NotoSansGunjalaGondi-Regular.ttf",
-      "postscript": [
-        "NotoSansGunjalaGondi-Regular"
-      ],
-      "sha256": "2ba659ade72e21dbe2c98bbdcc0949810c055f381ccb03f5c6781da6939cec50",
-      "size": 62568,
+      "sha256": "c49fb91280ac859364c5091581c3a13900c62b2e3cd9800ee96bb68632e93ff1",
+      "size": 62528,
       "style": "normal",
       "weight": 400
     }
@@ -64,8 +35,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -87,11 +58,11 @@
   "schema": 1,
   "slug": "noto-sans-gunjala-gondi",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
   "version": "1.001"
 }

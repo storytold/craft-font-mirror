@@ -1,0 +1,71 @@
+{
+  "categories": [],
+  "copyright": "2025 Dr Anirban Mitra",
+  "designer": "Dr Anirban Mitra",
+  "family": "VLove",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "LOVE"
+        }
+      ],
+      "cmap": "20-22,27,2c-2e,3a-3b,3f,41-5a,61-7a,1f493",
+      "fstype": 4,
+      "path": "fonts/variable/V-Love-Colr.ttf",
+      "postscript": [
+        "VLove-default"
+      ],
+      "sha256": "efa5153aba84ee542d2eb34ad0fe9e63d8473065e4a772646dc20a23afdb50c2",
+      "size": 24008,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/OFL.txt",
+      "sha256": "a884937c38b4c9306ac29f5e9614fcd48a77895ffcfe2c72ceb030a0fdc0737c",
+      "size": 4404
+    },
+    "name_table": {
+      "id13": "This font is released under SIL Open Font Licence Version 1.1. The Licence is available ith a FAQ at https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "e195124c62eac725a100f5ef646feb505f3c474a38b7859af7364de810f35c53",
+      "size": 46
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/variable/V-Love-Colr.ttf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "vlove",
+  "upstream": {
+    "allowlist": "mitradranirban-v-love",
+    "commit": "bb2dbb88daaf518ec8844daa64da6d13ad411259",
+    "kind": "git",
+    "tag": "v2.000",
+    "url": "https://github.com/mitradranirban/v-love"
+  },
+  "version": "2.0"
+}

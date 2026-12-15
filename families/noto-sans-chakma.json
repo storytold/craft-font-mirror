@@ -10,50 +10,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansChakma/NotoSansChakma-Regular.ttf",
+      "path": "unhinted/Chakma/otf/NotoSansChakma/NotoSansChakma-Regular.otf",
       "postscript": [
         "NotoSansChakma-Regular"
       ],
-      "sha256": "6995fd34042acd200aefcf9b354ecb36b0921a471a7625c49666b9077e857f10",
-      "size": 59472,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansChakma/NotoSansChakma-Regular.ttf",
-      "postscript": [
-        "NotoSansChakma-Regular"
-      ],
-      "sha256": "0f77c3051b3c5a7e0ec891ebe2262fae32a80e070298d21691961e290c3778bf",
-      "size": 41528,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansChakma/NotoSansChakma-Regular.ttf",
-      "postscript": [
-        "NotoSansChakma-Regular"
-      ],
-      "sha256": "d2dfc4fcf762d88431a03b67d8c1890c57dbf1f730be9302c406a2542abbc43f",
-      "size": 59496,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansChakma/NotoSansChakma-Regular.otf",
-      "postscript": [
-        "NotoSansChakma-Regular"
-      ],
-      "sha256": "8a7ceb35ff3b17f46028c90758d1f68f9d00c0eaae737336fb5c722e21a9bc3f",
+      "sha256": "eb18418bcc336055f064294c9e5adaf871231c020fdda56fd82e5f7a76579a87",
       "size": 29488,
       "style": "normal",
       "weight": 400
@@ -62,11 +23,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansChakma/NotoSansChakma-Regular.ttf",
+      "path": "unhinted/Chakma/ttf/NotoSansChakma/NotoSansChakma-Regular.ttf",
       "postscript": [
         "NotoSansChakma-Regular"
       ],
-      "sha256": "e0813cf8be5615fd2bd6ccba132a2e4b694e4c18f16a2d3df53365c789a1b8ea",
+      "sha256": "1a59dd902595c802c5cd9b415f9787ccc6fda5e0b4088ef1a3bed41042bd0e2e",
       "size": 41528,
       "style": "normal",
       "weight": 400
@@ -76,8 +37,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +60,11 @@
   "schema": 1,
   "slug": "noto-sans-chakma",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.001; ttfautohint (v1.8.2)"
+  "version": "2.001"
 }

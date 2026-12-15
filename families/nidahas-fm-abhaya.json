@@ -1,0 +1,84 @@
+{
+  "categories": [],
+  "copyright": "(c) 1997 Pushpananda Ekanayake(http://isiwara.lk), 2013 Path Nirvana(http://pathnirvana.org/), 2014 mooniak(mooniak.com). All Rights Reserved.",
+  "designer": "Pushpananda Ekanayake(isiwara.lk)",
+  "family": "Nidahas FM Abhaya",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "2e,30-39,41-5a,61-7a,aa,b2-b3,b9-ba,bc-be,c0-d6,d8-f6,f8-107,10c-113,116-11b,11e-11f,122-123,12a-12b,12e-131,136-137,139-13e,141-148,14c-14d,150-15b,15e-165,16a-16b,16e-173,178-17e,218-21b,2044,fb01-fb02",
+      "fstype": 8,
+      "path": "documentation/development/23-06-2015/Abhaya-Latin-Regular-80.otf",
+      "postscript": [
+        "NidahasFMAbhaya-Regular"
+      ],
+      "sha256": "07e87e4b4208582ae8d29fb29da6b1994c3543e5887dd4c54b9e6c285d16a120",
+      "size": 9956,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2e,30-39,41-5a,61-7a,aa,b2-b3,b9-ba,bc-be,c0-d6,d8-f6,f8-107,10c-113,116-11b,11e-11f,122-123,12a-12b,12e-131,136-137,139-13e,141-148,14c-14d,150-15b,15e-165,16a-16b,16e-173,178-17e,218-21b,2044,fb01-fb02",
+      "fstype": 8,
+      "path": "documentation/development/23-06-2015/Abhaya-Latin-Regular-85.otf",
+      "postscript": [
+        "NidahasFMAbhaya-Regular"
+      ],
+      "sha256": "2e376c2288b9d6e6411c24669245c11207b75fdd07b25c458197329aea89e932",
+      "size": 9948,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "6532c44b2899af1b91d37e3fe14d16f149a3c16237a5aa10ea3453487d2bb845",
+      "size": 4398
+    },
+    "name_table": {
+      "id13": "Licensed under OFL",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "1352c9d8ddf293b81007f35a154b7d2cf9d98bd67656c5ce2c56e2e5f43153c2",
+      "size": 424
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "18d99966329a25dc5611fadedeb93ae33001a7500e9c5c7833449696c01ed960",
+      "size": 1969
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "documentation/development/23-06-2015/Abhaya-Latin-Regular-80.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1; documentation/development/23-06-2015/Abhaya-Latin-Regular-85.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "nidahas-fm-abhaya",
+  "upstream": {
+    "allowlist": "mooniak-abhaya-libre-font",
+    "commit": "a9fa387959d1bd700eae99ff59a8833a373b24aa",
+    "kind": "git",
+    "tag": "v2.000",
+    "url": "https://github.com/mooniak/abhaya-libre-font"
+  },
+  "version": "1.000;PS 000.041;hotconv 1.0.70;makeotf.lib2.5.58329"
+}

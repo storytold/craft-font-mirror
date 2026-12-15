@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "Agfa Division of Bayer Corporation. Digital data is the property of Agfa Division. Copyright © 1995. All rights reserved.",
+  "designer": "",
+  "family": "Boxed In",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,23-26,28-2a,2d,2f-39,3f-5a,5e-5f,61-7a",
+      "fstype": 6,
+      "path": "tests/file/fonts/invalid_cmap.ttf",
+      "postscript": [
+        "BoxedIn"
+      ],
+      "sha256": "777580e4b6d5bd05c4864b0fd70b4905fb3e58ebcbb45501a4143d7a74749c78",
+      "size": 18268,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c52909fe68bc2de7fd30fe08a87c2ff1a855556697f62dcad809065e8785aa38",
+      "size": 1065
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tests/file/fonts/invalid_cmap.ttf: fsType 6",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "boxed-in",
+  "upstream": {
+    "allowlist": "moi15moi-fontcollector",
+    "commit": "54e515a0c6210803466ace8c9ad70ef5cb34e8f5",
+    "kind": "git",
+    "tag": "4.0.4",
+    "url": "https://github.com/moi15moi/FontCollector"
+  },
+  "version": "1.0"
+}

@@ -2,58 +2,33 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Saurashtra",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,200b-200d,25cc,a880-a8c5,a8ce-a8d9",
+      "cmap": "0,d,20,a0,200c-200d,25cc,a880-a8c4,a8ce-a8d9,feff",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansSaurashtra/NotoSansSaurashtra-Regular.ttf",
+      "path": "unhinted/Saurashtra/font-v1x-ttf/NotoSansSaurashtra-Regular.ttf",
       "postscript": [
-        "NotoSansSaurashtra-Regular"
+        "NotoSansSaurashtra"
       ],
-      "sha256": "929d22587f9abf9d2e3c425911014410ae0b42f585f2d3ecd2d53ddc82a3c5f4",
-      "size": 35192,
+      "sha256": "65522082f6bd5d32e4e9e91a33181b30fd11822a16b522e5351092ceda4ba5cc",
+      "size": 19684,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,200b-200d,25cc,a880-a8c5,a8ce-a8d9",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansSaurashtra/NotoSansSaurashtra-Regular.ttf",
+      "path": "unhinted/Saurashtra/otf/NotoSansSaurashtra/NotoSansSaurashtra-Regular.otf",
       "postscript": [
         "NotoSansSaurashtra-Regular"
       ],
-      "sha256": "2efae4aab6b04ca60dcdfea7166177d11298c5491f11c0864fa3424985341bf4",
-      "size": 19724,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,200b-200d,25cc,a880-a8c5,a8ce-a8d9",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansSaurashtra/NotoSansSaurashtra-Regular.ttf",
-      "postscript": [
-        "NotoSansSaurashtra-Regular"
-      ],
-      "sha256": "4732a2f4327623d00d272050a471117ddcb3a39bbbe3d60c209e4325e5079d3a",
-      "size": 35216,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,200b-200d,25cc,a880-a8c5,a8ce-a8d9",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansSaurashtra/NotoSansSaurashtra-Regular.otf",
-      "postscript": [
-        "NotoSansSaurashtra-Regular"
-      ],
-      "sha256": "7427531becdd1ad5ab22e888845d79f547c4dfdb0bd012436036d923abfbbfbc",
+      "sha256": "24aa68a0f4b9eb12a33000b095d69b7564791f00175e120c9d342b57d01b12ae",
       "size": 16020,
       "style": "normal",
       "weight": 400
@@ -61,12 +36,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,200b-200d,25cc,a880-a8c5,a8ce-a8d9",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansSaurashtra/NotoSansSaurashtra-Regular.ttf",
+      "path": "unhinted/Saurashtra/ttf/NotoSansSaurashtra/NotoSansSaurashtra-Regular.ttf",
       "postscript": [
         "NotoSansSaurashtra-Regular"
       ],
-      "sha256": "11170dfde63478c8ad6a0eb0423b71146dfdf88be332e3d9a4cb8e79f57c5521",
+      "sha256": "ba76b3b1fef25378139c44482211cb7eb2f93a11e2b4b584a80e85fefd8b3a68",
       "size": 19724,
       "style": "normal",
       "weight": 400
@@ -76,8 +52,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-saurashtra",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000; ttfautohint (v1.8.2)"
+  "version": "1.04 uh"
 }

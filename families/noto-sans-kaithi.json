@@ -3,19 +3,47 @@
     "SANS_SERIF"
   ],
   "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Kaithi",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,30-39,a0,feff,11080-110c1",
-      "fstype": 8,
-      "path": "Noto/Noto Sans Kaithi/TTF/NotoSansKaithi-Regular.ttf",
+      "cmap": "0,d,20,30-39,a0,966-96f,a830-a839,feff,11080-110c1",
+      "fstype": 0,
+      "path": "unhinted/Kaithi/font-v1x-ttf/NotoSansKaithi-Regular.ttf",
       "postscript": [
         "NotoSansKaithi"
       ],
-      "sha256": "75f4dcef0c52e7b85110699373801a1bab42dec73ab871ba212947176d477ddf",
-      "size": 58944,
+      "sha256": "046e55d29d0be018eca3ee8626ffb0542c23107c2033c104f991407737e39f56",
+      "size": 62524,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,966-96f,200b-200d,2010,25cc,a830-a839,11080-110c1,110cd",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Kaithi/otf/NotoSansKaithi/NotoSansKaithi-Regular.otf",
+      "postscript": [
+        "NotoSansKaithi-Regular"
+      ],
+      "sha256": "5488365411994732d0e277d0b18ac4e530f7c8b9ba984c5c44a8c7fb09585ed2",
+      "size": 39756,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,966-96f,200b-200d,2010,25cc,a830-a839,11080-110c1,110cd",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Kaithi/ttf/NotoSansKaithi/NotoSansKaithi-Regular.ttf",
+      "postscript": [
+        "NotoSansKaithi-Regular"
+      ],
+      "sha256": "5b5aa637f9da4353c156cadc0a2092164ed4bc24d041bbc3360cdb5b728ab0af",
+      "size": 64956,
       "style": "normal",
       "weight": 400
     }
@@ -23,18 +51,18 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
-  "primary_script": "Latn",
+  "primary_script": "Deva",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
@@ -47,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-kaithi",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.00"
+  "version": "1.05 uh"
 }

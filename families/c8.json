@@ -1,0 +1,69 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright (c) 2023, 8030",
+  "designer": "",
+  "family": "c8",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "4e16,4e7e,4e9c",
+      "fstype": 0,
+      "path": "ttf/color/dev/OpentypeSvgKitE/c8.ttf",
+      "postscript": [
+        "c8"
+      ],
+      "sha256": "d74c32244b91490b4be77b26148c625ab41fe8aeddc23c99d09511d0899cb142",
+      "size": 2604,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "4e16,4e7e,4e9c",
+      "fstype": 0,
+      "path": "ttf/color/dev/OpentypeSvgKitF/c8.ttf",
+      "postscript": [
+        "c8"
+      ],
+      "sha256": "8c11d9734ca701c716289eb8bec7262107fffc152aa9930d3145a75b584ce1b2",
+      "size": 1652,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "ttf/color/LICENSE_OFL.txt",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Hani",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "c8",
+  "upstream": {
+    "allowlist": "mikanixonable-igyoumincho",
+    "commit": "c368a7d4df394e3ade3675d439f3f09888705e74",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Mikanixonable/IgyouMincho"
+  },
+  "version": "1.0"
+}

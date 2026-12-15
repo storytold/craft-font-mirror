@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "PENBOX",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,a,d,20-21,23-24,27-29,2b-39,3f-5a,61-7a,a0,ad,c0-c5,c7-cf,d1-d6,d8-dd,e0-e5,e7-ef,f1-f6,f8-fd,ff,178,2018-2019,fb00",
+      "fstype": 0,
+      "path": "tests/file/fonts/PENBOX.otf",
+      "postscript": [
+        "PENBOXRegular"
+      ],
+      "sha256": "91437f5160e95283bb4296ce6100c530e6ae9cc1ab069222192e34ef0a55e14b",
+      "size": 35232,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c52909fe68bc2de7fd30fe08a87c2ff1a855556697f62dcad809065e8785aa38",
+      "size": 1065
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "penbox",
+  "upstream": {
+    "allowlist": "moi15moi-fontcollector",
+    "commit": "54e515a0c6210803466ace8c9ad70ef5cb34e8f5",
+    "kind": "git",
+    "tag": "4.0.4",
+    "url": "https://github.com/moi15moi/FontCollector"
+  },
+  "version": "1.003;Fontself Maker 3.3.0"
+}

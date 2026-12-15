@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 1994 Appligraph  Ltd for Hellenic Characters design and kerning. All rights reserved.",
+  "designer": "",
+  "family": "AG_Matura_C",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "f020-f07e,f0a1-f0ac,f0ae,f0b0-f0b6,f0b8-f0ff,f152-f153,f160,f178,f181,f188,f18f,f193-f1d9,f243-f244,f247-f249,f24b-f24c,f24f-f253,f256,f264,f2de-f2e1",
+      "fstype": 2,
+      "path": "tests/file/fonts/font_cmap_encoding_0.ttf",
+      "postscript": [
+        "AGMaturaC"
+      ],
+      "sha256": "ee1e905aee8b192523f95bbf8d526cc89ee2eef642c86104a5a840033c8ff28b",
+      "size": 98004,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c52909fe68bc2de7fd30fe08a87c2ff1a855556697f62dcad809065e8785aa38",
+      "size": 1065
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tests/file/fonts/font_cmap_encoding_0.ttf: fsType 2 (restricted licence embedding)",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "ag-matura-c",
+  "upstream": {
+    "allowlist": "moi15moi-fontcollector",
+    "commit": "54e515a0c6210803466ace8c9ad70ef5cb34e8f5",
+    "kind": "git",
+    "tag": "4.0.4",
+    "url": "https://github.com/moi15moi/FontCollector"
+  },
+  "version": "Macromedia Fontographer 4.1 9/6/1997"
+}

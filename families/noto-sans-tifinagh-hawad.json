@@ -8,24 +8,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
       "fstype": 0,
-      "path": "hinted/ttf/NotoSansTifinagh/NotoSansTifinaghHawad-Regular.ttf",
+      "path": "unhinted/Tifinagh/otf/NotoSansTifinagh/NotoSansTifinaghHawad-Regular.otf",
       "postscript": [
         "NotoSansTifinaghHawad-Regular"
       ],
-      "sha256": "1a13a8a9ea373504a3b270c1e363e938052b27652de155ffe5295795d1f9cc2b",
-      "size": 39672,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansTifinagh/NotoSansTifinaghHawad-Regular.otf",
-      "postscript": [
-        "NotoSansTifinaghHawad-Regular"
-      ],
-      "sha256": "7c363bc72a79498ade5bcaa4d8cb5a17ee0279f251add1f1a9f9cb084d3f73f1",
+      "sha256": "14dc244546bf81e00703e4f06e082dd9b84b70d2c5293ee6bbe879c4510c400d",
       "size": 24496,
       "style": "normal",
       "weight": 400
@@ -34,11 +21,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansTifinagh/NotoSansTifinaghHawad-Regular.ttf",
+      "path": "unhinted/Tifinagh/ttf/NotoSansTifinagh/NotoSansTifinaghHawad-Regular.ttf",
       "postscript": [
         "NotoSansTifinaghHawad-Regular"
       ],
-      "sha256": "3726f01dd14c10f3b9abe96ac8c962e448c1eccbedfc609908e01e6e2cc67f09",
+      "sha256": "b135d2c84626dbc2be9a5980ed40f58ae117dc5df3ede055ad08c9adfb43cfd4",
       "size": 27912,
       "style": "normal",
       "weight": 400
@@ -48,8 +35,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -71,11 +58,11 @@
   "schema": 1,
   "slug": "noto-sans-tifinagh-hawad",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.002; ttfautohint (v1.8.2)"
+  "version": "2.002"
 }

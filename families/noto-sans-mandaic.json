@@ -3,19 +3,47 @@
     "SANS_SERIF"
   ],
   "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Mandaic",
   "files": [
     {
       "axes": [],
       "cmap": "0,d,20,a0,640,840-85b,85e,feff",
-      "fstype": 8,
-      "path": "Noto/Noto Sans Mandaic/TTF/NotoSansMandaic-Regular.ttf",
+      "fstype": 0,
+      "path": "unhinted/Mandaic/font-v1x-ttf/NotoSansMandaic-Regular.ttf",
       "postscript": [
         "NotoSansMandaic"
       ],
-      "sha256": "6b6c3a7cc6095d0d5764c9f6dbc66f7d7f3b3add83414828f4dfa4c89fa2f86c",
-      "size": 15300,
+      "sha256": "f2fb404c8c997168f1f474792590fe0111e2747cc3258fd966bcb66e00ecb1c5",
+      "size": 15328,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
+      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Mandaic/otf/NotoSansMandaic/NotoSansMandaic-Regular.otf",
+      "postscript": [
+        "NotoSansMandaic-Regular"
+      ],
+      "sha256": "3c0fe036773d074b6482002d9a63a59f44d246c11063c66ac4cd69095af2e447",
+      "size": 13160,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
+      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Mandaic/ttf/NotoSansMandaic/NotoSansMandaic-Regular.ttf",
+      "postscript": [
+        "NotoSansMandaic-Regular"
+      ],
+      "sha256": "5bdbffa174039ce0493730952d162bff5f1c617b21134729b1e7a38d84dd9872",
+      "size": 18884,
       "style": "normal",
       "weight": 400
     }
@@ -23,15 +51,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -47,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-mandaic",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.00"
+  "version": "1.02 uh"
 }

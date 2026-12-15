@@ -2,126 +2,48 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Cypriot",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
+      "cmap": "0,d,20,a0,feff,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansCypriot/NotoSansCypriot-Regular.ttf",
+      "path": "unhinted/Cypriot/font-v1x-ttf/NotoSansCypriot-Regular.ttf",
       "postscript": [
-        "NotoSansCypriot-Regular"
+        "NotoSansCypriot"
       ],
-      "sha256": "256b976cc75d54e78e9fa5b62fe2b322e6c64247d7b65c3d852785dd482a8920",
-      "size": 14964,
+      "sha256": "99c7369fd729dede1dbffe28a57a94f282efe8e96567ecbc39dba50b99ac5fef",
+      "size": 7980,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansCypriot/NotoSansCypriot-Regular.ttf",
+      "path": "unhinted/Cypriot/otf/NotoSansCypriot/NotoSansCypriot-Regular.otf",
       "postscript": [
         "NotoSansCypriot-Regular"
       ],
-      "sha256": "0d9c1ac20bfdd1c0c6d77fda371bf0666aa5826d830d2ce9d3d0124ca2d618e6",
-      "size": 8240,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansCypriot/NotoSansCypriot-Regular.ttf",
-      "postscript": [
-        "NotoSansCypriot-Regular"
-      ],
-      "sha256": "96902b668b6fc5aaa8f7fa59760a26ad6db39af21280b91298e6a8905fc65b28",
-      "size": 14988,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansCypriot/NotoSansCypriot-Regular.otf",
-      "postscript": [
-        "NotoSansCypriot-Regular"
-      ],
-      "sha256": "3b59361ab18ab6bb0fc679ac0d32a3e3aac468de2c464c78459d497defb1a378",
+      "sha256": "1e2b38b4f56f64dc84e871aae94a4aa0e5367d61f9914d89c8977d81cc51f56a",
       "size": 7024,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [
-        {
-          "max": 700,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/slim-variable-ttf/NotoSansCypriot-VF.ttf",
-      "postscript": [
-        "NotoSansCypriot-Regular"
-      ],
-      "sha256": "1fcc081ee4eaeaa5b0d8d242ea0e3528f1fb9d5698877d1e1e073ea54baa45b6",
-      "size": 8468,
-      "style": "normal",
-      "weight": 400
-    },
-    {
       "axes": [],
       "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansCypriot/NotoSansCypriot-Regular.ttf",
+      "path": "unhinted/Cypriot/ttf/NotoSansCypriot/NotoSansCypriot-Regular.ttf",
       "postscript": [
         "NotoSansCypriot-Regular"
       ],
-      "sha256": "e29c5bc795c9d87303f998cfdd5d6b296388f89192718226bd5f5da393af6662",
+      "sha256": "785a2b99012b36d014cf37a4cee0b858b017d7635ffcd55ef55f73516ec2d405",
       "size": 8240,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/variable-ttf/NotoSansCypriot-VF.ttf",
-      "postscript": [
-        "NotoSansCypriot-Regular"
-      ],
-      "sha256": "4d882456aef7bd658b946066c08cc666985a3f7dfb339380ffdca9a5fb884ebb",
-      "size": 8628,
       "style": "normal",
       "weight": 400
     }
@@ -130,8 +52,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -153,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-cypriot",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000; ttfautohint (v1.8.2)"
+  "version": "1.03 uh"
 }

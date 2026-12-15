@@ -2,33 +2,1320 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+  "designer": "Monotype Design Team, Akaki Razmadze",
   "family": "Noto Sans Georgian",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,589,10a0-10c5,10d0-10fc,2d00-2d25,feff",
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
       "fstype": 0,
-      "path": "Noto/Noto Sans Georgian/TTF/NotoSansGeorgian-Bold.ttf",
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-Black.otf",
+      "postscript": [
+        "NotoSansGeorgian-Black"
+      ],
+      "sha256": "f07ac4243d594bed84a4066034d7cebbc9354cebd8857baee32b427332a10853",
+      "size": 29156,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-Bold.otf",
       "postscript": [
         "NotoSansGeorgian-Bold"
       ],
-      "sha256": "2d57d71c65b9905da30f2616681778311be61200e5d3e2f2cb62038c186e3c94",
-      "size": 31864,
+      "sha256": "9ea5a4425a1e2b25cfcc6810fda1ca970adb8e63a40ee1b9615a9d24233b6025",
+      "size": 29736,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "0,d,20,a0,589,10a0-10c5,10d0-10fc,2d00-2d25,feff",
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
       "fstype": 0,
-      "path": "Noto/Noto Sans Georgian/TTF/NotoSansGeorgian-Regular.ttf",
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-Condensed.otf",
       "postscript": [
-        "NotoSansGeorgian"
+        "NotoSansGeorgian-Condensed"
       ],
-      "sha256": "a30cde7ed4a5585f3fcb7bbdda2f5b454f5b54882feb2a477bc94340df89c924",
-      "size": 31704,
+      "sha256": "3a6a36e1c2bfa80f023c78629b6608d18eb2a11b3868daf56fa667474e8bcdde",
+      "size": 29448,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-CondensedBlack.otf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedBlack"
+      ],
+      "sha256": "2e1ddc1595ca16d8a71d3d88ba17c474248b09b094cd28933cd0ac25b9fbe5ea",
+      "size": 30472,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-CondensedBold.otf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedBold"
+      ],
+      "sha256": "acfeb7059037ad847d492a9f98cdea58763c29180e181ae58a5f4438c9adeba4",
+      "size": 30884,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-CondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedExtraBold"
+      ],
+      "sha256": "dcf7af99aa1221902ddb54384c700be5a2f2eded1a458dfb9cc3fbcfde7a3452",
+      "size": 31196,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-CondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedExtraLight"
+      ],
+      "sha256": "70ea8819129f7ad80f735d61d1e979d836f0bbd2607eafe8f416558e3ea8c7fd",
+      "size": 29828,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-CondensedLight.otf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedLight"
+      ],
+      "sha256": "e3cffd85e19fe4b6bba03b54cb83fd7733b9edcc64e50698e1020f23eaa0475a",
+      "size": 29728,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-CondensedMedium.otf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedMedium"
+      ],
+      "sha256": "4e996f5ebcf13ee93f9b83e3f6de304027280d7e4f2d06c80b2a41b3b41fb12d",
+      "size": 30472,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-CondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedSemiBold"
+      ],
+      "sha256": "6594645a0fb73d600895ecd87ddc593a4ac3db424cbbfde704858cb28169542e",
+      "size": 30788,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-CondensedThin.otf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedThin"
+      ],
+      "sha256": "f154720bfe98c05ba24921593766805bda718c114c33d78391ea691857e79d0b",
+      "size": 29380,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-ExtraBold.otf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraBold"
+      ],
+      "sha256": "2bbfd393d8487b5246b5ce84ee3675855f6be27280c1bf24dc5322702adf82b7",
+      "size": 30580,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensed.otf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensed"
+      ],
+      "sha256": "3e9edb0b9df37db56a90b50490b4965624753873970c176ed400cd59e8574180",
+      "size": 28048,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedBlack.otf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedBlack"
+      ],
+      "sha256": "f191938fce78d9dbe10d482dffb55348bf2ea0d521a273ee0c0718e3a2b58e2a",
+      "size": 28716,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedBold.otf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedBold"
+      ],
+      "sha256": "de24e6acc257065822af62774f5aab28c1ffba90c46c02bd4af99864e33a314e",
+      "size": 29020,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedExtraBold"
+      ],
+      "sha256": "4cfd0c377a0ccf7e6de71ae52ec27fbbcb6b4c2f36143d655b3da3585b6d1f99",
+      "size": 30216,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedExtraLight"
+      ],
+      "sha256": "a38ffa0984d280d2b8ced8088da5225374a97170cf1e2cfa5c4fbba3a04f0316",
+      "size": 29024,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedLight.otf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedLight"
+      ],
+      "sha256": "befc2ac00588c7519ba6fba65f1f36c34b280bde159672a57b9a752b55dc690d",
+      "size": 28688,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedMedium.otf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedMedium"
+      ],
+      "sha256": "073586f3023f407524e8029ae460be70874462516c0d1764be4509e2a1dce775",
+      "size": 29472,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedSemiBold"
+      ],
+      "sha256": "c6843934ac7c3eb17fae637a790b04ce084401642455b10355f3747b114950f3",
+      "size": 29676,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedThin.otf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedThin"
+      ],
+      "sha256": "7a2b2ccf07f2b32bcd77adc7163cf78ab4d8240fa73e8f43db27ea02def95c7c",
+      "size": 27660,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-ExtraLight.otf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraLight"
+      ],
+      "sha256": "4c6a5b2be08709a4538095177bee739f9e27f497a90016b857e14ebc5e068f66",
+      "size": 29784,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-Light.otf",
+      "postscript": [
+        "NotoSansGeorgian-Light"
+      ],
+      "sha256": "a4603bbf2ace1869e9ef65d094b4b539407550d0ae560d43be38b39629b3e18f",
+      "size": 29324,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-Medium.otf",
+      "postscript": [
+        "NotoSansGeorgian-Medium"
+      ],
+      "sha256": "14efb30e20e7bf74505415409303062b2802f4a91ec7358f66d6f827aa8ebc82",
+      "size": 30160,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-Regular.otf",
+      "postscript": [
+        "NotoSansGeorgian-Regular"
+      ],
+      "sha256": "645dc733b4452b9a3ee32cebe2a262449ed268945509fa0c394aa31830987ad4",
+      "size": 28280,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-SemiBold.otf",
+      "postscript": [
+        "NotoSansGeorgian-SemiBold"
+      ],
+      "sha256": "dd8a9fdb52742363ac8b4245c9268fcceaf710322e73bfe1462ef69d57ac6d94",
+      "size": 30304,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensed.otf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensed"
+      ],
+      "sha256": "3cdf3c6a4d0fb29db319f670519cc65668a7d09da29bcd05b046e1bb714c8c6a",
+      "size": 29540,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedBlack.otf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedBlack"
+      ],
+      "sha256": "de94d60baf4c779d472c1511449928a8ae8872494fe26e14c05dfedee012c35d",
+      "size": 30676,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedBold.otf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedBold"
+      ],
+      "sha256": "dba6d21ac2103f573a47bc373e003300262ae32daa3f32cfed167be62be17cd8",
+      "size": 30852,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedExtraBold"
+      ],
+      "sha256": "403d61e504dc2b9ad709e81d81e4acc5a6a890354ab185c4bccb3edc3065ef0a",
+      "size": 31028,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedExtraLight"
+      ],
+      "sha256": "7040d976b4a5c27a203033a7d6b10a795d6c743bb3faf26526f419139b6eea2b",
+      "size": 30096,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedLight.otf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedLight"
+      ],
+      "sha256": "fb5587b03c6c86c1539d4747534fdf993b530f4b484a550edc9200683119804c",
+      "size": 30036,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedMedium.otf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedMedium"
+      ],
+      "sha256": "b517114d3d764a413c696e1291bbcae391abd5f592ce424d737b905379b4493c",
+      "size": 30720,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedSemiBold"
+      ],
+      "sha256": "e6748b4c427cc058b49e6d781edb224513afe51a1e2d6e0f00019ab323a93d23",
+      "size": 31012,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedThin.otf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedThin"
+      ],
+      "sha256": "65698bed8ca0219aba4070bfb5af5ab424c51d31834d5b76073ab2af8d78f925",
+      "size": 29952,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/otf/NotoSansGeorgian/NotoSansGeorgian-Thin.otf",
+      "postscript": [
+        "NotoSansGeorgian-Thin"
+      ],
+      "sha256": "cce061ef00e6885eab0ae8de7801cffd049841a053e22ecd21eaba80bc00d58f",
+      "size": 28668,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "unhinted/Georgian/slim-variable-ttf/NotoSansGeorgian-VF.ttf",
+      "postscript": [
+        "NotoSansGeorgian-Regular"
+      ],
+      "sha256": "9de7e59610fcd54c330ae1bc3e9ebec3a165def6f9cba46838d2d084fc42765b",
+      "size": 63148,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-Black.ttf",
+      "postscript": [
+        "NotoSansGeorgian-Black"
+      ],
+      "sha256": "e6938c50b2f747d18602a326149a313546e30b8cefdec413ee56a2c66260c1ed",
+      "size": 36244,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-Bold.ttf",
+      "postscript": [
+        "NotoSansGeorgian-Bold"
+      ],
+      "sha256": "090a20c9599589161c356528e345f170834148beee8be861d336d572027e73f0",
+      "size": 35940,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-Condensed.ttf",
+      "postscript": [
+        "NotoSansGeorgian-Condensed"
+      ],
+      "sha256": "4f4923b46324c705c8d2e5c08316e80b5f00ce5d6dce8cf52123022742634327",
+      "size": 35244,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedBlack"
+      ],
+      "sha256": "1d3a1e35c87336693b0e8e3a2aa0de9d44311c3393f68f351532e5a81dbf39e8",
+      "size": 36152,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-CondensedBold.ttf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedBold"
+      ],
+      "sha256": "c587c5da129b79872394e18dafb8f4976e0b04faf84068992b2e63099519705a",
+      "size": 36244,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-CondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedExtraBold"
+      ],
+      "sha256": "cd72714e3b3141d3ca7702c5ce0e945463271935561344edfb8401f809fcec4b",
+      "size": 36272,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-CondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedExtraLight"
+      ],
+      "sha256": "1b0afb63c97b1242e8f7066f3aa87b2e28d780b4fd951c3a04f08ba641ab6ae6",
+      "size": 36072,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-CondensedLight.ttf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedLight"
+      ],
+      "sha256": "fd15b3e2fb017ccbd3513d326b7527461ef937986db38aeace301d052d411e38",
+      "size": 35776,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-CondensedMedium.ttf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedMedium"
+      ],
+      "sha256": "d9f69cd90e84578a996619be34b6ba0bc50c358f9f6b4ca992b3153c56274936",
+      "size": 36184,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-CondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedSemiBold"
+      ],
+      "sha256": "4b04fabfc78222fa0ba96c7b3e5339de3beb9e77252102ea511839b94ce361a7",
+      "size": 36176,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-CondensedThin.ttf",
+      "postscript": [
+        "NotoSansGeorgian-CondensedThin"
+      ],
+      "sha256": "0a93d0db1f606138a9ec940d5d7e57daa0fb13e023450b12c4345555d31c0cf4",
+      "size": 36144,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraBold"
+      ],
+      "sha256": "d4776060065c3b79592dc1fb00a8abbedd89857ce498bfbb826ec26c74c35b5d",
+      "size": 36236,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensed"
+      ],
+      "sha256": "73ea84a43006f9717914d3f436f66d0d36656fcb3555cb124be57531e7a25da4",
+      "size": 35096,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedBlack"
+      ],
+      "sha256": "d4d27a6402449f73eccef8c4d15ca0361708ad885c317b322dfe35b07e0e8bba",
+      "size": 35544,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedBold"
+      ],
+      "sha256": "92a18705f96f87d393ff01aceb1dd660e23dc43cff86e085363974994ab88e1c",
+      "size": 35284,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedExtraBold"
+      ],
+      "sha256": "5f62fc06d2976b3d129978b4d39ec7638917fe9c932f5364f67e6af398715de1",
+      "size": 35536,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedExtraLight"
+      ],
+      "sha256": "8c444bd136426ca308c6d883e9b744d0869530475ed23e488eb523ce27e8e1f6",
+      "size": 35800,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedLight.ttf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedLight"
+      ],
+      "sha256": "b08e7b8ff3b1d86f004b223762d1de22f5718d836514bd181a0dabac03908ea3",
+      "size": 35468,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedMedium"
+      ],
+      "sha256": "d53d224cdc93bc0590d648cfd9a4d31f12c298a570385839be1cd3640650901f",
+      "size": 35476,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedSemiBold"
+      ],
+      "sha256": "e8e23071b7dbf799142b60000eb7e5240cdc2ed64c1463982e8af248b6a4c908",
+      "size": 35388,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraCondensedThin"
+      ],
+      "sha256": "2162920b11d24ad3d75b8cd73fc6b262909e65c11a69f361a1f3bfec20c0044b",
+      "size": 35716,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-ExtraLight.ttf",
+      "postscript": [
+        "NotoSansGeorgian-ExtraLight"
+      ],
+      "sha256": "58bcb83343bc7dd4787c9f28cb5f62d27b68e8846a37f742728c3850080e0ae0",
+      "size": 36236,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-Light.ttf",
+      "postscript": [
+        "NotoSansGeorgian-Light"
+      ],
+      "sha256": "7e0f5c97c2ce1af2681267481e172b1f4b546f78b7ab1d7663dbcb7e81ef619d",
+      "size": 35796,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-Medium.ttf",
+      "postscript": [
+        "NotoSansGeorgian-Medium"
+      ],
+      "sha256": "f8f288592fb0353c3123e468c51770eab0c43be67e398534746c7e32e34ed83e",
+      "size": 36080,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-Regular.ttf",
+      "postscript": [
+        "NotoSansGeorgian-Regular"
+      ],
+      "sha256": "3c8b3a250b74042223efdb2b3db38aae9ed6abe13de5f8c0591bfd889e178aeb",
+      "size": 35440,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-SemiBold.ttf",
+      "postscript": [
+        "NotoSansGeorgian-SemiBold"
+      ],
+      "sha256": "d87472eccf5644a4a6c4c43516b8ff4c4b35294206810c702ed946ce41e03e74",
+      "size": 36000,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensed"
+      ],
+      "sha256": "1e76ea771bd6d6e556801ce90f4a15be15c2fda324c4ee35a24bce09a3cd3c73",
+      "size": 35508,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedBlack"
+      ],
+      "sha256": "8132fbb359eff45aacc5ca6942036e8cc6a10016ee06f6c55456fa7cd18d8b3d",
+      "size": 36548,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedBold.ttf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedBold"
+      ],
+      "sha256": "d9a6286f3136da47aeac5759074f8faa7ff3e15c310a89487b99b25ae3772889",
+      "size": 36268,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedExtraBold"
+      ],
+      "sha256": "f4c786ca5c660fef99707486d5d014473a2cc00452c2398903bcc2bd1d64a6de",
+      "size": 36480,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedExtraLight"
+      ],
+      "sha256": "79720ea609436172c19cfffaa14c9d1587c60922855b96b2643ee060a9aab767",
+      "size": 36236,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedLight.ttf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedLight"
+      ],
+      "sha256": "2a8dd6edbbdb5841125b6bdc7d7b808a043caca9e5a07ee02a9353c68e0d71c0",
+      "size": 35888,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedMedium"
+      ],
+      "sha256": "82847c3b71df03e60e9a026ecb7ec74a003dd529d82f17f094e8d6e5dc7990ce",
+      "size": 36288,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedSemiBold"
+      ],
+      "sha256": "189cb3fd3575dce6c87060cc38aab51d4244c3c998414a333a87456b685365cc",
+      "size": 36328,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-SemiCondensedThin.ttf",
+      "postscript": [
+        "NotoSansGeorgian-SemiCondensedThin"
+      ],
+      "sha256": "778f46d2f03d51cb7d3b1e5d9d9b93277fde90033d9e77ba418b9948df96a643",
+      "size": 36244,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "path": "unhinted/Georgian/ttf/NotoSansGeorgian/NotoSansGeorgian-Thin.ttf",
+      "postscript": [
+        "NotoSansGeorgian-Thin"
+      ],
+      "sha256": "02978fd82bbbf6e4c03caa551bcb956691c9e3a844275090c2dae656b79f90a2",
+      "size": 36328,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 62.5,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "0,d,20,2d,a0,301-302,304,308,589,10a0-10c5,10c7,10cd,10d0-10ff,1c90-1cba,1cbd-1cbf,2010,20be,2d00-2d25,2d27,2d2d",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 100
+          },
+          "name": "SemiCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 200
+          },
+          "name": "SemiCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 300
+          },
+          "name": "SemiCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 400
+          },
+          "name": "SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 500
+          },
+          "name": "SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 600
+          },
+          "name": "SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 700
+          },
+          "name": "SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 800
+          },
+          "name": "SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 900
+          },
+          "name": "SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 100
+          },
+          "name": "ExtraCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 200
+          },
+          "name": "ExtraCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 300
+          },
+          "name": "ExtraCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 400
+          },
+          "name": "ExtraCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 500
+          },
+          "name": "ExtraCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 600
+          },
+          "name": "ExtraCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 700
+          },
+          "name": "ExtraCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 800
+          },
+          "name": "ExtraCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 900
+          },
+          "name": "ExtraCondensed Black"
+        }
+      ],
+      "path": "unhinted/Georgian/variable-ttf/NotoSansGeorgian-VF.ttf",
+      "postscript": [
+        "NotoSansGeorgian-Regular"
+      ],
+      "sha256": "9fe04b966c9c56f755ca094ad1ac9ab3dc9788f20cd2f52276cd47fb722d6506",
+      "size": 187116,
       "style": "normal",
       "weight": 400
     }
@@ -36,15 +1323,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Geor",
@@ -60,11 +1347,11 @@
   "schema": 1,
   "slug": "noto-sans-georgian",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.05"
+  "version": "2.001"
 }

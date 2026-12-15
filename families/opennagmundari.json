@@ -1,0 +1,69 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2022, Dr Anirban Mitra",
+  "designer": "",
+  "family": "OpenNagMundari",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,1e4d0-1e4f9",
+      "fstype": 0,
+      "path": "fonts/version1.000/OpenNagMundari.ttf",
+      "postscript": [
+        "OpenNagMundari"
+      ],
+      "sha256": "032c3763bac8c7ab723f878d40bb738e46786de25847a097066ce88ef7301cea",
+      "size": 9344,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,20,25cc,1e4d0-1e4f9",
+      "copyright": "Copyright (c) 2022-2025, Dr Anirban Mitra",
+      "fstype": 0,
+      "path": "fonts/version2.000/OpenNagMundari.ttf",
+      "postscript": [
+        "OpenNagMundari"
+      ],
+      "sha256": "f906e21f9247e2992ab1ebf9e1a40bec2ee18f2e56e1f41e3a200c569d190853",
+      "size": 10768,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENCE.txt",
+      "sha256": "d77a8845397752c91d1d687a2e8a2c4f952d9914314cf237bdb132b583692648",
+      "size": 4470
+    },
+    "name_table": {
+      "id13": "Copyright (c) 2022, Dr Anirban Mitra\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is available with a FAQ at:\nhttp://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "opennagmundari",
+  "upstream": {
+    "allowlist": "mitradranirban-opennagmundari",
+    "commit": "1321d9dae0300b4b75e95098bc32490ffe92016e",
+    "kind": "git",
+    "tag": "2.000",
+    "url": "https://github.com/mitradranirban/OpenNagMundari"
+  },
+  "version": "001.000"
+}

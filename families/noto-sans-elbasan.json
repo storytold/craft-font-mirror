@@ -10,50 +10,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,b7,305,391-3a1,3a3-3a9,3da,3dc,3de,25cc,10500-10527",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansElbasan/NotoSansElbasan-Regular.ttf",
+      "path": "unhinted/Elbasan/otf/NotoSansElbasan/NotoSansElbasan-Regular.otf",
       "postscript": [
         "NotoSansElbasan-Regular"
       ],
-      "sha256": "1ca325245602f6a66f3ea15fae6a6d304ba9e5099d7c827e6c243c02eadb2b61",
-      "size": 18996,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,b7,305,391-3a1,3a3-3a9,3da,3dc,3de,25cc,10500-10527",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansElbasan/NotoSansElbasan-Regular.ttf",
-      "postscript": [
-        "NotoSansElbasan-Regular"
-      ],
-      "sha256": "15489bca9803de2a8777c1f478d41dd6de1f81703af34abfb1275afae4857478",
-      "size": 11172,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,b7,305,391-3a1,3a3-3a9,3da,3dc,3de,25cc,10500-10527",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansElbasan/NotoSansElbasan-Regular.ttf",
-      "postscript": [
-        "NotoSansElbasan-Regular"
-      ],
-      "sha256": "e598c86537ad9c98c60e0a5135dfce5dadecddd42c9f6f1c8e938cf041fac079",
-      "size": 19020,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,b7,305,391-3a1,3a3-3a9,3da,3dc,3de,25cc,10500-10527",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansElbasan/NotoSansElbasan-Regular.otf",
-      "postscript": [
-        "NotoSansElbasan-Regular"
-      ],
-      "sha256": "55b7bd80dc5b0f48486d3b7dd18092b9a068984d0114181282750a6e382ae1e7",
+      "sha256": "b82b954f9af444300dfe006efa3e9cf8e58ac33e6c8b5e8a55de4882ccb0120c",
       "size": 8684,
       "style": "normal",
       "weight": 400
@@ -62,11 +23,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,b7,305,391-3a1,3a3-3a9,3da,3dc,3de,25cc,10500-10527",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansElbasan/NotoSansElbasan-Regular.ttf",
+      "path": "unhinted/Elbasan/ttf/NotoSansElbasan/NotoSansElbasan-Regular.ttf",
       "postscript": [
         "NotoSansElbasan-Regular"
       ],
-      "sha256": "a648d3b5478b479fe11bcedf95826fc4e60465f07fff7e2beefd84352542b90f",
+      "sha256": "274b4f955bc639b0a3fe8d7e377d6dc7b128bc19c14afa35e7f82c3761930475",
       "size": 11172,
       "style": "normal",
       "weight": 400
@@ -76,8 +37,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +60,11 @@
   "schema": 1,
   "slug": "noto-sans-elbasan",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000; ttfautohint (v1.8.2)"
+  "version": "2.000"
 }

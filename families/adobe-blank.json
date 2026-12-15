@@ -6,127 +6,14 @@
   "files": [
     {
       "axes": [],
-      "cmap": "61-62",
+      "cmap": "0-d7ff,e000-fdcf,fdf0-fffd,10000-1fffd,20000-2fffd,30000-3fffd,40000-4fffd,50000-5fffd,60000-6fffd,70000-7fffd,80000-8fffd,90000-9fffd,a0000-afffd,b0000-bfffd,c0000-cfffd,d0000-dfffd,e0000-efffd,f0000-ffffd,100000-10fffd",
       "fstype": 0,
-      "path": "skera/test-data/expected/cmap/AdobeBlank-Regular.default.61,62.ttf",
+      "path": "tests/adobe-blank/AdobeBlank.otf",
       "postscript": [
-        "AdobeBlank-Regular"
+        "AdobeBlank"
       ],
-      "sha256": "3d8c519995dcd9cf20761a941f286d34cf1d2f81889311ec04263a4d865ef130",
-      "size": 1208,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "fecf,fee6",
-      "fstype": 0,
-      "path": "skera/test-data/expected/cmap/AdobeBlank-Regular.default.FEE6,FECF.ttf",
-      "postscript": [
-        "AdobeBlank-Regular"
-      ],
-      "sha256": "5afa91db1026eee3f7c5549f7d1409e96119699426a377e6f4102532e908fecb",
-      "size": 1216,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "61-62",
-      "fstype": 0,
-      "path": "skera/test-data/expected/cmap/AdobeBlank-Regular.drop-hints-retain-gids.61,62.ttf",
-      "postscript": [
-        "AdobeBlank-Regular"
-      ],
-      "sha256": "a748bb498c5b3afde5664a9b1eee2729c29d54aa8a35b0a9bb4877641442412f",
-      "size": 1424,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "fecf,fee6",
-      "fstype": 0,
-      "path": "skera/test-data/expected/cmap/AdobeBlank-Regular.drop-hints-retain-gids.FEE6,FECF.ttf",
-      "postscript": [
-        "AdobeBlank-Regular"
-      ],
-      "sha256": "97b0f0c0a84b0ddd089ab639f502e2dcdb85f38fd01558918b91c731a7bbf27e",
-      "size": 8104,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "61-62",
-      "fstype": 0,
-      "path": "skera/test-data/expected/cmap/AdobeBlank-Regular.drop-hints.61,62.ttf",
-      "postscript": [
-        "AdobeBlank-Regular"
-      ],
-      "sha256": "07a477c35816359c25c2e292de602149c146e30a4bdbe5e91bda52abd0f53888",
-      "size": 1036,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "fecf,fee6",
-      "fstype": 0,
-      "path": "skera/test-data/expected/cmap/AdobeBlank-Regular.drop-hints.FEE6,FECF.ttf",
-      "postscript": [
-        "AdobeBlank-Regular"
-      ],
-      "sha256": "dfd4021167df58dd75e38635076a5fdce660429abe9995ff77b2159fb5330fcd",
-      "size": 1044,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "61-62",
-      "fstype": 0,
-      "path": "skera/test-data/expected/cmap/AdobeBlank-Regular.name-ids.61,62.ttf",
-      "postscript": [],
-      "sha256": "01bfae9b7bc7be0bbea841c3da9a64964486d1e27997b13e79570e8793674992",
-      "size": 956,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "fecf,fee6",
-      "fstype": 0,
-      "path": "skera/test-data/expected/cmap/AdobeBlank-Regular.name-ids.FEE6,FECF.ttf",
-      "postscript": [],
-      "sha256": "2ab38b3657a87c873029adaf61ba1704fbe172978595c0bf7acaa7e839572ef2",
-      "size": 964,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "61-62",
-      "fstype": 0,
-      "path": "skera/test-data/expected/cmap/AdobeBlank-Regular.retain-gids.61,62.ttf",
-      "postscript": [
-        "AdobeBlank-Regular"
-      ],
-      "sha256": "338e644ad9aef2de8851c7507bb9168ddc380358b10a35ee11fe7f493bc8d3cd",
-      "size": 1596,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "fecf,fee6",
-      "fstype": 0,
-      "path": "skera/test-data/expected/cmap/AdobeBlank-Regular.retain-gids.FEE6,FECF.ttf",
-      "postscript": [
-        "AdobeBlank-Regular"
-      ],
-      "sha256": "7cbc2f6cee5d0a6c7e3220ee99a5cfc094715a42d7496b71312ad266196f4a2d",
-      "size": 8276,
+      "sha256": "17ac015940634708b39f3a6ccc275098fd6b1bf8b24724e2010c846ae4b8c839",
+      "size": 19120,
       "style": "normal",
       "weight": 400
     },
@@ -134,49 +21,61 @@
       "axes": [],
       "cmap": "0-d7ff,e000-fdcf,fdf0-fffd,10000-1fffd,20000-2fffd,30000-3fffd,40000-4fffd,50000-5fffd,60000-6fffd,70000-7fffd,80000-8fffd,90000-9fffd,a0000-afffd,b0000-bfffd,c0000-cfffd,d0000-dfffd,e0000-efffd,f0000-ffffd,100000-10fffd",
       "fstype": 0,
-      "path": "skera/test-data/fonts/AdobeBlank-Regular.ttf",
+      "path": "tests/adobe-blank/AdobeBlank.ttf",
       "postscript": [
-        "AdobeBlank-Regular"
+        "AdobeBlank"
       ],
-      "sha256": "3b468f6efabe9274e804edf10477c8bdaf27cb2a76f50a5dd7cca34599f8b918",
-      "size": 72408,
+      "sha256": "c42347a12f7ce92cc155579b7ab12e3d1edcd59d127b7715b933933d6a7459e2",
+      "size": 72384,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
-      "path": "LICENSE-APACHE",
-      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
-      "size": 9701
+      "path": "OFL.txt",
+      "sha256": "351740da2d452b48193483f22f64918a6dfd64a7abe225c6187ad3f36e0d9cd8",
+      "size": 4405
     },
-    "name_table": {},
-    "spdx": "Apache-2.0"
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
   },
-  "notice_files": [],
-  "primary_script": "Latn",
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "ac29e0ee699c909fbd057ffefed9e7f0461d5b78eb55ae3f10fdae797b623629",
+      "size": 346
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.md",
+      "sha256": "a4bc4fc9d0127e6bef73ee577886d91db6342e62a2aa232265746c9d4b868c3a",
+      "size": 3208
+    }
+  ],
+  "primary_script": "Hani",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/fonts/AdobeBlank-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
-    "reasons": [
-      "license-mismatch",
-      "name-table-license-absent"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "adobe-blank",
   "upstream": {
-    "allowlist": "googlefonts-fontations",
-    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "allowlist": "mooniak-stick-no-bills-font",
+    "commit": "a40a6a41baf67da75531011007e57c52a20a5c91",
     "kind": "git",
-    "tag": "incremental-font-transfer-v0.11.1",
-    "url": "https://github.com/googlefonts/fontations"
+    "tag": "1.220",
+    "url": "https://github.com/mooniak/stick-no-bills-font"
   },
   "version": "1.045;PS 1.045;hotconv 1.0.82;makeotf.lib2.5.63406"
 }

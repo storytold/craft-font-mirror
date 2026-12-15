@@ -10,50 +10,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,200c-200d,25cc,16b00-16b45,16b50-16b59,16b5b-16b61,16b63-16b77,16b7d-16b8f",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansPahawhHmong/NotoSansPahawhHmong-Regular.ttf",
+      "path": "unhinted/PahawhHmong/otf/NotoSansPahawhHmong/NotoSansPahawhHmong-Regular.otf",
       "postscript": [
         "NotoSansPahawhHmong-Regular"
       ],
-      "sha256": "89596bb66b61cf6f02a73e81a477db9a6f42b9157f24e20e0d62f275c080f0ea",
-      "size": 18272,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,200c-200d,25cc,16b00-16b45,16b50-16b59,16b5b-16b61,16b63-16b77,16b7d-16b8f",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansPahawhHmong/NotoSansPahawhHmong-Regular.ttf",
-      "postscript": [
-        "NotoSansPahawhHmong-Regular"
-      ],
-      "sha256": "6033e882e304ab204b55bbf75032c87f7cce516e59a26df7633264bfa077c545",
-      "size": 18272,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,200c-200d,25cc,16b00-16b45,16b50-16b59,16b5b-16b61,16b63-16b77,16b7d-16b8f",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansPahawhHmong/NotoSansPahawhHmong-Regular.ttf",
-      "postscript": [
-        "NotoSansPahawhHmong-Regular"
-      ],
-      "sha256": "a1aafddcbcbbb746a49c21f19ab850d502568595b972e8d88d01e1ec1fe3b8a3",
-      "size": 18296,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,200c-200d,25cc,16b00-16b45,16b50-16b59,16b5b-16b61,16b63-16b77,16b7d-16b8f",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansPahawhHmong/NotoSansPahawhHmong-Regular.otf",
-      "postscript": [
-        "NotoSansPahawhHmong-Regular"
-      ],
-      "sha256": "9ba6dfbe05b9c101cf34f8ce96523f80c63131743c43b80cf397fd94ee9b245f",
+      "sha256": "cc2a6210c90ef8fab737d2f36341d61df4d861485382f52e364fcaa92d1061a6",
       "size": 13072,
       "style": "normal",
       "weight": 400
@@ -62,11 +23,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,200c-200d,25cc,16b00-16b45,16b50-16b59,16b5b-16b61,16b63-16b77,16b7d-16b8f",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansPahawhHmong/NotoSansPahawhHmong-Regular.ttf",
+      "path": "unhinted/PahawhHmong/ttf/NotoSansPahawhHmong/NotoSansPahawhHmong-Regular.ttf",
       "postscript": [
         "NotoSansPahawhHmong-Regular"
       ],
-      "sha256": "2edb5c8a74b78f5e4bae9b24b7f5ef35a7855652d2e2a82bcf6bceb1f4c544ac",
+      "sha256": "196e9735fb6410bf959a186fef17f6302c3eae82c4f90189de891092aa522431",
       "size": 18272,
       "style": "normal",
       "weight": 400
@@ -76,8 +37,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +60,11 @@
   "schema": 1,
   "slug": "noto-sans-pahawh-hmong",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
   "version": "2.000"
 }

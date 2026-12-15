@@ -2,126 +2,48 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Yi",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
+      "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,feff,ff61-ff65",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansYi/NotoSansYi-Regular.ttf",
+      "path": "unhinted/Yi/font-v1x-ttf/NotoSansYi-Regular.ttf",
       "postscript": [
-        "NotoSansYi-Regular"
+        "NotoSansYi"
       ],
-      "sha256": "39ef3240a007ab1ce051fedaccccdccde72bc06af5e649b1e1fc94e6eabdd57a",
-      "size": 182784,
+      "sha256": "578b6b033f959350e3434df207eefd307a990f4907e317b228959de81194f066",
+      "size": 122904,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansYi/NotoSansYi-Regular.ttf",
+      "path": "unhinted/Yi/otf/NotoSansYi/NotoSansYi-Regular.otf",
       "postscript": [
         "NotoSansYi-Regular"
       ],
-      "sha256": "cecacbe474c573a3e5f0c847aa214379ab602d6c02916bd92eec0df6ad2f611c",
-      "size": 182784,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansYi/NotoSansYi-Regular.ttf",
-      "postscript": [
-        "NotoSansYi-Regular"
-      ],
-      "sha256": "f520c47a8900ee38fafb9b2a4f6b85066a44c1153ff9fafd47da6d146903ade7",
-      "size": 182808,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansYi/NotoSansYi-Regular.otf",
-      "postscript": [
-        "NotoSansYi-Regular"
-      ],
-      "sha256": "6e2c04452516fd5b518c2acf30cfc1c9a680dd02c35304247aa98b3f51881dde",
+      "sha256": "d2a50c584a7c69c66e76d1f242660853ad8d41ce995ea7ed8302cc11a206f7c3",
       "size": 92164,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [
-        {
-          "max": 700,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/slim-variable-ttf/NotoSansYi-VF.ttf",
-      "postscript": [
-        "NotoSansYi-Regular"
-      ],
-      "sha256": "0b5e361ee6005a2e667a3af47c2d319176ea12011cb905e208f8102267b492a7",
-      "size": 182832,
-      "style": "normal",
-      "weight": 400
-    },
-    {
       "axes": [],
       "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansYi/NotoSansYi-Regular.ttf",
+      "path": "unhinted/Yi/ttf/NotoSansYi/NotoSansYi-Regular.ttf",
       "postscript": [
         "NotoSansYi-Regular"
       ],
-      "sha256": "29dc4dc21afa0dd8c011930121cd0b99c32010e04330f158921d76b346db5593",
+      "sha256": "3e5d658aa40f0dea65c72e01af7fe33cc19464ee97b7c515d074f752d27c84e0",
       "size": 182784,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/variable-ttf/NotoSansYi-VF.ttf",
-      "postscript": [
-        "NotoSansYi-Regular"
-      ],
-      "sha256": "6fda02663d78c4dcc80c2e60659482b1b2e3c227b8e7ba93b4c4834e92a6e2cf",
-      "size": 185372,
       "style": "normal",
       "weight": 400
     }
@@ -130,8 +52,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -153,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-yi",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000"
+  "version": "1.02 uh"
 }

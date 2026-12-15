@@ -1,0 +1,118 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2021 The Yaldevi Project Authors (https://github.com/mooniak/yaldevi-font)",
+  "designer": "Sol Matas, Rajitha Manaperi, Kosala Senevirathne",
+  "family": "Yaldevi",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 200,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20-7e,a0-107,10c-113,116-11b,11e-11f,122-123,12a-12b,12e-131,136-137,139-13e,141-148,14c-14d,150-15b,15e-165,16a-16b,16e-173,178-17e,192,218-21b,2c6-2c7,2c9,2d8-2dd,3c0,bf9,d81-d83,d85-d96,d9a-db1,db3-dbb,dbd,dc0-dc6,dca,dcf-dd4,dd6,dd8-ddf,de6-def,df2-df4,200c-200d,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,20ba,20bd,2113,2122,2126,212e,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,25cc,fb01-fb02,111e1-111f4",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "fonts/variable/Yaldevi[wght].ttf",
+      "postscript": [
+        "Yaldevi-ExtraLight",
+        "Yaldevi-ExtraLight",
+        "Yaldevi-Light",
+        "Yaldevi-Regular",
+        "Yaldevi-Medium",
+        "Yaldevi-SemiBold",
+        "Yaldevi-Bold"
+      ],
+      "sha256": "21d5516cd9a8831964b57503f5b7a119aafa9603bdddd0183e91a0ac8c8dc2e4",
+      "size": 469216,
+      "style": "normal",
+      "weight": 200
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "9d8a27215d55e25527a33cc90f0dfd32e382454cf3b5d8f815f303c9030b42d1",
+      "size": 4388
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.md",
+      "sha256": "42d7ce6336b130cdabbf84703cd3e47ab06a95300e1793d0568cc936bf688b43",
+      "size": 681
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "0c210b774c216a10da7b0406baa345d3149e7c8ee0cdda9e528420bf54900354",
+      "size": 3163
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "yaldevi",
+  "upstream": {
+    "allowlist": "mooniak-yaldevi-font",
+    "commit": "fefd3154db20f70d18e2da08b9083b56768a6b1f",
+    "kind": "git",
+    "tag": "1.100",
+    "url": "https://github.com/mooniak/yaldevi-font"
+  },
+  "version": "1.100"
+}

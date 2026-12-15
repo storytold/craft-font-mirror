@@ -1,0 +1,65 @@
+{
+  "categories": [],
+  "copyright": "2025 Dr Anirban Mitra",
+  "designer": "Dr Anirban Mitra",
+  "family": "Tiranga",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,2e,41-5a",
+      "fstype": 4,
+      "path": "Tiranga.ttf",
+      "postscript": [
+        "Tiranga-Regular"
+      ],
+      "sha256": "db6fea3c46b4e1d73c32701670b2c86fcba61fc81f948081af30ed0c1e07ff73",
+      "size": 4088,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "a5112f66c1066373884938f33e3283df3a8b72e1f620b5444f979fac27c88b65",
+      "size": 4381
+    },
+    "name_table": {
+      "id13": "This font is licensed under Open Font Licence Version 1.1",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "e195124c62eac725a100f5ef646feb505f3c474a38b7859af7364de810f35c53",
+      "size": 46
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "Tiranga.ttf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "tiranga",
+  "upstream": {
+    "allowlist": "mitradranirban-tiranga",
+    "commit": "51d183e83de14b7cdd05a328e6eb5eab4bb2993b",
+    "kind": "git",
+    "tag": "v0.100",
+    "url": "https://github.com/mitradranirban/tiranga"
+  },
+  "version": "0.100"
+}

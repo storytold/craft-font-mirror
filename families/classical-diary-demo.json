@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2022 by Letterhend Studio. All rights reserved.",
+  "designer": "Sahrul Hidayat",
+  "family": "Classical Diary Demo",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e",
+      "fstype": 0,
+      "path": "tests/file/fonts/Same font, but ttf vs ttc/ClassicalDiary-Regular Demo.ttf",
+      "postscript": [
+        "ClassicalDiaryDemo"
+      ],
+      "sha256": "269c086bff005ac823b90a53f194ab2d8202db28314a15247068c88d5d1660fa",
+      "size": 55056,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c52909fe68bc2de7fd30fe08a87c2ff1a855556697f62dcad809065e8785aa38",
+      "size": 1065
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "classical-diary-demo",
+  "upstream": {
+    "allowlist": "moi15moi-fontcollector",
+    "commit": "54e515a0c6210803466ace8c9ad70ef5cb34e8f5",
+    "kind": "git",
+    "tag": "4.0.4",
+    "url": "https://github.com/moi15moi/FontCollector"
+  },
+  "version": "1.000"
+}

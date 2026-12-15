@@ -1,0 +1,61 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Digitized data copyright © 2007, Google Corporation.",
+  "designer": "",
+  "family": "Z80 Sans",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-219,237,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,1fde,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,25fc,f100-f502,fb01-fb04,feff,fffc-fffd",
+      "fstype": 4,
+      "path": "test/z80-sans.ttf",
+      "postscript": [
+        "Z80 Sans"
+      ],
+      "sha256": "53d9bc249035c779aa20a88477223bfa1bd571fa115d09d3c6bb4bbc3266110e",
+      "size": 1476204,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.Apache.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE.Apache.txt names Apache-2.0 but LICENSE.OFL.txt names OFL-1.1; LICENSE.Apache.txt names Apache-2.0 but LICENSE.txt names MIT; test/z80-sans.ttf: fsType 4; allowlist expects MIT, found Apache-2.0",
+    "reasons": [
+      "license-mismatch",
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "z80-sans",
+  "upstream": {
+    "allowlist": "nevesnunes-z80-sans",
+    "commit": "66b66672718d24a90bd3dddf11a3cdf2b4d14849",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/nevesnunes/z80-sans"
+  },
+  "version": "1.00 build 112"
+}

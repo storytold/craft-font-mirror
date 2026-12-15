@@ -10,50 +10,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,951,1cd7,1cd9,1cdc-1cdd,1ce0,200c-200d,25cc,11180-111cd,111d0-111df",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansSharada/NotoSansSharada-Regular.ttf",
+      "path": "unhinted/Sharada/otf/NotoSansSharada/NotoSansSharada-Regular.otf",
       "postscript": [
         "NotoSansSharada-Regular"
       ],
-      "sha256": "128887fa0b8b78056a8c2de61f807f184fd6a042d3c4e728ea123285e5ed87f4",
-      "size": 44108,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,951,1cd7,1cd9,1cdc-1cdd,1ce0,200c-200d,25cc,11180-111cd,111d0-111df",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansSharada/NotoSansSharada-Regular.ttf",
-      "postscript": [
-        "NotoSansSharada-Regular"
-      ],
-      "sha256": "0ad26fc89ef2be580c1e6ae10450878f2fddbe2c3b3c9e6bb3dd11ff1c9cbeb2",
-      "size": 44108,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,951,1cd7,1cd9,1cdc-1cdd,1ce0,200c-200d,25cc,11180-111cd,111d0-111df",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansSharada/NotoSansSharada-Regular.ttf",
-      "postscript": [
-        "NotoSansSharada-Regular"
-      ],
-      "sha256": "96ada7fd37939cac2f55072fca9d30b16821e2265b93e1cb6318354493be305b",
-      "size": 44132,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,951,1cd7,1cd9,1cdc-1cdd,1ce0,200c-200d,25cc,11180-111cd,111d0-111df",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansSharada/NotoSansSharada-Regular.otf",
-      "postscript": [
-        "NotoSansSharada-Regular"
-      ],
-      "sha256": "bd7e97fd655fbf9829c13f20fcaaa8b035ab689ed692002f5b57c41d735e4b7a",
+      "sha256": "f84fcb8507a59ca23f0b94ca4fc347712cdfb32c89c48edcc8f5858d8f5c993c",
       "size": 30300,
       "style": "normal",
       "weight": 400
@@ -62,11 +23,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,951,1cd7,1cd9,1cdc-1cdd,1ce0,200c-200d,25cc,11180-111cd,111d0-111df",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansSharada/NotoSansSharada-Regular.ttf",
+      "path": "unhinted/Sharada/ttf/NotoSansSharada/NotoSansSharada-Regular.ttf",
       "postscript": [
         "NotoSansSharada-Regular"
       ],
-      "sha256": "c3a021227a85118c431635815bf4cc38d32ca7de96fa7488ef1a546efd3c698d",
+      "sha256": "b0038ff4a963b432b68b98c086384d9718fbbfeb204aff6a24d35fe14464b6df",
       "size": 44108,
       "style": "normal",
       "weight": 400
@@ -76,8 +37,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +60,11 @@
   "schema": 1,
   "slug": "noto-sans-sharada",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
   "version": "2.001"
 }

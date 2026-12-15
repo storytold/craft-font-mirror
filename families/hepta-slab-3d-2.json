@@ -1,0 +1,137 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2018 by Michael LaGattuta. All rights reserved.",
+  "designer": "Michael LaGattuta",
+  "family": "Hepta Slab 3d 2",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 254,
+          "min": 5,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "20,effd",
+      "fstype": 8,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 5
+          },
+          "name": "Hairline"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 12
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 24
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 44
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 72
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 108
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 152
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 254
+          },
+          "name": "Ultra"
+        }
+      ],
+      "path": "docs/Ampersand/HeptaSlab3d2GX.ttf",
+      "postscript": [
+        "HeptaSlab3d2-Regular"
+      ],
+      "sha256": "df448fd5bb2794fea3ac40e827f6d9d668f16415f17da9161ef12af0ae8b6812",
+      "size": 23328,
+      "style": "normal",
+      "weight": 5
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "66f19a3655694659983eab355b8833b54e17d34f653d5ae5b86cb90c0550a4de",
+      "size": 4393
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "3a883a9e19cfb083b0f9e2dfb72c9dd17a04fc09772382c9e077e2287550aa82",
+      "size": 514
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "hepta-slab-3d-2",
+  "upstream": {
+    "allowlist": "mjlagattuta-hepta-slab",
+    "commit": "4401d23f516b412f1b8472fe705b37b8712b2ecd",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/mjlagattuta/Hepta-Slab"
+  },
+  "version": "0.009"
+}

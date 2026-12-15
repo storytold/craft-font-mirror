@@ -1,0 +1,97 @@
+{
+  "categories": [],
+  "copyright": "Binnenland, 2006, Designed by Mika Mischler / 2002-2006\rAll rights reserved. This software may not be reproduced, used, displayed, modified, disclosed or transferred without the express written approval of (Binnenland).",
+  "designer": "Mika Mischler",
+  "family": "YEEZY TSTAR",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,24-26,28-29,2b-5a,5f-7a,a0,a3,a5,a8-a9,ab,ad-ae,b4,b8,bb-be,c0-c2,c4-c5,c7-cf,d2-d4,d6-d7,d9-dc,e0-e2,e4-e5,e7-ef,f2-f4,f6,f9-fc,2c6,2da,2000-200a,2010-2014,202f,205f,20ac,2122,25fc",
+      "fstype": 4,
+      "path": "fonts/yeezy_tstar-bold-webfont.ttf",
+      "postscript": [
+        "YEEZYTSTAR-Bold"
+      ],
+      "sha256": "a5a7948ecb7358af3e272edda82bb503abd9c92c4542dd032c2794a38c9636b2",
+      "size": 27316,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,24-26,28-29,2b-5a,5f-7a,a0,a3,a5,a8-a9,ab,ad-ae,b4,b8,bb-be,c0-c2,c4-c5,c7-cf,d2-d4,d6-d7,d9-dc,e0-e2,e4-e5,e7-ef,f2-f4,f6,f9-fc,2c6,2da,2000-200a,2010-2014,202f,205f,20ac,2122,25fc",
+      "fstype": 4,
+      "path": "fonts/yeezy_tstar-heavy-webfont.ttf",
+      "postscript": [
+        "YEEZYTSTAR-Heavy"
+      ],
+      "sha256": "00ce9c28d97baf15f7cd1bb501b97d4477b37a62b90d4eaab7dc7178c9297eb4",
+      "size": 27324,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,24-26,28-29,2b-5a,5f-7a,a0,a3,a5,a8-a9,ab,ad-ae,b4,b8,bb-be,c0-c2,c4-c5,c7-cf,d2-d4,d6-d7,d9-dc,e0-e2,e4-e5,e7-ef,f2-f4,f6,f9-fc,2c6,2da,2000-200a,2010-2014,202f,205f,20ac,2122,25fc",
+      "fstype": 4,
+      "path": "fonts/yeezy_tstar-light-webfont.ttf",
+      "postscript": [
+        "YEEZYTSTAR-Light"
+      ],
+      "sha256": "40d8e329a376989691cbef842180f80bc2a627cbc90738c8afac8cd04bae26f8",
+      "size": 27676,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,24-26,28-29,2b-5a,5f-7a,a0,a3,a5,a8-a9,ab,ad-ae,b4,b8,bb-be,c0-c2,c4-c5,c7-cf,d2-d4,d6-d7,d9-dc,e0-e2,e4-e5,e7-ef,f2-f4,f6,f9-fc,2c6,2da,2000-200a,2010-2014,202f,205f,20ac,2122,25fc",
+      "fstype": 4,
+      "path": "fonts/yeezy_tstar-regular-webfont.ttf",
+      "postscript": [
+        "YEEZYTSTAR-Regular"
+      ],
+      "sha256": "1b1be264c8a96f778af2639f5d83c24d32d0edf0b2737480453a146d88f86ae0",
+      "size": 27784,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id14": "http://www.binnenland.ch/media/files/binnenland-licensing-printfont.pdf"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/yeezy_tstar-bold-webfont.ttf: fsType 4; fonts/yeezy_tstar-heavy-webfont.ttf: fsType 4; fonts/yeezy_tstar-light-webfont.ttf: fsType 4; fonts/yeezy_tstar-regular-webfont.ttf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "yeezy-tstar",
+  "upstream": {
+    "allowlist": "mcansh-yeezy-logo-font",
+    "commit": "0a1c9cf306509a00ca837e3d19ec033b077a0fbc",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/mcansh/yeezy-logo-font"
+  },
+  "version": "1.001"
+}

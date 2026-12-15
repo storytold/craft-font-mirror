@@ -1,0 +1,124 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2026 The Letterwell Project Authors (https://github.com/markpaik/letterwell-fonts)",
+  "designer": "",
+  "family": "Letterwell Primary",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5,a7-ab,ae-b0,b4,b6-b8,ba-bb,bf-107,10a-11b,11e-123,126-127,12a-131,136-137,139-13e,141-148,14c-155,158-15b,15e-161,164-165,16a-17e,1cd-1dc,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,202f,2039-203a,20ac,2122,2212,25cc",
+      "fstype": 0,
+      "path": "fonts/ttf/LetterwellPrimary-Bold.ttf",
+      "postscript": [
+        "LetterwellPrimary-Bold"
+      ],
+      "sha256": "bd705e264b87685f06354e62036731182ae0989001c6993b0eced2fd0a836a79",
+      "size": 104868,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5,a7-ab,ae-b0,b4,b6-b8,ba-bb,bf-107,10a-11b,11e-123,126-127,12a-131,136-137,139-13e,141-148,14c-155,158-15b,15e-161,164-165,16a-17e,1cd-1dc,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,202f,2039-203a,20ac,2122,2212,25cc",
+      "fstype": 0,
+      "path": "fonts/ttf/LetterwellPrimary-Regular.ttf",
+      "postscript": [
+        "LetterwellPrimary-Regular"
+      ],
+      "sha256": "988ac789f21de0dc19df30eb64c028375dee7c6db09e88ad839a7b3c391857bc",
+      "size": 106368,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,a0-a3,a5,a7-ab,ae-b0,b4,b6-b8,ba-bb,bf-107,10a-11b,11e-123,126-127,12a-131,136-137,139-13e,141-148,14c-155,158-15b,15e-161,164-165,16a-17e,1cd-1dc,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,202f,2039-203a,20ac,2122,2212,25cc",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "fonts/variable/LetterwellPrimary[wght].ttf",
+      "postscript": [
+        "LetterwellPrimary-Regular",
+        "LetterwellPrimary-Regular",
+        "LetterwellPrimary-Medium",
+        "LetterwellPrimary-SemiBold",
+        "LetterwellPrimary-Bold"
+      ],
+      "sha256": "58fcc2a965ac662fb5a680ada4793307a3f1ff7b255aac19907458031475a56f",
+      "size": 130312,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "fonts/ttf/OFL.txt",
+      "sha256": "86eb155e330b9060d4e31faeae509a2908441c8d103ba28f67e9199953a4be35",
+      "size": 4397
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "54fecae2faaedeb95f67748e9e396f18977e414d9baa01b73f5579aea658a20c",
+      "size": 621
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "letterwell-primary",
+  "upstream": {
+    "allowlist": "markpaik-letterwell-fonts",
+    "commit": "7f25f6ccee71cbd081e27a47fd4984c2a48cc053",
+    "kind": "git",
+    "tag": "v1.200",
+    "url": "https://github.com/markpaik/letterwell-fonts"
+  },
+  "version": "1.200; ttfautohint (v1.8.4.16-eb64)"
+}

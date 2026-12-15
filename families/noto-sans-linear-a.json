@@ -10,118 +10,25 @@
       "axes": [],
       "cmap": "0,d,20,a0,10600-10736,10740-10755,10760-10767",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansLinearA/NotoSansLinearA-Regular.ttf",
+      "path": "unhinted/LinearA/otf/NotoSansLinearA/NotoSansLinearA-Regular.otf",
       "postscript": [
         "NotoSansLinearA-Regular"
       ],
-      "sha256": "d452157d286ce950b588d689b53f3edaa933d8eb27b33d2c6f79f0840a70822c",
-      "size": 58140,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10600-10736,10740-10755,10760-10767",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansLinearA/NotoSansLinearA-Regular.ttf",
-      "postscript": [
-        "NotoSansLinearA-Regular"
-      ],
-      "sha256": "a133c2e91206a17e5354f5ea16656a6d8ecb46dcf29a1d17dba62653eee8c51e",
-      "size": 58140,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10600-10736,10740-10755,10760-10767",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansLinearA/NotoSansLinearA-Regular.ttf",
-      "postscript": [
-        "NotoSansLinearA-Regular"
-      ],
-      "sha256": "665324681d3db053634f9a00ad0e74da31ce2735fe50a688e9b5448e5074388a",
-      "size": 58164,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10600-10736,10740-10755,10760-10767",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansLinearA/NotoSansLinearA-Regular.otf",
-      "postscript": [
-        "NotoSansLinearA-Regular"
-      ],
-      "sha256": "1cdeb30d34f391746e703f6eb631168922e573ee6597c9b6af99c228bbc72d89",
+      "sha256": "f318e1105629d175743a2d4e9a7b32362df6f466af54e71a5107b9d3350e4514",
       "size": 33664,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [
-        {
-          "max": 700,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,10600-10736,10740-10755,10760-10767",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/slim-variable-ttf/NotoSansLinearA-VF.ttf",
-      "postscript": [
-        "NotoSansLinearA-Regular"
-      ],
-      "sha256": "3462cd1af1f44999519b8c831a7feae755755e958b3b0665d357eda846463299",
-      "size": 58188,
-      "style": "normal",
-      "weight": 400
-    },
-    {
       "axes": [],
       "cmap": "0,d,20,a0,10600-10736,10740-10755,10760-10767",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansLinearA/NotoSansLinearA-Regular.ttf",
+      "path": "unhinted/LinearA/ttf/NotoSansLinearA/NotoSansLinearA-Regular.ttf",
       "postscript": [
         "NotoSansLinearA-Regular"
       ],
-      "sha256": "4c0d5e1019ade17cefba75dde0b88598db770ce7afdd87de280dd29714f285db",
+      "sha256": "ce8787b3c4503808a50b250552a83d485e8fdda6f7e577820eff37bea277bac3",
       "size": 58140,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,10600-10736,10740-10755,10760-10767",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/variable-ttf/NotoSansLinearA-VF.ttf",
-      "postscript": [
-        "NotoSansLinearA-Regular"
-      ],
-      "sha256": "646115af6f81b43889accbc7d1512580c9fbb9b7c459b9cca8d5f89c20bd994f",
-      "size": 58920,
       "style": "normal",
       "weight": 400
     }
@@ -130,8 +37,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -153,11 +60,11 @@
   "schema": 1,
   "slug": "noto-sans-linear-a",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
   "version": "2.000"
 }

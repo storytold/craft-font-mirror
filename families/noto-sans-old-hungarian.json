@@ -10,67 +10,25 @@
       "axes": [],
       "cmap": "0,d,20,a0,200d,10c80-10cb2,10cc0-10cf2,10cfa-10cff",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansOldHungarian/NotoSansOldHungarian-Regular.ttf",
+      "path": "unhinted/OldHungarian/otf/NotoSansOldHungarian/NotoSansOldHungarian-Regular.otf",
       "postscript": [
         "NotoSansOldHungarian-Regular"
       ],
-      "sha256": "3f8283890a1db040b5bfa6ca631db4b809af361d7ac448ae1412ed08b9c1df4b",
+      "sha256": "1f275b57b481ded3b9cd29006547ed27d85c2278aeb2f563ab4b6b0d04dfae3b",
+      "size": 44660,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200d,10c80-10cb2,10cc0-10cf2,10cfa-10cff",
+      "fstype": 0,
+      "path": "unhinted/OldHungarian/ttf/NotoSansOldHungarian/NotoSansOldHungarian-Regular.ttf",
+      "postscript": [
+        "NotoSansOldHungarian-Regular"
+      ],
+      "sha256": "851ea35fbed2850ca78b07a613b632e150dbe0be0b1f9af3d217c6e2fe7f4fab",
       "size": 54020,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,200d,10c80-10cb2,10cc0-10cf2,10cfa-10cff",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansOldHungarian/NotoSansOldHungarian-Regular.ttf",
-      "postscript": [
-        "NotoSansOldHungarian-Regular"
-      ],
-      "sha256": "9a926369d7e44450c9c4e211f38829f880ecce16f6325e699eb29ce3851bfc7b",
-      "size": 54020,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,200d,10c80-10cb2,10cc0-10cf2,10cfa-10cff",
-      "copyright": "Copyright 2018-2020 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansOldHungarian/NotoSansOldHungarian-Regular.ttf",
-      "postscript": [
-        "NotoSansOldHungarian-Regular"
-      ],
-      "sha256": "93fd2c5e31caed538b9ae3ab28ad4512c76a950425297252d029029570d7fe68",
-      "size": 54112,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,200d,10c80-10cb2,10cc0-10cf2,10cfa-10cff",
-      "copyright": "Copyright 2018-2020 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansOldHungarian/NotoSansOldHungarian-Regular.otf",
-      "postscript": [
-        "NotoSansOldHungarian-Regular"
-      ],
-      "sha256": "9f4bf9493f2953148976bf6b137ccc6a8a8d4f80b38a31685fa6f17b8039fa1d",
-      "size": 44628,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,200d,10c80-10cb2,10cc0-10cf2,10cfa-10cff",
-      "copyright": "Copyright 2018-2020 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansOldHungarian/NotoSansOldHungarian-Regular.ttf",
-      "postscript": [
-        "NotoSansOldHungarian-Regular"
-      ],
-      "sha256": "02a16784b19c88fd7ca44a5552aee4c9f600201e2e754b3f258c5d225d1dd274",
-      "size": 54088,
       "style": "normal",
       "weight": 400
     }
@@ -79,8 +37,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -102,11 +60,11 @@
   "schema": 1,
   "slug": "noto-sans-old-hungarian",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
   "version": "2.001"
 }

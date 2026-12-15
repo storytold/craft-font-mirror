@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) VNI 1992 All Rights Reserved.",
+  "designer": "",
+  "family": "Baoloc",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-5a,5c,5e-7e,80-81,8d-90,9d-9e,a0-b6,b8-ff,152-153,160-161,178,192,2c6,2dc,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2122,2219,f007",
+      "fstype": 1,
+      "path": "tests/file/fonts/symbol-first-char-0x0000-Baoloc.ttf",
+      "postscript": [
+        "Baoloc-Bold-Italic"
+      ],
+      "sha256": "2e437d5cd0d394141500b6de707b0635b5a7ddd6f37314fa8ad43dfd3d7df647",
+      "size": 78504,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c52909fe68bc2de7fd30fe08a87c2ff1a855556697f62dcad809065e8785aa38",
+      "size": 1065
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tests/file/fonts/symbol-first-char-0x0000-Baoloc.ttf: fsType 1",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "baoloc",
+  "upstream": {
+    "allowlist": "moi15moi-fontcollector",
+    "commit": "54e515a0c6210803466ace8c9ad70ef5cb34e8f5",
+    "kind": "git",
+    "tag": "4.0.4",
+    "url": "https://github.com/moi15moi/FontCollector"
+  },
+  "version": "1.0 Thu Feb 18 14:46:44 1993"
+}

@@ -10,50 +10,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,1e800-1e8c4,1e8c7-1e8d6",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.ttf",
+      "path": "unhinted/MendeKikakui/otf/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.otf",
       "postscript": [
         "NotoSansMendeKikakui-Regular"
       ],
-      "sha256": "7098bc1aec79e00d21d457dd975ac59662c3a93b87fbde9c32c53ed3eca41c82",
-      "size": 35360,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,25cc,1e800-1e8c4,1e8c7-1e8d6",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.ttf",
-      "postscript": [
-        "NotoSansMendeKikakui-Regular"
-      ],
-      "sha256": "04ee7b18ca85d6d7e5d093e2c9c5494994a7d8ce1bddfeee8712490e4a8f08ed",
-      "size": 35360,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,25cc,1e800-1e8c4,1e8c7-1e8d6",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.ttf",
-      "postscript": [
-        "NotoSansMendeKikakui-Regular"
-      ],
-      "sha256": "2ba830e8bc28b35d484c182254722a59523dde6b040e6f018b958042ebfcd5a0",
-      "size": 35384,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,25cc,1e800-1e8c4,1e8c7-1e8d6",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.otf",
-      "postscript": [
-        "NotoSansMendeKikakui-Regular"
-      ],
-      "sha256": "5f3cc6775f96495cbe287ec07e717b9ececa1a0be5f17e8d20d95e3a47e7fef9",
+      "sha256": "a27ee326023f5e010a5a08bae9b30237b8ef031b1348353e184afe44728dc171",
       "size": 19664,
       "style": "normal",
       "weight": 400
@@ -62,11 +23,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,1e800-1e8c4,1e8c7-1e8d6",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.ttf",
+      "path": "unhinted/MendeKikakui/ttf/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.ttf",
       "postscript": [
         "NotoSansMendeKikakui-Regular"
       ],
-      "sha256": "d345d16b06e17387b342507891e4d118fe72bc20c511381ecd0237ca09056c5f",
+      "sha256": "8390b1715bd4d7c5fa90c5c26e138cc89e509482a8b7b37daf62dbacad08a964",
       "size": 35360,
       "style": "normal",
       "weight": 400
@@ -76,8 +37,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +60,11 @@
   "schema": 1,
   "slug": "noto-sans-mende-kikakui",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
   "version": "2.000"
 }

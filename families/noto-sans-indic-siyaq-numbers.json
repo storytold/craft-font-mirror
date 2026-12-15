@@ -10,50 +10,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,627,660-669,6f0-6f9,1ec71-1ecb4",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansIndicSiyaqNumbers/NotoSansIndicSiyaqNumbers-Regular.ttf",
+      "path": "unhinted/IndicSiyaqNumbers/otf/NotoSansIndicSiyaqNumbers/NotoSansIndicSiyaqNumbers-Regular.otf",
       "postscript": [
         "NotoSansIndicSiyaqNumbers-Regular"
       ],
-      "sha256": "484f3dab091f8387e44a94e7998be8f3c223b996a1cf6293935aae5a405ca338",
-      "size": 32544,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,627,660-669,6f0-6f9,1ec71-1ecb4",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansIndicSiyaqNumbers/NotoSansIndicSiyaqNumbers-Regular.ttf",
-      "postscript": [
-        "NotoSansIndicSiyaqNumbers-Regular"
-      ],
-      "sha256": "1161c7dbd031495b9d04c666cd6b8c83c2827feabffe1490220991048c72b692",
-      "size": 22604,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,627,660-669,6f0-6f9,1ec71-1ecb4",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansIndicSiyaqNumbers/NotoSansIndicSiyaqNumbers-Regular.ttf",
-      "postscript": [
-        "NotoSansIndicSiyaqNumbers-Regular"
-      ],
-      "sha256": "345cb22db3a3b61642cbb0afdf63b460d542d4f0d192b0f8995fe693ac5e064e",
-      "size": 32568,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,627,660-669,6f0-6f9,1ec71-1ecb4",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansIndicSiyaqNumbers/NotoSansIndicSiyaqNumbers-Regular.otf",
-      "postscript": [
-        "NotoSansIndicSiyaqNumbers-Regular"
-      ],
-      "sha256": "234574f419e0b3f1200ab16a322d70781228a0b138ef57926e921cac0e6cba0d",
+      "sha256": "6b19d4641f325dc6a352cc995cb78bdb00082e36814668efc81e8a856a42d18d",
       "size": 14820,
       "style": "normal",
       "weight": 400
@@ -62,11 +23,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,627,660-669,6f0-6f9,1ec71-1ecb4",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansIndicSiyaqNumbers/NotoSansIndicSiyaqNumbers-Regular.ttf",
+      "path": "unhinted/IndicSiyaqNumbers/ttf/NotoSansIndicSiyaqNumbers/NotoSansIndicSiyaqNumbers-Regular.ttf",
       "postscript": [
         "NotoSansIndicSiyaqNumbers-Regular"
       ],
-      "sha256": "fbef9e50d91e832ebb89fde83b47ee015ea4ed12754522fbc353f09b7a78413d",
+      "sha256": "88acba314b50caacd097083f8e29002f6f658a8120592cf166493ec2d9568a22",
       "size": 22604,
       "style": "normal",
       "weight": 400
@@ -76,8 +37,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +60,11 @@
   "schema": 1,
   "slug": "noto-sans-indic-siyaq-numbers",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000; ttfautohint (v1.8.2)"
+  "version": "2.000"
 }

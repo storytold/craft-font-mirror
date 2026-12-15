@@ -2,541 +2,75 @@
   "categories": [
     "SERIF"
   ],
-  "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
-  "designer": "Universal Thirst, Indian Type Foundry and the Monotype Design Team",
+  "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
   "family": "Noto Serif Devanagari",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,af,d7,f7,2bc,900-97f,1cd0-1cf6,200b-200d,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a839,a8e0-a8fb,feff",
       "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-Black.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-Black"
-      ],
-      "sha256": "b2876d721dbe97436c5bbe9e37a1d64f22a265c7377941768eaf65f61c71b3e9",
-      "size": 282536,
-      "style": "normal",
-      "weight": 900
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-Bold.ttf",
+      "path": "unhinted/Devanagari/font-v1x-ttf/NotoSerifDevanagari-Bold.ttf",
       "postscript": [
         "NotoSerifDevanagari-Bold"
       ],
-      "sha256": "ea1c57a372b841ca02d409ec9f9b67edbc6109e3f4d0f633d49afb7f4b90446a",
-      "size": 286772,
+      "sha256": "56ae81b5104a1e178c6db579aa42fc1f846ef0f7bd05b8fc02e9ec5732f3a29c",
+      "size": 87504,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,af,d7,f7,2bc,900-97f,1cd0-1cf6,200b-200d,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a839,a8e0-a8fb,feff",
       "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-Condensed.ttf",
+      "path": "unhinted/Devanagari/font-v1x-ttf/NotoSerifDevanagari-Regular.ttf",
       "postscript": [
-        "NotoSerifDevanagari-Condensed"
+        "NotoSerifDevanagari"
       ],
-      "sha256": "efcc7321eb7e05a1cfa21d3365a412ebec0f2365ada033d9e102b994d792d12a",
-      "size": 274920,
-      "style": "normal",
-      "weight": 400,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedBlack.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedBlack"
-      ],
-      "sha256": "1d50a3f3a50cbb6aa8d6490c6d96fc706123e4469941b91119446ac8f65c85d8",
-      "size": 290688,
-      "style": "normal",
-      "weight": 900,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedBold"
-      ],
-      "sha256": "69714383e62a5763b061f61ae10c1bd1b60d20b0ca3cf905f8ea70f850364803",
-      "size": 286164,
-      "style": "normal",
-      "weight": 700,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedExtraBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedExtraBold"
-      ],
-      "sha256": "0f4485a7ec18bcb271563ed8cdbc23e44ef1991ffea29e097886d3fa6d1abb6f",
-      "size": 288032,
-      "style": "normal",
-      "weight": 800,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedExtraLight.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedExtraLight"
-      ],
-      "sha256": "8c1bce2fb5dcaa7007bbc367e49ae7ec16dbfab121b893bcd8c6b5024d06dbdb",
-      "size": 319892,
-      "style": "normal",
-      "weight": 200,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedLight.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedLight"
-      ],
-      "sha256": "e91ad95d5a4d8dfc2f63eef8fa2cf8b13ac4e632268469750cf0fe1cd878f320",
-      "size": 264472,
-      "style": "normal",
-      "weight": 300,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedMedium.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedMedium"
-      ],
-      "sha256": "48c7478c2d97b4fb005b57e16121e500635f7fac2fa394f813bd6c8b6a3368b6",
-      "size": 284264,
-      "style": "normal",
-      "weight": 500,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedSemiBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedSemiBold"
-      ],
-      "sha256": "89cb21919f3fb77516d9d530f085a957c79fb92c3d8f7d00173d7c26bbaba1c6",
-      "size": 285768,
-      "style": "normal",
-      "weight": 600,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedThin.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedThin"
-      ],
-      "sha256": "0c8ae7e74409890218d550bb73aabb55c0791134d1ed1b2dc8f33cc304335bb2",
-      "size": 327332,
-      "style": "normal",
-      "weight": 100,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraBold"
-      ],
-      "sha256": "a1d7e9b0e5e434dc0ab42783abe60e6b7a0f2be3e7e57bdf2249a3f461200d0f",
-      "size": 281588,
-      "style": "normal",
-      "weight": 800
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensed.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensed"
-      ],
-      "sha256": "f51cc11688a1e48fbaccfa2ef6abd2f43bee3381582b77680214e2d9a215266a",
-      "size": 271500,
-      "style": "normal",
-      "weight": 400,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedBlack.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedBlack"
-      ],
-      "sha256": "de543b0377d7094d586c09b399bcb3a42611cf3e28cd5affc8a9195bf8783c08",
-      "size": 289048,
-      "style": "normal",
-      "weight": 900,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedBold"
-      ],
-      "sha256": "dcfcd4bdeec7407b3057bf5c5eb186fa0320cf05011df28376b66e73b99c81e9",
-      "size": 285040,
-      "style": "normal",
-      "weight": 700,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedExtraBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedExtraBold"
-      ],
-      "sha256": "4b3564e978ee2d4605aef64a8f59728d3fe97df2050d089f5e3feeed336ad3e0",
-      "size": 286884,
-      "style": "normal",
-      "weight": 800,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedExtraLight.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedExtraLight"
-      ],
-      "sha256": "8df4782c3d29b49c0be0a897f14169cfadbdba8e555497635da7639059e562b7",
-      "size": 318076,
-      "style": "normal",
-      "weight": 200,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedLight.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedLight"
-      ],
-      "sha256": "75fa08d97f8232edbc9658cd1002dd9af4e98563706ae2bee30e222f5620f933",
-      "size": 263772,
-      "style": "normal",
-      "weight": 300,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedMedium.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedMedium"
-      ],
-      "sha256": "a730298d9f841bc40388fce7ac41d8d010f59bbd390c8ceb16d82445c7ca1f6d",
-      "size": 283252,
-      "style": "normal",
-      "weight": 500,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedSemiBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedSemiBold"
-      ],
-      "sha256": "0c4b6961c6a75e603d094736e09a86ac62c6157989224757839fb2721b895a66",
-      "size": 282164,
-      "style": "normal",
-      "weight": 600,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedThin.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedThin"
-      ],
-      "sha256": "b0875c2304f4945094371ed484fcd63954523a4d03638cf3d2ac2d654d6fb642",
-      "size": 325896,
-      "style": "normal",
-      "weight": 100,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraLight.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraLight"
-      ],
-      "sha256": "1a65a3408983db478a2dcad98d5eb5ac012c5d24dcfdb72517500a2561307e36",
-      "size": 322024,
-      "style": "normal",
-      "weight": 200
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-Light.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-Light"
-      ],
-      "sha256": "4d7bf7ba8f1d7bf11a74dc6560d099faf5c4ed0d8486e085907319bcde5573a6",
-      "size": 265352,
-      "style": "normal",
-      "weight": 300
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-Medium.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-Medium"
-      ],
-      "sha256": "7df465ef8b32de2d2b73f8b638007f20456889bddf2d885c5907211465e3523a",
-      "size": 288588,
-      "style": "normal",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-Regular.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-Regular"
-      ],
-      "sha256": "de03e5a22dec222b0a55d99ac9c2f2a23568730ea8d6d8871e26f38870523b86",
-      "size": 269928,
+      "sha256": "2d0960aacfd1e65c08c81bb44c84a86fa88952d2c4cbd4ecc30bc768a6ff0abc",
+      "size": 86828,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiBold"
-      ],
-      "sha256": "cc0f0d04cccb2b77eb3fc88d5e7840aa332a3924503f9f3b596a463404a6b248",
-      "size": 287192,
-      "style": "normal",
-      "weight": 600
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensed.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensed"
-      ],
-      "sha256": "e8de07dda0394a7a37ba19dbe9875364efec5d30357d2ed6c09d80e1feb09471",
-      "size": 272896,
-      "style": "normal",
-      "weight": 400,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedBlack.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedBlack"
-      ],
-      "sha256": "334a777f047e83a040ac6d0adad6ec57fc94f520a9eb217849b12b10b3a8b3d3",
-      "size": 282860,
-      "style": "normal",
-      "weight": 900,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedBold"
-      ],
-      "sha256": "57b9a6b4658296518c535f33ec176d9c2de72ff1a006a637fe1503f896caf12e",
-      "size": 285264,
-      "style": "normal",
-      "weight": 700,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedExtraBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedExtraBold"
-      ],
-      "sha256": "51ad429ae354eb95130eb1337ec6c0a52a7f03157acc3a142ad65ddbf194135e",
-      "size": 278728,
-      "style": "normal",
-      "weight": 800,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedExtraLight.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedExtraLight"
-      ],
-      "sha256": "9d5a554876779d006e59799690544ea9781164e44017d916eab21d5b53bfa8ab",
-      "size": 320216,
-      "style": "normal",
-      "weight": 200,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedLight.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedLight"
-      ],
-      "sha256": "81e39f307c62f39ee5090bd6537790692a17f6405e3f01098d15e35cf69acb3a",
-      "size": 265112,
-      "style": "normal",
-      "weight": 300,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedMedium.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedMedium"
-      ],
-      "sha256": "36fd551252043338e7d0231a057c44f31cd3ca56390ea4e11c0f49e0efe49285",
-      "size": 285968,
-      "style": "normal",
-      "weight": 500,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedSemiBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedSemiBold"
-      ],
-      "sha256": "b0d92dbf31d58c4ed24d47fe667bfd50bf22137901227cd0c19ed564280a89f5",
-      "size": 286016,
-      "style": "normal",
-      "weight": 600,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedThin.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedThin"
-      ],
-      "sha256": "cf39e08e878e5aec1c98b5a1a681a865ec3bb19255da47546f166b5fda8bc725",
-      "size": 328104,
-      "style": "normal",
-      "weight": 100,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSerifDevanagari/NotoSerifDevanagari-Thin.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-Thin"
-      ],
-      "sha256": "a9e67f8a4bdffec21edc921edb47d23cc5e63f233487de59d50b042fb8c6f7d1",
-      "size": 326400,
-      "style": "normal",
-      "weight": 100
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-Black.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-Black.otf",
       "postscript": [
         "NotoSerifDevanagari-Black"
       ],
-      "sha256": "c2bc6c9638d04c0b773b72d24f5b9ca5366f4b226053de466bc4d1894070d4d7",
-      "size": 204464,
+      "sha256": "f7a76b8cc4877e9c0b6251f524fbbf06ced3f776268c18d201da15413304ef5c",
+      "size": 159268,
       "style": "normal",
       "weight": 900
     },
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-Bold.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-Bold.otf",
       "postscript": [
         "NotoSerifDevanagari-Bold"
       ],
-      "sha256": "599a7def647fd823fc94c2f6bc896cf5f3b45642e593837474b98030e21d68c9",
-      "size": 213924,
+      "sha256": "45b887f45fe3f61cff5c4a430f1d3769d904562b7afa498409aee4dbb5710d95",
+      "size": 169364,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-Condensed.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-Condensed.otf",
       "postscript": [
         "NotoSerifDevanagari-Condensed"
       ],
-      "sha256": "f2b86f2bd6181817ce37f5b931c537771107d60f84e479bdb8d993497fb46987",
-      "size": 213532,
+      "sha256": "b47e3e1d4d32cab54d65a40c3e3061da1c64277e952edd337e1d64e962a803de",
+      "size": 173472,
       "style": "normal",
       "weight": 400,
       "width": 75
@@ -544,13 +78,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedBlack.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedBlack.otf",
       "postscript": [
         "NotoSerifDevanagari-CondensedBlack"
       ],
-      "sha256": "e2d116fef11372475116ae5a33008854ce0dcbd524fc2a63ad7889a29241b526",
-      "size": 213384,
+      "sha256": "612b0b59bf792c8d24df65bf506d3b2be2b6bf39d176f0b6ccf5efed025f2678",
+      "size": 174900,
       "style": "normal",
       "weight": 900,
       "width": 75
@@ -558,13 +93,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedBold.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedBold.otf",
       "postscript": [
         "NotoSerifDevanagari-CondensedBold"
       ],
-      "sha256": "b069fd68fc745d46b97c5fe872e87a9b340d210d4739935bfe3026b10e1fec78",
-      "size": 214168,
+      "sha256": "747d239fea84e566a254645e5d1502d0fcff289394af850c4d607661e09b41a9",
+      "size": 176888,
       "style": "normal",
       "weight": 700,
       "width": 75
@@ -572,13 +108,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedExtraBold.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedExtraBold.otf",
       "postscript": [
         "NotoSerifDevanagari-CondensedExtraBold"
       ],
-      "sha256": "09464e2a13a1c7c24c75ba8a8288b652aea02dc6ed6a8c55682a59412ebc28b1",
-      "size": 214024,
+      "sha256": "b637a9b2a63f93c8d8a23871138a92e7fa2d3da9270b993b0736097df020b75c",
+      "size": 177360,
       "style": "normal",
       "weight": 800,
       "width": 75
@@ -586,13 +123,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedExtraLight.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedExtraLight.otf",
       "postscript": [
         "NotoSerifDevanagari-CondensedExtraLight"
       ],
-      "sha256": "1ef03a12ba1715562397562d1a1a88c3ed5a91586045ead5a700d99da18eb817",
-      "size": 271024,
+      "sha256": "db2f58cb0ff51bd72d4f483927cd71f7e9a0664512c94e0d6b944db6c6a0fe1c",
+      "size": 231624,
       "style": "normal",
       "weight": 200,
       "width": 75
@@ -600,13 +138,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedLight.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedLight.otf",
       "postscript": [
         "NotoSerifDevanagari-CondensedLight"
       ],
-      "sha256": "fbc92bd938b57e363791b0e0429f5ec9ed4d5b74280fe8d2582a57c6381b101f",
-      "size": 214316,
+      "sha256": "1b2a77537836c5fdbacbe9b8e9b5b39dbddc40b402978c41b7a9c7865bfc22a0",
+      "size": 176092,
       "style": "normal",
       "weight": 300,
       "width": 75
@@ -614,13 +153,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedMedium.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedMedium.otf",
       "postscript": [
         "NotoSerifDevanagari-CondensedMedium"
       ],
-      "sha256": "df8e9ca1b4284ab021e513503670d18ccff5d7fc8749fec11eabde60fd265ce9",
-      "size": 214684,
+      "sha256": "45bd934a482255e4461d07da3649ef6fac1e5a09fc2f650648f71bdb0ec11a84",
+      "size": 177020,
       "style": "normal",
       "weight": 500,
       "width": 75
@@ -628,13 +168,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedSemiBold.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedSemiBold.otf",
       "postscript": [
         "NotoSerifDevanagari-CondensedSemiBold"
       ],
-      "sha256": "6d94df44a18a27b6245c8b1d3c4226463a03aa218dd60ec051e3d9562597af27",
-      "size": 214344,
+      "sha256": "b3425da6f1aa2576ecdfe8d1566a2011e22b42bbb5e9af55ce7e135fe793fe90",
+      "size": 177476,
       "style": "normal",
       "weight": 600,
       "width": 75
@@ -642,13 +183,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-CondensedThin.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedThin.otf",
       "postscript": [
         "NotoSerifDevanagari-CondensedThin"
       ],
-      "sha256": "32fa0f133a0af04af5e571ae6f15a2c791c3b17b51f6b5fb797992af406c5dfc",
-      "size": 270144,
+      "sha256": "f4b334456fdd1f92b8d500834a431401a755f2f9b346347ed838865b7b1a6bf1",
+      "size": 228860,
       "style": "normal",
       "weight": 100,
       "width": 75
@@ -656,26 +198,28 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraBold.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraBold.otf",
       "postscript": [
         "NotoSerifDevanagari-ExtraBold"
       ],
-      "sha256": "8aa767c4591b904e66c76cd7ecca6e1f5dc59704690c2e98fe523010f2b061c3",
-      "size": 206096,
+      "sha256": "8ad82bb2dba529d2e9f0a0986c99d3636f0cf03a31a524ea499c8c7f032e2cdd",
+      "size": 167652,
       "style": "normal",
       "weight": 800
     },
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensed.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensed.otf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensed"
       ],
-      "sha256": "c19aded46c4cd0ff3340f2a5c84bcddb57e208d4c452d2225da29fa63f8c6862",
-      "size": 212204,
+      "sha256": "3059f7a69ad78355bb332571943bbb7db29fddef2ac200cc9871c0b774b02a75",
+      "size": 166424,
       "style": "normal",
       "weight": 400,
       "width": 62.5
@@ -683,13 +227,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedBlack.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedBlack.otf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedBlack"
       ],
-      "sha256": "6eccdde901769c881874e53c7ec855064ee58a9e766d517b972943ceccfb4517",
-      "size": 211564,
+      "sha256": "e0648fa6888ebb54381ef4b9681fa590e9bdb5158e5bb33627d8ca8fbfbcab61",
+      "size": 167944,
       "style": "normal",
       "weight": 900,
       "width": 62.5
@@ -697,13 +242,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedBold.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedBold.otf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedBold"
       ],
-      "sha256": "6950df0fef12279f714425e0d03f9b099f08139ce755fd2620a4d5fe1c1d3368",
-      "size": 212644,
+      "sha256": "16480e331b4d688f1a52047671b20483e98af03ab7e0d3720d1980ecd07e794a",
+      "size": 169492,
       "style": "normal",
       "weight": 700,
       "width": 62.5
@@ -711,13 +257,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedExtraBold.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedExtraBold.otf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedExtraBold"
       ],
-      "sha256": "f6471a897de0aeb295ed2514667020fe1c909128bc789493043ba21dea8db60e",
-      "size": 212680,
+      "sha256": "fac68758dabdc9ca43c8fbd79cd78ad5f287c0f00846d95de73746aa91ce5b52",
+      "size": 175468,
       "style": "normal",
       "weight": 800,
       "width": 62.5
@@ -725,13 +272,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedExtraLight.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedExtraLight.otf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedExtraLight"
       ],
-      "sha256": "06fa54b7d79c8f551828ec7c332c778a7814e6102dab91bcccbba0c1d13488f7",
-      "size": 269716,
+      "sha256": "344e9a79dc8eb84911ed2f72bd09dee794029f240621bf7676b93e463778afad",
+      "size": 229432,
       "style": "normal",
       "weight": 200,
       "width": 62.5
@@ -739,13 +287,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedLight.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedLight.otf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedLight"
       ],
-      "sha256": "87ad649632d80465efaade085274ee770c00fe867dab2f4b6a6828e02f955d59",
-      "size": 213168,
+      "sha256": "e4152b055a79912f6c0049f75519149c292ae1d216a5fd8cb9f095ca7b8c484e",
+      "size": 173900,
       "style": "normal",
       "weight": 300,
       "width": 62.5
@@ -753,13 +302,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedMedium.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedMedium.otf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedMedium"
       ],
-      "sha256": "931ec8f2cf9c13651bde27ce7f1df15257d84f4ed4cd06483df98a9548f72330",
-      "size": 213148,
+      "sha256": "754915ee4c3a8d59531c648c0ab94d70eb0a233a7a22e35d6944c185f71d78b9",
+      "size": 175180,
       "style": "normal",
       "weight": 500,
       "width": 62.5
@@ -767,13 +317,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedSemiBold.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedSemiBold.otf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedSemiBold"
       ],
-      "sha256": "7fb1cd10c8353f368626802b118db1cdc29f18de97c619740a1791a68a14c21e",
-      "size": 212884,
+      "sha256": "198958a01760315ba25125aa1c330d16edc8a43e8b20ced21d34bd29edf1db6d",
+      "size": 175504,
       "style": "normal",
       "weight": 600,
       "width": 62.5
@@ -781,13 +332,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedThin.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedThin.otf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedThin"
       ],
-      "sha256": "b47a9ac9e8e3dd6c8cffe19ef6cdf86bb263913de4fc4b290138566179afe4ea",
-      "size": 268348,
+      "sha256": "5237f336a9906ae35177c8815393980ec9896e1691626ddb2b5bb9b8d9675075",
+      "size": 220956,
       "style": "normal",
       "weight": 100,
       "width": 62.5
@@ -795,78 +347,84 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-ExtraLight.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraLight.otf",
       "postscript": [
         "NotoSerifDevanagari-ExtraLight"
       ],
-      "sha256": "5adf3e04d4004fbea9bef4b8e3e994c00fb57532514c38f82f2330eb63f67cdf",
-      "size": 271208,
+      "sha256": "f1c18051d5f42711808474ea64b7751e2ce3f7c6d50d117e8e8ed2e8ce111648",
+      "size": 229284,
       "style": "normal",
       "weight": 200
     },
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-Light.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-Light.otf",
       "postscript": [
         "NotoSerifDevanagari-Light"
       ],
-      "sha256": "53efea803818a15fef624cf1978ea87ae916ca246c778429beebcf191ff98f50",
-      "size": 214984,
+      "sha256": "1831b18cc39be4a8a45c3187ca9d2e55d53fcc578b5f885646bce499817e7915",
+      "size": 173892,
       "style": "normal",
       "weight": 300
     },
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-Medium.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-Medium.otf",
       "postscript": [
         "NotoSerifDevanagari-Medium"
       ],
-      "sha256": "feb9cc508cee1bd7ef83e75d81724c2321495cb25cf3ed0556c606b4c1a53dde",
-      "size": 215764,
+      "sha256": "d5388ff09602b387a032c56fb059f51d3f3f9778c600fb209c666f7ab672a0c9",
+      "size": 176292,
       "style": "normal",
       "weight": 500
     },
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-Regular.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-Regular.otf",
       "postscript": [
         "NotoSerifDevanagari-Regular"
       ],
-      "sha256": "8b3f3c7328d8a47ddfce637ff704689fdbcc607e74ba9da67e7fc817e67610ef",
-      "size": 214608,
+      "sha256": "5571cb5a02d4e987517459bd2deb9af54deb1f9c96967d8f018cf9af0ae3dacd",
+      "size": 165928,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiBold.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiBold.otf",
       "postscript": [
         "NotoSerifDevanagari-SemiBold"
       ],
-      "sha256": "28a5b7cd836c02c4d348f1d5bc84af08980e4555c369c86a085bd6b42068bbeb",
-      "size": 214232,
+      "sha256": "3e1213e72ef153f0b18c8b08c177df05b18322dcfa1c0cadd4ff940d3addda45",
+      "size": 175788,
       "style": "normal",
       "weight": 600
     },
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensed.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensed.otf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensed"
       ],
-      "sha256": "23e4c5964f9927c2a2a69676cb9958e4af6b40c6a65808a5d0f4da170450670f",
-      "size": 214100,
+      "sha256": "a7db07e576022a08905ae55273d8eca5ebc969157efe79a1f939fd578bb95d2c",
+      "size": 172948,
       "style": "normal",
       "weight": 400,
       "width": 87.5
@@ -874,13 +432,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedBlack.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedBlack.otf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedBlack"
       ],
-      "sha256": "d219305fec2cc6f3c0dc59a8bb3c50dd77d28ee623934e00e0d047a3c4c79d4e",
-      "size": 205176,
+      "sha256": "f42ece752a3d36b6ffbee8af3e735c258bf296323d038634f6c5a7718e67df34",
+      "size": 167004,
       "style": "normal",
       "weight": 900,
       "width": 87.5
@@ -888,13 +447,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedBold.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedBold.otf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedBold"
       ],
-      "sha256": "0d88b06023b372673fc15bbd6253aa302ff6d49758b0528b2c742f5997f7d96a",
-      "size": 213528,
+      "sha256": "25de098d94ea9caedd62197ed0d4a8ac2083df55ab87845e215654cde204a4b0",
+      "size": 176324,
       "style": "normal",
       "weight": 700,
       "width": 87.5
@@ -902,13 +462,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedExtraBold.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedExtraBold.otf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedExtraBold"
       ],
-      "sha256": "758754ec10739ee4e67656ec12753afdbe3c1575e2ef8eaf41da0816a31b8137",
-      "size": 206020,
+      "sha256": "e22aee7ba6715b240c0718bad873c67708d946ccd12431eeae485ba9856c5dc6",
+      "size": 168536,
       "style": "normal",
       "weight": 800,
       "width": 87.5
@@ -916,13 +477,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedExtraLight.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedExtraLight.otf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedExtraLight"
       ],
-      "sha256": "5fa02a6f57121e87aaee6f80371aadb2074b56eb29d74563797d90a2ede8e3b9",
-      "size": 271308,
+      "sha256": "b87d029ed02ada5d25c8edda8da78f8aa15bf286a822b96169029e4bead6796d",
+      "size": 232356,
       "style": "normal",
       "weight": 200,
       "width": 87.5
@@ -930,13 +492,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedLight.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedLight.otf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedLight"
       ],
-      "sha256": "879586672c4a96ffdf969baf592c79b5af55b7ecbc12af79300a706e783e9982",
-      "size": 214868,
+      "sha256": "a08985b58be28dce49b6db5f983b036e59fd8e65c466ea54136db83331dcd378",
+      "size": 176108,
       "style": "normal",
       "weight": 300,
       "width": 87.5
@@ -944,13 +507,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedMedium.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedMedium.otf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedMedium"
       ],
-      "sha256": "67eb96f0d628335019c5c253db7fb3e16e44d8502221c9db065e4044fb55c91f",
-      "size": 215232,
+      "sha256": "bc98fe190dd429c3e4b639bfce7d4f47ba4df3dc6ac3684f72553b1c02e2c816",
+      "size": 177104,
       "style": "normal",
       "weight": 500,
       "width": 87.5
@@ -958,13 +522,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedSemiBold.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedSemiBold.otf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedSemiBold"
       ],
-      "sha256": "0f9cf0eef435c00a48fcf2945edc34184a8a7362d8a76130d12c1ae7c9afd602",
-      "size": 213924,
+      "sha256": "e44905cad5a190c6415b3f7a05630d1e6bbb6c39ba1ef4e1121b549ee94b7053",
+      "size": 176212,
       "style": "normal",
       "weight": 600,
       "width": 87.5
@@ -972,13 +537,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedThin.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedThin.otf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedThin"
       ],
-      "sha256": "0c9fed995356c98becc786981ca6a73ae1e3546a5d3467c10185ea186675af47",
-      "size": 270604,
+      "sha256": "7e5a137350d21c9a1d4022ec1c7b3d8d8cf5ccb9c8e5577c9821514bd1a3b37d",
+      "size": 228684,
       "style": "normal",
       "weight": 100,
       "width": 87.5
@@ -986,1003 +552,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDevanagari/NotoSerifDevanagari-Thin.ttf",
+      "path": "unhinted/Devanagari/otf/NotoSerifDevanagari/NotoSerifDevanagari-Thin.otf",
       "postscript": [
         "NotoSerifDevanagari-Thin"
       ],
-      "sha256": "1ec81b0f5df8acfeb4dd91388ffa9a75a46d077e652ab6e361998a797d89291e",
-      "size": 270048,
-      "style": "normal",
-      "weight": 100
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Black.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-Black"
-      ],
-      "sha256": "7bde5011e3e68245fe90e3b2ecd834c65acd8c1cc613cff0b4af9f406b9528f7",
-      "size": 276928,
-      "style": "normal",
-      "weight": 900
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Bold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-Bold"
-      ],
-      "sha256": "4d7f2b44f5aac2041656684067d44154b7937981eb297fed7e3ae19f0c103d18",
-      "size": 279700,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Condensed.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-Condensed"
-      ],
-      "sha256": "d8030677102efd70493ef35c2fb5c44d98d5fe969e8491910623cf2049d6ad12",
-      "size": 267160,
-      "style": "normal",
-      "weight": 400,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedBlack.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedBlack"
-      ],
-      "sha256": "bc0b0b2c986c2ba9ee08cd6d11ef3ca39c164f061f98d6bae0d48a5d68a30f03",
-      "size": 283508,
-      "style": "normal",
-      "weight": 900,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedBold"
-      ],
-      "sha256": "9d71edc6064df555a124359af1024f2db022fd6c3f83ba0feaffaf38c5a9dd73",
-      "size": 278776,
-      "style": "normal",
-      "weight": 700,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedExtraBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedExtraBold"
-      ],
-      "sha256": "b27015cd84cf36bd957a595a61a60b020f94f9437668bcdbef706ff106a775d9",
-      "size": 280856,
-      "style": "normal",
-      "weight": 800,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedExtraLight.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedExtraLight"
-      ],
-      "sha256": "a119ac7888fe4d03621032fd44942249d9375993be7e9b4942a2eb6731b43c1a",
-      "size": 311680,
-      "style": "normal",
-      "weight": 200,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedLight.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedLight"
-      ],
-      "sha256": "b38f0812ddbb29bc17971fec4b1c822fdd7939939f072d0df46477d85f27191b",
-      "size": 256552,
-      "style": "normal",
-      "weight": 300,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedMedium.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedMedium"
-      ],
-      "sha256": "e747e2b1821b631fef015ad552b2051813c5e4d64d46afe8541afb852733d2ba",
-      "size": 276512,
-      "style": "normal",
-      "weight": 500,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedSemiBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedSemiBold"
-      ],
-      "sha256": "540bfc0885d919d1fce6dfff490c397ed3b940f2a1bee15dfcb932c9f66bc79a",
-      "size": 278084,
-      "style": "normal",
-      "weight": 600,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedThin.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedThin"
-      ],
-      "sha256": "53d186f72e62b2e5d39e1a5d937f0bd787cabcbc308d5712ab2f8a0b1fba0927",
-      "size": 320864,
-      "style": "normal",
-      "weight": 100,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraBold"
-      ],
-      "sha256": "2662bcf4548eb1d57280f05dfa3d44ebf5258acf9ad32ba698b69e7eb9d3b264",
-      "size": 276220,
-      "style": "normal",
-      "weight": 800
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensed.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensed"
-      ],
-      "sha256": "9607d24e899c8d1027a62f25ada5ccd88a1584818127323f9a212474cea9aff3",
-      "size": 265620,
-      "style": "normal",
-      "weight": 400,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedBlack.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedBlack"
-      ],
-      "sha256": "389393dff832e3815a192d6a442ec6fb41ce77fe70f4d108f274af01e116afe8",
-      "size": 281980,
-      "style": "normal",
-      "weight": 900,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedBold"
-      ],
-      "sha256": "5ac4b169e0a89ed8ce2d9784d096e0c0854277d16291ab6ca3cd0314ddedae1a",
-      "size": 277616,
-      "style": "normal",
-      "weight": 700,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedExtraBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedExtraBold"
-      ],
-      "sha256": "c5de93c450c065daa7077872d620e7d08af23f503e999a71efb2ce8f6b61a588",
-      "size": 279440,
-      "style": "normal",
-      "weight": 800,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedExtraLight.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedExtraLight"
-      ],
-      "sha256": "d3e58749f5a660b12c3909f741932ba23b1f9cdb65f5bbed9dcfe7dbdaa642f9",
-      "size": 309852,
-      "style": "normal",
-      "weight": 200,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedLight.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedLight"
-      ],
-      "sha256": "4bcd90df5bf91498d5d69778a3cc9a2e1bde027b0328579f951e120ad27e7505",
-      "size": 256232,
-      "style": "normal",
-      "weight": 300,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedMedium.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedMedium"
-      ],
-      "sha256": "e0c9a1b842bef6f03a99b31a834a71aefc62eb46a94ef47d4d10e1063a7c0a59",
-      "size": 275652,
-      "style": "normal",
-      "weight": 500,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedSemiBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedSemiBold"
-      ],
-      "sha256": "82ba1549351e7a67be3cafa67404afc00f8e700b8fbb93077e7faad65706b940",
-      "size": 274436,
-      "style": "normal",
-      "weight": 600,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedThin.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedThin"
-      ],
-      "sha256": "1227e5c79037c35171a515f8846da6a19fd449446184cdf9650b47bd6745a62e",
-      "size": 319428,
-      "style": "normal",
-      "weight": 100,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraLight.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraLight"
-      ],
-      "sha256": "6be4707921ceda0778b155b5ae30a1fba4bd0feed49cacd3d763864191fa79f6",
-      "size": 313868,
-      "style": "normal",
-      "weight": 200
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Light.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-Light"
-      ],
-      "sha256": "0066109cfb9120d0ea3953aef51f68279173b585c1e7f296929323e855337dec",
-      "size": 257524,
-      "style": "normal",
-      "weight": 300
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Medium.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-Medium"
-      ],
-      "sha256": "1571119789cd4252425caff8ca653fb6dceecab7ce1534d78e2c9fcba4225dbf",
-      "size": 281120,
-      "style": "normal",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Regular.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-Regular"
-      ],
-      "sha256": "88236553690a7ef7e71b36036256be68b926167b61fc0b53ed55a79a31e5cc7c",
-      "size": 263764,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiBold"
-      ],
-      "sha256": "2395d8e65c8d71679d82d7b49936a0613414fbc1dbe2aef4f9682eecf388ce7c",
-      "size": 280276,
-      "style": "normal",
-      "weight": 600
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensed.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensed"
-      ],
-      "sha256": "767f76454a28d3f71860324aefef6b02054221926df08fd17e238a6702c22c30",
-      "size": 266940,
-      "style": "normal",
-      "weight": 400,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedBlack.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedBlack"
-      ],
-      "sha256": "9429669140f0d3a22ea929af80356814760188a24fb88fa3fd46b94e980245eb",
-      "size": 277336,
-      "style": "normal",
-      "weight": 900,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedBold"
-      ],
-      "sha256": "59355e4b8b94875b0e73a9ffd7f8cfb8b81a5d41ec3033ef9c29c195b3bf3afa",
-      "size": 278200,
-      "style": "normal",
-      "weight": 700,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedExtraBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedExtraBold"
-      ],
-      "sha256": "64fcc461202797537cbed9a9b55211609bfa59f8cf7e4bda434ef0e0068ac2b3",
-      "size": 272984,
-      "style": "normal",
-      "weight": 800,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedExtraLight.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedExtraLight"
-      ],
-      "sha256": "0a9904c0ef1cc8d5fc1384efd8f982728ace4819b8d3f9d9143b95a0d44e9d70",
-      "size": 312076,
-      "style": "normal",
-      "weight": 200,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedLight.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedLight"
-      ],
-      "sha256": "71423dececabecffdf8611aa15cdbb03a7a8cd791ef2b4a1eb87d03eb3bfb615",
-      "size": 257196,
-      "style": "normal",
-      "weight": 300,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedMedium.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedMedium"
-      ],
-      "sha256": "12e73770aaba5c7355c769214cf80c11b8e2321829da67fa76b59dceea8592ae",
-      "size": 278484,
-      "style": "normal",
-      "weight": 500,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedSemiBold.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedSemiBold"
-      ],
-      "sha256": "264892538a08739d2305513f2875eedc2c5a6e427ae4a4b19772be058dd29ec6",
-      "size": 278652,
-      "style": "normal",
-      "weight": 600,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedThin.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedThin"
-      ],
-      "sha256": "d60c091bb671fdfa24cd53cb94d27745d4d6285b0125d5807ee75657b32262fe",
-      "size": 321684,
-      "style": "normal",
-      "weight": 100,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Thin.ttf",
-      "postscript": [
-        "NotoSerifDevanagari-Thin"
-      ],
-      "sha256": "f62845a829d87f235995187762f7f03d08963c9c6eff55115bac9088fb066d5c",
-      "size": 319976,
-      "style": "normal",
-      "weight": 100
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-Black.otf",
-      "postscript": [
-        "NotoSerifDevanagari-Black"
-      ],
-      "sha256": "461186e645f1bbd69635c4232e7906b7c779e29c88d2e5dfa18c7e4d3d0311e2",
-      "size": 164512,
-      "style": "normal",
-      "weight": 900
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-Bold.otf",
-      "postscript": [
-        "NotoSerifDevanagari-Bold"
-      ],
-      "sha256": "c1e15723397aafb4587c2cee3c4745321fe91abfbe26f8602374d64828c993d2",
-      "size": 173564,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-Condensed.otf",
-      "postscript": [
-        "NotoSerifDevanagari-Condensed"
-      ],
-      "sha256": "be7242643221e9b037343b8727d2ed216f947ced29fabf1cb834071b7d78dd8f",
-      "size": 177564,
-      "style": "normal",
-      "weight": 400,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedBlack.otf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedBlack"
-      ],
-      "sha256": "9dea811906e4896ea16ac3fa188de89b15342d97add3a4f07d2a10a3cc1176ab",
-      "size": 179184,
-      "style": "normal",
-      "weight": 900,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedBold.otf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedBold"
-      ],
-      "sha256": "e7c769c1be3add7a2f08711642e0dbcd98337a23201f55af9452468da7afee46",
-      "size": 181008,
-      "style": "normal",
-      "weight": 700,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedExtraBold.otf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedExtraBold"
-      ],
-      "sha256": "0a81b39d4ea02c04bca1904fdd606f1856c7ae90a76f33734b0b93c61242ad16",
-      "size": 181500,
-      "style": "normal",
-      "weight": 800,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedExtraLight.otf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedExtraLight"
-      ],
-      "sha256": "a5445ee6629db644f62ec0de20ff2e3d46843f80061e0e9c943669a8c1f97b2e",
-      "size": 235548,
-      "style": "normal",
-      "weight": 200,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedLight.otf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedLight"
-      ],
-      "sha256": "e205a7d8cfa0066883cda68db5c6ab8711c28fd46b0d3196e56c9f3708c471a6",
-      "size": 180416,
-      "style": "normal",
-      "weight": 300,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedMedium.otf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedMedium"
-      ],
-      "sha256": "562edf9e57e05eaece26969428a6fd710cae4075caf25e89eb62d3a6f3cf5ba3",
-      "size": 181200,
-      "style": "normal",
-      "weight": 500,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedSemiBold.otf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedSemiBold"
-      ],
-      "sha256": "d6a130ec9654cfbc27386c4d62982f5804ad1aaed6827733a9edc08fb09e3173",
-      "size": 181688,
-      "style": "normal",
-      "weight": 600,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedThin.otf",
-      "postscript": [
-        "NotoSerifDevanagari-CondensedThin"
-      ],
-      "sha256": "8f0ea0b0090d3b428d3433dd9d404dda0b844bb3967754589b4118ef5649b618",
-      "size": 232712,
-      "style": "normal",
-      "weight": 100,
-      "width": 75
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraBold.otf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraBold"
-      ],
-      "sha256": "23083f5a9b4861ac31b3ac72aa51d1d1eefb010ef44a2eff8dec646a8da32d14",
-      "size": 173156,
-      "style": "normal",
-      "weight": 800
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensed.otf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensed"
-      ],
-      "sha256": "afb5510fc6a74e803b14ab33a33dae68ffe8cb1965ffda3280d586ba4f793854",
-      "size": 170220,
-      "style": "normal",
-      "weight": 400,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedBlack.otf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedBlack"
-      ],
-      "sha256": "9d3bde39bb89892f613bd91fb6cf087fd9b5b3a07da182ff415d704bb080f7d4",
-      "size": 171856,
-      "style": "normal",
-      "weight": 900,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedBold.otf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedBold"
-      ],
-      "sha256": "6b2f2bf212c7d28dc7be5f4959fe0c1ca1f5143361eecdf6bfec53f2c41a2ba8",
-      "size": 173244,
-      "style": "normal",
-      "weight": 700,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedExtraBold.otf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedExtraBold"
-      ],
-      "sha256": "75490af8f305ccb813874708997e662ea613d18c26a917aea713883dfcc89093",
-      "size": 179636,
-      "style": "normal",
-      "weight": 800,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedExtraLight.otf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedExtraLight"
-      ],
-      "sha256": "e6fd0bd4a67a594e71754100ff004dad535b4fba40726819c4a1d56e3a838492",
-      "size": 233236,
-      "style": "normal",
-      "weight": 200,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedLight.otf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedLight"
-      ],
-      "sha256": "c0b2db4bb43ea9805a2bf59c9eb56d06e6eaddaebcab43e5a68bcce033d6234a",
-      "size": 177960,
-      "style": "normal",
-      "weight": 300,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedMedium.otf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedMedium"
-      ],
-      "sha256": "641815a9c63802f07d5f1c7814a38c5597a5dc224f08322581aff11e0f917c2e",
-      "size": 179200,
-      "style": "normal",
-      "weight": 500,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedSemiBold.otf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedSemiBold"
-      ],
-      "sha256": "affa2c2ec7cd742433bba9f270200bad58dfb98dcff4d18cdf73df89415267ed",
-      "size": 179472,
-      "style": "normal",
-      "weight": 600,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedThin.otf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraCondensedThin"
-      ],
-      "sha256": "7201d66bea174a64434a04b63e6e3c6b6c7e9e714e54caa9093198a2979bac37",
-      "size": 224392,
-      "style": "normal",
-      "weight": 100,
-      "width": 62.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraLight.otf",
-      "postscript": [
-        "NotoSerifDevanagari-ExtraLight"
-      ],
-      "sha256": "f5b976023eabc2dbddd3f3d0e9972093077d323bbe44f7b9399c870a3f49950a",
-      "size": 233072,
-      "style": "normal",
-      "weight": 200
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-Light.otf",
-      "postscript": [
-        "NotoSerifDevanagari-Light"
-      ],
-      "sha256": "037aabb0de6da447f05ac02265b74bf6dcb04f28d543e0d71aa766616b900d1a",
-      "size": 178068,
-      "style": "normal",
-      "weight": 300
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-Medium.otf",
-      "postscript": [
-        "NotoSerifDevanagari-Medium"
-      ],
-      "sha256": "d0dc842877d9f64a7c6bbeade1c0dceafb1dc8fd7e1f36830c5d6d930c617f67",
-      "size": 180468,
-      "style": "normal",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-Regular.otf",
-      "postscript": [
-        "NotoSerifDevanagari-Regular"
-      ],
-      "sha256": "b3f7e32e0d8936e1f0f3acea48e13323932b8c356d97dd2f5babce815288bd41",
-      "size": 169744,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiBold.otf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiBold"
-      ],
-      "sha256": "bb8157f71a50b2bc232ec88e435cfee27b1ddbfb9c8441436fc772587532bedb",
-      "size": 180300,
-      "style": "normal",
-      "weight": 600
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensed.otf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensed"
-      ],
-      "sha256": "682f15722a478dee9d94223b9cc65cf71080c0aae2ba6464d8e44a8806ed19b0",
-      "size": 177040,
-      "style": "normal",
-      "weight": 400,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedBlack.otf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedBlack"
-      ],
-      "sha256": "abc04152e0c7bd3d0166a239761ee91b8ede09eaefa49ad311436bfbc7edf24c",
-      "size": 172580,
-      "style": "normal",
-      "weight": 900,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedBold.otf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedBold"
-      ],
-      "sha256": "8345a6332c69fabdde0e8d1bc73dd5c8f4dea9feab2c6d5a3f475a214c544674",
-      "size": 180688,
-      "style": "normal",
-      "weight": 700,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedExtraBold.otf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedExtraBold"
-      ],
-      "sha256": "528b20107fa201b0ed9dba0b1c709becd5eb12d031c8a6a9733767e87e467cc3",
-      "size": 174116,
-      "style": "normal",
-      "weight": 800,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedExtraLight.otf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedExtraLight"
-      ],
-      "sha256": "92705e31fa0bc7cbbb7f39419120736b42a887abe42c686d1a91ccedcfb51bde",
-      "size": 236236,
-      "style": "normal",
-      "weight": 200,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedLight.otf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedLight"
-      ],
-      "sha256": "389070dc3e445f2f6f54a76678e7f7c25b0db0a124cbe33adb4bfeb836108d72",
-      "size": 180312,
-      "style": "normal",
-      "weight": 300,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedMedium.otf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedMedium"
-      ],
-      "sha256": "ef0f3dbfc4010a62b6621950cf47097fe97b4b9223fe22fc884472b3e08adc8a",
-      "size": 181312,
-      "style": "normal",
-      "weight": 500,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedSemiBold.otf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedSemiBold"
-      ],
-      "sha256": "4f01a8b0166f79456473e5d5157df0bd77a88bc92aab26ba8556e91ece14bb68",
-      "size": 180700,
-      "style": "normal",
-      "weight": 600,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedThin.otf",
-      "postscript": [
-        "NotoSerifDevanagari-SemiCondensedThin"
-      ],
-      "sha256": "c944cfc3704ac2e290be1ccc79c5c951076613dd8936a3bb93067fd62833d0bf",
-      "size": 232572,
-      "style": "normal",
-      "weight": 100,
-      "width": 87.5
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDevanagari/NotoSerifDevanagari-Thin.otf",
-      "postscript": [
-        "NotoSerifDevanagari-Thin"
-      ],
-      "sha256": "bd91af43260fb92cf31f7512c4c866247ec91ebbf210e7447a2d918da9895d5f",
-      "size": 223720,
+      "sha256": "09026f9862c76a11cbf0c780a98f712c9c46132b6887573aaff07407d964c112",
+      "size": 220308,
       "style": "normal",
       "weight": 100
     },
@@ -1994,7 +571,8 @@
           "tag": "wght"
         }
       ],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
       "instances": [
         {
@@ -2022,507 +600,543 @@
           "name": "Bold"
         }
       ],
-      "path": "unhinted/slim-variable-ttf/NotoSerifDevanagari-VF.ttf",
+      "path": "unhinted/Devanagari/slim-variable-ttf/NotoSerifDevanagari-VF.ttf",
       "postscript": [
         "NotoSerifDevanagari-Regular"
       ],
-      "sha256": "2f2d48c7b26c58f87514000fab899555bcce4c09128beed8726bd1537fac3726",
-      "size": 304140,
+      "sha256": "cb137a90831ac32fd99dd224d7737e0e7c1f84a66bbae964f4df56949edb4bd0",
+      "size": 297240,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Black.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Black.ttf",
       "postscript": [
         "NotoSerifDevanagari-Black"
       ],
-      "sha256": "1b5806be5d08297ee7d06c98661935f544bd7db8eed2fba647ff34b3532286bb",
-      "size": 197132,
+      "sha256": "ee84651784d660db5c1db7e0d20edaf5be71e4bd40f29475454e1589ea340f3f",
+      "size": 191028,
       "style": "normal",
       "weight": 900
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Bold.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Bold.ttf",
       "postscript": [
         "NotoSerifDevanagari-Bold"
       ],
-      "sha256": "a70496ebfd805b4c72517919efee706d90aa24e2316368218385f7f276609596",
-      "size": 205456,
+      "sha256": "e180a532d0b03cd49060b4e2123d9c136c512d3f4303de9a86ec5f8af448f611",
+      "size": 200488,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Condensed.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Condensed.ttf",
       "postscript": [
         "NotoSerifDevanagari-Condensed"
       ],
-      "sha256": "7925404c84d0910b9c80f0ee1e645f9fefcd37dd9d75536160b30ff66be23db3",
-      "size": 204756,
+      "sha256": "570cce30c8a25016786ef255365014f95bb3bf3248d2ac6178352303aa8c5b50",
+      "size": 200096,
       "style": "normal",
       "weight": 400,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedBlack.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedBlack.ttf",
       "postscript": [
         "NotoSerifDevanagari-CondensedBlack"
       ],
-      "sha256": "07f97f1e1ede0d1dc21322af6c3cf37a900e84c34bb825cccdb38542468aa5a9",
-      "size": 204556,
+      "sha256": "52762de29e815b83ddb0940da1eebe62419e9857d6b74df0f9367d9f74d6b5f0",
+      "size": 199948,
       "style": "normal",
       "weight": 900,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedBold.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedBold.ttf",
       "postscript": [
         "NotoSerifDevanagari-CondensedBold"
       ],
-      "sha256": "f065c23c9ac0b739b1b5bc1a28a8edfdf68142025bee9b6974cd0ebf2279da8e",
-      "size": 205364,
+      "sha256": "58c27d5f523d2fd2052d777af5d898aa79a56f6cea944f644fada66f55defbba",
+      "size": 200732,
       "style": "normal",
       "weight": 700,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedExtraBold.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedExtraBold.ttf",
       "postscript": [
         "NotoSerifDevanagari-CondensedExtraBold"
       ],
-      "sha256": "438f2a032366332c2f14e778f5c6af71f91af7e36b1d5eb5599c264368052f7c",
-      "size": 205200,
+      "sha256": "11207f7d7f9533d9f924ef88c84bb74e602eb893258528fe3cbd074666d6d145",
+      "size": 200588,
       "style": "normal",
       "weight": 800,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedExtraLight.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedExtraLight.ttf",
       "postscript": [
         "NotoSerifDevanagari-CondensedExtraLight"
       ],
-      "sha256": "e6ce74f2ede62125a4533f4c76d2df71d02351e44c411f245e262ac02d1fa419",
-      "size": 261924,
+      "sha256": "99e23771ae9705fac20dbf66adeaf19e29a727d6ca87d1f26d3d73ab6b1fad94",
+      "size": 257588,
       "style": "normal",
       "weight": 200,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedLight.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedLight.ttf",
       "postscript": [
         "NotoSerifDevanagari-CondensedLight"
       ],
-      "sha256": "7962e830751d8cb37ab92468901c11d10c747da9c6316d56aeab54a7825f328d",
-      "size": 205524,
+      "sha256": "8c6a3c4acb5bd3939f85c6ffd24972986013a2d5b841dda22d42785cda7cc0a4",
+      "size": 200880,
       "style": "normal",
       "weight": 300,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedMedium.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedMedium.ttf",
       "postscript": [
         "NotoSerifDevanagari-CondensedMedium"
       ],
-      "sha256": "5855c67bec2035aa265501426f4985f1e78a85d7a4eccbd50593259436e13658",
-      "size": 205908,
+      "sha256": "c020a416208ec01b1102e3b7e87ebc8334a442f29409fa7869031acc1d1882af",
+      "size": 201248,
       "style": "normal",
       "weight": 500,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedSemiBold.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedSemiBold.ttf",
       "postscript": [
         "NotoSerifDevanagari-CondensedSemiBold"
       ],
-      "sha256": "245efdb5164f97da1f8a820272ffddd963a19620c66bd98c95cea2501afaf5ff",
-      "size": 205552,
+      "sha256": "da606ecf8ce9928e6ecee3aecbb84d6e8e3d02848e0ec66346757098e80f063d",
+      "size": 200908,
       "style": "normal",
       "weight": 600,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedThin.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-CondensedThin.ttf",
       "postscript": [
         "NotoSerifDevanagari-CondensedThin"
       ],
-      "sha256": "18e6c69a6d314b2c3b6467294f32bcedddaa5c35f71f79d82ca686ddac9e52ec",
-      "size": 261012,
+      "sha256": "373456dc2235260ad2275916ad5ae72e1b3515b3e06998bf81adf18ade42f7ea",
+      "size": 256708,
       "style": "normal",
       "weight": 100,
       "width": 75
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraBold.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraBold.ttf",
       "postscript": [
         "NotoSerifDevanagari-ExtraBold"
       ],
-      "sha256": "fb538ad6fb70f018e954dff24841f63d55bee6d3288e8fb37ecc04cfc91f9a83",
-      "size": 198760,
+      "sha256": "a54cabfc0f0c9663c30a72cb5faa74856f7bed93aba1abee9e66508642b938e0",
+      "size": 192660,
       "style": "normal",
       "weight": 800
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensed.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensed.ttf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensed"
       ],
-      "sha256": "09c300f69f50c3fa70f792b7e0b3813dbfe429365289b958865e071aa41caf44",
-      "size": 203396,
+      "sha256": "f7a960d226a02ca4de036c36e05da999d0057b4e3f65bb02cc9ac4302d5a68f7",
+      "size": 198768,
       "style": "normal",
       "weight": 400,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedBlack.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedBlack.ttf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedBlack"
       ],
-      "sha256": "21c7358a6aa068d3e56085a1d4a906099ff0da7c70575dbd81fdfdeb89d4f67f",
-      "size": 202740,
+      "sha256": "c2f2283de4b0e62dc0cf549424fa5936286beb44208c98ed11913604ab7dc62b",
+      "size": 198128,
       "style": "normal",
       "weight": 900,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedBold.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedBold.ttf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedBold"
       ],
-      "sha256": "5d433e8fe18ea822d0ac05380a230ad75b2e05a5b17aea20f30bf37539abd5ad",
-      "size": 203816,
+      "sha256": "b27c3ebee3a213e06d3d41c574f35ff47f84933ebc9e69517f3ffd8b43885478",
+      "size": 199208,
       "style": "normal",
       "weight": 700,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedExtraBold.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedExtraBold.ttf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedExtraBold"
       ],
-      "sha256": "f63d5da8535cd188003897332418a883adf324172e1d44a073e48a1c192a767d",
-      "size": 203872,
+      "sha256": "d962c10b22964551daa1f526c224626526bd196d5717fa98c2f68f25ec824393",
+      "size": 199244,
       "style": "normal",
       "weight": 800,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedExtraLight.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedExtraLight.ttf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedExtraLight"
       ],
-      "sha256": "927521f134a4662efcb9c92abbc2776fd7b159ee85e80d2d643e0cc1f07d6c03",
-      "size": 260612,
+      "sha256": "2049456f939f1c4e8fafd887490bf1424aefea863eb1675cf114b7a486d804eb",
+      "size": 256280,
       "style": "normal",
       "weight": 200,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedLight.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedLight.ttf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedLight"
       ],
-      "sha256": "30faaf44df920f8c796c94234eb994739658ae8cf37dccd8a6380d9406d349e0",
-      "size": 204376,
+      "sha256": "1ccb829be4af29c7d54ac31e38ae6e824e43548140bad93402c1dcfa3430d50e",
+      "size": 199732,
       "style": "normal",
       "weight": 300,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedMedium.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedMedium.ttf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedMedium"
       ],
-      "sha256": "1df774c80fd4917b7406d6f3177a5322e1b72c2bcdf943b5adff31fe5e6ca99e",
-      "size": 204336,
+      "sha256": "8545e744126779ab3736f24cd4e52e8a380c776e1f9ba8c1c6129c27a0d61638",
+      "size": 199712,
       "style": "normal",
       "weight": 500,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedSemiBold.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedSemiBold.ttf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedSemiBold"
       ],
-      "sha256": "c94aa5f11dfc3bdd3256644cbeebb94bfbfd3e8ace317f8079ec70af69d6b71c",
-      "size": 204052,
+      "sha256": "907b7025f1f8341705bcd3e31c80a31430c064f5709f613d6fe0d898d0c59282",
+      "size": 199448,
       "style": "normal",
       "weight": 600,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedThin.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraCondensedThin.ttf",
       "postscript": [
         "NotoSerifDevanagari-ExtraCondensedThin"
       ],
-      "sha256": "5b2a2684ed156241a70855cc6e8cec04c8d68ceb595e449f155ddd93998b19df",
-      "size": 259216,
+      "sha256": "feef70ba30eb97152d0917c2b80ed1338dcaf17bbbebe5cf70109d50ebccd08d",
+      "size": 254912,
       "style": "normal",
       "weight": 100,
       "width": 62.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraLight.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-ExtraLight.ttf",
       "postscript": [
         "NotoSerifDevanagari-ExtraLight"
       ],
-      "sha256": "38cdadf22526fa53cfd332c92a38c062c4360dbdb2f5057a5103cb9f81784bd4",
-      "size": 262140,
+      "sha256": "0e8a5a7bbb09ac63c151ef33c935a38e9af4e4127f41b41f9516161fdd9afa5e",
+      "size": 257772,
       "style": "normal",
       "weight": 200
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Light.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Light.ttf",
       "postscript": [
         "NotoSerifDevanagari-Light"
       ],
-      "sha256": "765190ae7363651c3e598233c9d5c86729bbe76fb743395fd0854d77d3dd94fd",
-      "size": 206216,
+      "sha256": "b143439b45b023507cdc535f5bbf6dfd8d5b8fb4bf79e4a1d2434897b6377aad",
+      "size": 201548,
       "style": "normal",
       "weight": 300
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Medium.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Medium.ttf",
       "postscript": [
         "NotoSerifDevanagari-Medium"
       ],
-      "sha256": "54ff1d6212ac3ac51d90196265d4bb5bc7ed5fb62c046d7af8e63d9425d95316",
-      "size": 206992,
+      "sha256": "355102c322b1bc73759e68feb9c69d4bfa8ccb64e2e5bdc115735964ede08f5a",
+      "size": 202328,
       "style": "normal",
       "weight": 500
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Regular.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Regular.ttf",
       "postscript": [
         "NotoSerifDevanagari-Regular"
       ],
-      "sha256": "20c6ed792270337868f81ca3875e4ffe5a5fc9a0b95f6e356a6fb01a5aa23465",
-      "size": 205856,
+      "sha256": "23b738bc4571b93d0499416d316190171dbfa13c4262ba6171491e351aeb9522",
+      "size": 201172,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiBold.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiBold.ttf",
       "postscript": [
         "NotoSerifDevanagari-SemiBold"
       ],
-      "sha256": "d1e5b6a6a9f1a78b9093afb07587be19defcdd16c04ac94888e7fdadc4a2c2b1",
-      "size": 205760,
+      "sha256": "79cbfb6af44623257b42434783179cdadd0e0b03dfc79365738c5eef3937776c",
+      "size": 200796,
       "style": "normal",
       "weight": 600
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensed.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensed.ttf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensed"
       ],
-      "sha256": "b3533312e65dbf20e4ec967cecb7742817945c0f867b41f993b03821c1c20933",
-      "size": 205300,
+      "sha256": "63ade0de04f9554609fa6281ccdc0298a4bcec8a085756011f1192c115b141f0",
+      "size": 200664,
       "style": "normal",
       "weight": 400,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedBlack.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedBlack.ttf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedBlack"
       ],
-      "sha256": "01c5b33d2b571ced744efe5883ac4c28380c52f4628d22d7e8710d673ef3ff9b",
-      "size": 197816,
+      "sha256": "38c81a1e9d6d144c572d7077c5c3a2bd35dff7b66b52bfb7136478db3308756d",
+      "size": 191740,
       "style": "normal",
       "weight": 900,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedBold.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedBold.ttf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedBold"
       ],
-      "sha256": "01848622866bed65cf74e3595450b4fd9d5452df0dde9ea8d18212f951e2940b",
-      "size": 205012,
+      "sha256": "12761fe3e96b065d6970b7a21f9ff87ab184748b565613ddf3a847cae3c3b516",
+      "size": 200092,
       "style": "normal",
       "weight": 700,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedExtraBold.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedExtraBold.ttf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedExtraBold"
       ],
-      "sha256": "e75621f7a9f4a8d8e4ef3ef1d608e82ad7c60fea7f8ed2531145ce98d492772c",
-      "size": 198664,
+      "sha256": "69b67eaf2675caa3960833c92bcf88d0990c184f0a0f34454295411166f957c1",
+      "size": 192584,
       "style": "normal",
       "weight": 800,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedExtraLight.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedExtraLight.ttf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedExtraLight"
       ],
-      "sha256": "48a0090daa0eac20b43f822cd10a5c315224695c0282bee453ad822a12f05993",
-      "size": 262204,
+      "sha256": "127b358531b6d90510abe51b8260eb2f14a590f8a6ea56b84e9bd2e344e55bca",
+      "size": 257872,
       "style": "normal",
       "weight": 200,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedLight.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedLight.ttf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedLight"
       ],
-      "sha256": "197180860724836b8dc22dc790d3f03ca8599835bc03b04446a847c06efce3c1",
-      "size": 206052,
+      "sha256": "f4635c664899808ca8c63018266953ab2b7c20e445126c2c14415277300b8eef",
+      "size": 201432,
       "style": "normal",
       "weight": 300,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedMedium.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedMedium.ttf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedMedium"
       ],
-      "sha256": "8c508c87084da8d5003262e98de7ac54cc703c80ece960913e82a4ab70c2a03d",
-      "size": 206440,
+      "sha256": "72950fa5764071ff82d4a408ed82271e22137b059786a6c3a1fa6ed32d10df97",
+      "size": 201796,
       "style": "normal",
       "weight": 500,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedSemiBold.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedSemiBold.ttf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedSemiBold"
       ],
-      "sha256": "8f5b4fa735588cc6fc787b1d10821a0709656d9aba19bd2954a2b1d4d194ea88",
-      "size": 205420,
+      "sha256": "7ce1945ab73643001a4b8f47658d92cec3c63be31d494991926d23b9d370a195",
+      "size": 200488,
       "style": "normal",
       "weight": 600,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedThin.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-SemiCondensedThin.ttf",
       "postscript": [
         "NotoSerifDevanagari-SemiCondensedThin"
       ],
-      "sha256": "762f439681e1de83ccc6aed628f7f0b7ef948004c3d04559c75792798b0725e1",
-      "size": 261528,
+      "sha256": "7dcb45160d779b7170842501a87b82ac7f4b86e862d37329cfbc0095cdfbc52e",
+      "size": 257168,
       "style": "normal",
       "weight": 100,
       "width": 87.5
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Thin.ttf",
+      "path": "unhinted/Devanagari/ttf/NotoSerifDevanagari/NotoSerifDevanagari-Thin.ttf",
       "postscript": [
         "NotoSerifDevanagari-Thin"
       ],
-      "sha256": "a9dd8949b7656524e0044c272ffac4b2ae8fb112ceb5d7dde30480f2d17634af",
-      "size": 260980,
+      "sha256": "26dc8a65fc305a31983748c8877c9ecd4494b317fa54d6f8899ddbea636839c0",
+      "size": 256612,
       "style": "normal",
       "weight": 100
     },
@@ -2539,7 +1153,8 @@
           "tag": "wdth"
         }
       ],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8ff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,900-97f,1cd0-1cf6,1cf8-1cf9,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,20f0,2212,25cc,a830-a839,a8e0-a8fd",
+      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
       "fstype": 0,
       "instances": [
         {
@@ -2795,12 +1410,12 @@
           "name": "ExtraCondensed Black"
         }
       ],
-      "path": "unhinted/variable-ttf/NotoSerifDevanagari-VF.ttf",
+      "path": "unhinted/Devanagari/variable-ttf/NotoSerifDevanagari-VF.ttf",
       "postscript": [
         "NotoSerifDevanagari-Regular"
       ],
-      "sha256": "f10eb2840c882e0eb25dae9134861df47201b697ba9ad412e9150160aead7725",
-      "size": 737288,
+      "sha256": "32ae515f337d9487ef62ef3bdae581ee3b9e818478893460e7742cb9b53b7aa1",
+      "size": 719752,
       "style": "normal",
       "weight": 400
     }
@@ -2809,8 +1424,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -2832,11 +1447,11 @@
   "schema": 1,
   "slug": "noto-serif-devanagari",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000; ttfautohint (v1.8.2)"
+  "version": "1.01 uh"
 }

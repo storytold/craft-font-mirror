@@ -1,0 +1,125 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2021 The Gemunu Libre Project Authors (https://github.com/mooniak/gemunu-libre-font/)",
+  "designer": "Puspanada Ekanayake, Sola Matas, Pathum Egodawatta, Kosala Senevirathne",
+  "family": "Gemunu Libre",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 800,
+          "min": 200,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,a0-107,10c-113,116-11b,11e-11f,122-123,12a-12b,12e-131,136-137,139-13e,141-148,14c-14d,150-15b,15e-165,16a-16b,16e-173,178-17e,192,218-21b,2c6-2c7,2c9,2d8-2dd,3c0,d81-d83,d85-d8e,d90-d96,d9a-db1,db3-dbb,dbd,dc0-dc6,dca,dcf-dd4,dd6,dd8-ddf,de6-def,df2-df4,200c-200d,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,20ba,20bd,2113,2122,2126,212e,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,25cc,fb01-fb02,111e1-111f4",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        }
+      ],
+      "path": "fonts/variable/GemunuLibre[wght].ttf",
+      "postscript": [
+        "GemunuLibre-ExtraLight",
+        "GemunuLibre-ExtraLight",
+        "GemunuLibre-Light",
+        "GemunuLibre-Regular",
+        "GemunuLibre-Medium",
+        "GemunuLibre-SemiBold",
+        "GemunuLibre-Bold",
+        "GemunuLibre-ExtraBold"
+      ],
+      "sha256": "0cf4e302dfec35dfa42b7429215f136adde45e25a57f81be2cf88106507e0bed",
+      "size": 256496,
+      "style": "normal",
+      "weight": 200
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "9f1dccdd6211e2bbb679318dba3717d9eb1e3edc6fcab54beed05679d83a72b5",
+      "size": 4399
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.txt",
+      "sha256": "067772fd86ae2497b37f6263c7be47db77f4d9c997b573b8f42d041c2341f519",
+      "size": 367
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "0ff6a2ae101b17cad034294071ad3a92d77d283c9470ac03787aa35323498e56",
+      "size": 1482
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "gemunu-libre",
+  "upstream": {
+    "allowlist": "mooniak-gemunu-libre-font",
+    "commit": "90f5ecf8fbf25bc1c5e0b3540a7657fb19d62e23",
+    "kind": "git",
+    "tag": "1.100",
+    "url": "https://github.com/mooniak/gemunu-libre-font"
+  },
+  "version": "1.100"
+}

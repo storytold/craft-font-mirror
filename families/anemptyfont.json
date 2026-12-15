@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "AnEmptyFont",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,41",
+      "fstype": 4,
+      "path": ".devtools/font.otf",
+      "postscript": [
+        "AnEmptyFont-Regular"
+      ],
+      "sha256": "68c26a47bfeba267892b0c4db1bb079106550384650a7a58311b0af77ecb0d26",
+      "size": 1372,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "ce3b1a82e67b005f1d157b9ba688f3e6477bc9a64da615eb24ebe5ee0bc4bb2f",
+      "size": 10085
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": ".devtools/font.otf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "anemptyfont",
+  "upstream": {
+    "allowlist": "monotype-c2pa-font-handler",
+    "commit": "f3c211a86414ec2a5fcc03caec7edd378af46483",
+    "kind": "git",
+    "tag": "v0.6.1",
+    "url": "https://github.com/Monotype/c2pa-font-handler"
+  },
+  "version": "1.000"
+}

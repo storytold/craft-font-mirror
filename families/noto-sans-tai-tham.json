@@ -3,19 +3,19 @@
     "SANS_SERIF"
   ],
   "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Tai Tham",
   "files": [
     {
       "axes": [],
       "cmap": "0,d,20,a0,1a20-1a5e,1a60-1a7c,1a7f-1a89,1a90-1a99,1aa0-1aad,200b-200d,2219,25cc,feff",
-      "fstype": 8,
-      "path": "Noto/Noto Sans Tai Tham/TTF/NotoSansTaiTham-Regular.ttf",
+      "fstype": 0,
+      "path": "unhinted/TaiTham/font-v1x-ttf/NotoSansTaiTham-Regular.ttf",
       "postscript": [
         "NotoSansTaiTham"
       ],
-      "sha256": "8e65f4c9e97df3025d033c050f7758a81c9b8987aa7a186ad5cf8a4272214a01",
-      "size": 46292,
+      "sha256": "8b58452015baffee6ba520dcd3396f79d23cdc39392a13f5e784e72ac29d0d22",
+      "size": 51040,
       "style": "normal",
       "weight": 400
     }
@@ -23,15 +23,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -47,11 +47,11 @@
   "schema": 1,
   "slug": "noto-sans-tai-tham",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.00"
+  "version": "1.04 uh"
 }

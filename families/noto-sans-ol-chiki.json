@@ -2,33 +2,135 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Ol Chiki",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,1c50-1c7f",
+      "cmap": "0,d,20,a0,1c50-1c7f,feff",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansOlChiki/NotoSansOlChiki-Regular.ttf",
+      "path": "unhinted/OlChiki/font-v1x-ttf/NotoSansOlChiki-Regular.ttf",
       "postscript": [
-        "NotoSansOlChiki-Regular"
+        "NotoSansOlChiki"
       ],
-      "sha256": "866fcf0f741f06b57c5fe900810739176413cf6157fb7f1ea795afa352f0b018",
-      "size": 15848,
+      "sha256": "489d623e07230435f1741dda015c5fdf973f8a698f3fb7f1b3f92510bba47f1c",
+      "size": 7628,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,1c50-1c7f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansOlChiki/NotoSansOlChiki-Bold.ttf",
+      "path": "unhinted/OlChiki/otf/NotoSansOlChiki/NotoSansOlChiki-Bold.otf",
       "postscript": [
         "NotoSansOlChiki-Bold"
       ],
-      "sha256": "3898ab1d655d7522e27c3a2999ccaad294500039c7d617ddbfe8e48d36c50d26",
+      "sha256": "06bc6c8ab6b79c6e03718be18325010944d12f3cb992c18d8a6efd055e36d5bc",
+      "size": 6844,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1c50-1c7f",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/OlChiki/otf/NotoSansOlChiki/NotoSansOlChiki-Medium.otf",
+      "postscript": [
+        "NotoSansOlChiki-Medium"
+      ],
+      "sha256": "c346704471312c57081f6af6c0536b75f2d6cd50c68c21321ac017f40474e2e1",
+      "size": 7000,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1c50-1c7f",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/OlChiki/otf/NotoSansOlChiki/NotoSansOlChiki-Regular.otf",
+      "postscript": [
+        "NotoSansOlChiki-Regular"
+      ],
+      "sha256": "3a03634105c11ca4017f2f421466543f8c3cab1f4d8c44c74c7ea213d7ada23c",
+      "size": 6904,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1c50-1c7f",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/OlChiki/otf/NotoSansOlChiki/NotoSansOlChiki-SemiBold.otf",
+      "postscript": [
+        "NotoSansOlChiki-Semibold"
+      ],
+      "sha256": "e222ac7217f437d1f3157583c19f0398946df9a28a5ecc177b6c1c4cf6374e71",
+      "size": 7020,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,1c50-1c7f",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "Semibold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "unhinted/OlChiki/slim-variable-ttf/NotoSansOlChiki-VF.ttf",
+      "postscript": [
+        "NotoSansOlChiki-Regular"
+      ],
+      "sha256": "4dd004b90f70c6df03605f38b60323cba0fa5a328394b1c7bf7f4a2008c029b1",
+      "size": 22420,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1c50-1c7f",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/OlChiki/ttf/NotoSansOlChiki/NotoSansOlChiki-Bold.ttf",
+      "postscript": [
+        "NotoSansOlChiki-Bold"
+      ],
+      "sha256": "137364333df860a062452e6761ed3ad5737fe24e3049b070af8757209f4f7128",
       "size": 7504,
       "style": "normal",
       "weight": 700
@@ -36,13 +138,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,1c50-1c7f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansOlChiki/NotoSansOlChiki-Medium.ttf",
+      "path": "unhinted/OlChiki/ttf/NotoSansOlChiki/NotoSansOlChiki-Medium.ttf",
       "postscript": [
         "NotoSansOlChiki-Medium"
       ],
-      "sha256": "cf12f52eff70a12b7cd57f73fdc595389b86f430e8c9c4576b937bb19a6670d9",
+      "sha256": "05c95689007c6f378b8166449b38893634aa71048025ac2f2b4dc8a13a718811",
       "size": 8000,
       "style": "normal",
       "weight": 500
@@ -50,13 +152,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,1c50-1c7f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansOlChiki/NotoSansOlChiki-Regular.ttf",
+      "path": "unhinted/OlChiki/ttf/NotoSansOlChiki/NotoSansOlChiki-Regular.ttf",
       "postscript": [
         "NotoSansOlChiki-Regular"
       ],
-      "sha256": "3583ac4b5373811177639e220f44fcd2abd8ec15cdc4efe4143c52f1e62dbf61",
+      "sha256": "e9c9b08ceaae16280255645378ab31b0290ab37a57a8f61b9f79f1f2ac30b682",
       "size": 8124,
       "style": "normal",
       "weight": 400
@@ -64,130 +166,18 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,1c50-1c7f",
-      "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansOlChiki/NotoSansOlChiki-SemiBold.ttf",
+      "path": "unhinted/OlChiki/ttf/NotoSansOlChiki/NotoSansOlChiki-SemiBold.ttf",
       "postscript": [
         "NotoSansOlChiki-Semibold"
       ],
-      "sha256": "353628fe1f080be6ce5d917834bfb3ffbd59857bd0c8530b0cff44d6d42515ba",
+      "sha256": "a5b57449ed903f3e0c61ffe745967651132b5dfa0b4fb0ad337fd76dd9e88c6d",
       "size": 7780,
       "style": "normal",
       "weight": 600
     },
     {
-      "axes": [],
-      "cmap": "0,d,20,a0,1c50-1c7f,20b9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansOlChiki/NotoSansOlChiki-Bold.ttf",
-      "postscript": [
-        "NotoSansOlChiki-Bold"
-      ],
-      "sha256": "7de7c58f2f1b5eb9e70f460c48b1aad083f64446ee4e617b79cb277f17c429c2",
-      "size": 7668,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1c50-1c7f,20b9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansOlChiki/NotoSansOlChiki-Medium.ttf",
-      "postscript": [
-        "NotoSansOlChiki-Medium"
-      ],
-      "sha256": "ecae8c92b945e84869aa15b4f3073cf86d133bc3d3591047df5e50d15c8d61ab",
-      "size": 8172,
-      "style": "normal",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1c50-1c7f,20b9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansOlChiki/NotoSansOlChiki-Regular.ttf",
-      "postscript": [
-        "NotoSansOlChiki-Regular"
-      ],
-      "sha256": "719924943aa76576e53396f2ad06d292e66e0ae5814c44a09a389e75d568bf46",
-      "size": 8292,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1c50-1c7f,20b9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansOlChiki/NotoSansOlChiki-SemiBold.ttf",
-      "postscript": [
-        "NotoSansOlChiki-SemiBold"
-      ],
-      "sha256": "ebf7dd6e51f8f3567b9df6aa813b8b9f67fb02ba180c9bae2b3ba484cb437a31",
-      "size": 7944,
-      "style": "normal",
-      "weight": 600
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1c50-1c7f,20b9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansOlChiki/NotoSansOlChiki-Bold.otf",
-      "postscript": [
-        "NotoSansOlChiki-Bold"
-      ],
-      "sha256": "8909dd9b84f1de5503872995500194ad0d1de060ab87f2b2da291433367cd732",
-      "size": 6968,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1c50-1c7f,20b9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansOlChiki/NotoSansOlChiki-Medium.otf",
-      "postscript": [
-        "NotoSansOlChiki-Medium"
-      ],
-      "sha256": "8612ea38b2edf10dfc1c2f57aec2d18c9b607c25981ae0bb0ede1908ef3a047c",
-      "size": 7120,
-      "style": "normal",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1c50-1c7f,20b9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansOlChiki/NotoSansOlChiki-Regular.otf",
-      "postscript": [
-        "NotoSansOlChiki-Regular"
-      ],
-      "sha256": "68eccc5cd0eb88bd36b69dfef68d4b7578ed4825db099322dabc75ea262df2c1",
-      "size": 7024,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1c50-1c7f,20b9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansOlChiki/NotoSansOlChiki-SemiBold.otf",
-      "postscript": [
-        "NotoSansOlChiki-SemiBold"
-      ],
-      "sha256": "58e1e09c8d20ff060f53ef53570a3c60b1e1244dc33a71e5742ee385ce3c8634",
-      "size": 7148,
-      "style": "normal",
-      "weight": 600
-    },
-    {
       "axes": [
         {
           "max": 700,
@@ -195,7 +185,7 @@
           "tag": "wght"
         }
       ],
-      "cmap": "0,d,20,a0,1c50-1c7f,20b9",
+      "cmap": "0,d,20,a0,1c50-1c7f",
       "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
       "instances": [
@@ -215,7 +205,7 @@
           "coordinates": {
             "wght": 600
           },
-          "name": "SemiBold"
+          "name": "Semibold"
         },
         {
           "coordinates": {
@@ -224,114 +214,12 @@
           "name": "Bold"
         }
       ],
-      "path": "unhinted/slim-variable-ttf/NotoSansOlChiki-VF.ttf",
+      "path": "unhinted/OlChiki/variable-ttf/NotoSansOlChiki-VF.ttf",
       "postscript": [
         "NotoSansOlChiki-Regular"
       ],
-      "sha256": "b142615b3efc39eb09a23ecf337331b4afc985851f14b6de90a6fd9e045c4ab8",
-      "size": 22828,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1c50-1c7f,20b9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansOlChiki/NotoSansOlChiki-Bold.ttf",
-      "postscript": [
-        "NotoSansOlChiki-Bold"
-      ],
-      "sha256": "62a6e72186aa1c27839d1cedebd7fa32e04aa3d7accf4719e8366c6a822bcfda",
-      "size": 7644,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1c50-1c7f,20b9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansOlChiki/NotoSansOlChiki-Medium.ttf",
-      "postscript": [
-        "NotoSansOlChiki-Medium"
-      ],
-      "sha256": "5f76372565097a0a42427e96dc339d5a9ae895452b214f43543c23dc87c5d632",
-      "size": 8148,
-      "style": "normal",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1c50-1c7f,20b9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansOlChiki/NotoSansOlChiki-Regular.ttf",
-      "postscript": [
-        "NotoSansOlChiki-Regular"
-      ],
-      "sha256": "c1b7de3db2551bb4e1c0a5236ffc3869ef86179003b0385c5c7fcfb44ca12358",
-      "size": 8268,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1c50-1c7f,20b9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansOlChiki/NotoSansOlChiki-SemiBold.ttf",
-      "postscript": [
-        "NotoSansOlChiki-SemiBold"
-      ],
-      "sha256": "a9ae5f8499a318edd7b00e624e043587da00bfc39cd6bb041d753fd0f0f8af09",
-      "size": 7920,
-      "style": "normal",
-      "weight": 600
-    },
-    {
-      "axes": [
-        {
-          "max": 700,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,1c50-1c7f,20b9",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        },
-        {
-          "coordinates": {
-            "wght": 500
-          },
-          "name": "Medium"
-        },
-        {
-          "coordinates": {
-            "wght": 600
-          },
-          "name": "SemiBold"
-        },
-        {
-          "coordinates": {
-            "wght": 700
-          },
-          "name": "Bold"
-        }
-      ],
-      "path": "unhinted/variable-ttf/NotoSansOlChiki-VF.ttf",
-      "postscript": [
-        "NotoSansOlChiki-Regular"
-      ],
-      "sha256": "cc3f415e399064b5e4e81cb353aa18f026cc43b789215a09304aca04b32988b8",
-      "size": 22732,
+      "sha256": "082e94b8aa6df10b65e10c5ba43637a0b9c3278cc037ecd7bbcc428cf3b5f25f",
+      "size": 22324,
       "style": "normal",
       "weight": 400
     }
@@ -340,8 +228,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -363,11 +251,11 @@
   "schema": 1,
   "slug": "noto-sans-ol-chiki",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000; ttfautohint (v1.8.2)"
+  "version": "1.03 uh"
 }

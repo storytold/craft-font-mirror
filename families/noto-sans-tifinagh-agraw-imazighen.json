@@ -8,24 +8,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
       "fstype": 0,
-      "path": "hinted/ttf/NotoSansTifinagh/NotoSansTifinaghAgrawImazighen-Regular.ttf",
+      "path": "unhinted/Tifinagh/otf/NotoSansTifinagh/NotoSansTifinaghAgrawImazighen-Regular.otf",
       "postscript": [
         "NotoSansTifinaghAgrawImazighen-Regular"
       ],
-      "sha256": "e649b1229fb6a28eb20dc9600ea56af5a3dfc211e464b126465c312ae0dab490",
-      "size": 40416,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansTifinagh/NotoSansTifinaghAgrawImazighen-Regular.otf",
-      "postscript": [
-        "NotoSansTifinaghAgrawImazighen-Regular"
-      ],
-      "sha256": "0446429b2d16503d89c588df61c962058d02d10012622480aa581ba0d59db58a",
+      "sha256": "d923af8e62ea7ae35452f5f8f28c3a4a76254a8489c9528b4611fcfac5b3decd",
       "size": 25084,
       "style": "normal",
       "weight": 400
@@ -34,11 +21,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansTifinagh/NotoSansTifinaghAgrawImazighen-Regular.ttf",
+      "path": "unhinted/Tifinagh/ttf/NotoSansTifinagh/NotoSansTifinaghAgrawImazighen-Regular.ttf",
       "postscript": [
         "NotoSansTifinaghAgrawImazighen-Regular"
       ],
-      "sha256": "097475f5491ccd3f7768e2d5703380ef7029a5dc1b98dfeaa4f2aa991b0585f2",
+      "sha256": "aed32fdf4a01189097dfa13ae4a64cd466217b096b9a207fb88f954faf355b36",
       "size": 28492,
       "style": "normal",
       "weight": 400
@@ -48,8 +35,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -71,11 +58,11 @@
   "schema": 1,
   "slug": "noto-sans-tifinagh-agraw-imazighen",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.002; ttfautohint (v1.8.2)"
+  "version": "2.002"
 }

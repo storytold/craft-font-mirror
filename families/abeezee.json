@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2011 by Anja Meiners, with Reserved Font Name 'ABeeZee'",
+  "designer": "Anja Meiners",
+  "family": "ABeeZee",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "1-9,10-19,20-7e,a0-ff,127-129,131-135,137-138,13f-144,152-154,156-159,237,2c6-2c7,2da,2dc,307,2013-2014,2018-201a,201c-201e,2022,2039-203a,20ac,f6c3",
+      "fstype": 0,
+      "path": "Inkwell/InkwellTests/Resources/ABeeZee-regular.ttf",
+      "postscript": [
+        "ABeeZee-Regular"
+      ],
+      "sha256": "886c9453b1269ca1c37bf90719fdd07a6d60a1e1f7cea1d0801245c56edf208e",
+      "size": 46124,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "83798d6ab923c252beacdef71054bf82511601eb561319be18b333e43560e5b2",
+      "size": 1055
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "ABeeZee"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "Inkwell/InkwellTests/Resources/ABeeZee-regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "abeezee",
+  "upstream": {
+    "allowlist": "ninjaprox-inkwell",
+    "commit": "95ccedcf36988bddf063073d4cecc5be21245d0f",
+    "kind": "git",
+    "tag": "1.2.1",
+    "url": "https://github.com/ninjaprox/Inkwell"
+  },
+  "version": "1.001"
+}

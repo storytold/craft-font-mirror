@@ -1,0 +1,81 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2024 The Paribartan Project Authors (github.com/mitradranirban/paribartan)",
+  "designer": "Dr Anirban Mitra",
+  "family": "Paribartan",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 50,
+          "min": -50,
+          "tag": "SHDW"
+        },
+        {
+          "max": 50,
+          "min": -50,
+          "tag": "MASK"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "LOOP"
+        }
+      ],
+      "cmap": "d,20-7e,a0-a3,a5-ac,ae-131,134-137,139-148,14c-165,168-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-30c,30f,312-313,323,326-328,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fe,1e80-1e85,1e9e,1ef2-1ef3,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,20b9,2122,2212,25cc",
+      "fstype": 4,
+      "path": "sources/ttx/Paribartan-VF.ttf",
+      "postscript": [
+        "Paribartan-Regular"
+      ],
+      "sha256": "3de7f718afb4c16580b100d7faef8032b7c0ec70418a20b4ebb0d08fee51698a",
+      "size": 342800,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "a884937c38b4c9306ac29f5e9614fcd48a77895ffcfe2c72ceb030a0fdc0737c",
+      "size": 4404
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "e195124c62eac725a100f5ef646feb505f3c474a38b7859af7364de810f35c53",
+      "size": 46
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "sources/ttx/Paribartan-VF.ttf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "paribartan",
+  "upstream": {
+    "allowlist": "mitradranirban-paribartan",
+    "commit": "3cfa02cb74156bbb7ef7ca83dab7978b97ad59f3",
+    "kind": "git",
+    "tag": "v0.200",
+    "url": "https://github.com/mitradranirban/paribartan"
+  },
+  "version": "0.200"
+}

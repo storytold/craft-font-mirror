@@ -3,19 +3,19 @@
     "SANS_SERIF"
   ],
   "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Telugu",
   "files": [
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,c01-c03,c05-c0c,c0e-c10,c12-c28,c2a-c33,c35-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c59,c60-c63,c66-c6f,c78-c7f,200b-200d,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,feff",
       "fstype": 0,
-      "path": "Noto/Noto Sans Telugu/TTF/NotoSansTelugu-Bold.ttf",
+      "path": "unhinted/Telugu/font-v1x-ttf/NotoSansTelugu-Bold.ttf",
       "postscript": [
         "NotoSansTelugu-Bold"
       ],
-      "sha256": "35e256bb80cdef3a77116e86c09bf4e973389350138b21501569638929fde342",
-      "size": 172384,
+      "sha256": "d5454be01b84edca873bc5e7795304c6a99fbaa3d176932d4d626e84a90954b6",
+      "size": 114016,
       "style": "normal",
       "weight": 700
     },
@@ -23,12 +23,1399 @@
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,c01-c03,c05-c0c,c0e-c10,c12-c28,c2a-c33,c35-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c59,c60-c63,c66-c6f,c78-c7f,200b-200d,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,feff",
       "fstype": 0,
-      "path": "Noto/Noto Sans Telugu/TTF/NotoSansTelugu-Regular.ttf",
+      "path": "unhinted/Telugu/font-v1x-ttf/NotoSansTelugu-Regular.ttf",
       "postscript": [
         "NotoSansTelugu"
       ],
-      "sha256": "ce0d5b0e76f59ce25cd39624d39563ef9353eebfd156f36eeb6de7fd15a5b89d",
-      "size": 168584,
+      "sha256": "db35c2c4beab4231863ab2def70426817c67c39dad177513fcb8bb6447b9a397",
+      "size": 114240,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-Black.otf",
+      "postscript": [
+        "NotoSansTelugu-Black"
+      ],
+      "sha256": "d4e8f62fa2ec9010d7e8b4cad03629740b45f840798ab0126a94c6b86dfb28ad",
+      "size": 82592,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-Bold.otf",
+      "postscript": [
+        "NotoSansTelugu-Bold"
+      ],
+      "sha256": "372a7ec4d85057916bfeb31e6a38b768ae1408dcd3f7a90ce5e92964299664d8",
+      "size": 86396,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-Condensed.otf",
+      "postscript": [
+        "NotoSansTelugu-Condensed"
+      ],
+      "sha256": "a5086730556f1f0fb29ba00c7adf96ea56eeeb7f6719394deceb26076420d088",
+      "size": 92084,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-CondensedBlack.otf",
+      "postscript": [
+        "NotoSansTelugu-CondensedBlack"
+      ],
+      "sha256": "3aae9bef1020e7aa57212e3a322001984ffb489647e84a089a761c326cc5bd83",
+      "size": 93572,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-CondensedBold.otf",
+      "postscript": [
+        "NotoSansTelugu-CondensedBold"
+      ],
+      "sha256": "c36e6ed97bb59beb366fd565f21f0dcce1ef17d3de2b62997e3fdb429093a0cf",
+      "size": 100228,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-CondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansTelugu-CondensedExtraBold"
+      ],
+      "sha256": "b8857bff35fe734c517bd931b821b029ea9099e70bcb3372f9ad72d790c2177f",
+      "size": 99088,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-CondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansTelugu-CondensedExtraLight"
+      ],
+      "sha256": "5cbce7e6c73a4c6cbcd9cdf52f2892e3e87490dd5911ac8b7cc78e6e556eacfb",
+      "size": 93296,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-CondensedLight.otf",
+      "postscript": [
+        "NotoSansTelugu-CondensedLight"
+      ],
+      "sha256": "5b906c2629cd89acc63129dbd5dc1c2fec18902fae0ddd4bfa98cd2475f1399d",
+      "size": 93008,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-CondensedMedium.otf",
+      "postscript": [
+        "NotoSansTelugu-CondensedMedium"
+      ],
+      "sha256": "2776e599d91280a5a011adf81b8ce585ecd76ea864beb901d5619d155bd5d1a4",
+      "size": 96924,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-CondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansTelugu-CondensedSemiBold"
+      ],
+      "sha256": "a98f8569e8ca30a78ab9568884a5849f469e3ae32f7c52a448f90da2cc3d44e3",
+      "size": 98812,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-CondensedThin.otf",
+      "postscript": [
+        "NotoSansTelugu-CondensedThin"
+      ],
+      "sha256": "8c9b56b4845b70d89266e1f3d5ba919a18e244f5428340687a043f0d87a7a2cd",
+      "size": 90256,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-ExtraBold.otf",
+      "postscript": [
+        "NotoSansTelugu-ExtraBold"
+      ],
+      "sha256": "905927d92d6511061af25d469d7795c4fec369ccf762748fea546cda98746cd3",
+      "size": 97388,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-ExtraCondensed.otf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensed"
+      ],
+      "sha256": "b9cfe730973b8663d54283468a80c6a493b85e562fe514712e25e2c029e9abc9",
+      "size": 80032,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedBlack.otf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedBlack"
+      ],
+      "sha256": "ede9989b50930ab4721a371067dd77d22e393fac8d8ee8874b7237a817f01ae2",
+      "size": 82612,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedBold.otf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedBold"
+      ],
+      "sha256": "655673453a635d1abdc1bb894b761e3e5be1d2f910dbb9b3b418e1937a46b5fc",
+      "size": 98932,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedExtraBold"
+      ],
+      "sha256": "e42577fb5b602838cd24306c01453b3ea485df63bc71577af3de2d6010be4a4b",
+      "size": 99732,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedExtraLight"
+      ],
+      "sha256": "1925999471bf3fbdab7452523b3c936737df9de6f87d43ac1dcdc53a4a21a21d",
+      "size": 91956,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedLight.otf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedLight"
+      ],
+      "sha256": "a19241e52ea6109bbefca8db945e040e6b041329a1bf620372c9db89b1403d31",
+      "size": 86744,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedMedium.otf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedMedium"
+      ],
+      "sha256": "2790265fbf53c6fd4110c18627f9856ae4cc24f1e484b9bfe4cb00c15dccdd89",
+      "size": 96952,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedSemiBold"
+      ],
+      "sha256": "962ae35943f85023b9b4ec1f804318e4c03d8a5649af55f3e5f0eb8fcab3039d",
+      "size": 98472,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedThin.otf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedThin"
+      ],
+      "sha256": "c23fd1b3a2494497a3a476c58d876d157273fe2d271e1d71902eb796004e815d",
+      "size": 78640,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-ExtraLight.otf",
+      "postscript": [
+        "NotoSansTelugu-ExtraLight"
+      ],
+      "sha256": "cfe45d3e04c3a782fef452fb353e1b8db87300846345518e5d2b9b4b9385e5a9",
+      "size": 92412,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-Light.otf",
+      "postscript": [
+        "NotoSansTelugu-Light"
+      ],
+      "sha256": "9ad4fb64e2c0bcaaa692373ea63c1e62f757d89facac1ddeb5ce1e1dbc5db3f8",
+      "size": 88564,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-Medium.otf",
+      "postscript": [
+        "NotoSansTelugu-Medium"
+      ],
+      "sha256": "4a662cf3fbb1872ab699fd52236c47be46e1405e9d6073a6ab0e6ec04d6311fb",
+      "size": 94756,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-Regular.otf",
+      "postscript": [
+        "NotoSansTelugu-Regular"
+      ],
+      "sha256": "1fc171af121a5cf2dc3a7266703ecd1759c09d965d3e08cb85e77ce495b51cfc",
+      "size": 83352,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-SemiBold.otf",
+      "postscript": [
+        "NotoSansTelugu-SemiBold"
+      ],
+      "sha256": "1bccb111f6e86002ee2aee85958f046e97b40e3ca2b199244a23cdd6f35b9029",
+      "size": 96008,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-SemiCondensed.otf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensed"
+      ],
+      "sha256": "65ae366c80a32c0da116eae4700de9005273247c40c087428ab22e29f3a1925c",
+      "size": 93020,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-SemiCondensedBlack.otf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedBlack"
+      ],
+      "sha256": "8a222aa12cf97a1803da09dff62189fd951af117f90cf66eed6bbeeef9984bf7",
+      "size": 94628,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-SemiCondensedBold.otf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedBold"
+      ],
+      "sha256": "b404c5ee723cd7d083fc0da6b92544fa158d3d52da6938b2fcda4531f6c589f3",
+      "size": 99212,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-SemiCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedExtraBold"
+      ],
+      "sha256": "cc218c17fbdb886356377cb5e22b51b121bfc552d0dbf97a156f37260ee8014f",
+      "size": 99396,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-SemiCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedExtraLight"
+      ],
+      "sha256": "1edea857ce423b609cc350487353b0784665e309f0ebeebc25b4c78dc1102c58",
+      "size": 93592,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-SemiCondensedLight.otf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedLight"
+      ],
+      "sha256": "11202dc33a75acc724a5ce8f600afc344752d60ac5e918f1f503435d8b778aae",
+      "size": 93356,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-SemiCondensedMedium.otf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedMedium"
+      ],
+      "sha256": "c6fd13fdfb16c2a4182cb969508f7a0a092c19aa7ed60bc0b297c1e3cb21c0e2",
+      "size": 97040,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-SemiCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedSemiBold"
+      ],
+      "sha256": "e35f0dda167f27d647769b04b0960c724986b5a8b0141ffbee4a56e3f04a9b03",
+      "size": 98560,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-SemiCondensedThin.otf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedThin"
+      ],
+      "sha256": "ac3c3c87ac11946914e42046e71e7b8cef59f119871fd0e5e16f6eff391d05fd",
+      "size": 89888,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/otf/NotoSansTelugu/NotoSansTelugu-Thin.otf",
+      "postscript": [
+        "NotoSansTelugu-Thin"
+      ],
+      "sha256": "4c541318b80179fab62f5854b1c834a29daf0269e3bc89c1aea26c2eb449ec84",
+      "size": 78612,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "unhinted/Telugu/slim-variable-ttf/NotoSansTelugu-VF.ttf",
+      "postscript": [
+        "NotoSansTelugu-Regular"
+      ],
+      "sha256": "c9136e7878f05b7f1a51d6576dfbfbea4eb3053dd7620895b0ca0e3cac47388f",
+      "size": 275016,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-Black.ttf",
+      "postscript": [
+        "NotoSansTelugu-Black"
+      ],
+      "sha256": "d48280b47265b6c4dc085582234bced84d5e7e625d11d093eccdc8a36df7d7dc",
+      "size": 132616,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-Bold.ttf",
+      "postscript": [
+        "NotoSansTelugu-Bold"
+      ],
+      "sha256": "c158a80b52fc7419a8e2e8476ec11ea49e7a970df54558d0ceadb2c18003a189",
+      "size": 134772,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-Condensed.ttf",
+      "postscript": [
+        "NotoSansTelugu-Condensed"
+      ],
+      "sha256": "857ff6b79974a89e17bcf8f20a8b224b9eb8895d680fee18b81b961b4d94d826",
+      "size": 132732,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSansTelugu-CondensedBlack"
+      ],
+      "sha256": "94bb288cb704ae30bfb532b797439038f369e60155757e80e3abf28f7c2aabde",
+      "size": 129664,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-CondensedBold.ttf",
+      "postscript": [
+        "NotoSansTelugu-CondensedBold"
+      ],
+      "sha256": "8febcbec0e6a91d963430b3f928e9ff93e42e77193f65e466d90b206e98b648b",
+      "size": 133064,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-CondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansTelugu-CondensedExtraBold"
+      ],
+      "sha256": "5b9337039a7748ba0f0c89596e0727b5b1fb09b8a511dc851a369bd5d2662d3d",
+      "size": 131092,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-CondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansTelugu-CondensedExtraLight"
+      ],
+      "sha256": "de4f5afe7412bb46979b512994137b0356cc0506aeef02cc9f1c754ecf43a520",
+      "size": 131980,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-CondensedLight.ttf",
+      "postscript": [
+        "NotoSansTelugu-CondensedLight"
+      ],
+      "sha256": "9ab6b8201dabd3242ef3fe5ea65196dd8dae51c080dca75fdd524150f5145fd8",
+      "size": 131828,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-CondensedMedium.ttf",
+      "postscript": [
+        "NotoSansTelugu-CondensedMedium"
+      ],
+      "sha256": "0f4c1adf4f25a7d74f1d2d3d6cbcb7dac2c072b73566c27db2cd2bd47deba5b2",
+      "size": 132128,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-CondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansTelugu-CondensedSemiBold"
+      ],
+      "sha256": "e96ed500526d9ff32e95eb4bfc6727145ca2a09e74592c15f70b496adc2ec49b",
+      "size": 132580,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-CondensedThin.ttf",
+      "postscript": [
+        "NotoSansTelugu-CondensedThin"
+      ],
+      "sha256": "e8eafc6fb66e055a723d564aefd68137af0826b100ea7ff9069f9a8f607b77c7",
+      "size": 133200,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansTelugu-ExtraBold"
+      ],
+      "sha256": "62c360c19327493e354d60ee70033f2ac4f6fd8af2eee473ddb1a05e225dd9a9",
+      "size": 133000,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensed"
+      ],
+      "sha256": "877dca969f95a5f1d9ea6ae1dea10069f49522b06b855fdb5518ae3833bb4533",
+      "size": 131552,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedBlack"
+      ],
+      "sha256": "3808db9671b95046c40b36aaf7ff3fff33117742bc168204d1dc87d156c08817",
+      "size": 129156,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedBold"
+      ],
+      "sha256": "32b66b89a7c2ad546eec9ff073c3d6488980b9bb057f0bb931d92c5b77eb7cd6",
+      "size": 133120,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedExtraBold"
+      ],
+      "sha256": "7c9d2c0d1d8572e2382ab06726d2219bf6a13691d4b2fc483e5842aa5fb9071f",
+      "size": 131020,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedExtraLight"
+      ],
+      "sha256": "5e8515806f34cb75d0c5f3ba9368f5d75145f19b026558ce4a1d842eb3e955ca",
+      "size": 132620,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedLight.ttf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedLight"
+      ],
+      "sha256": "eea29c7983429b09018ef011d8859360cce4c7dd093208287ef0e5cf0de303cd",
+      "size": 132200,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedMedium"
+      ],
+      "sha256": "67ee42b1024ad05f90c145e8b42ca7bc7f407c477db98058413dfdbdfc1dfc32",
+      "size": 131516,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedSemiBold"
+      ],
+      "sha256": "33c7efd4974c6f3ec695c43757713239bd0e8c8afac9673435cde3e6603054bf",
+      "size": 132128,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSansTelugu-ExtraCondensedThin"
+      ],
+      "sha256": "e85552245a73100b9ee24c67966624bc81094044e97999880654c887e6d3dcbd",
+      "size": 133524,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-ExtraLight.ttf",
+      "postscript": [
+        "NotoSansTelugu-ExtraLight"
+      ],
+      "sha256": "8bf8918e5fc4a4a1afd42a7c770fcf6c3a14243f50044b93dc19a7175b0c269b",
+      "size": 134420,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-Light.ttf",
+      "postscript": [
+        "NotoSansTelugu-Light"
+      ],
+      "sha256": "1d1de528eef1c3f1c4cde34cc9062633189c19ca735baf01aac022d4ec781768",
+      "size": 134380,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-Medium.ttf",
+      "postscript": [
+        "NotoSansTelugu-Medium"
+      ],
+      "sha256": "197a8d83a7522e622ae13e3ff0a07bfb64446679310477ad8bd6e27b37cf5c03",
+      "size": 134572,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-Regular.ttf",
+      "postscript": [
+        "NotoSansTelugu-Regular"
+      ],
+      "sha256": "069ca71e6228397eb002ba1d2778c09f20d8db612f0b4a01d338fe014f15399e",
+      "size": 134892,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-SemiBold.ttf",
+      "postscript": [
+        "NotoSansTelugu-SemiBold"
+      ],
+      "sha256": "4eac0a5ea049c6c83f145a29176514ba070acee0760ae53c5df74288f76e53d5",
+      "size": 134404,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensed"
+      ],
+      "sha256": "fd2b4b4710f774394d84e748a20b27667c210db268ce9891e855d4e020a7d450",
+      "size": 133588,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-SemiCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedBlack"
+      ],
+      "sha256": "f7b4a428b531b22d1efe5293fb839a4fc9a406038a4c10ec102f5702bb79af74",
+      "size": 130812,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-SemiCondensedBold.ttf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedBold"
+      ],
+      "sha256": "2a26762e0432b505d8e96300a41039b567a86ba7a67fb9d64fab753c9172fbf5",
+      "size": 133768,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-SemiCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedExtraBold"
+      ],
+      "sha256": "b5ca7ff821deacd7f03a3eb2c2bec9b22c8d9fcfb6cf80eb780e0463152630db",
+      "size": 131468,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-SemiCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedExtraLight"
+      ],
+      "sha256": "945cf9f93c91d4f70b091e96250da96d3e84a8a70a72a42abdec4ee428274978",
+      "size": 133052,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-SemiCondensedLight.ttf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedLight"
+      ],
+      "sha256": "3fc3a05f1e38739540227611b6d6d02210b3ce64c750a832654f8738d01f0d8b",
+      "size": 132744,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-SemiCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedMedium"
+      ],
+      "sha256": "a68ef9265b00ba1937ac95a4e0cc285865e120277a489f3d711755abb301f0ca",
+      "size": 132696,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-SemiCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedSemiBold"
+      ],
+      "sha256": "d37a11e96a013bfcc448b71c564df65094a444cc22ac407926a71e743a483713",
+      "size": 132936,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-SemiCondensedThin.ttf",
+      "postscript": [
+        "NotoSansTelugu-SemiCondensedThin"
+      ],
+      "sha256": "d70800b741f137ddded4833e3441fe7c2bfeaabb285f0177e85be1f3799c1c6f",
+      "size": 133096,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Telugu/ttf/NotoSansTelugu/NotoSansTelugu-Thin.ttf",
+      "postscript": [
+        "NotoSansTelugu-Thin"
+      ],
+      "sha256": "e7c0c17cba5a6bddebb04244b257663bb8965773561ecb3ada9ba47b86248e74",
+      "size": 135028,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 62.5,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,951-952,964-965,c00-c0c,c0e-c10,c12-c28,c2a-c39,c3d-c44,c46-c48,c4a-c4d,c55-c56,c58-c5a,c60-c63,c66-c6f,c77-c7f,1cda,1cf2,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 100
+          },
+          "name": "SemiCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 200
+          },
+          "name": "SemiCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 300
+          },
+          "name": "SemiCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 400
+          },
+          "name": "SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 500
+          },
+          "name": "SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 600
+          },
+          "name": "SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 700
+          },
+          "name": "SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 800
+          },
+          "name": "SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 900
+          },
+          "name": "SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 100
+          },
+          "name": "ExtraCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 200
+          },
+          "name": "ExtraCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 300
+          },
+          "name": "ExtraCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 400
+          },
+          "name": "ExtraCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 500
+          },
+          "name": "ExtraCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 600
+          },
+          "name": "ExtraCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 700
+          },
+          "name": "ExtraCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 800
+          },
+          "name": "ExtraCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 900
+          },
+          "name": "ExtraCondensed Black"
+        }
+      ],
+      "path": "unhinted/Telugu/variable-ttf/NotoSansTelugu-VF.ttf",
+      "postscript": [
+        "NotoSansTelugu-Regular"
+      ],
+      "sha256": "800db8f403e5368218276424e6e7aa3dbf85f240f4e36f8012b4b5fcd0d6037f",
+      "size": 778232,
       "style": "normal",
       "weight": 400
     }
@@ -36,15 +1423,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -60,11 +1447,11 @@
   "schema": 1,
   "slug": "noto-sans-telugu",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.04"
+  "version": "1.05 uh"
 }

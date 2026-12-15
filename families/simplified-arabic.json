@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "(C) 1990 Agfa Corporation. Portions Copyright 1989 - 1993 Type Solutions, Inc. All Rights Reserved.",
+  "designer": "",
+  "family": "Simplified Arabic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "f100-f1ff",
+      "fstype": 6,
+      "path": "tests/file/fonts/legacy-arabic-simplified-SimplifiedArabic.ttf",
+      "postscript": [
+        "Simplified Arabic"
+      ],
+      "sha256": "f7c263e09c909ce3befc1c03cf477efc124ec8b54a378f059aa09dbff76afdaa",
+      "size": 37172,
+      "style": "normal",
+      "weight": 5
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c52909fe68bc2de7fd30fe08a87c2ff1a855556697f62dcad809065e8785aa38",
+      "size": 1065
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tests/file/fonts/legacy-arabic-simplified-SimplifiedArabic.ttf: fsType 6",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "simplified-arabic",
+  "upstream": {
+    "allowlist": "moi15moi-fontcollector",
+    "commit": "54e515a0c6210803466ace8c9ad70ef5cb34e8f5",
+    "kind": "git",
+    "tag": "4.0.4",
+    "url": "https://github.com/moi15moi/FontCollector"
+  },
+  "version": "Glyph Systems 10-jun-93"
+}

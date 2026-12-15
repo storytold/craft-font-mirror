@@ -1,0 +1,60 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright © 2018—2022 Cyano Hao. Portions copyright © 2007, Google Corporation.",
+  "designer": "Steve Matteson",
+  "family": "WFM Sans LCG",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1ce,1d0,1d2,1d4,1d6,1d8,1da,1dc,1f0,1fa-1ff,218-21b,2bc,2c6-2c7,2c9-2cb,2cd,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2010,2013,2015-2017,201a-201b,201e,2020-2022,2025,2027,2030,2032-2033,2035,2039-203c,203e,2044,2074,207f,2081-2084,20a3-20a4,20a7,20ab-20ac,20b4,2103,2105,2109,2113,2116,2121-2122,2126,212b,212e,2153-2154,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb04,feff,fffc-fffd",
+      "fstype": 8,
+      "path": "Warcraft-Font-Merger/latin.ttf",
+      "postscript": [
+        "WFM-Sans-LCG-Regular"
+      ],
+      "sha256": "2aa0f2f0013c27bbd01a4dd9718281dbc551650d7261eab3f04b76556b30ff1e",
+      "size": 111904,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "0ff6bae363cd226cae83befa8faaac2b772c493bc3e86253650cd2d43853a5ea",
+      "size": 4391
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0.",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "Warcraft-Font-Merger/latin.ttf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "wfm-sans-lcg",
+  "upstream": {
+    "allowlist": "noheartpen-qiushuishotai",
+    "commit": "9801a2db396c6a0fa37d5abf32e1b3dcd4cca3c7",
+    "kind": "git",
+    "tag": "v1.522",
+    "url": "https://github.com/NoHeartPen/QiushuiShotai"
+  },
+  "version": "1.1.0"
+}

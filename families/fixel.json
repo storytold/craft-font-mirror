@@ -1,0 +1,204 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "AlfaBravo",
+  "family": "Fixel",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 100,
+          "min": 87.5,
+          "tag": "wdth"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20-7e,a1-ab,ae-b4,b6-17f,18f,192,1cd-1ce,1dd,1f4-1f5,1fc-1ff,218-21b,237,2c6-2c7,2d8-2dd,326,394,3a9,3bc,3c0,401-40c,40e-44f,451-45c,45e-45f,490-493,49a-49b,4a2-4a3,4ae-4b1,4ba-4bb,4d4-4d5,4d8-4d9,4e8-4e9,58f,1e80-1e85,1e9e,1ebc-1ebd,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,20ac,20b4,20b8,20bd,2116,2122,212e,2190-2193,2202,2206,220f,2211-2212,221a,221d-221e,222b,2248,2260,2264-2265,2646,e000,e01a,fb00-fb04",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 100
+          },
+          "name": "Text Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 600
+          },
+          "name": "Text Semi Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 400
+          },
+          "name": "Text Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 500
+          },
+          "name": "Text Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 300
+          },
+          "name": "Text Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 200
+          },
+          "name": "Text Extra Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 800
+          },
+          "name": "Text Extra Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 700
+          },
+          "name": "Text Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 900
+          },
+          "name": "Text Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Display Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Display Semi Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Display Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Display Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Display Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "Display Extra Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Display Extra Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Display Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Display Black"
+        }
+      ],
+      "path": "fonts/variable/FixelVariable.ttf",
+      "postscript": [
+        "Fixel-ThinSemiCondensed"
+      ],
+      "sha256": "2aff3f3b59a2ece963b86d78073a39b1759aec2f69d930cd7580365185c02eb6",
+      "size": 380412,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "3f7641c12985c230ffcdf09b006d922fc8bc6dbdd56949c3a994dfe91168c7ed",
+      "size": 4453
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "702b98a6fb61520e4e93ce76b5b088fa7eaeca7a02b000b899d73ca36641dfa1",
+      "size": 690
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/variable/FixelVariable.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "fixel",
+  "upstream": {
+    "allowlist": "macpaw-fixel",
+    "commit": "514fd02ea7d70668ed3dd09fb2674ba6f70d61ee",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/MacPaw/Fixel"
+  },
+  "version": "1.000"
+}

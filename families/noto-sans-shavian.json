@@ -2,20 +2,48 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Shavian",
   "files": [
     {
       "axes": [],
       "cmap": "0,d,20,a0,feff,10450-1047f",
-      "fstype": 8,
-      "path": "Noto/Noto Sans Shavian/TTF/NotoSansShavian-Regular.ttf",
+      "fstype": 0,
+      "path": "unhinted/Shavian/font-v1x-ttf/NotoSansShavian-Regular.ttf",
       "postscript": [
         "NotoSansShavian"
       ],
-      "sha256": "77079f1aec302cf2b2984abcb7bde6b567c42067003e28684cfa560192f79b5f",
-      "size": 5752,
+      "sha256": "844a7d9d35523b77d1268c0210d72ef4e85eb323df2d3a64375c8189487d97bc",
+      "size": 6020,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10450-1047f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Shavian/otf/NotoSansShavian/NotoSansShavian-Regular.otf",
+      "postscript": [
+        "NotoSansShavian-Regular"
+      ],
+      "sha256": "92d14749385b8a00bbf8060dd37646195fe41db5214f451fb04be971eac8c424",
+      "size": 5468,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10450-1047f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Shavian/ttf/NotoSansShavian/NotoSansShavian-Regular.ttf",
+      "postscript": [
+        "NotoSansShavian-Regular"
+      ],
+      "sha256": "d18a8fbc4f0d86150f01f175abf8db19d01062e07f773408ebae70bf5658a0f6",
+      "size": 6636,
       "style": "normal",
       "weight": 400
     }
@@ -23,15 +51,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -47,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-shavian",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.01"
+  "version": "1.03 uh"
 }

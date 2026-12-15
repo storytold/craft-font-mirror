@@ -1,0 +1,90 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2026 The Sutra Mono Project Authors (https://github.com/narennaik/sutra-mono)",
+  "designer": "Naren Laxmidas Naik",
+  "family": "Sutra Mono",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5-ac,ae-b0,b4,b6-b8,ba-bb,bf-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-131,136-137,139-13e,141-148,150-155,158-15b,15e-161,164-165,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,39b,3bb,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2190,2192,21a6,21d0,21d2,2200,2203,2205,2208,2212,2218,2245,2260-2261,2264-2265,2295,2297,22a4-22a5,25cc",
+      "fstype": 0,
+      "path": "fonts/ttf/SutraMono-Bold.ttf",
+      "postscript": [
+        "SutraMono-Bold"
+      ],
+      "sha256": "d227e7dc05552f331373c59eaaeb5047217f291c6ba20f278cf51f47900edf59",
+      "size": 59484,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5-ac,ae-b0,b4,b6-b8,ba-bb,bf-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-131,136-137,139-13e,141-148,150-155,158-15b,15e-161,164-165,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,39b,3bb,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2190,2192,21a6,21d0,21d2,2200,2203,2205,2208,2212,2218,2245,2260-2261,2264-2265,2295,2297,22a4-22a5,25cc",
+      "fstype": 0,
+      "path": "fonts/ttf/SutraMono-Light.ttf",
+      "postscript": [
+        "SutraMono-Light"
+      ],
+      "sha256": "34707b54857ac4b0f0ab75a818dc94a9224a77caf5d2175e53f9fe960bdf8c82",
+      "size": 61588,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5-ac,ae-b0,b4,b6-b8,ba-bb,bf-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-131,136-137,139-13e,141-148,150-155,158-15b,15e-161,164-165,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,39b,3bb,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2190,2192,21a6,21d0,21d2,2200,2203,2205,2208,2212,2218,2245,2260-2261,2264-2265,2295,2297,22a4-22a5,25cc",
+      "fstype": 0,
+      "path": "fonts/ttf/SutraMono-Regular.ttf",
+      "postscript": [
+        "SutraMono-Regular"
+      ],
+      "sha256": "1041469f11441e6da89c4426dbe8b4ee8a4e4d5e6da01599db89a1ecc5b652d0",
+      "size": 60228,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "cd4e3bc3d30bc4d68101b9c96b4e538540a7054e3feecb013f2db3c469380da3",
+      "size": 4391
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "ffb92bbd2fbcf87a38e2c0347cd003bf1071d6d53e1ee76df96c7e6a557fbbf6",
+      "size": 518
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "sutra-mono",
+  "upstream": {
+    "allowlist": "narennaik-sutra-mono",
+    "commit": "d07033356d2f17069d39f5636fdd1b1b449e14f9",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/narennaik/sutra-mono"
+  },
+  "version": "1.110; ttfautohint (v1.8.4.16-eb64)"
+}

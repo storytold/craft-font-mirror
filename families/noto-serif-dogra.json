@@ -1,6 +1,6 @@
 {
   "categories": [],
-  "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
   "designer": "Ek Type",
   "family": "Noto Serif Dogra",
   "files": [
@@ -8,12 +8,12 @@
       "axes": [],
       "cmap": "0,d,20,964-965,200c-200d,25cc,11800-1183b",
       "fstype": 0,
-      "path": "archive/hinted/NotoSerifDogra/NotoSerifDogra-Regular.ttf",
+      "path": "unhinted/Dogra/otf/NotoSerifDogra/NotoSerifDogra-Regular.otf",
       "postscript": [
         "NotoSerifDogra-Regular"
       ],
-      "sha256": "7cdcef883a48dd7519f49bbb5c4b9990e463158c7be16064201e5204a1fcce4d",
-      "size": 27400,
+      "sha256": "2e231cc6155f4adf8e6faebc81747b4c79cb8ed7a69e7ba4fb571bb8f0891cdd",
+      "size": 19908,
       "style": "normal",
       "weight": 400
     },
@@ -21,54 +21,12 @@
       "axes": [],
       "cmap": "0,d,20,964-965,200c-200d,25cc,11800-1183b",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSerifDogra/NotoSerifDogra-Regular.ttf",
+      "path": "unhinted/Dogra/ttf/NotoSerifDogra/NotoSerifDogra-Regular.ttf",
       "postscript": [
         "NotoSerifDogra-Regular"
       ],
-      "sha256": "7dc3675ddcc4d90fd76ddc8d9d795d75908b48126f1177a40a4020a57dc0f39a",
-      "size": 27412,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,964-965,200c-200d,25cc,11800-1183b",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSerifDogra/NotoSerifDogra-Regular.ttf",
-      "postscript": [
-        "NotoSerifDogra-Regular"
-      ],
-      "sha256": "f13a7c833845fef4fe940eb4c8cc43caef71f676b0105ed30cb75cb9eca0f8cf",
-      "size": 28056,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,964-965,200c-200d,25cc,11800-1183b",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSerifDogra/NotoSerifDogra-Regular.otf",
-      "postscript": [
-        "NotoSerifDogra-Regular"
-      ],
-      "sha256": "7e817fb6e89b9c304f62e302941e90792c9442ed0c8836c168320c69e90f5330",
-      "size": 19944,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,964-965,200c-200d,25cc,11800-1183b",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSerifDogra/NotoSerifDogra-Regular.ttf",
-      "postscript": [
-        "NotoSerifDogra-Regular"
-      ],
-      "sha256": "54e587468b36a7aee98c7f6d885d7df4343fecd3ecd79e1fb0031211862fefe8",
-      "size": 28032,
+      "sha256": "b266785dee623218c95d22486c8a0b531094aef57e412fa029e6276c8c9f7780",
+      "size": 28000,
       "style": "normal",
       "weight": 400
     }
@@ -77,8 +35,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -100,11 +58,11 @@
   "schema": 1,
   "slug": "noto-serif-dogra",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.000"
+  "version": "1.002"
 }

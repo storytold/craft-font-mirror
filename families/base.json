@@ -1,0 +1,112 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright (c) 2023, 8030",
+  "designer": "",
+  "family": "base",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "4e16,4e7e,4e9c",
+      "fstype": 0,
+      "path": "ttf/color/dev/OpentypeSvgKitE/base#0.ttf",
+      "postscript": [
+        "base"
+      ],
+      "sha256": "b07d6ce6df1e6da0a175f917a76d011ebaa82c2d2ab2f85f514db6182588279a",
+      "size": 3032,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,4e16,4e7e,4e9c",
+      "copyright": "",
+      "fstype": 4,
+      "path": "ttf/color/dev/OpentypeSvgKitE/base.ttf",
+      "postscript": [
+        "base-Regular"
+      ],
+      "sha256": "d50b8fb0249ba91a16d464c813d688bcb6524cc0cae8de3eb7bad84f299b4800",
+      "size": 24428,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "4e16,4e7e,4e9c",
+      "fstype": 0,
+      "path": "ttf/color/dev/OpentypeSvgKitF/base#0.ttf",
+      "postscript": [
+        "base"
+      ],
+      "sha256": "ee49f4c0be0fc814aecfed0160b09deade6261e287fe0b30089e927c1234214e",
+      "size": 3032,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "4e16,4e7e,4e9c",
+      "fstype": 0,
+      "path": "ttf/color/dev/OpentypeSvgKitF/base.ttf",
+      "postscript": [
+        "base"
+      ],
+      "sha256": "947753ac1afaa60c9401f22529f6919f31f3be4fd7b19cc693d3cf6c7d4ac21f",
+      "size": 96496,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,4e16,4e7e,4e9c",
+      "copyright": "",
+      "fstype": 4,
+      "path": "ttf/color/dev/OpentypeSvgKitF/build/Font.ttf",
+      "postscript": [
+        "base-Regular"
+      ],
+      "sha256": "791df5a846ba020b2ab8ad33a46010f5d56cc084575a398572870387f2cf96cf",
+      "size": 23880,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "ttf/color/LICENSE_OFL.txt",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Hani",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fsType differs across the family: {0, 4}; ttf/color/dev/OpentypeSvgKitE/base.ttf: fsType 4; ttf/color/dev/OpentypeSvgKitF/build/Font.ttf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "base",
+  "upstream": {
+    "allowlist": "mikanixonable-igyoumincho",
+    "commit": "c368a7d4df394e3ade3675d439f3f09888705e74",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Mikanixonable/IgyouMincho"
+  },
+  "version": "1.0"
+}

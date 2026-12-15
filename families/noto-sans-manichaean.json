@@ -10,50 +10,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,640,200c-200d,25cc,fe00,10ac0-10ae6,10aeb-10af6",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansManichaean/NotoSansManichaean-Regular.ttf",
+      "path": "unhinted/Manichaean/otf/NotoSansManichaean/NotoSansManichaean-Regular.otf",
       "postscript": [
         "NotoSansManichaean-Regular"
       ],
-      "sha256": "2ec277b89a22af005d7b69ae67bf52600c2db12daec70f4a6e4446aa8f862d59",
-      "size": 50144,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,640,200c-200d,25cc,fe00,10ac0-10ae6,10aeb-10af6",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansManichaean/NotoSansManichaean-Regular.ttf",
-      "postscript": [
-        "NotoSansManichaean-Regular"
-      ],
-      "sha256": "f30038aeca2c7d0f44c085df4c7ecb598e04732b70daab8219ae29be6861011d",
-      "size": 31448,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,640,200c-200d,25cc,fe00,10ac0-10ae6,10aeb-10af6",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansManichaean/NotoSansManichaean-Regular.ttf",
-      "postscript": [
-        "NotoSansManichaean-Regular"
-      ],
-      "sha256": "71f7a272f4c0a11e4596465e1bda89e8d39e732a07c448150584c4cf5c33d602",
-      "size": 50168,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,640,200c-200d,25cc,fe00,10ac0-10ae6,10aeb-10af6",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansManichaean/NotoSansManichaean-Regular.otf",
-      "postscript": [
-        "NotoSansManichaean-Regular"
-      ],
-      "sha256": "27d752bef05ec0b59c9b1612f533eb62b5975db08ca742f7baea79ac908c3bee",
+      "sha256": "10c9a481c996ce85d9089cae25201c553e1a161425141a857c17125664c13ace",
       "size": 16500,
       "style": "normal",
       "weight": 400
@@ -62,11 +23,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,640,200c-200d,25cc,fe00,10ac0-10ae6,10aeb-10af6",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansManichaean/NotoSansManichaean-Regular.ttf",
+      "path": "unhinted/Manichaean/ttf/NotoSansManichaean/NotoSansManichaean-Regular.ttf",
       "postscript": [
         "NotoSansManichaean-Regular"
       ],
-      "sha256": "ecf7e31f9886c6c2612a890f78074390231d3ffb706be7ddd8ea2bd9e700e284",
+      "sha256": "72965920b6f5e1dcd66a579b58a95da34b46ea3a9c45a644ddc6073d29da7e10",
       "size": 31444,
       "style": "normal",
       "weight": 400
@@ -76,8 +37,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +60,11 @@
   "schema": 1,
   "slug": "noto-sans-manichaean",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000; ttfautohint (v1.8.2)"
+  "version": "2.000"
 }

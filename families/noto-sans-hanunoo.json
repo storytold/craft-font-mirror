@@ -1,19 +1,49 @@
 {
-  "categories": [],
+  "categories": [
+    "SANS_SERIF"
+  ],
   "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Hanunoo",
   "files": [
     {
       "axes": [],
       "cmap": "0,d,20,a0,1720-1736,feff",
-      "fstype": 8,
-      "path": "Noto/Noto Sans Hanunoo/TTF/NotoSansHanunoo-Regular.ttf",
+      "fstype": 0,
+      "path": "unhinted/Hanunoo/font-v1x-ttf/NotoSansHanunoo-Regular.ttf",
       "postscript": [
         "NotoSansHanunoo"
       ],
-      "sha256": "315d2ee653f449d1c35cedfd6528048f5d4362b0db4bf6febfbe6fb7288e4aec",
-      "size": 6436,
+      "sha256": "177c0d32f3e8e4b12f84a4c5ff6b11045cf828d2ab1e3b3ab35c8242ad565d0a",
+      "size": 6768,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1720-1736,200b-200d,25cc",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Hanunoo/otf/NotoSansHanunoo/NotoSansHanunoo-Regular.otf",
+      "postscript": [
+        "NotoSansHanunoo-Regular"
+      ],
+      "sha256": "7e0d1b662bdfc5c698bbdf9109faaaeed184650bc2a8019cbb6c75532997a837",
+      "size": 6596,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1720-1736,200b-200d,25cc",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Hanunoo/ttf/NotoSansHanunoo/NotoSansHanunoo-Regular.ttf",
+      "postscript": [
+        "NotoSansHanunoo-Regular"
+      ],
+      "sha256": "63757a9473057f83a2724530d9374879c987c230a7ca1bd7c702a7c1e06710aa",
+      "size": 7828,
       "style": "normal",
       "weight": 400
     }
@@ -21,15 +51,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -45,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-hanunoo",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.00"
+  "version": "1.04 uh"
 }

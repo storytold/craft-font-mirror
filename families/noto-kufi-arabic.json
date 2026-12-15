@@ -3,19 +3,19 @@
     "SANS_SERIF"
   ],
   "copyright": "Copyright 2010 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "designer": "Monotype Design Team",
   "family": "Noto Kufi Arabic",
   "files": [
     {
       "axes": [],
       "cmap": "0,d,20,a0,600-603,60b-615,61b,61e-61f,621-63a,640-65e,660-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb50-fb51,fb56-fb59,fb66-fb6d,fb7a-fb7d,fb88-fb95,fb9e-fb9f,fba4-fbb1,fbe6-fbe9,fbfc-fbff,fc5e-fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e,fe80-fefc,feff",
       "fstype": 0,
-      "path": "Noto/Noto Kufi Arabic/TTF/NotoKufiArabic-Bold.ttf",
+      "path": "unhinted/Arabic/font-v1x-ttf/NotoKufiArabic-Bold.ttf",
       "postscript": [
         "NotoKufiArabic-Bold"
       ],
-      "sha256": "8f6d8040f22592ba625b23ace08b5513cc5b64a6dd8b2533918e89d5c7effb7a",
-      "size": 80080,
+      "sha256": "31b454919ec1d7ccad26750d23bc1dc472c630db74045a4fa8a8eb284391259f",
+      "size": 63552,
       "style": "normal",
       "weight": 700
     },
@@ -23,12 +23,386 @@
       "axes": [],
       "cmap": "0,d,20,a0,600-603,60b-615,61b,61e-61f,621-63a,640-65e,660-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb50-fb51,fb56-fb59,fb66-fb6d,fb7a-fb7d,fb88-fb95,fb9e-fb9f,fba4-fbb1,fbe6-fbe9,fbfc-fbff,fc5e-fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e,fe80-fefc,feff",
       "fstype": 0,
-      "path": "Noto/Noto Kufi Arabic/TTF/NotoKufiArabic-Regular.ttf",
+      "path": "unhinted/Arabic/font-v1x-ttf/NotoKufiArabic-Regular.ttf",
       "postscript": [
         "NotoKufiArabic"
       ],
-      "sha256": "af44c0661ec67fc0c2610db9e267c546ee16467581b72d76e327122461243bda",
-      "size": 80048,
+      "sha256": "05968245198c046f926c6bc9462e0794cc904cc10f3cabe65b82b7369b39bb34",
+      "size": 62996,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/otf/NotoKufiArabic/NotoKufiArabic-Black.otf",
+      "postscript": [
+        "NotoKufiArabic-Black"
+      ],
+      "sha256": "e8d004fb184152360ce3099b8595e53d9b4f61fef692fa2dc810ab85c80a6e5f",
+      "size": 52500,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/otf/NotoKufiArabic/NotoKufiArabic-Bold.otf",
+      "postscript": [
+        "NotoKufiArabic-Bold"
+      ],
+      "sha256": "cb6d6d8ba8864ea9cf0859e3db5aa952d8be55bce7223848746b3ef6a1e976fb",
+      "size": 50780,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/otf/NotoKufiArabic/NotoKufiArabic-Extrabold.otf",
+      "postscript": [
+        "NotoKufiArabic-ExtraBold"
+      ],
+      "sha256": "326a9e74c4a0c12eb40bd1f2322e0ef540d074f635297843f194417610495cf2",
+      "size": 56588,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/otf/NotoKufiArabic/NotoKufiArabic-Extralight.otf",
+      "postscript": [
+        "NotoKufiArabic-ExtraLight"
+      ],
+      "sha256": "cafb9f4fef3aab11391b7a6bbe6fc3c3b8e06b16db13b521322a00531b15b4ec",
+      "size": 58104,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/otf/NotoKufiArabic/NotoKufiArabic-Light.otf",
+      "postscript": [
+        "NotoKufiArabic-Light"
+      ],
+      "sha256": "2d1b913c2b58976410b83ec9e3edfa676f9a5d0cbfde4d95d85917edee39321c",
+      "size": 58272,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/otf/NotoKufiArabic/NotoKufiArabic-Medium.otf",
+      "postscript": [
+        "NotoKufiArabic-Medium"
+      ],
+      "sha256": "5abf79bbbea4e40b6ad682a45d40047bcbab352a1c6b21f3dccfa836402687ee",
+      "size": 56352,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/otf/NotoKufiArabic/NotoKufiArabic-Regular.otf",
+      "postscript": [
+        "NotoKufiArabic-Regular"
+      ],
+      "sha256": "2d403700333325dd5248c873a85e848ceefd7721ecb0c2b9f6376918ed9fa1aa",
+      "size": 49716,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/otf/NotoKufiArabic/NotoKufiArabic-Semibold.otf",
+      "postscript": [
+        "NotoKufiArabic-SemiBold"
+      ],
+      "sha256": "730f94537e88581b45b1af0f6c66d901c2587452dd5a039385fbafa220280078",
+      "size": 56336,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/otf/NotoKufiArabic/NotoKufiArabic-Thin.otf",
+      "postscript": [
+        "NotoKufiArabic-Thin"
+      ],
+      "sha256": "470e5c93a3d3ab82b85f3aac7ace47a665b9a15354839294c56d6afdd2de2692",
+      "size": 50552,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "Semi Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "unhinted/Arabic/slim-variable-ttf/NotoKufiArabic-VF.ttf",
+      "postscript": [
+        "NotoKufiArabic-Regular"
+      ],
+      "sha256": "6051f68fb3d7fe95572179fc18c366f892b99fc700c3841b743a8a9487f30157",
+      "size": 201132,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/ttf/NotoKufiArabic/NotoKufiArabic-Black.ttf",
+      "postscript": [
+        "NotoKufiArabic-Black"
+      ],
+      "sha256": "198250c25dc767edd252f077015c53048a728613eb6c7246c8344ec50e13cb23",
+      "size": 119796,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/ttf/NotoKufiArabic/NotoKufiArabic-Bold.ttf",
+      "postscript": [
+        "NotoKufiArabic-Bold"
+      ],
+      "sha256": "daa1c15cc51bd44802887f9b011f47e976b81bbb499122f62801c67b4c8dc269",
+      "size": 114836,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/ttf/NotoKufiArabic/NotoKufiArabic-Extrabold.ttf",
+      "postscript": [
+        "NotoKufiArabic-ExtraBold"
+      ],
+      "sha256": "ae41e02b1e703107208d1853b4fd99fdb6f38e3668902cf660e6b58df76609b5",
+      "size": 118196,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/ttf/NotoKufiArabic/NotoKufiArabic-Extralight.ttf",
+      "postscript": [
+        "NotoKufiArabic-ExtraLight"
+      ],
+      "sha256": "8f27f194b88272598058d7c158ed3289fc0b61cde867d190816a08fdd5f53951",
+      "size": 114920,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/ttf/NotoKufiArabic/NotoKufiArabic-Light.ttf",
+      "postscript": [
+        "NotoKufiArabic-Light"
+      ],
+      "sha256": "c2b4f126db2f428b72bc84c205b933f72196a3b9f2f56cf9dabe7cab698bc567",
+      "size": 115584,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/ttf/NotoKufiArabic/NotoKufiArabic-Medium.ttf",
+      "postscript": [
+        "NotoKufiArabic-Medium"
+      ],
+      "sha256": "b629f5ca4bc94b36da7bdc827d8bfb7b5aa1610fb528ac9db3957f682dcfdddc",
+      "size": 115292,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/ttf/NotoKufiArabic/NotoKufiArabic-Regular.ttf",
+      "postscript": [
+        "NotoKufiArabic-Regular"
+      ],
+      "sha256": "ccdd6f7a45c8b8a55120d028734d0b5926b86462cabd7390a217fb4c5e2dcbc4",
+      "size": 114452,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/ttf/NotoKufiArabic/NotoKufiArabic-Semibold.ttf",
+      "postscript": [
+        "NotoKufiArabic-SemiBold"
+      ],
+      "sha256": "9395cbe1ada2df9142c97f3fae3c8e8659b8aefc121764c4b1b308ae38cf5db0",
+      "size": 115716,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Arabic/ttf/NotoKufiArabic/NotoKufiArabic-Thin.ttf",
+      "postscript": [
+        "NotoKufiArabic-Thin"
+      ],
+      "sha256": "976d89122e73c5d3a424e41dd88c02f4ef44595ae1223fb5d49c84b41667f3a4",
+      "size": 114060,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,600-603,60b-615,61b,61e-61f,621-63a,640-673,675-6eb,6ed-6ff,750-76d,200b-200f,25cc,fb6a-fb6d,fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "Extra Light"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "Semi Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "Extra Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "unhinted/Arabic/variable-ttf/NotoKufiArabic-VF.ttf",
+      "postscript": [
+        "NotoKufiArabic-Regular"
+      ],
+      "sha256": "7f40aefe3b690b5782609296def5cda645ad0da75ecc3577b6de0c465b7a2beb",
+      "size": 361740,
       "style": "normal",
       "weight": 400
     }
@@ -36,15 +410,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Arab",
@@ -60,11 +434,11 @@
   "schema": 1,
   "slug": "noto-kufi-arabic",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.02"
+  "version": "1.04 uh"
 }

@@ -2,58 +2,33 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Tai Le",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
+      "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,3001-3002,3008-300b,feff",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansTaiLe/NotoSansTaiLe-Regular.ttf",
+      "path": "unhinted/TaiLe/font-v1x-ttf/NotoSansTaiLe-Regular.ttf",
       "postscript": [
-        "NotoSansTaiLe-Regular"
+        "NotoSansTaiLe"
       ],
-      "sha256": "1be719f3985455be2e1bcaabeb37b2ec6ce946f9b888b958fe41c1e22bee5dae",
-      "size": 19704,
+      "sha256": "3908e3f721c31052bf68e3a0c6b49ece2e4bf892fe72bbdd71c26d94b8245bb7",
+      "size": 10692,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansTaiLe/NotoSansTaiLe-Regular.ttf",
+      "path": "unhinted/TaiLe/otf/NotoSansTaiLe/NotoSansTaiLe-Regular.otf",
       "postscript": [
         "NotoSansTaiLe-Regular"
       ],
-      "sha256": "9b5edb63683220463c3a289c86746a238146fdeaa808c400a77a681d4d6da1fb",
-      "size": 12004,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansTaiLe/NotoSansTaiLe-Regular.ttf",
-      "postscript": [
-        "NotoSansTaiLe-Regular"
-      ],
-      "sha256": "594fa6f2428beb547d448ac47e9829501c0dfafff4743170415c62575c4c8022",
-      "size": 19728,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansTaiLe/NotoSansTaiLe-Regular.otf",
-      "postscript": [
-        "NotoSansTaiLe-Regular"
-      ],
-      "sha256": "2f1049c029a37bd294a2ab3c3e64ebb9fe1eb6a82d82327ace209ffab464c0c1",
+      "sha256": "b4769933f2b08c3163d9ddbcbb89c17f75f780322a154ce307b01aa31a653116",
       "size": 8616,
       "style": "normal",
       "weight": 400
@@ -61,12 +36,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansTaiLe/NotoSansTaiLe-Regular.ttf",
+      "path": "unhinted/TaiLe/ttf/NotoSansTaiLe/NotoSansTaiLe-Regular.ttf",
       "postscript": [
         "NotoSansTaiLe-Regular"
       ],
-      "sha256": "a86abd1e85ff97eea1e7b40944f9f08e7715f9c93dc4b9a384790f50eb11e1c4",
+      "sha256": "dc3394c45cb3cbd1b3dc4d75888b286a19aecf213f52794165987d41a228547d",
       "size": 12004,
       "style": "normal",
       "weight": 400
@@ -76,8 +52,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-tai-le",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000; ttfautohint (v1.8.2)"
+  "version": "1.04 uh"
 }

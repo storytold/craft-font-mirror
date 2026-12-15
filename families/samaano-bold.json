@@ -1,0 +1,65 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2025 The Samaano Project Authors (https://github.com/mitradranirban/samaano-fonts)",
+  "designer": "Dr Anirban Mitra",
+  "family": "Samaano Bold",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,20-7e,a0-183,186-18a,18e-194,196-19d,19f-1a1,1a4-1a5,1a9,1ac-1b4,1b7-1b9,1c0-1df,1e2-1f5,1f8-21f,221-223,226-237,23a-23e,241-245,248-249,24c-24d,250-251,253-254,256-257,259,25b,25f-261,263-266,268-26c,26f,272,275,27d,27f,283,285,288-28c,292,294-295,298,29d,2ae-2af,2b7-2bc,2be-2c0,2c6-2cc,2d7-2dd,2ee,300-30d,30f-315,31b,323-329,32d-332,335,342-345,35c,35f,374-375,37a,37e,384-38a,38c,38e-3a1,3a3-3cf,3d5,3d7,400-45f,462-463,46a-46b,470-475,490-4c2,4cb-4cc,4cf-4d9,4dc-4e9,4ee-4f9,51a-51d,524-525,900-97f,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b55-b57,b5c-b5d,b5f-b63,b66-b77,b82-b83,b85-b8a,b8e-b90,b92-b95,b99-b9a,b9c,b9e-b9f,ba3-ba4,ba8-baa,bae-bb9,bbe-bc2,bc6-bc8,bca-bcd,bd0,bd7,be6-bfa,e3f,1d00,1d07,1d43,1d49,1d4b,1d52-1d53,1d58,1d7d,1da4,1db6,1dbb,1dbf,1dc4-1dc7,1dca,1e00-1e9b,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2007,200c-200d,2010-2016,2018-201a,201c-201e,2020-2022,2026,2028,2030,2032-2033,2039-203a,203f,2042,2044,2052,2070-2071,2074-208e,20a1,20a3-20a4,20a6-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bf,20c1,2105,2113,2116-2117,211e,2120,2122,2126,212e,2144,2153-2154,215b-215e,2190-2199,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,22ef,24b6,24b9,24d0,25a0-25a1,25aa-25ab,25b2-25b9,25bc-25c3,25c6-25c7,25ca-25cc,25cf,25e6,27e8-27e9,2c62-2c66,2c6d,2c6f,2c72-2c73,a789-a78d,a7aa,a7ad-a7ae,a7b2-a7b7,a7c7-a7c8,a7cb,a7dc,ab53,ab65,fb01-fb02",
+      "fstype": 4,
+      "path": "build/font.ttf",
+      "postscript": [
+        "Samaano-Bold"
+      ],
+      "sha256": "a3762d84e4e548586e7cfcf088119ad58a6bf6c80e272c3eab25f577ce7560e8",
+      "size": 182564,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "5f759082dd1a1bffa0a1a8836922d2f946f25bf4421f03c20696e595f82475bc",
+      "size": 4410
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "e195124c62eac725a100f5ef646feb505f3c474a38b7859af7364de810f35c53",
+      "size": 46
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "build/font.ttf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "samaano-bold",
+  "upstream": {
+    "allowlist": "mitradranirban-samaano-fonts",
+    "commit": "d45acda1e4ac4e644343cdebb3f65b6d6f76be37",
+    "kind": "git",
+    "tag": "v3.000",
+    "url": "https://github.com/mitradranirban/samaano-fonts"
+  },
+  "version": "2.600"
+}

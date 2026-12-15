@@ -1,0 +1,62 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2013 The Barzel Project Authors (https://github.com/myranistudio-byte/barzel)",
+  "designer": "Ran Nisim",
+  "family": "Barzel",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,19d,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1f1-1f3,1fa-21b,22a-22d,230-233,237,259,272,2b9-2ba,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,321,323-324,326-328,32e,331,335-338,394,3a9,3bc,3c0,5b0-5b9,5bb-5c5,5c7,5d0-5ea,5f0-5f4,1e80-1e85,1e9e,1ea0-1ef9,200c-2010,2012-2015,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2074,20a1,20a3-20a4,20a6-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2113,2116,2122,212e,215b-215e,2202,2205,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca-25cb,27e8-27e9,db86-db88,db8f,dba1-dbb7,e802-e805,e890-e899,f8ff,fb01-fb02,fb1f-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f",
+      "fstype": 0,
+      "path": "fonts/ttf/Barzel-Regular.ttf",
+      "postscript": [
+        "Barzel-Regular"
+      ],
+      "sha256": "a66cfcae18d3d595b88df69388f0d58b978a8f5f74e03dded5905133bbbd5ef6",
+      "size": 124068,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "3e971a6fb9320f7ae468a855bdca744124b5166bee03e768d4ce64c2a98d6289",
+      "size": 4489
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "07191c8d4f9d3ad4c8d7c2c6c7743df217ffb8b09312ad8456456881c3110e74",
+      "size": 52
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "barzel",
+  "upstream": {
+    "allowlist": "myranistudio-byte-barzel",
+    "commit": "027c5e0ac0499bdd6f46a18f21866f20e5aac163",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/myranistudio-byte/barzel"
+  },
+  "version": "2.000"
+}

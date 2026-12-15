@@ -2,58 +2,33 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Inscriptional Pahlavi",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,10b60-10b72,10b78-10b7f",
+      "cmap": "0,d,20,a0,feff,10b60-10b72,10b78-10b7f",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansInscriptionalPahlavi/NotoSansInscriptionalPahlavi-Regular.ttf",
+      "path": "unhinted/InscriptionalPahlavi/font-v1x-ttf/NotoSansInscriptionalPahlavi-Regular.ttf",
       "postscript": [
-        "NotoSansInscriptionalPahlavi-Regular"
+        "NotoSansInscriptionalPahlavi"
       ],
-      "sha256": "15381c681a45f3d808064cedf8eac730d85cb66983c29bffb2c0a9270a684258",
-      "size": 5964,
+      "sha256": "d4935f9c0b2e43866bc050d1be319ecce8384fc3840049a1ee1b9900f59f7e1f",
+      "size": 5668,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,10b60-10b72,10b78-10b7f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansInscriptionalPahlavi/NotoSansInscriptionalPahlavi-Regular.ttf",
+      "path": "unhinted/InscriptionalPahlavi/otf/NotoSansInscriptionalPahlavi/NotoSansInscriptionalPahlavi-Regular.otf",
       "postscript": [
         "NotoSansInscriptionalPahlavi-Regular"
       ],
-      "sha256": "45a2db201871a9d14f0c0d921776248008b20c32daf6a477d12bdef512b734c2",
-      "size": 5964,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10b60-10b72,10b78-10b7f",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansInscriptionalPahlavi/NotoSansInscriptionalPahlavi-Regular.ttf",
-      "postscript": [
-        "NotoSansInscriptionalPahlavi-Regular"
-      ],
-      "sha256": "bc852ee2c0f57c849c75c97061514386035c3c8a4c82607198ca8a4d5a4eea3e",
-      "size": 5988,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10b60-10b72,10b78-10b7f",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansInscriptionalPahlavi/NotoSansInscriptionalPahlavi-Regular.otf",
-      "postscript": [
-        "NotoSansInscriptionalPahlavi-Regular"
-      ],
-      "sha256": "9850db0ec90adf3b6c1cd7f9f53120942efc53bf4e72efc35de22c6ecbd55448",
+      "sha256": "6400f576ea420707d217d818ad5b865fccfea1521bece81869f2a0da9dbc7a21",
       "size": 5464,
       "style": "normal",
       "weight": 400
@@ -61,12 +36,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,10b60-10b72,10b78-10b7f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansInscriptionalPahlavi/NotoSansInscriptionalPahlavi-Regular.ttf",
+      "path": "unhinted/InscriptionalPahlavi/ttf/NotoSansInscriptionalPahlavi/NotoSansInscriptionalPahlavi-Regular.ttf",
       "postscript": [
         "NotoSansInscriptionalPahlavi-Regular"
       ],
-      "sha256": "db9b35ee65aa1876403615dab4f3f3f7a0f5b6c161697b3a42aa073f7a024af4",
+      "sha256": "516e32ec99783d0b7be995f1d612b7bb0dacf617977cdf9eb1b93c07804fb64e",
       "size": 5964,
       "style": "normal",
       "weight": 400
@@ -76,8 +52,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-inscriptional-pahlavi",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000"
+  "version": "1.02 uh"
 }

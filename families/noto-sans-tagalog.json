@@ -3,19 +3,47 @@
     "SANS_SERIF"
   ],
   "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Tagalog",
   "files": [
     {
       "axes": [],
       "cmap": "0,d,20,a0,1700-170c,170e-1714,1735-1736,feff",
-      "fstype": 8,
-      "path": "Noto/Noto Sans Tagalog/TTF/NotoSansTagalog-Regular.ttf",
+      "fstype": 0,
+      "path": "unhinted/Tagalog/font-v1x-ttf/NotoSansTagalog-Regular.ttf",
       "postscript": [
         "NotoSansTagalog"
       ],
-      "sha256": "62e237f1dc80d05e29a4bf4114cf1dd1be3d783e7474fe13195b2b06ab136def",
-      "size": 5224,
+      "sha256": "64f59532a6f0e1d4dbce7f97fe6c8649a675a495c57a0986e74c8bec2b05b603",
+      "size": 5652,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1700-170c,170e-1714,1735-1736,200b-200d,25cc",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Tagalog/otf/NotoSansTagalog/NotoSansTagalog-Regular.otf",
+      "postscript": [
+        "NotoSansTagalog-Regular"
+      ],
+      "sha256": "927def36f251e08de054d7150238b1d175bd07518cc95bf86daed41758c655f0",
+      "size": 5548,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1700-170c,170e-1714,1735-1736,200b-200d,25cc",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Tagalog/ttf/NotoSansTagalog/NotoSansTagalog-Regular.ttf",
+      "postscript": [
+        "NotoSansTagalog-Regular"
+      ],
+      "sha256": "af9542a4ce032d242152ea57c57e93bcc6afcc8eb0af859e13e21b3b5aed4a28",
+      "size": 6588,
       "style": "normal",
       "weight": 400
     }
@@ -23,15 +51,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -47,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-tagalog",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.00"
+  "version": "1.03 uh"
 }

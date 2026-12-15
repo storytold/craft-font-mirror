@@ -3,19 +3,47 @@
     "SANS_SERIF"
   ],
   "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Ugaritic",
   "files": [
     {
       "axes": [],
       "cmap": "0,d,20,a0,feff,10380-1039d,1039f",
-      "fstype": 8,
-      "path": "Noto/Noto Sans Ugaritic/TTF/NotoSansUgaritic-Regular.ttf",
+      "fstype": 0,
+      "path": "unhinted/Ugaritic/font-v1x-ttf/NotoSansUgaritic-Regular.ttf",
       "postscript": [
         "NotoSansUgaritic"
       ],
-      "sha256": "365309a837317a82db655d3e8cefc4cfa5e748e6a1045d2f3a648970a2d6b735",
-      "size": 6352,
+      "sha256": "24d47b083a5ca86f8f71d5586e83e5d946e37f264157cf14e6bce7cab1babff2",
+      "size": 6772,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10380-1039d,1039f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Ugaritic/otf/NotoSansUgaritic/NotoSansUgaritic-Regular.otf",
+      "postscript": [
+        "NotoSansUgaritic-Regular"
+      ],
+      "sha256": "0889f87ce8d433dd4593454ae2471a0f84fd43792abb0767ad5cf330f1a7aa1e",
+      "size": 5048,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10380-1039d,1039f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Ugaritic/ttf/NotoSansUgaritic/NotoSansUgaritic-Regular.ttf",
+      "postscript": [
+        "NotoSansUgaritic-Regular"
+      ],
+      "sha256": "b636109ed701acea6938317ffbe2aa47fbbe908c983d844093799dba6274eed3",
+      "size": 7276,
       "style": "normal",
       "weight": 400
     }
@@ -23,15 +51,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -47,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-ugaritic",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.00"
+  "version": "1.02 uh"
 }

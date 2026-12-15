@@ -2,58 +2,33 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Batak",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
+      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,feff",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansBatak/NotoSansBatak-Regular.ttf",
+      "path": "unhinted/Batak/font-v1x-ttf/NotoSansBatak-Regular.ttf",
       "postscript": [
-        "NotoSansBatak-Regular"
+        "NotoSansBatak"
       ],
-      "sha256": "bfdc56ff72675d4ca8ff67b1e4536c923d187598ad90d3b3cd9a399788150d67",
-      "size": 15080,
+      "sha256": "536462a433183ea120090ce8acae20c0f6ca6970c9b65444e053fa04f454e4b4",
+      "size": 12808,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansBatak/NotoSansBatak-Regular.ttf",
+      "path": "unhinted/Batak/otf/NotoSansBatak/NotoSansBatak-Regular.otf",
       "postscript": [
         "NotoSansBatak-Regular"
       ],
-      "sha256": "b507220e7f9ff3c8470ecdbca81a4326a3035955de2268e2d9506b63f7d4101c",
-      "size": 15080,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansBatak/NotoSansBatak-Regular.ttf",
-      "postscript": [
-        "NotoSansBatak-Regular"
-      ],
-      "sha256": "92e74db6565ec5fa4ac3d73418c0547ac0307900c93edb74e24a3f4b09e2116e",
-      "size": 15104,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansBatak/NotoSansBatak-Regular.otf",
-      "postscript": [
-        "NotoSansBatak-Regular"
-      ],
-      "sha256": "7e4b3c43b2398598902b9995f0b85bbe3d1fc34fab4f5b34c76229c1f6d56ff5",
+      "sha256": "49a2bbb0a3cbe61a9a47ab657c1617b7b731d87fd7287831308fcf6c7ce2ae20",
       "size": 11108,
       "style": "normal",
       "weight": 400
@@ -61,12 +36,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansBatak/NotoSansBatak-Regular.ttf",
+      "path": "unhinted/Batak/ttf/NotoSansBatak/NotoSansBatak-Regular.ttf",
       "postscript": [
         "NotoSansBatak-Regular"
       ],
-      "sha256": "77d70fbc0e5fa23718a1cb441c924b431d1b45383a1bb57f8f5831e617c4fd1f",
+      "sha256": "9d49a7fb9f31182510f230ccac0fe9d5b1edfbfc8099b516470559db70e1210e",
       "size": 15080,
       "style": "normal",
       "weight": 400
@@ -76,8 +52,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-batak",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000"
+  "version": "1.05 uh"
 }

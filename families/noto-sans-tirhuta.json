@@ -10,50 +10,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,951-952,964-965,9f4-9f7,1cf2,200c-200d,25cc,a830-a839,11480-114c7,114d0-114d9",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansTirhuta/NotoSansTirhuta-Regular.ttf",
+      "path": "unhinted/Tirhuta/otf/NotoSansTirhuta/NotoSansTirhuta-Regular.otf",
       "postscript": [
         "NotoSansTirhuta-Regular"
       ],
-      "sha256": "73e124100474959e9a42ace405763ee70832679a77fd62b8e2ad4c3c6752c6d4",
-      "size": 96748,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,951-952,964-965,9f4-9f7,1cf2,200c-200d,25cc,a830-a839,11480-114c7,114d0-114d9",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansTirhuta/NotoSansTirhuta-Regular.ttf",
-      "postscript": [
-        "NotoSansTirhuta-Regular"
-      ],
-      "sha256": "a4fed705f990f3cc11403d41a673941def5e65f211dcc7871b13d27bf089ed22",
-      "size": 69944,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,951-952,964-965,9f4-9f7,1cf2,200c-200d,25cc,a830-a839,11480-114c7,114d0-114d9",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansTirhuta/NotoSansTirhuta-Regular.ttf",
-      "postscript": [
-        "NotoSansTirhuta-Regular"
-      ],
-      "sha256": "cf061371a5d96b289090f0a741d6fc9b87a161048aa95968db8b5ba89856f2be",
-      "size": 96772,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,951-952,964-965,9f4-9f7,1cf2,200c-200d,25cc,a830-a839,11480-114c7,114d0-114d9",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansTirhuta/NotoSansTirhuta-Regular.otf",
-      "postscript": [
-        "NotoSansTirhuta-Regular"
-      ],
-      "sha256": "416315f677fc791911e3ff2e563ad2015046ff09ae6d72e825d1b6805ea2f6c7",
+      "sha256": "eab87331d63a35b242c52092605c1ddc59d369e6fc922df1059f67ea9338a6b0",
       "size": 52436,
       "style": "normal",
       "weight": 400
@@ -62,11 +23,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,951-952,964-965,9f4-9f7,1cf2,200c-200d,25cc,a830-a839,11480-114c7,114d0-114d9",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansTirhuta/NotoSansTirhuta-Regular.ttf",
+      "path": "unhinted/Tirhuta/ttf/NotoSansTirhuta/NotoSansTirhuta-Regular.ttf",
       "postscript": [
         "NotoSansTirhuta-Regular"
       ],
-      "sha256": "d75fcc41211fd6471fcf987f464743153c9a857e192b8d25e8379e1b32e5592b",
+      "sha256": "45ab7f8cb6fade45c5d73203ac2d08c8715eab5bead1a61d4318647368148812",
       "size": 69944,
       "style": "normal",
       "weight": 400
@@ -76,8 +37,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +60,11 @@
   "schema": 1,
   "slug": "noto-sans-tirhuta",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.001; ttfautohint (v1.8.2)"
+  "version": "2.001"
 }

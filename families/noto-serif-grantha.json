@@ -2,7 +2,7 @@
   "categories": [
     "SERIF"
   ],
-  "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Serif Grantha",
   "files": [
@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,951-952,964-965,baa,bb5,be6-bf2,1cd0,1cd2-1cd3,1cf2-1cf4,1cf8-1cf9,200c-200d,20f0,25cc,11300-11303,11305-1130c,1130f-11310,11313-11328,1132a-11330,11332-11333,11335-11339,1133b-11344,11347-11348,1134b-1134d,11350,11357,1135d-11363,11366-1136c,11370-11374",
       "fstype": 0,
-      "path": "hinted/ttf/NotoSerifGrantha/NotoSerifGrantha-Regular.ttf",
+      "path": "unhinted/Grantha/otf/NotoSerifGrantha/NotoSerifGrantha-Regular.otf",
       "postscript": [
         "NotoSerifGrantha-Regular"
       ],
-      "sha256": "f863d6d48e64a3360c60510faa9269220b1aa7c0f9bb30ba268486b2befda20b",
-      "size": 422460,
+      "sha256": "1ada4eee407645adcc75e8029dbce88275467143b863d5d720e0311c6135b7af",
+      "size": 314204,
       "style": "normal",
       "weight": 400
     },
@@ -23,12 +23,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,951-952,964-965,baa,bb5,be6-bf2,1cd0,1cd2-1cd3,1cf2-1cf4,1cf8-1cf9,200c-200d,20f0,25cc,11300-11303,11305-1130c,1130f-11310,11313-11328,1132a-11330,11332-11333,11335-11339,1133b-11344,11347-11348,1134b-1134d,11350,11357,1135d-11363,11366-1136c,11370-11374",
       "fstype": 0,
-      "path": "unhinted/otf/NotoSerifGrantha/NotoSerifGrantha-Regular.otf",
+      "path": "unhinted/Grantha/ttf/NotoSerifGrantha/NotoSerifGrantha-Regular.ttf",
       "postscript": [
         "NotoSerifGrantha-Regular"
       ],
-      "sha256": "d4dc73195c350c6f0f3ea43f4d44c766719ba1ec5db183380eb283822afac1fc",
-      "size": 368416,
+      "sha256": "9a7bbb3d29692f89a1740f045ab0b6f969e50676d235b10db80ab1ddd101ebab",
+      "size": 368296,
       "style": "normal",
       "weight": 400
     }
@@ -37,8 +37,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -60,11 +60,11 @@
   "schema": 1,
   "slug": "noto-serif-grantha",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.001"
+  "version": "2.000"
 }

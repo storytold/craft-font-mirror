@@ -1,0 +1,71 @@
+{
+  "categories": [],
+  "copyright": "© 2015-2017 Apple Inc. All rights reserved.",
+  "designer": "Apple Inc.",
+  "family": "SF Pro Display",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-137,139-13e,141-148,14c-17e,18f,192,1a0-1a1,1af-1b0,1c4-1e3,1e6-1ed,1f1-1f5,1f8-21b,21e-21f,226-233,237,259,2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311,31b,323-328,32d-32e,330-332,37e,384-38a,38c,38e-3a1,3a3-3ce,400-45f,462-463,472-475,48a-4ff,510-513,51c-51d,524-527,52e-52f,e3f,1e00-1e99,1e9e,1ea0-1ef9,2000-200b,2011-2014,2018-201a,201c-201e,2020-2023,2026,202f-2030,2032-2034,2039-203a,2043-2044,205f-2060,2070-2071,2074-208e,20a1-20ae,20b1-20b5,20b8-20ba,20bc-20bf,20dd-20de,2116-2117,2120,2122,2190-2194,2196-2199,2202,220f,2211-2212,2219-221a,221e,222b,2248,2260,2264-2265,2460-2468,24b6-24cf,24ea,24ff,25a0-25a1,25b2,25b4,25b6,25b8,25bc,25be,25c0,25c2,25ca-25cb,25cf,25e6,26ac,2713,2717,275b-275e,2776-277e,2780-2788,278a-2792,2934-2937,2981,f6d5-f6d8,f8ff,fb01-fb02,1f10b-1f10c,1f130-1f149,1f150-1f169,1f170-1f189",
+      "fstype": 4,
+      "path": "tests/file/fonts/SFProDisplay-Bold.ttf",
+      "postscript": [
+        "SFProDisplay-Bold"
+      ],
+      "sha256": "ab84e52d994a9633d3bfc4cafedc8a3821e182bf5cb34107f5520934b20025a5",
+      "size": 435904,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-137,139-13e,141-148,14c-17e,18f,192,1a0-1a1,1af-1b0,1c4-1e3,1e6-1ed,1f1-1f5,1f8-21b,21e-21f,226-233,237,259,2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311,31b,323-328,32d-32e,330-332,37e,384-38a,38c,38e-3a1,3a3-3ce,400-45f,462-463,472-475,48a-4ff,510-513,51c-51d,524-527,52e-52f,e3f,1e00-1e99,1e9e,1ea0-1ef9,2000-200b,2011-2014,2018-201a,201c-201e,2020-2023,2026,202f-2030,2032-2034,2039-203a,2043-2044,205f-2060,2070-2071,2074-208e,20a1-20ae,20b1-20b5,20b8-20ba,20bc-20bf,2116-2117,2120,2122,2126,2202,2206,220f,2211-2212,2219-221a,221e,222b,2248,2260,2264-2265,25b4,25b8,25be,25c2,25ca,25e6,26ac,275b-275e,2981,f6d6,f8ff,fb01-fb02",
+      "fstype": 4,
+      "path": "tests/file/fonts/SFProDisplay-BoldItalic.ttf",
+      "postscript": [
+        "SFProDisplay-BoldItalic"
+      ],
+      "sha256": "9452b5654e40b05a573c92096b73d6b2f293a0067d6e906b3c2fa72e8f895ad4",
+      "size": 252124,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c52909fe68bc2de7fd30fe08a87c2ff1a855556697f62dcad809065e8785aa38",
+      "size": 1065
+    },
+    "name_table": {
+      "id13": "Copyright © 2015-2017 Apple Inc. All rights reserved.  Your use of the San Francisco font is subject to the terms of the applicable iOS Software License Agreement."
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tests/file/fonts/SFProDisplay-Bold.ttf: fsType 4; tests/file/fonts/SFProDisplay-BoldItalic.ttf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "sf-pro-display",
+  "upstream": {
+    "allowlist": "moi15moi-fontcollector",
+    "commit": "54e515a0c6210803466ace8c9ad70ef5cb34e8f5",
+    "kind": "git",
+    "tag": "4.0.4",
+    "url": "https://github.com/moi15moi/FontCollector"
+  },
+  "version": "13.0d3e20"
+}

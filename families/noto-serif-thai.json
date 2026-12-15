@@ -3,19 +3,19 @@
     "SERIF"
   ],
   "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "designer": "Monotype Design Team",
   "family": "Noto Serif Thai",
   "files": [
     {
       "axes": [],
       "cmap": "0,d,20,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,25cc,feff",
       "fstype": 0,
-      "path": "Noto/Noto Serif Thai/TTF/NotoSerifThai-Bold.ttf",
+      "path": "unhinted/Thai/font-v1x-ttf/NotoSerifThai-Bold.ttf",
       "postscript": [
         "NotoSerifThai-Bold"
       ],
-      "sha256": "614e59cb2675ae2cbdaf8cc68261ca461a928170835cac5601496f18a9057615",
-      "size": 28832,
+      "sha256": "da9c86983d3c62944f7a0b4123788bf44f890b59940eb9770de641e3b15a2aab",
+      "size": 18648,
       "style": "normal",
       "weight": 700
     },
@@ -23,12 +23,1399 @@
       "axes": [],
       "cmap": "0,d,20,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,25cc,feff",
       "fstype": 0,
-      "path": "Noto/Noto Serif Thai/TTF/NotoSerifThai-Regular.ttf",
+      "path": "unhinted/Thai/font-v1x-ttf/NotoSerifThai-Regular.ttf",
       "postscript": [
         "NotoSerifThai"
       ],
-      "sha256": "720da8c48a0640883bca61c07d0c287695214da630b776aa30166320fe160df0",
-      "size": 29324,
+      "sha256": "5352a4d7a0e869175d5a2e9cad4e1b3cbb19daea30e3fd4142df5eb689b50422",
+      "size": 19300,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-Black.otf",
+      "postscript": [
+        "NotoSerifThai-Black"
+      ],
+      "sha256": "b0651f67b515acb11dcb0bddc8a1f89fbf9de06bc531359ebb7e3e8f7e724581",
+      "size": 17920,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-Bold.otf",
+      "postscript": [
+        "NotoSerifThai-Bold"
+      ],
+      "sha256": "0de025b52449604b6664cc03018334661f0ce8ccdbf0ea1b8b9c3aacc68f8e86",
+      "size": 18724,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-Condensed.otf",
+      "postscript": [
+        "NotoSerifThai-Condensed"
+      ],
+      "sha256": "081a88629688041e5deeb6a20de7ecec8813145bd66e332482a5a3f9e7703707",
+      "size": 19380,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-CondensedBlack.otf",
+      "postscript": [
+        "NotoSerifThai-CondensedBlack"
+      ],
+      "sha256": "cb00b840ce897af7ef243b8cd98956dc3ae93a9090e71b9f4631ab97203a625b",
+      "size": 20116,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-CondensedBold.otf",
+      "postscript": [
+        "NotoSerifThai-CondensedBold"
+      ],
+      "sha256": "9c4ba016bb1d7865824f4f2bde1d690943737b807016194bf81947af343044e6",
+      "size": 20284,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-CondensedExtraBold.otf",
+      "postscript": [
+        "NotoSerifThai-CondensedExtraBold"
+      ],
+      "sha256": "76aed5295b642a423e540e8775946ca3caba2159e46e75f483a89cc48b6c82fa",
+      "size": 20516,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-CondensedExtraLight.otf",
+      "postscript": [
+        "NotoSerifThai-CondensedExtraLight"
+      ],
+      "sha256": "9cc8c59c02c59b5eaf0e69d3cbd1a3a9d56e55c65a6e72e1f715711ba8fe52f4",
+      "size": 19792,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-CondensedLight.otf",
+      "postscript": [
+        "NotoSerifThai-CondensedLight"
+      ],
+      "sha256": "32ba7827213e8c5aba0a4585af41519a2f6debc5cb21ebfe0cdbf5031085adb7",
+      "size": 20020,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-CondensedMedium.otf",
+      "postscript": [
+        "NotoSerifThai-CondensedMedium"
+      ],
+      "sha256": "89546d23afcae2969073f54a730b312f90cf6bbc3c6707a910e717cae1ad8ab8",
+      "size": 20204,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-CondensedSemiBold.otf",
+      "postscript": [
+        "NotoSerifThai-CondensedSemiBold"
+      ],
+      "sha256": "09822bd3ebdc93942d522b5e8f2ad3f789b124bd558a11f3b1d3fbbd3a6a064b",
+      "size": 20548,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-CondensedThin.otf",
+      "postscript": [
+        "NotoSerifThai-CondensedThin"
+      ],
+      "sha256": "f6dec6c0a98ccc07fe4bba2b9ad7889b1ce57c2fb6e58bd164bb85e609de4c29",
+      "size": 19016,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-ExtraBold.otf",
+      "postscript": [
+        "NotoSerifThai-ExtraBold"
+      ],
+      "sha256": "24055737040313f39e462d47ddc5e189c8e728afd4af602421a9ca53a5ad10e6",
+      "size": 19728,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-ExtraCondensed.otf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensed"
+      ],
+      "sha256": "e93332909f567a3c098412701573b79f3b3dd209581c11771156bacbbefa7cfa",
+      "size": 18928,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-ExtraCondensedBlack.otf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedBlack"
+      ],
+      "sha256": "2b92eaf4cf403d535df89cdb31946a839c9f05f768129940923c1d82d2f1d737",
+      "size": 19608,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-ExtraCondensedBold.otf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedBold"
+      ],
+      "sha256": "ead922ecae926b62581172c6449361f4961b268d4a4a864e2e10a9bd93824266",
+      "size": 19992,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-ExtraCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedExtraBold"
+      ],
+      "sha256": "8a1f7e1e4d25f8a662aea4a2cde75354ec9f6a3e8a632bfb28011095f72b79db",
+      "size": 20392,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-ExtraCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedExtraLight"
+      ],
+      "sha256": "2ea3c141a71231effb819f98bce387ef0a4d4713c1486de87ee35c30843f1ca0",
+      "size": 19852,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-ExtraCondensedLight.otf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedLight"
+      ],
+      "sha256": "6f5bb150c6061efc4fb21a2c486c68623db45a9c7be99e7fdbd51d25ce68311e",
+      "size": 19816,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-ExtraCondensedMedium.otf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedMedium"
+      ],
+      "sha256": "d3d8cd1989c90835aff2990780cee8ab2ca86e412309d2d0212b5159b68af681",
+      "size": 20308,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-ExtraCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedSemiBold"
+      ],
+      "sha256": "2808f8841a8eaaa1d3f144e43184fd2aa20b4d3675b74b01fd19a90589681d50",
+      "size": 20516,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-ExtraCondensedThin.otf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedThin"
+      ],
+      "sha256": "7ae267d3f0a581b10ff052c354b481fa9d8594824f41ab2d94532a57d28f581a",
+      "size": 18152,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-ExtraLight.otf",
+      "postscript": [
+        "NotoSerifThai-ExtraLight"
+      ],
+      "sha256": "d07631d1df06acf14a3955b268dac427482d8b853bf6b54571427dc5f11a503e",
+      "size": 18996,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-Light.otf",
+      "postscript": [
+        "NotoSerifThai-Light"
+      ],
+      "sha256": "85e17674cae6ec32a2738ee399694c256a50080849aed6fe5430d96b57ad56a1",
+      "size": 19068,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-Medium.otf",
+      "postscript": [
+        "NotoSerifThai-Medium"
+      ],
+      "sha256": "98bca81ab3d7df4c8aaea7e6984d6b13bb92140fc6b3bcbaa264ecf8aef4988c",
+      "size": 19488,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-Regular.otf",
+      "postscript": [
+        "NotoSerifThai-Regular"
+      ],
+      "sha256": "4addc6ba4ef595763b16cef2cd95dd2060597eb0d0e7bcfcadbd16680b751616",
+      "size": 17556,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-SemiBold.otf",
+      "postscript": [
+        "NotoSerifThai-SemiBold"
+      ],
+      "sha256": "e588f09a65782b6069f79859f65b5c14a47b516704b2548da9bbb1e82bfa1272",
+      "size": 19572,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-SemiCondensed.otf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensed"
+      ],
+      "sha256": "e576c22abdcc3ae116a524b04b3ad2ba0c09d3500320b47ff883fa6150f728df",
+      "size": 19340,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-SemiCondensedBlack.otf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedBlack"
+      ],
+      "sha256": "509db128cec58e5666b3e58b633b74ca27bfa8bffd6cc65eb933bea0bfe1ad83",
+      "size": 20056,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-SemiCondensedBold.otf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedBold"
+      ],
+      "sha256": "c993e094663b6df4831bb82807b05be8ab77e3e27bd382c0bc244bf02599aa04",
+      "size": 20528,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-SemiCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedExtraBold"
+      ],
+      "sha256": "920cdbbead120ca9dc2440e26d400d5f7437983cc205b5d6708f5060e04d0f83",
+      "size": 20300,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-SemiCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedExtraLight"
+      ],
+      "sha256": "475f7ec5da9222b96ec1007821687a1ddd496e64213e2d214483e20f4e99cb99",
+      "size": 19920,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-SemiCondensedLight.otf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedLight"
+      ],
+      "sha256": "9806c2b113a0fbe1936a2431c74f02dcdb2b45f80abd0efb89ad8b8647e927f9",
+      "size": 19744,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-SemiCondensedMedium.otf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedMedium"
+      ],
+      "sha256": "76fd1d5b8f575e6f4d1818e3b62db915f4b81243100c0a7c8c41ee28bb610122",
+      "size": 20072,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-SemiCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedSemiBold"
+      ],
+      "sha256": "9cc0fe80de4f7b81c6fe69ff2c1231d6d80167624e77a48ca54fa34b33f20abf",
+      "size": 20372,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-SemiCondensedThin.otf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedThin"
+      ],
+      "sha256": "6d7741417d6d53be4fd4a06b2ef742a1dc4883f049b74f50ef907e19c74be45a",
+      "size": 19084,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/otf/NotoSerifThai/NotoSerifThai-Thin.otf",
+      "postscript": [
+        "NotoSerifThai-Thin"
+      ],
+      "sha256": "c0f94a9a25739a9018a8b0f3452a23e1b28f3e341995cdc1711f4acf7c7775b5",
+      "size": 16976,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "unhinted/Thai/slim-variable-ttf/NotoSerifThai-VF.ttf",
+      "postscript": [
+        "NotoSerifThai-Regular"
+      ],
+      "sha256": "74c65ef639f581b2a34ff2e5c9b479cb8d0b7312a691a82d497ccfdd12002cfe",
+      "size": 46092,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-Black.ttf",
+      "postscript": [
+        "NotoSerifThai-Black"
+      ],
+      "sha256": "3a9bb5dc810aa65a81d459d878f499a7368d72195122ed29e16697656ed702e9",
+      "size": 26892,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-Bold.ttf",
+      "postscript": [
+        "NotoSerifThai-Bold"
+      ],
+      "sha256": "2f8fe2202a207b97ca5300dbb116c6ad317a9b673147c7d4c8cf2bcc5d751731",
+      "size": 26856,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-Condensed.ttf",
+      "postscript": [
+        "NotoSerifThai-Condensed"
+      ],
+      "sha256": "ddad19d43257b47ec7983baacc8c0e16c16e5f004a54f5765a2656566bfbd10f",
+      "size": 26692,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSerifThai-CondensedBlack"
+      ],
+      "sha256": "3b6acda0bcd5df32476e200fcee1b7f162eb39f02ae523188f04d597c6d18e01",
+      "size": 26804,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-CondensedBold.ttf",
+      "postscript": [
+        "NotoSerifThai-CondensedBold"
+      ],
+      "sha256": "f60d7ef54dceaec22e12bfacb6111b25513903fe356e95b5be7215e216420818",
+      "size": 26768,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-CondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSerifThai-CondensedExtraBold"
+      ],
+      "sha256": "ac0840d34717c1b9a6372601b5831dcbd4353cf665b51c20cd2fa77cba58c4ff",
+      "size": 26824,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-CondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSerifThai-CondensedExtraLight"
+      ],
+      "sha256": "389b02d5e84a5baf15d33394ddb02709855a717a130a3e9bfad14796c2f92b63",
+      "size": 26916,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-CondensedLight.ttf",
+      "postscript": [
+        "NotoSerifThai-CondensedLight"
+      ],
+      "sha256": "d842bf8a1a128a2f9b8abd36328237a86fe253278cfa9a3f3a9f0608d3c754b9",
+      "size": 26948,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-CondensedMedium.ttf",
+      "postscript": [
+        "NotoSerifThai-CondensedMedium"
+      ],
+      "sha256": "53a4ea630041dcf8f7a91949b7cb49f22b739299811fb8c52b2b65b527d4a2e1",
+      "size": 26792,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-CondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSerifThai-CondensedSemiBold"
+      ],
+      "sha256": "c1ca16d9bce4107025b71eee58fcd94c3643ef550d352dd6c11aab14c950af82",
+      "size": 26824,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-CondensedThin.ttf",
+      "postscript": [
+        "NotoSerifThai-CondensedThin"
+      ],
+      "sha256": "57a3eab0d8620bbd90c28358badaaa9e93aabc5d314396f775b429f1cc733daa",
+      "size": 27228,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-ExtraBold.ttf",
+      "postscript": [
+        "NotoSerifThai-ExtraBold"
+      ],
+      "sha256": "db818f91bf1c58f7fdeeb2eb47aa8cb79e18ee469be9729bb28661a54bdbc6ee",
+      "size": 26900,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensed"
+      ],
+      "sha256": "9cf146f4aae4138b7415ac02c3f31bba49f8eb010b8e6cc9d0988d69152e8a6d",
+      "size": 26800,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedBlack"
+      ],
+      "sha256": "2e135b532e979c7cd1166161be92b2f62503356055aeabc321ec42c5122953f8",
+      "size": 26892,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedBold"
+      ],
+      "sha256": "051a56dff06219358a98933194b3c05771672a8739e838b42c0fc2aa4b7de140",
+      "size": 26680,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-ExtraCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedExtraBold"
+      ],
+      "sha256": "f0b08838c74d5e04fb886cf69543fadbc6faa4b530939eed0bda0225eaced15e",
+      "size": 26804,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-ExtraCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedExtraLight"
+      ],
+      "sha256": "dd86ffdfe947160a647057b6063a8af9ed192ff2693111438ccb424a7dbc83b0",
+      "size": 26812,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-ExtraCondensedLight.ttf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedLight"
+      ],
+      "sha256": "4a3b322e1ec45a8697cc73a868d8e1b9644e326775c28a3def24420401ae6c29",
+      "size": 26880,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-ExtraCondensedMedium.ttf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedMedium"
+      ],
+      "sha256": "f40dae32e848e8af7264bf4e2d3255cc8e53709adce7290cdcc50a9558ee306a",
+      "size": 26772,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-ExtraCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedSemiBold"
+      ],
+      "sha256": "6faf9cea6a45a61da26fc7dfee5e95f6bee24053d0c0ce7ff2f8fadb89d789a1",
+      "size": 26808,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSerifThai-ExtraCondensedThin"
+      ],
+      "sha256": "965e11adbc3d820d6e0efdfdb9b03ee844e8672441137a84101ee094371b32f3",
+      "size": 27068,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-ExtraLight.ttf",
+      "postscript": [
+        "NotoSerifThai-ExtraLight"
+      ],
+      "sha256": "af5cd5c3b9db712051ac73e4a4441a5ee7bad6f86e5386e35ca9f034b1cad451",
+      "size": 27204,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-Light.ttf",
+      "postscript": [
+        "NotoSerifThai-Light"
+      ],
+      "sha256": "48210ec55ad1c697f1f46e71fa8ea421cf4721873c717d12658da1ed0b801b5a",
+      "size": 26948,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-Medium.ttf",
+      "postscript": [
+        "NotoSerifThai-Medium"
+      ],
+      "sha256": "bf415d655f3b13c33e055083f152bf363240596b85884d0f75f1e4944ee3a99c",
+      "size": 26836,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-Regular.ttf",
+      "postscript": [
+        "NotoSerifThai-Regular"
+      ],
+      "sha256": "e65ccafc4469d9ce5e5c06d6140c983b43133696ba50ae15fb88724a2136f01a",
+      "size": 26824,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-SemiBold.ttf",
+      "postscript": [
+        "NotoSerifThai-SemiBold"
+      ],
+      "sha256": "04451c274749181cfe55f9ae10fcd200c0ad628d070a676bb2255d650aa1c19c",
+      "size": 26880,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensed"
+      ],
+      "sha256": "c3cd99a11dc6fd357883330ed2c70e0303fb8fe91971c1ba56a406d41a144139",
+      "size": 26844,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-SemiCondensedBlack.ttf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedBlack"
+      ],
+      "sha256": "edbfab533ba16b81967693e6124874c6918f529b4eebe39c30dd6196215260b8",
+      "size": 26928,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-SemiCondensedBold.ttf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedBold"
+      ],
+      "sha256": "47e1f8ad75c2b00e64fa4736b1c8f8ccc09e5a2f0e1103034bc98c88acf2241f",
+      "size": 26920,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-SemiCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedExtraBold"
+      ],
+      "sha256": "58918afff2a811b8db0f469a92349558ed8946cae279c08417b443273dbe0784",
+      "size": 26936,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-SemiCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedExtraLight"
+      ],
+      "sha256": "4a7a90187101ac769ab3f2f39c6814bde57a89a11983c4f4df1bb63ac0e8da00",
+      "size": 27132,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-SemiCondensedLight.ttf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedLight"
+      ],
+      "sha256": "a28cfe5d355c7712d992fb5503408f5a05d90087d3538eff309e7a6b7597a4fa",
+      "size": 27020,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-SemiCondensedMedium.ttf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedMedium"
+      ],
+      "sha256": "0e98a81902e59a6dce4a0aa78dc63a606f818538794577f5d8f86270bef20879",
+      "size": 26852,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-SemiCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedSemiBold"
+      ],
+      "sha256": "f4195358f515053f0b1df6630ef17c03ae272f0959114c4342112482e9605d1d",
+      "size": 26888,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-SemiCondensedThin.ttf",
+      "postscript": [
+        "NotoSerifThai-SemiCondensedThin"
+      ],
+      "sha256": "e68df2d8d3bf35a2158102553cb77c73138b1d7987f10456c15e4fd71c5c7e59",
+      "size": 27404,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Thai/ttf/NotoSerifThai/NotoSerifThai-Thin.ttf",
+      "postscript": [
+        "NotoSerifThai-Thin"
+      ],
+      "sha256": "f722d8c1e9b008ff1665a038c0599c781a7b7d983f13f412cbba282a878ac4f4",
+      "size": 27392,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 62.5,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "0,d,20,2d,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,2010,25cc",
+      "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 100
+          },
+          "name": "SemiCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 200
+          },
+          "name": "SemiCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 300
+          },
+          "name": "SemiCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 400
+          },
+          "name": "SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 500
+          },
+          "name": "SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 600
+          },
+          "name": "SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 700
+          },
+          "name": "SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 800
+          },
+          "name": "SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 900
+          },
+          "name": "SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 100
+          },
+          "name": "ExtraCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 200
+          },
+          "name": "ExtraCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 300
+          },
+          "name": "ExtraCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 400
+          },
+          "name": "ExtraCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 500
+          },
+          "name": "ExtraCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 600
+          },
+          "name": "ExtraCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 700
+          },
+          "name": "ExtraCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 800
+          },
+          "name": "ExtraCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 900
+          },
+          "name": "ExtraCondensed Black"
+        }
+      ],
+      "path": "unhinted/Thai/variable-ttf/NotoSerifThai-VF.ttf",
+      "postscript": [
+        "NotoSerifThai-Regular"
+      ],
+      "sha256": "7f5bb57ad0dcaae7a018c943d4e30841aff7b7b8bd7d517a4cfc1b4e0401df8d",
+      "size": 133108,
       "style": "normal",
       "weight": 400
     }
@@ -36,15 +1423,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Thai",
@@ -60,11 +1447,11 @@
   "schema": 1,
   "slug": "noto-serif-thai",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.03"
+  "version": "1.04 uh"
 }

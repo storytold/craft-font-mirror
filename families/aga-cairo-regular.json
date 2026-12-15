@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "© Copyright 1994,1995. MAK Alagha, Applied Graphic Arts. Designed and developed by MAK Alagha.  All Rights Reserved.",
+  "designer": "",
+  "family": "AGA Cairo Regular",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "f200-f2ff",
+      "fstype": 6,
+      "path": "tests/file/fonts/legacy-arabic-traditional-AGACairoRegular.ttf",
+      "postscript": [
+        "AGA-CairoRegular"
+      ],
+      "sha256": "539e53f6b7e91fb126542fd035921d85fea35ada8b4cdef8face879017c748f4",
+      "size": 72976,
+      "style": "normal",
+      "weight": 5
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c52909fe68bc2de7fd30fe08a87c2ff1a855556697f62dcad809065e8785aa38",
+      "size": 1065
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tests/file/fonts/legacy-arabic-traditional-AGACairoRegular.ttf: fsType 6",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "aga-cairo-regular",
+  "upstream": {
+    "allowlist": "moi15moi-fontcollector",
+    "commit": "54e515a0c6210803466ace8c9ad70ef5cb34e8f5",
+    "kind": "git",
+    "tag": "4.0.4",
+    "url": "https://github.com/moi15moi/FontCollector"
+  },
+  "version": "AGA v1.00 15 April 1995"
+}

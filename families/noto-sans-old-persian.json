@@ -2,58 +2,33 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Old Persian",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,103a0-103c3,103c8-103d5",
+      "cmap": "0,d,20,a0,feff,103a0-103c3,103c8-103d5",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansOldPersian/NotoSansOldPersian-Regular.ttf",
+      "path": "unhinted/OldPersian/font-v1x-ttf/NotoSansOldPersian-Regular.ttf",
       "postscript": [
-        "NotoSansOldPersian-Regular"
+        "NotoSansOldPersian"
       ],
-      "sha256": "5b306ef1906c78a9f69dc7aac4df6bf9b83b91507c44c37250327b71c4f19635",
-      "size": 12740,
+      "sha256": "de38f5a8b9ccca527e66f38f7591e9a2d68851368ff70537b98f21bce76b0f5f",
+      "size": 12420,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,103a0-103c3,103c8-103d5",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansOldPersian/NotoSansOldPersian-Regular.ttf",
+      "path": "unhinted/OldPersian/otf/NotoSansOldPersian/NotoSansOldPersian-Regular.otf",
       "postscript": [
         "NotoSansOldPersian-Regular"
       ],
-      "sha256": "84e20d79c407500ab141ad6083b3c12a098faa9681a1485a26813b7a7e1373ba",
-      "size": 12740,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,103a0-103c3,103c8-103d5",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansOldPersian/NotoSansOldPersian-Regular.ttf",
-      "postscript": [
-        "NotoSansOldPersian-Regular"
-      ],
-      "sha256": "452669244be75c1d2a825ae41adc5e71d7440accab8128d65420d0fb41080342",
-      "size": 12764,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,103a0-103c3,103c8-103d5",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansOldPersian/NotoSansOldPersian-Regular.otf",
-      "postscript": [
-        "NotoSansOldPersian-Regular"
-      ],
-      "sha256": "93198824aeb77bdf06b64445313ae27c0ea4a1671182334b95f81f592670ec95",
+      "sha256": "9b8cdf4f7da1828cfd2d6d73850109e08a1bdfcf48ec88d6d8e1ed5cde0c4fee",
       "size": 9856,
       "style": "normal",
       "weight": 400
@@ -61,40 +36,14 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,103a0-103c3,103c8-103d5",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
       "fstype": 0,
-      "path": "unhinted/ttf/NotoSansOldPersian/NotoSansOldPersian-Regular.ttf",
+      "path": "unhinted/OldPersian/ttf/NotoSansOldPersian/NotoSansOldPersian-Regular.ttf",
       "postscript": [
         "NotoSansOldPersian-Regular"
       ],
-      "sha256": "22c8d67f68082626b9b2f0c0118012e15613173b6e362a385d76cee1efe6e55c",
+      "sha256": "f04b0c6bd65d5cf2306d616403dfe3a6fc70d9420ea267a1679911b4a6607e9d",
       "size": 12740,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,103a0-103c3,103c8-103d5",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/variable-ttf/NotoSansOldPersian-VF.ttf",
-      "postscript": [
-        "NotoSansOldPersian-Regular"
-      ],
-      "sha256": "c18262ef9fd50bef29e7896be84482285f77cd7437b0b594a32650b57695f334",
-      "size": 13036,
       "style": "normal",
       "weight": 400
     }
@@ -103,8 +52,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -126,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-old-persian",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000"
+  "version": "1.04 uh"
 }

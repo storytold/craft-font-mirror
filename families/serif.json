@@ -1,0 +1,97 @@
+{
+  "categories": [],
+  "copyright": "copyright 2014 Simon Egli",
+  "designer": "",
+  "family": "Serif",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "21-25,27-29,2b-2f,3a-3b,3d,41-5d,61-7d,904-907,90f,916,922,924-925,927,92d,937,e001-e003",
+      "fstype": 0,
+      "path": "project_sean/ttf_instances/slab/WideMedium.ttf",
+      "postscript": [
+        "Sean"
+      ],
+      "sha256": "20e54ef328c98fb2747886178df7bcb87683cf081a530ddfe0d0ab73a68c41d3",
+      "size": 28968,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "21-25,27-29,2b-2f,3a-3b,3d,41-5d,61-7d,904-907,90f,916,922,924-925,927,92d,937,e001-e003",
+      "fstype": 0,
+      "path": "project_sean/ttf_instances/slab/WideRegular.ttf",
+      "postscript": [
+        "Sean"
+      ],
+      "sha256": "8fa94352e9f9e775e4eab778579ad92e0a732c7f7667dbc0b1a2416b08b57cb7",
+      "size": 28868,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "21-25,27-29,2b-2f,3a-3b,3d,41-5d,61-7d,904-907,90f,916,922,924-925,927,92d,937,e001-e003",
+      "fstype": 0,
+      "path": "project_sean/ttf_instances/slab/WideSemibold.ttf",
+      "postscript": [
+        "Sean"
+      ],
+      "sha256": "9d14d29a9cd1173aef13786bc3681ff1c2f52fb54c5be7bc77371926503a605a",
+      "size": 29108,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "21-25,27-29,2b-2f,3a-3b,3d,41-5d,61-7d,904-907,90f,916,922,924-925,927,92d,937,e001-e003",
+      "fstype": 0,
+      "path": "project_sean/ttf_instances/slab/WideThin.ttf",
+      "postscript": [
+        "Sean"
+      ],
+      "sha256": "e5e9771e7b5edf107a52210a7b922994b45bc78d2c352de4e89a5cbe6bdde8ad",
+      "size": 29032,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "1d6a931d0f8a86a68f9dcc19a8f3f7c1c86f79a2192481bae35a45e321087d17",
+      "size": 4523
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Sean Sans",
+    "Sean Slab",
+    "Sean Stencil"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "serif",
+  "upstream": {
+    "allowlist": "metapolator-canola",
+    "commit": "e86fe7c4eaae096d5cc83057980fc083686aab4b",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/metapolator/canola"
+  },
+  "version": "1.0"
+}

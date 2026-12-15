@@ -8,14 +8,14 @@
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,964-965,200c-200d,25cc,a830-a839,11680-116b7,116c0-116c9",
+      "cmap": "0,d,20,a0,964-965,200c-200d,25cc,a830-a839,11680-116b8,116c0-116c9",
       "fstype": 0,
-      "path": "archive/hinted/NotoSansTakri/NotoSansTakri-Regular.ttf",
+      "path": "unhinted/Takri/otf/NotoSansTakri/NotoSansTakri-Regular.otf",
       "postscript": [
         "NotoSansTakri-Regular"
       ],
-      "sha256": "29037f09ad6f26288496fd2587bd20c30d2365495f8a910fe28df3e6c8da69b8",
-      "size": 16616,
+      "sha256": "9ffc532030f42297f58cf5d84e1373a0edfbf540f27de4dcc21f8c16a7d1387c",
+      "size": 12680,
       "style": "normal",
       "weight": 400
     },
@@ -23,110 +23,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,964-965,200c-200d,25cc,a830-a839,11680-116b8,116c0-116c9",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansTakri/NotoSansTakri-Regular.ttf",
+      "path": "unhinted/Takri/ttf/NotoSansTakri/NotoSansTakri-Regular.ttf",
       "postscript": [
         "NotoSansTakri-Regular"
       ],
-      "sha256": "a541ceccf0b2f3c733f362373e3cc2ad4b7b834160a889b4ad44bf0d2ddbbab9",
+      "sha256": "b70dd3e16d10cb0f6864d2ae342cf832f8206251337c1ea38887a73ae4e196fb",
       "size": 16652,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,964-965,200c-200d,25cc,a830-a839,11680-116b8,116c0-116c9",
-      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansTakri/NotoSansTakri-Regular.ttf",
-      "postscript": [
-        "NotoSansTakri-Regular"
-      ],
-      "sha256": "4ebfcb2906a2a059e213523fe29046143297e1071677ee02794cb133bd1aa17d",
-      "size": 21828,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,964-965,200c-200d,25cc,a830-a839,11680-116b8,116c0-116c9",
-      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansTakri/NotoSansTakri-Regular.otf",
-      "postscript": [
-        "NotoSansTakri-Regular"
-      ],
-      "sha256": "255fe4a8281c072356c9d3fb3dd6b1cf3fa0b3aa8773ccc7cbe3876b1cc57dd1",
-      "size": 17864,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 700,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,964-965,200c-200d,25cc,a830-a839,11680-116b8,116c0-116c9",
-      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/slim-variable-ttf/NotoSansTakri-VF.ttf",
-      "postscript": [
-        "NotoSansTakri-Regular"
-      ],
-      "sha256": "680e0c1df89ade2649699f1ff1ce07550464e3592c73486c14023116308839c3",
-      "size": 22172,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,964-965,200c-200d,25cc,a830-a839,11680-116b8,116c0-116c9",
-      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansTakri/NotoSansTakri-Regular.ttf",
-      "postscript": [
-        "NotoSansTakri-Regular"
-      ],
-      "sha256": "7fddd6caae111a8470e5767c18abceb81441268d1492efd184398d548d978a0a",
-      "size": 21804,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,964-965,200c-200d,25cc,a830-a839,11680-116b8,116c0-116c9",
-      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/variable-ttf/NotoSansTakri-VF.ttf",
-      "postscript": [
-        "NotoSansTakri-Regular"
-      ],
-      "sha256": "c4138a96985a5c87cb802e8a75a8691c3f55579d4ad0d948f65294c1325bd43f",
-      "size": 22400,
       "style": "normal",
       "weight": 400
     }
@@ -135,8 +37,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -158,11 +60,11 @@
   "schema": 1,
   "slug": "noto-sans-takri",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "2.000"
+  "version": "2.001"
 }

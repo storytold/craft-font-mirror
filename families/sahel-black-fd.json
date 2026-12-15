@@ -1,0 +1,60 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nBased on DejaVu font.\nNon-Arabic(Latin) glyphs and data are imported from Open Sans font under the Apache License, Version 2.0.",
+  "designer": "",
+  "family": "Sahel Black FD",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-bf,2bc,2c6-2c7,2c9,2d8-2dd,2f3,309,30f,323,384,60c,615,61b,61f,621-63a,640-655,657,65a,660-670,674,67e,686,698,6a1,6a9,6af,6ba,6be,6c0-6c1,6ca,6cc,6d5,6f0-6f9,2000-200d,2013-2015,2017-201e,2020-2022,2026,202f-2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2400,25ca,fb00-fb04,fb56-fb59,fb7a-fb7d,fb8a-fb8b,fb8e-fb95,fb9e-fb9f,fba5,fbaa-fbad,fbe8-fbe9,fbfc-fbff,fd3e-fd3f,fdf2,fdfc,fe70-fe74,fe76-fefc,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "dist/fonts/SahelFonts/Sahel-Black-FD.ttf",
+      "postscript": [
+        "Sahel-Black-FD"
+      ],
+      "sha256": "c693f939051299f758e9fa6a8efdff8cab8f5f7d864ba26bdd72a91a7d72e2c1",
+      "size": 73484,
+      "style": "normal",
+      "weight": 900
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e0ecae2966459246ae5909c445d558ba4d5a8918856a56d77446803700862e77",
+      "size": 1073
+    },
+    "name_table": {
+      "id13": "Copyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.",
+      "id14": "http://scripts.sil.org/OFL_web"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Arab",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "dist/fonts/SahelFonts/Sahel-Black-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "sahel-black-fd",
+  "upstream": {
+    "allowlist": "msavarian-microlib-persian-fonts",
+    "commit": "c2243f74f28f57151ddb0acf146b6a92a3bcc243",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/msavarian/microlib-persian-fonts"
+  },
+  "version": "1.0.0-alpha12"
+}

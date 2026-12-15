@@ -1,0 +1,3165 @@
+{
+  "entries": [
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: fontsource (selawik).",
+      "skipped": [],
+      "total_seconds": 1.4,
+      "upstream": "microsoft-selawik"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Skeena Indigenous",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "skeena-indigenous",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: docs/assets/wbfnts/SkeenaIndigenous-Italic.woff2",
+        "format: docs/assets/wbfnts/SkeenaIndigenous-Roman.woff2"
+      ],
+      "total_seconds": 3.2,
+      "upstream": "microsoft-skeena-indigenous-typeface"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "C16",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c16",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "CuneiformHan",
+          "files": 4,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "cuneiformhan",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "DatsuaNyuou",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "datsuanyuou",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Igyou",
+          "files": 8,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "igyou",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "IgyouGlyph",
+          "files": 3,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "igyouglyph",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "IgyouGothic-Light",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "igyougothic-light",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "IgyouMincho",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "igyoumincho",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "IgyouMincho2",
+          "files": 3,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "igyoumincho2",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "JidouKaisatsu",
+          "files": 5,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "jidoukaisatsu",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "JidouKaisatsuB",
+          "files": 3,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "jidoukaisatsub",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "JidouKaisatsuC",
+          "files": 3,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "jidoukaisatsuc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "KaikouChouseki",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "kaikouchouseki",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "KhmerHanA",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "khmerhana",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "KhmerHanC",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "khmerhanc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "MeltHan",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "melthan",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "base",
+          "files": 5,
+          "notes": [
+            "fsType differs across the family: {0, 4}",
+            "ttf/color/dev/OpentypeSvgKitE/base.ttf: fsType 4",
+            "ttf/color/dev/OpentypeSvgKitF/build/Font.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "base",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "c1",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c1",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "c10",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c10",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "c11",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c11",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "c12",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c12",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "c13",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c13",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "c14",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c14",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "c15",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c15",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "c2",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c2",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "c3",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c3",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "c4",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c4",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "c5",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c5",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "c6",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c6",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "c7",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c7",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "c8",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c8",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "c9",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "c9",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "font1",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "font1",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "main",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "main",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "test1",
+          "files": 2,
+          "notes": [
+            "ttf/color/dev/COLRkit1/a.ttf: fsType 4",
+            "ttf/color/dev/OpentypeSvgKitG/Font.ttf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "test1",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 94.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: ttf/IgyouGothic/dev/IgyouGothic-Light.woff",
+        "format: ttf/IgyouGothic/dev/IgyouGothic2.woff",
+        "format: ttf/IgyouGothic/dev/IgyouGothic3.woff",
+        "format: ttf/IgyouMincho/dev/IgyouMincho.woff",
+        "format: ttf/IgyouMincho/dev/IgyouMincho2.woff",
+        "format: ttf/IgyouMincho/dev/IgyouMincho3.woff",
+        "format: ttf/IgyouMincho/dev/old/IgyouMincho2v1.woff"
+      ],
+      "total_seconds": 101.0,
+      "upstream": "mikanixonable-igyoumincho"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Ludum Dairy",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "ludum-dairy",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.2,
+      "upstream": "mikekasprzak-font-ludum-dairy"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.7,
+      "upstream": "mindgrub-swash"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Lilex",
+          "files": 30,
+          "notes": [],
+          "reasons": [],
+          "slug": "lilex",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Lilex Duo",
+          "files": 15,
+          "notes": [],
+          "reasons": [],
+          "slug": "lilex-duo",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/Lilex/webfonts/Lilex-Bold.woff2",
+        "format: fonts/Lilex/webfonts/Lilex-BoldItalic.woff2",
+        "format: fonts/Lilex/webfonts/Lilex-ExtraLight.woff2",
+        "format: fonts/Lilex/webfonts/Lilex-ExtraLightItalic.woff2",
+        "format: fonts/Lilex/webfonts/Lilex-Italic.woff2",
+        "format: fonts/Lilex/webfonts/Lilex-Italic[wght].woff2",
+        "format: fonts/Lilex/webfonts/Lilex-Light.woff2",
+        "format: fonts/Lilex/webfonts/Lilex-LightItalic.woff2",
+        "format: fonts/Lilex/webfonts/Lilex-Medium.woff2",
+        "format: fonts/Lilex/webfonts/Lilex-MediumItalic.woff2",
+        "format: fonts/Lilex/webfonts/Lilex-Regular.woff2",
+        "format: fonts/Lilex/webfonts/Lilex-SemiBold.woff2",
+        "format: fonts/Lilex/webfonts/Lilex-SemiBoldItalic.woff2",
+        "format: fonts/Lilex/webfonts/Lilex-Thin.woff2",
+        "format: fonts/Lilex/webfonts/Lilex-ThinItalic.woff2",
+        "format: fonts/Lilex/webfonts/Lilex[wght].woff2",
+        "format: fonts/LilexDuo/webfonts/LilexDuo-Bold.woff2",
+        "format: fonts/LilexDuo/webfonts/LilexDuo-ExtraLight.woff2",
+        "format: fonts/LilexDuo/webfonts/LilexDuo-Light.woff2",
+        "format: fonts/LilexDuo/webfonts/LilexDuo-Medium.woff2",
+        "format: fonts/LilexDuo/webfonts/LilexDuo-Regular.woff2",
+        "format: fonts/LilexDuo/webfonts/LilexDuo-SemiBold.woff2",
+        "format: fonts/LilexDuo/webfonts/LilexDuo-Thin.woff2",
+        "format: fonts/LilexDuo/webfonts/LilexDuo[wght].woff2"
+      ],
+      "total_seconds": 3.2,
+      "upstream": "mishamyrt-lilex"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.6,
+      "upstream": "mitradranirban-anir-samaano-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "mitradranirban-ayuta"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.6,
+      "upstream": "mitradranirban-berangeen"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Libre Baskerville",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "libre-baskerville",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "UnifrakturCook",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "unifrakturcook",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: out/Blockbone[wght].woff2",
+        "format: scripts/Blockbone[wght].woff2"
+      ],
+      "total_seconds": 1.2,
+      "upstream": "mitradranirban-blockbone"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.7,
+      "upstream": "mitradranirban-font-dakkhinee"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github; debian (fonts-uniol); fedora (uniol-fonts).",
+      "skipped": [],
+      "total_seconds": 1.4,
+      "upstream": "mitradranirban-font-uniol"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Handy0",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "handy0",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.9,
+      "upstream": "mitradranirban-handy0-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: public/HoliHai-VF.woff2"
+      ],
+      "total_seconds": 0.7,
+      "upstream": "mitradranirban-holihai"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Oisac",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "oisac",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Oisac-VF.woff2"
+      ],
+      "total_seconds": 1.3,
+      "upstream": "mitradranirban-oisac"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "OpenNagMundari",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "opennagmundari",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.4,
+      "upstream": "mitradranirban-opennagmundari"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 3.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 3.4,
+      "upstream": "mitradranirban-panchanan"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Paribartan",
+          "files": 1,
+          "notes": [
+            "sources/ttx/Paribartan-VF.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "paribartan",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 4.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: out/Paribartan[MASK,SHDW].woff2",
+        "format: scripts/Paribartan[MASK,SHDW].woff2"
+      ],
+      "total_seconds": 4.4,
+      "upstream": "mitradranirban-paribartan"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Rabipranaam",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "rabipranaam",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.2,
+      "upstream": "mitradranirban-rabipranaam"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Samaano",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "samaano",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Samaano Bold",
+          "files": 1,
+          "notes": [
+            "build/font.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "samaano-bold",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 5.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: out/Samaano-VF.woff2"
+      ],
+      "total_seconds": 5.7,
+      "upstream": "mitradranirban-samaano-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Tiranga",
+          "files": 1,
+          "notes": [
+            "Tiranga.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "tiranga",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.2,
+      "upstream": "mitradranirban-tiranga"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "mitradranirban-touchandtell"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "VLove",
+          "files": 1,
+          "notes": [
+            "fonts/variable/V-Love-Colr.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "vlove",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/V-love-VF.woff2"
+      ],
+      "total_seconds": 1.5,
+      "upstream": "mitradranirban-v-love"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Hepta Slab",
+          "files": 110,
+          "notes": [
+            "fsType differs across the family: {0, 8}"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "hepta-slab",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Hepta Slab 3d 2",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "hepta-slab-3d-2",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Hepta Slab Hairline",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "hepta-slab-hairline",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 4.7,
+      "upstream": "mjlagattuta-hepta-slab"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [],
+      "total_seconds": 1.2,
+      "upstream": "mob-sakai-blurringatlasforugui"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Arad",
+          "files": 30,
+          "notes": [
+            "Fonts/Main_Fonts/Static_TTF/Arad-Black.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-BlackDots2.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-BlackDots3.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-Bold.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-BoldDots2.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-BoldDots3.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-ExtraBlack.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-ExtraBlackDots2.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-ExtraBlackDots3.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-ExtraBold.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-ExtraBoldDots2.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-ExtraBoldDots3.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-ExtraLight.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-ExtraLightDots2.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-ExtraLightDots3.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-Light.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-LightDots2.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-LightDots3.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-Medium.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-MediumDots2.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-MediumDots3.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-Regular.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-RegularDots2.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-RegularDots3.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-SemiBold.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-SemiBoldDots2.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-SemiBoldDots3.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-Thin.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-ThinDots2.ttf: fsType 256",
+            "Fonts/Main_Fonts/Static_TTF/Arad-ThinDots3.ttf: fsType 256"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "arad",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "AradFD",
+          "files": 30,
+          "notes": [
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-Black.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-BlackDots2.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-BlackDots3.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-Bold.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-BoldDots2.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-BoldDots3.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-ExtraBlack.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-ExtraBlackDots2.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-ExtraBlackDots3.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-ExtraBold.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-ExtraBoldDots2.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-ExtraBoldDots3.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-ExtraLight.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-ExtraLightDots2.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-ExtraLightDots3.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-Light.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-LightDots2.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-LightDots3.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-Medium.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-MediumDots2.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-MediumDots3.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-Regular.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-RegularDots2.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-RegularDots3.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-SemiBold.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-SemiBoldDots2.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-SemiBoldDots3.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-Thin.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-ThinDots2.ttf: fsType 256",
+            "Fonts/Farsi_Digits/Static_TTF/AradFD-ThinDots3.ttf: fsType 256"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "aradfd",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "AradFDVF",
+          "files": 1,
+          "notes": [
+            "Fonts/Farsi_Digits/AradFDVF.ttf: fsType 256"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "aradfdvf",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "AradNL",
+          "files": 30,
+          "notes": [
+            "Fonts/Non_Latin/Static_TTF/AradNL-Black.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-BlackDots2.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-BlackDots3.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-Bold.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-BoldDots2.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-BoldDots3.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-ExtraBlack.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-ExtraBlackDots2.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-ExtraBlackDots3.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-ExtraBold.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-ExtraBoldDots2.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-ExtraBoldDots3.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-ExtraLight.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-ExtraLightDots2.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-ExtraLightDots3.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-Light.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-LightDots2.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-LightDots3.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-Medium.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-MediumDots2.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-MediumDots3.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-Regular.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-RegularDots2.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-RegularDots3.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-SemiBold.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-SemiBoldDots2.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-SemiBoldDots3.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-Thin.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-ThinDots2.ttf: fsType 256",
+            "Fonts/Non_Latin/Static_TTF/AradNL-ThinDots3.ttf: fsType 256"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "aradnl",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "AradNLVF",
+          "files": 1,
+          "notes": [
+            "Fonts/Non_Latin/AradNLVF.ttf: fsType 256"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "aradnlvf",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "AradVF",
+          "files": 1,
+          "notes": [
+            "Fonts/Main_Fonts/AradVF.ttf: fsType 256"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "aradvf",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 4.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Fonts/Farsi_Digits/AradFDVF.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-Black.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-BlackDots2.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-BlackDots3.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-Bold.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-BoldDots2.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-BoldDots3.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-ExtraBlack.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-ExtraBlackDots2.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-ExtraBlackDots3.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-ExtraBold.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-ExtraBoldDots2.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-ExtraBoldDots3.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-ExtraLight.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-ExtraLightDots2.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-ExtraLightDots3.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-Light.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-LightDots2.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-LightDots3.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-Medium.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-MediumDots2.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-MediumDots3.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-Regular.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-RegularDots2.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-RegularDots3.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-SemiBold.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-SemiBoldDots2.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-SemiBoldDots3.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-Thin.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-ThinDots2.woff2",
+        "format: Fonts/Farsi_Digits/Static_Webfont/AradFD-ThinDots3.woff2",
+        "format: Fonts/Main_Fonts/AradVF.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-Black.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-BlackDots2.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-BlackDots3.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-Bold.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-BoldDots2.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-BoldDots3.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-ExtraBlack.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-ExtraBlackDots2.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-ExtraBlackDots3.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-ExtraBold.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-ExtraBoldDots2.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-ExtraBoldDots3.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-ExtraLight.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-ExtraLightDots2.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-ExtraLightDots3.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-Light.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-LightDots2.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-LightDots3.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-Medium.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-MediumDots2.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-MediumDots3.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-Regular.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-RegularDots2.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-RegularDots3.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-SemiBold.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-SemiBoldDots2.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-SemiBoldDots3.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-Thin.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-ThinDots2.woff2",
+        "format: Fonts/Main_Fonts/Static_Webfont/Arad-ThinDots3.woff2",
+        "format: Fonts/Non_Latin/AradNLVF.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-Black.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-BlackDots2.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-BlackDots3.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-Bold.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-BoldDots2.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-BoldDots3.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-ExtraBlack.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-ExtraBlackDots2.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-ExtraBlackDots3.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-ExtraBold.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-ExtraBoldDots2.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-ExtraBoldDots3.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-ExtraLight.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-ExtraLightDots2.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-ExtraLightDots3.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-Light.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-LightDots2.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-LightDots3.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-Medium.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-MediumDots2.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-MediumDots3.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-Regular.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-RegularDots2.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-RegularDots3.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-SemiBold.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-SemiBoldDots2.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-SemiBoldDots3.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-Thin.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-ThinDots2.woff2",
+        "format: Fonts/Non_Latin/Static_Webfont/AradNL-ThinDots3.woff2"
+      ],
+      "total_seconds": 4.5,
+      "upstream": "mohamaddarvishi-arad"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Ario",
+          "files": 4,
+          "notes": [
+            "Fonts/Main_Fonts/Ario-Dots1.ttf: fsType 256",
+            "Fonts/Main_Fonts/Ario-Dots2.ttf: fsType 256",
+            "Fonts/Main_Fonts/Ario-Dots3.ttf: fsType 256",
+            "Fonts/Main_Fonts/Ario-Dots4.ttf: fsType 256"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "ario",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "ArioFaNum",
+          "files": 4,
+          "notes": [
+            "Fonts/Farsi_Digits/ArioFaNum-Dots1.ttf: fsType 256",
+            "Fonts/Farsi_Digits/ArioFaNum-Dots2.ttf: fsType 256",
+            "Fonts/Farsi_Digits/ArioFaNum-Dots3.ttf: fsType 256",
+            "Fonts/Farsi_Digits/ArioFaNum-Dots4.ttf: fsType 256"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "ariofanum",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "ArioNonEn",
+          "files": 4,
+          "notes": [
+            "Fonts/Non_Latin/ArioNonEn-Dots1.ttf: fsType 256",
+            "Fonts/Non_Latin/ArioNonEn-Dots2.ttf: fsType 256",
+            "Fonts/Non_Latin/ArioNonEn-Dots3.ttf: fsType 256",
+            "Fonts/Non_Latin/ArioNonEn-Dots4.ttf: fsType 256"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "ariononen",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Fonts/Farsi_Digits/Webfonts/ArioFaNum-Dots1.woff2",
+        "format: Fonts/Farsi_Digits/Webfonts/ArioFaNum-Dots2.woff2",
+        "format: Fonts/Farsi_Digits/Webfonts/ArioFaNum-Dots3.woff2",
+        "format: Fonts/Farsi_Digits/Webfonts/ArioFaNum-Dots4.woff2",
+        "format: Fonts/Main_Fonts/Webfonts/Ario-Dots1.woff2",
+        "format: Fonts/Main_Fonts/Webfonts/Ario-Dots2.woff2",
+        "format: Fonts/Main_Fonts/Webfonts/Ario-Dots3.woff2",
+        "format: Fonts/Main_Fonts/Webfonts/Ario-Dots4.woff2",
+        "format: Fonts/Non_Latin/Webfonts/ArioNonEn-Dots1.woff2",
+        "format: Fonts/Non_Latin/Webfonts/ArioNonEn-Dots2.woff2",
+        "format: Fonts/Non_Latin/Webfonts/ArioNonEn-Dots3.woff2",
+        "format: Fonts/Non_Latin/Webfonts/ArioNonEn-Dots4.woff2"
+      ],
+      "total_seconds": 1.8,
+      "upstream": "mohamaddarvishi-ario"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "RooyinFree",
+          "files": 6,
+          "notes": [
+            "Fonts/Farsi Numerals/RooyinFree-Bold.ttf: fsType 256",
+            "Fonts/Farsi Numerals/RooyinFree-Regular.ttf: fsType 256",
+            "Fonts/Farsi Numerals/RooyinFree-RegularDots2.ttf: fsType 256",
+            "Fonts/Font Family/RooyinFree-Bold.ttf: fsType 256",
+            "Fonts/Font Family/RooyinFree-Regular.ttf: fsType 256",
+            "Fonts/Font Family/RooyinFree-RegularDots2.ttf: fsType 256"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "rooyinfree",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "RooyinFreeFaNum",
+          "files": 3,
+          "notes": [
+            "Fonts/Farsi Numerals/RooyinFreeFaNum-Bold.ttf: fsType 256",
+            "Fonts/Farsi Numerals/RooyinFreeFaNum-Regular.ttf: fsType 256",
+            "Fonts/Farsi Numerals/RooyinFreeFaNum-RegularDots2.ttf: fsType 256"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "rooyinfreefanum",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "RooyinFreeNonEn",
+          "files": 3,
+          "notes": [
+            "Fonts/Non English/RooyinFreeNonEn-Bold.ttf: fsType 256",
+            "Fonts/Non English/RooyinFreeNonEn-Regular.ttf: fsType 256",
+            "Fonts/Non English/RooyinFreeNonEn-RegularDots2.ttf: fsType 256"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "rooyinfreenonen",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Fonts/Farsi Numerals/Webfont/RooyinFree-Bold.woff2",
+        "format: Fonts/Farsi Numerals/Webfont/RooyinFree-Regular.woff2",
+        "format: Fonts/Farsi Numerals/Webfont/RooyinFree-RegularDots2.woff2",
+        "format: Fonts/Farsi Numerals/Webfont/RooyinFreeFaNum-Bold.woff2",
+        "format: Fonts/Farsi Numerals/Webfont/RooyinFreeFaNum-Regular.woff2",
+        "format: Fonts/Farsi Numerals/Webfont/RooyinFreeFaNum-RegularDots2.woff2",
+        "format: Fonts/Non English/Webfont/RooyinFreeNonEn-Bold.woff2",
+        "format: Fonts/Non English/Webfont/RooyinFreeNonEn-Regular.woff2",
+        "format: Fonts/Non English/Webfont/RooyinFreeNonEn-RegularDots2.woff2",
+        "format: Fonts/Webfont/RooyinFree-Bold.woff2",
+        "format: Fonts/Webfont/RooyinFree-Regular.woff2",
+        "format: Fonts/Webfont/RooyinFree-RegularDots2.woff2"
+      ],
+      "total_seconds": 1.7,
+      "upstream": "mohamaddarvishi-rooyin"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "AGA Cairo Regular",
+          "files": 1,
+          "notes": [
+            "tests/file/fonts/legacy-arabic-traditional-AGACairoRegular.ttf: fsType 6"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "aga-cairo-regular",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "AG_Matura_C",
+          "files": 1,
+          "notes": [
+            "tests/file/fonts/font_cmap_encoding_0.ttf: fsType 2 (restricted licence embedding)"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "ag-matura-c",
+          "spdx": "MIT",
+          "state": "rejected"
+        },
+        {
+          "family": "Advent Pro",
+          "files": 5,
+          "notes": [
+            "tests/file/variable font tests/Test #1/AdventPro - Original.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/variable font tests/Test #1/Test #1.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/variable font tests/Test #11/Test #11.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/variable font tests/Test #3/Test #3.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/variable font tests/Test #6/Test #6.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "advent-pro",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Alegreya",
+          "files": 8,
+          "notes": [
+            "tests/file/variable font tests/Test #10/Alegreya - Original.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/variable font tests/Test #10/Test #10.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/variable font tests/Test #13/Test #13.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/variable font tests/Test #2/Test #2.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/variable font tests/Test #4/Test #4.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/variable font tests/Test #5/Test #5.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/variable font tests/Test #7/Test #7.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/variable font tests/Test #8/Test #8.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "alegreya",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Asap",
+          "files": 1,
+          "notes": [
+            "tests/file/fonts/Asap-VariableFont_wdth,wght.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "asap",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Baoloc",
+          "files": 1,
+          "notes": [
+            "tests/file/fonts/symbol-first-char-0x0000-Baoloc.ttf: fsType 1"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "baoloc",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Boxed In",
+          "files": 1,
+          "notes": [
+            "tests/file/fonts/invalid_cmap.ttf: fsType 6"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "boxed-in",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Cabin VF Beta",
+          "files": 1,
+          "notes": [
+            "tests/file/fonts/Cabin VF Beta Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "cabin-vf-beta",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Classical Diary Demo",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "classical-diary-demo",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "FjÉCÅ[É}310",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "fj-c-310",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "Inter",
+          "files": 2,
+          "notes": [
+            "tests/file/fonts/font_without axis_value.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/variable font tests/Test #12/Test #12.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "inter",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Jester",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "jester",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "Jester Regular",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "jester-regular",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "Mona",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "mona",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "Noto Emoji",
+          "files": 1,
+          "notes": [
+            "tests/file/fonts/font_cmap_encoding_1.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "noto-emoji",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "PENBOX",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "penbox",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Raleway",
+          "files": 22,
+          "notes": [
+            "tests/file/fonts/Raleway/Raleway-Black.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/Raleway-Bold.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/Raleway-BoldItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/Raleway-ExtraBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/Raleway-ExtraLight.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/Raleway-Italic.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/Raleway-Light.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/Raleway-Medium.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/Raleway-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/Raleway-SemiBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/Raleway-Thin.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/generated_fonts/Raleway-Black.ttf - generated.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/generated_fonts/Raleway-Bold.ttf - generated.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/generated_fonts/Raleway-BoldItalic.ttf - generated.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/generated_fonts/Raleway-ExtraBold.ttf - generated.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/generated_fonts/Raleway-ExtraLight.ttf - generated.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/generated_fonts/Raleway-Italic.ttf - generated.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/generated_fonts/Raleway-Light.ttf - generated.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/generated_fonts/Raleway-Medium.ttf - generated.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/generated_fonts/Raleway-Regular.ttf - generated.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/generated_fonts/Raleway-SemiBold.ttf - generated.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "tests/file/fonts/Raleway/generated_fonts/Raleway-Thin.ttf - generated.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "raleway",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "SF Pro Display",
+          "files": 2,
+          "notes": [
+            "tests/file/fonts/SFProDisplay-Bold.ttf: fsType 4",
+            "tests/file/fonts/SFProDisplay-BoldItalic.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "sf-pro-display",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Signika",
+          "files": 1,
+          "notes": [
+            "tests/file/fonts/fvar_with_0_instance.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "signika",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Simplified Arabic",
+          "files": 1,
+          "notes": [
+            "tests/file/fonts/legacy-arabic-simplified-SimplifiedArabic.ttf: fsType 6"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "simplified-arabic",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "family text",
+          "files": 1,
+          "notes": [
+            "tests/file/variable font tests/Test #9/Test #9.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "family-text",
+          "spdx": "MIT",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 5.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: tests/file/fonts/Same font, but ttf vs ttc/ClassicalDiary-Regular Demo - Generated.ttc",
+        "format: tests/file/fonts/opentype_font_collection.ttc",
+        "format: tests/file/fonts/truetype_font_collection.ttc",
+        "unreadable: tests/file/fonts/font_mac.TTF (no OS/2 table: the OS/2 table is missing)",
+        "unreadable: tests/file/fonts/微软简标宋 - PlatEncID 3.TTF (no family name)",
+        "unreadable: tests/file/fonts/文鼎中特廣告體 - PlatEncID 4.ttf (no family name)"
+      ],
+      "total_seconds": 6.0,
+      "upstream": "moi15moi-fontcollector"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 2.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: web/Mona10-Bold.woff2",
+        "format: web/Mona10.woff2",
+        "format: web/Mona10x12-Bold.woff2",
+        "format: web/Mona10x12.woff2",
+        "format: web/Mona12-Bold.woff2",
+        "format: web/Mona12.woff2",
+        "format: web/Mona12ColorEmoji.woff2",
+        "format: web/Mona12Emoji-Bold.woff2",
+        "format: web/Mona12Emoji.woff2",
+        "format: web/Mona12TextKR-Bold.woff2",
+        "format: web/Mona12TextKR.woff2",
+        "format: web/Mona8x12.woff2",
+        "format: web/MonaS10-Bold.woff2",
+        "format: web/MonaS10.woff2",
+        "format: web/MonaS10x12-Bold.woff2",
+        "format: web/MonaS10x12.woff2",
+        "format: web/MonaS12-Bold.woff2",
+        "format: web/MonaS12.woff2",
+        "format: web/MonaS12TextKR-Bold.woff2",
+        "format: web/MonaS12TextKR.woff2",
+        "format: web/MonaS8x12.woff2"
+      ],
+      "total_seconds": 2.5,
+      "upstream": "monadabxy-mona-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.5,
+      "upstream": "monicarizzolli-tomorrow"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Geist Mono",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "geist-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Martian Mono",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "martian-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Proxy Mono",
+          "files": 11,
+          "notes": [],
+          "reasons": [],
+          "slug": "proxy-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.6,
+      "kind": "git",
+      "notes": "Listed by: fontsource (proxy-mono).",
+      "skipped": [
+        "format: fonts/webfonts/ProxyMono-Black.woff2",
+        "format: fonts/webfonts/ProxyMono-Bold.woff2",
+        "format: fonts/webfonts/ProxyMono-ExtraBold.woff2",
+        "format: fonts/webfonts/ProxyMono-ExtraLight.woff2",
+        "format: fonts/webfonts/ProxyMono-Light.woff2",
+        "format: fonts/webfonts/ProxyMono-Medium.woff2",
+        "format: fonts/webfonts/ProxyMono-Regular.woff2",
+        "format: fonts/webfonts/ProxyMono-SemiBold.woff2",
+        "format: fonts/webfonts/ProxyMono-Thin.woff2",
+        "format: fonts/webfonts/ProxyMono[slnt,wght].woff2",
+        "format: fonts/webfonts/ProxyMono[wdth,wght].woff2"
+      ],
+      "total_seconds": 2.6,
+      "upstream": "monoproxy-proxy-mono"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Monotty",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "monotty",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.9,
+      "upstream": "monotty-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Allkin",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "allkin",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Allkin-Regular.woff",
+        "format: fonts/webfonts/Allkin-Regular.woff2"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "monotype-allkin"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [
+        {
+          "family": "AnEmptyFont",
+          "files": 1,
+          "notes": [
+            ".devtools/font.otf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "anemptyfont",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: .devtools/font.woff",
+        "format: .devtools/font.woff2",
+        "format: .devtools/font_with_c2pa.woff"
+      ],
+      "total_seconds": 1.5,
+      "upstream": "monotype-c2pa-font-handler"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Abhaya Libre Latin",
+          "files": 35,
+          "notes": [
+            "documentation/development/03-08-15/AbhayaLibreLatin-Bold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/03-08-15/AbhayaLibreLatin-ExtraBold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/03-08-15/AbhayaLibreLatin-Medium.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/03-08-15/AbhayaLibreLatin-Regular.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/03-08-15/AbhayaLibreLatin-SemiBold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/07-07-15/AbhayaLibreLatin-Bold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/07-07-15/AbhayaLibreLatin-ExtraBold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/07-07-15/AbhayaLibreLatin-Medium.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/07-07-15/AbhayaLibreLatin-Regular.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/07-07-15/AbhayaLibreLatin-SemiBold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/10-08-15/AbhayaLibreLatin-Bold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/10-08-15/AbhayaLibreLatin-ExtraBold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/10-08-15/AbhayaLibreLatin-Medium.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/10-08-15/AbhayaLibreLatin-Regular.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/10-08-15/AbhayaLibreLatin-SemiBold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/15-07-15/AbhayaLibreLatin-Bold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/15-07-15/AbhayaLibreLatin-ExtraBold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/15-07-15/AbhayaLibreLatin-Medium.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/15-07-15/AbhayaLibreLatin-Regular.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/15-07-15/AbhayaLibreLatin-SemiBold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/22-07-15/AbhayaLibreLatin-Bold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/22-07-15/AbhayaLibreLatin-ExtraBold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/22-07-15/AbhayaLibreLatin-Medium.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/22-07-15/AbhayaLibreLatin-Regular.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/22-07-15/AbhayaLibreLatin-SemiBold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/25-08-2015/otf/AbhayaLibreLatin-Bold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/25-08-2015/otf/AbhayaLibreLatin-ExtraBold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/25-08-2015/otf/AbhayaLibreLatin-Medium.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/25-08-2015/otf/AbhayaLibreLatin-Regular.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/25-08-2015/otf/AbhayaLibreLatin-SemiBold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/30-06-15/AbhayaLibreLatin-Bold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/30-06-15/AbhayaLibreLatin-ExtraBold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/30-06-15/AbhayaLibreLatin-Medium.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/30-06-15/AbhayaLibreLatin-Regular.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/30-06-15/AbhayaLibreLatin-SemiBold.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "abhaya-libre-latin",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "AbhayaLibre",
+          "files": 4,
+          "notes": [
+            "fsType differs across the family: {0, 8}"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "abhayalibre",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Nidahas FM Abhaya",
+          "files": 2,
+          "notes": [
+            "documentation/development/23-06-2015/Abhaya-Latin-Regular-80.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+            "documentation/development/23-06-2015/Abhaya-Latin-Regular-85.otf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "nidahas-fm-abhaya",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 7.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: documentation/development/07-07-15/AbhayaLibreLatin-Bold.woff",
+        "format: documentation/development/07-07-15/AbhayaLibreLatin-ExtraBold.woff",
+        "format: documentation/development/07-07-15/AbhayaLibreLatin-Medium.woff",
+        "format: documentation/development/07-07-15/AbhayaLibreLatin-Regular.woff",
+        "format: documentation/development/07-07-15/AbhayaLibreLatin-SemiBold.woff",
+        "format: documentation/development/22-07-15/AbhayaLibreLatin-Bold.woff",
+        "format: documentation/development/22-07-15/AbhayaLibreLatin-ExtraBold.woff",
+        "format: documentation/development/22-07-15/AbhayaLibreLatin-Medium.woff",
+        "format: documentation/development/22-07-15/AbhayaLibreLatin-Regular.woff",
+        "format: documentation/development/22-07-15/AbhayaLibreLatin-SemiBold.woff",
+        "format: documentation/development/25-08-2015/woff/AbhayaLibreLatin-Bold.woff",
+        "format: documentation/development/25-08-2015/woff/AbhayaLibreLatin-ExtraBold.woff",
+        "format: documentation/development/25-08-2015/woff/AbhayaLibreLatin-Medium.woff",
+        "format: documentation/development/25-08-2015/woff/AbhayaLibreLatin-Regular.woff",
+        "format: documentation/development/25-08-2015/woff/AbhayaLibreLatin-SemiBold.woff"
+      ],
+      "total_seconds": 7.2,
+      "upstream": "mooniak-abhaya-libre-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Gemunu Libre",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "gemunu-libre",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.0,
+      "kind": "git",
+      "notes": "Listed by: debian (fonts-gemunu-libre).",
+      "skipped": [],
+      "total_seconds": 2.0,
+      "upstream": "mooniak-gemunu-libre-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 2.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 2.0,
+      "upstream": "mooniak-maname-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Adobe Blank",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "adobe-blank",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Post No Bills Colombo",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "post-no-bills-colombo",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Post No Bills Jaffna",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "post-no-bills-jaffna",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Stick No Bills",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "stick-no-bills",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: tests/adobe-blank/AdobeBlank.otf.woff",
+        "format: tests/adobe-blank/AdobeBlank.ttf.woff",
+        "format: tests/styles/AdobeBlank.otf.woff",
+        "format: tests/styles/AdobeBlank.ttf.woff"
+      ],
+      "total_seconds": 3.9,
+      "upstream": "mooniak-stick-no-bills-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Ayanna Narrow",
+          "files": 21,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "ayanna-narrow",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Yaldevi",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "yaldevi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 3.3,
+      "upstream": "mooniak-yaldevi-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.4,
+      "upstream": "mozilla-mozilla-headline-type"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.6,
+      "upstream": "mozilla-mozilla-text-type"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 2.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 2.3,
+      "upstream": "mozilla-zilla-slab"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [],
+      "fetch_seconds": 0.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.6,
+      "upstream": "mrmaxie-get-google-fonts"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "B Badr",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-badr",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Baran",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-baran",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Bardiya",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-bardiya",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Compset",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-compset",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Davat",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-davat",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Elham",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-elham",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Esfehan",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-esfehan",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Fantezy",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-fantezy",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Farnaz",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-farnaz",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Ferdosi",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-ferdosi",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Hamid",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-hamid",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Helal",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-helal",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Homa",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-homa",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Jadid",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-jadid",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Jalal",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-jalal",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Koodak",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-koodak",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Kourosh",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-kourosh",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Lotus",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-lotus",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Mahsa",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-mahsa",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Mehr",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-mehr",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Mitra",
+          "files": 3,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-mitra",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Morvarid",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-morvarid",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Narm",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-narm",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Nasim",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-nasim",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Nazanin",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-nazanin",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Roya",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-roya",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Setareh",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-setareh",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Shiraz",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-shiraz",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Sina",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-sina",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Tabassom",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-tabassom",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Tehran",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-tehran",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Titr",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-titr",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Titr TG E",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-titr-tg-e",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Traffic",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-traffic",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Vahid",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-vahid",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Yagut",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-yagut",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Yas",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-yas",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Yekan",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-yekan",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Zar",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-zar",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "B Ziba",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "b-ziba",
+          "spdx": "MIT",
+          "state": "accepted"
+        },
+        {
+          "family": "Gandom",
+          "files": 4,
+          "notes": [
+            "dist/fonts/GandomFonts/Gandom-FD-WOL.ttf: name table says OFL-1.1 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/GandomFonts/Gandom-FD.ttf: name table says OFL-1.1 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/GandomFonts/Gandom-WOL.ttf: name table says OFL-1.1 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/GandomFonts/Gandom.ttf: name table says OFL-1.1 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "gandom",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Sahel",
+          "files": 2,
+          "notes": [
+            "dist/fonts/SahelFonts/Sahel-Bold.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "dist/fonts/SahelFonts/Sahel.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "sahel",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Sahel Black",
+          "files": 1,
+          "notes": [
+            "dist/fonts/SahelFonts/Sahel-Black.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "sahel-black",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Sahel Black FD",
+          "files": 1,
+          "notes": [
+            "dist/fonts/SahelFonts/Sahel-Black-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "sahel-black-fd",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Sahel Black FD-WOL",
+          "files": 1,
+          "notes": [
+            "dist/fonts/SahelFonts/Sahel-Black-FD-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "sahel-black-fd-wol",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Sahel Black WOL",
+          "files": 1,
+          "notes": [
+            "dist/fonts/SahelFonts/Sahel-Black-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "sahel-black-wol",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Sahel FD",
+          "files": 2,
+          "notes": [
+            "dist/fonts/SahelFonts/Sahel-Bold-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "dist/fonts/SahelFonts/Sahel-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "sahel-fd",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Sahel FD-WOL",
+          "files": 2,
+          "notes": [
+            "dist/fonts/SahelFonts/Sahel-Bold-FD-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "dist/fonts/SahelFonts/Sahel-FD-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "sahel-fd-wol",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Sahel WOL",
+          "files": 2,
+          "notes": [
+            "dist/fonts/SahelFonts/Sahel-Bold-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+            "dist/fonts/SahelFonts/Sahel-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "sahel-wol",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Samim",
+          "files": 2,
+          "notes": [
+            "dist/fonts/SamimFonts/Samim-Bold.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/SamimFonts/Samim.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "samim",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Samim FD",
+          "files": 2,
+          "notes": [
+            "dist/fonts/SamimFonts/Samim-Bold-FD.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/SamimFonts/Samim-FD.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "samim-fd",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Samim FD-WOL",
+          "files": 2,
+          "notes": [
+            "dist/fonts/SamimFonts/Samim-Bold-FD-WOL.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/SamimFonts/Samim-FD-WOL.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "samim-fd-wol",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Samim WOL",
+          "files": 2,
+          "notes": [
+            "dist/fonts/SamimFonts/Samim-Bold-WOL.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/SamimFonts/Samim-WOL.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "samim-wol",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Shabnam",
+          "files": 5,
+          "notes": [
+            "dist/fonts/ShabnamFonts/Shabnam-Bold-persian-digits-overwrite.ttf: name table says OFL-1.1 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/ShabnamFonts/Shabnam-Bold.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/ShabnamFonts/Shabnam-Light.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/ShabnamFonts/Shabnam-persian-digits-overwrite.ttf: name table says OFL-1.1 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/ShabnamFonts/Shabnam.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "shabnam",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Shabnam FD",
+          "files": 3,
+          "notes": [
+            "dist/fonts/ShabnamFonts/Shabnam-Bold-FD.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/ShabnamFonts/Shabnam-FD.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/ShabnamFonts/Shabnam-Light-FD.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "shabnam-fd",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Shabnam FD-WOL",
+          "files": 3,
+          "notes": [
+            "dist/fonts/ShabnamFonts/Shabnam-Bold-FD-WOL.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/ShabnamFonts/Shabnam-FD-WOL.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/ShabnamFonts/Shabnam-Light-FD-WOL.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "shabnam-fd-wol",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Shabnam WOL",
+          "files": 3,
+          "notes": [
+            "dist/fonts/ShabnamFonts/Shabnam-Bold-WOL.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/ShabnamFonts/Shabnam-Light-WOL.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/ShabnamFonts/Shabnam-WOL.ttf: name table says OFL-1.1 AND Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "shabnam-wol",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Tanha",
+          "files": 1,
+          "notes": [
+            "dist/fonts/TanhaFonts/Tanha.ttf: name table says LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "tanha",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Tanha FD",
+          "files": 1,
+          "notes": [
+            "dist/fonts/TanhaFonts/Tanha-FD.ttf: name table says LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "tanha-fd",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Tanha FD-WOL",
+          "files": 1,
+          "notes": [
+            "dist/fonts/TanhaFonts/Tanha-FD-WOL.ttf: name table says LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "tanha-fd-wol",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Tanha WOL",
+          "files": 1,
+          "notes": [
+            "dist/fonts/TanhaFonts/Tanha-WOL.ttf: name table says LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "tanha-wol",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Vazir",
+          "files": 5,
+          "notes": [
+            "dist/fonts/VazirFonts/Vazir-Bold.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-Light.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-Medium.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-Thin.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "vazir",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Vazir Code",
+          "files": 1,
+          "notes": [
+            "dist/fonts/VazirFonts/Vazir-Code.ttf: name table says OFL-1.1 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "vazir-code",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Vazir FD",
+          "files": 5,
+          "notes": [
+            "dist/fonts/VazirFonts/Vazir-Bold-FD.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-FD.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-Light-FD.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-Medium-FD.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-Thin-FD.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "vazir-fd",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Vazir FD-WOL",
+          "files": 5,
+          "notes": [
+            "dist/fonts/VazirFonts/Vazir-Bold-FD-WOL.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-FD-WOL.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-Light-FD-WOL.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-Medium-FD-WOL.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-Thin-FD-WOL.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "vazir-fd-wol",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Vazir WOL",
+          "files": 5,
+          "notes": [
+            "dist/fonts/VazirFonts/Vazir-Bold-WOL.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-Light-WOL.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-Medium-WOL.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-Thin-WOL.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT",
+            "dist/fonts/VazirFonts/Vazir-WOL.ttf: name table says Apache-2.0 AND LicenseRef-DejaVu (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "vazir-wol",
+          "spdx": "MIT",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: dist/fonts/BFonts/BBadr.woff",
+        "format: dist/fonts/BFonts/BBaran.woff",
+        "format: dist/fonts/BFonts/BBardiya.woff",
+        "format: dist/fonts/BFonts/BCompset.woff",
+        "format: dist/fonts/BFonts/BDavat.woff",
+        "format: dist/fonts/BFonts/BElham.woff",
+        "format: dist/fonts/BFonts/BEsfehanBold.woff",
+        "format: dist/fonts/BFonts/BFantezy.woff",
+        "format: dist/fonts/BFonts/BFarnaz.woff",
+        "format: dist/fonts/BFonts/BFerdosi.woff",
+        "format: dist/fonts/BFonts/BHamid.woff",
+        "format: dist/fonts/BFonts/BHelal.woff",
+        "format: dist/fonts/BFonts/BHoma.woff",
+        "format: dist/fonts/BFonts/BJadidBold.woff",
+        "format: dist/fonts/BFonts/BJalal.woff",
+        "format: dist/fonts/BFonts/BKoodakBold.woff",
+        "format: dist/fonts/BFonts/BKourosh.woff",
+        "format: dist/fonts/BFonts/BLotus.woff",
+        "format: dist/fonts/BFonts/BMahsa.woff",
+        "format: dist/fonts/BFonts/BMehrBold.woff",
+        "format: dist/fonts/BFonts/BMitra.woff",
+        "format: dist/fonts/BFonts/BMorvarid.woff",
+        "format: dist/fonts/BFonts/BNarm.woff",
+        "format: dist/fonts/BFonts/BNasimBold.woff",
+        "format: dist/fonts/BFonts/BNazanin.woff",
+        "format: dist/fonts/BFonts/BRoya.woff",
+        "format: dist/fonts/BFonts/BSetarehBold.woff",
+        "format: dist/fonts/BFonts/BShiraz.woff",
+        "format: dist/fonts/BFonts/BSinaBold.woff",
+        "format: dist/fonts/BFonts/BTabassom.woff",
+        "format: dist/fonts/BFonts/BTehran.woff",
+        "format: dist/fonts/BFonts/BTitrBold.woff",
+        "format: dist/fonts/BFonts/BTitrTGEBold.woff",
+        "format: dist/fonts/BFonts/BTraffic.woff",
+        "format: dist/fonts/BFonts/BVahidBold.woff",
+        "format: dist/fonts/BFonts/BYagut.woff",
+        "format: dist/fonts/BFonts/BYas.woff",
+        "format: dist/fonts/BFonts/BYekan.woff",
+        "format: dist/fonts/BFonts/BZar.woff",
+        "format: dist/fonts/BFonts/BZiba.woff",
+        "format: dist/fonts/GandomFonts/Gandom-FD-WOL.woff",
+        "format: dist/fonts/GandomFonts/Gandom-FD.woff",
+        "format: dist/fonts/GandomFonts/Gandom-WOL.woff",
+        "format: dist/fonts/GandomFonts/Gandom.woff",
+        "format: dist/fonts/MitraFonts/mitra-bold.woff",
+        "format: dist/fonts/MitraFonts/mitra.woff",
+        "format: dist/fonts/SahelFonts/Sahel-Black-FD-WOL.woff",
+        "format: dist/fonts/SahelFonts/Sahel-Black-FD-WOL.woff2",
+        "format: dist/fonts/SahelFonts/Sahel-Black-FD.woff",
+        "format: dist/fonts/SahelFonts/Sahel-Black-FD.woff2",
+        "format: dist/fonts/SahelFonts/Sahel-Black-WOL.woff",
+        "format: dist/fonts/SahelFonts/Sahel-Black-WOL.woff2",
+        "format: dist/fonts/SahelFonts/Sahel-Black.woff",
+        "format: dist/fonts/SahelFonts/Sahel-Black.woff2",
+        "format: dist/fonts/SahelFonts/Sahel-Bold-FD-WOL.woff",
+        "format: dist/fonts/SahelFonts/Sahel-Bold-FD-WOL.woff2",
+        "format: dist/fonts/SahelFonts/Sahel-Bold-FD.woff",
+        "format: dist/fonts/SahelFonts/Sahel-Bold-FD.woff2",
+        "format: dist/fonts/SahelFonts/Sahel-Bold-WOL.woff",
+        "format: dist/fonts/SahelFonts/Sahel-Bold-WOL.woff2",
+        "format: dist/fonts/SahelFonts/Sahel-Bold.woff",
+        "format: dist/fonts/SahelFonts/Sahel-Bold.woff2",
+        "format: dist/fonts/SahelFonts/Sahel-FD-WOL.woff",
+        "format: dist/fonts/SahelFonts/Sahel-FD-WOL.woff2",
+        "format: dist/fonts/SahelFonts/Sahel-FD.woff",
+        "format: dist/fonts/SahelFonts/Sahel-FD.woff2",
+        "format: dist/fonts/SahelFonts/Sahel-WOL.woff",
+        "format: dist/fonts/SahelFonts/Sahel-WOL.woff2",
+        "format: dist/fonts/SahelFonts/Sahel.woff",
+        "format: dist/fonts/SahelFonts/Sahel.woff2",
+        "format: dist/fonts/SamimFonts/Samim-Bold-FD-WOL.woff",
+        "format: dist/fonts/SamimFonts/Samim-Bold-FD-WOL.woff2",
+        "format: dist/fonts/SamimFonts/Samim-Bold-FD.woff",
+        "format: dist/fonts/SamimFonts/Samim-Bold-FD.woff2",
+        "format: dist/fonts/SamimFonts/Samim-Bold-WOL.woff",
+        "format: dist/fonts/SamimFonts/Samim-Bold-WOL.woff2",
+        "format: dist/fonts/SamimFonts/Samim-Bold.woff",
+        "format: dist/fonts/SamimFonts/Samim-Bold.woff2",
+        "format: dist/fonts/SamimFonts/Samim-FD-WOL.woff",
+        "format: dist/fonts/SamimFonts/Samim-FD-WOL.woff2",
+        "format: dist/fonts/SamimFonts/Samim-FD.woff",
+        "format: dist/fonts/SamimFonts/Samim-FD.woff2",
+        "format: dist/fonts/SamimFonts/Samim-WOL.woff",
+        "format: dist/fonts/SamimFonts/Samim-WOL.woff2",
+        "format: dist/fonts/SamimFonts/Samim.woff",
+        "format: dist/fonts/SamimFonts/Samim.woff2",
+        "format: dist/fonts/SegoUI/SegoeUI.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Bold-FD-WOL.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Bold-FD-WOL.woff2",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Bold-FD.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Bold-FD.woff2",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Bold-WOL.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Bold-WOL.woff2",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Bold-persian-digits-overwrite.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Bold.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Bold.woff2",
+        "format: dist/fonts/ShabnamFonts/Shabnam-FD-WOL.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam-FD-WOL.woff2",
+        "format: dist/fonts/ShabnamFonts/Shabnam-FD.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam-FD.woff2",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Light-FD-WOL.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Light-FD-WOL.woff2",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Light-FD.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Light-FD.woff2",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Light-WOL.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Light-WOL.woff2",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Light.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam-Light.woff2",
+        "format: dist/fonts/ShabnamFonts/Shabnam-WOL.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam-WOL.woff2",
+        "format: dist/fonts/ShabnamFonts/Shabnam-persian-digits-overwrite.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam.woff",
+        "format: dist/fonts/ShabnamFonts/Shabnam.woff2",
+        "format: dist/fonts/TanhaFonts/Tanha-FD-WOL.woff",
+        "format: dist/fonts/TanhaFonts/Tanha-FD-WOL.woff2",
+        "format: dist/fonts/TanhaFonts/Tanha-FD.woff",
+        "format: dist/fonts/TanhaFonts/Tanha-FD.woff2",
+        "format: dist/fonts/TanhaFonts/Tanha-WOL.woff",
+        "format: dist/fonts/TanhaFonts/Tanha-WOL.woff2",
+        "format: dist/fonts/TanhaFonts/Tanha.woff",
+        "format: dist/fonts/TanhaFonts/Tanha.woff2",
+        "format: dist/fonts/TitrFonts/titr.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Bold-FD-WOL.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Bold-FD-WOL.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Bold-FD.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Bold-FD.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Bold-WOL.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Bold-WOL.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Bold.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Bold.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Code.woff",
+        "format: dist/fonts/VazirFonts/Vazir-FD-WOL.woff",
+        "format: dist/fonts/VazirFonts/Vazir-FD-WOL.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-FD.woff",
+        "format: dist/fonts/VazirFonts/Vazir-FD.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Light-FD-WOL.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Light-FD-WOL.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Light-FD.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Light-FD.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Light-WOL.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Light-WOL.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Light.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Light.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Medium-FD-WOL.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Medium-FD-WOL.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Medium-FD.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Medium-FD.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Medium-WOL.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Medium-WOL.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Medium.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Medium.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Thin-FD-WOL.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Thin-FD-WOL.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Thin-FD.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Thin-FD.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Thin-WOL.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Thin-WOL.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-Thin.woff",
+        "format: dist/fonts/VazirFonts/Vazir-Thin.woff2",
+        "format: dist/fonts/VazirFonts/Vazir-WOL.woff",
+        "format: dist/fonts/VazirFonts/Vazir-WOL.woff2",
+        "format: dist/fonts/VazirFonts/Vazir.woff",
+        "format: dist/fonts/VazirFonts/Vazir.woff2",
+        "unreadable: dist/fonts/SegoUI/SegoeUI.ttf (no family name)"
+      ],
+      "total_seconds": 1.4,
+      "upstream": "msavarian-microlib-persian-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "LandUI Pro",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "landui-pro",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: fontsource (landui-pro).",
+      "skipped": [
+        "format: fonts/webfonts/LandUIPro[opsz,wght].woff2"
+      ],
+      "total_seconds": 0.8,
+      "upstream": "multiporttm-landui-pro-repo"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "FFTest",
+          "files": 1,
+          "notes": [
+            "test/fonts/FFTest-Var.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "fftest",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "FFTest Static",
+          "files": 3,
+          "notes": [
+            "test/fonts/FFTest-Misaligned.otf: fsType 4",
+            "test/fonts/FFTest-Static.otf: fsType 4",
+            "test/fonts/FFTest-ZeroWin.otf: fsType 4",
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "fstype",
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "fftest-static",
+          "spdx": "MIT",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: src/app/style/twemoji.woff2",
+        "format: test/fonts/FFTest.ttc",
+        "unreadable: test/fonts/FFTest-Big5.ttf (no family name)",
+        "unreadable: test/fonts/FFTest-NoOS2.otf (no OS/2 table: the OS/2 table is missing)"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "mutsuntsai-fontfreeze"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Barzel",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "barzel",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: fontsource (barzel).",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "myranistudio-byte-barzel"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Shearim",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "shearim",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: fontsource (shearim).",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "myranistudio-byte-shearim"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "New Tegomin",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "new-tegomin",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 4.6,
+      "upstream": "nagamaki008-newtegomin"
+    }
+  ],
+  "retrieved": "2026-12-15"
+}

@@ -2,33 +2,1320 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Myanmar UI",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,1000-109f,200b-200d,25cc,a92e,aa60-aa7b,feff",
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
       "fstype": 0,
-      "path": "Noto/Noto Sans Myanmar UI/TTF/NotoSansMyanmarUI-Bold.ttf",
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-Black.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-Black"
+      ],
+      "sha256": "f7be4d9c8edf3b1ab09b0a8c84637bc69d89785e8441e76b01db3c4244261a16",
+      "size": 115972,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-Bold.otf",
       "postscript": [
         "NotoSansMyanmarUI-Bold"
       ],
-      "sha256": "7deb81a9b52eebde1e93d7224f0b24aa6e22ba5b0fcb7b5729290c90546c5e20",
-      "size": 178312,
+      "sha256": "2fa2205bbdee936d2e7cd582ee013bab148162e617e362aafa8803f66b90a138",
+      "size": 112340,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "0,d,20,a0,1000-109f,200b-200d,25cc,a92e,aa60-aa7b,feff",
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
       "fstype": 0,
-      "path": "Noto/Noto Sans Myanmar UI/TTF/NotoSansMyanmarUI-Regular.ttf",
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-Condensed.otf",
       "postscript": [
-        "NotoSansMyanmarUI"
+        "NotoSansMyanmarUI-Condensed"
       ],
-      "sha256": "512198513866b3d6c8d3f48f1d260c172ada459752936b280442daf125da9f62",
-      "size": 161676,
+      "sha256": "86a9e37b7e38d3c47625ebc389c305b255f429be473f122acdc0c5fc4ac0ffb3",
+      "size": 116536,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedBlack.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedBlack"
+      ],
+      "sha256": "b6ebb0c01c18a90b05690b08f5257e78ddb8fd44deac913d3b14d0878a7231a4",
+      "size": 118540,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedBold.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedBold"
+      ],
+      "sha256": "707cb33dda65c37e2c19fa4bc7bab9c68f9a0886fb0ec6b3b318d243ed6458c8",
+      "size": 117200,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedExtraBold"
+      ],
+      "sha256": "aaf5de5a088410d63c6f8d1007f25677c7c1212b517b62a3737e989c5ddeb1da",
+      "size": 119012,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedExtraLight"
+      ],
+      "sha256": "69b9fc1e190dff4c5a2f296d3bd4bdaddde30c8e0d35606e050106ceda5d0fac",
+      "size": 118472,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedLight.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedLight"
+      ],
+      "sha256": "29259e328c69e5f51eef24e4bf88b0a4363cf0a9db58675d7c8716b58be807f7",
+      "size": 117924,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedMedium.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedMedium"
+      ],
+      "sha256": "f42d9c28d268a318807cfe2933767af8899580136de177fab265b5168809bfe3",
+      "size": 117916,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedSemiBold"
+      ],
+      "sha256": "5158b1bace4ee2ccb9040d5cc7420105d4547f2b8a7ea596281f2f5f5e137cef",
+      "size": 117820,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedThin.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedThin"
+      ],
+      "sha256": "7061e334f9ea198381cee8370a693f3ec2e13fe76907a3bdca887f99a380616d",
+      "size": 117204,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraBold.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraBold"
+      ],
+      "sha256": "baf39217df8971f8e36a4e762385d93fb31de5567f16d8d1ea69c92d6ed86e00",
+      "size": 118776,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensed.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensed"
+      ],
+      "sha256": "0e52011021ade2245f106d1089705d6ef983ba063b227cb2775e67945ea5df33",
+      "size": 110188,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedBlack.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedBlack"
+      ],
+      "sha256": "e41342af2b969b4ecf04b4bf923d73869908e704bad79f302f4c2cb76c94c42a",
+      "size": 110600,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedBold.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedBold"
+      ],
+      "sha256": "e93536ef6864fec5f5054c4d3c2b1dec1aa06f430cb22d9af8e589df7f1f0746",
+      "size": 110648,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedExtraBold"
+      ],
+      "sha256": "1fc9e1f7746cfa8e465c2a456359d9800e1efea39fbbfb501c37903805d8400e",
+      "size": 114716,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedExtraLight"
+      ],
+      "sha256": "961509e65fd7a7cbef0b9b4cb487030721995833de33bc7dc2914ddce7b64d11",
+      "size": 115136,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedLight.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedLight"
+      ],
+      "sha256": "c37e5d668430410b2361249701945ba2d89b2dc388d241b497415b535a664d2e",
+      "size": 113784,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedMedium.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedMedium"
+      ],
+      "sha256": "0c5cb2bba7fb5a1a27dc1beef0a6d994a009d59a45625b2bd973c4f0743c3687",
+      "size": 115764,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedSemiBold"
+      ],
+      "sha256": "78fe67ee915cea2d8f0f356b5b78058d77715b91db94576de0bfce005a12faee",
+      "size": 115896,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedThin.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedThin"
+      ],
+      "sha256": "a6db09474023f4bc021334f8932fbc77f74d20d2613e2267bb75fb78a665bd61",
+      "size": 109948,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraLight.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraLight"
+      ],
+      "sha256": "af5ccb758be2548d190747ee74cc1bffe36a2764b7ecdf8f3f08dc9844f24f8e",
+      "size": 118352,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-Light.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-Light"
+      ],
+      "sha256": "457a63b7af4d555dd1450181d64660891e3c6c4c9a27b17d6ae9c4ec135e2be2",
+      "size": 116864,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-Medium.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-Medium"
+      ],
+      "sha256": "d6bbcf4f6487d296c8e292cb4406db07e4458bb1d18e2b04310704757540055f",
+      "size": 116768,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-Regular.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-Regular"
+      ],
+      "sha256": "31636db4a26622546fac767af230381c1c704c26a154359ca6c8ed5095406be8",
+      "size": 112036,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiBold.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiBold"
+      ],
+      "sha256": "a40f8bae73a513675f8ce1d3f5b00ec87b0788a0f80b3698bf15c9029ca6094d",
+      "size": 116500,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensed.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensed"
+      ],
+      "sha256": "52ad67eb8d0eea8727d96cd5f15e99c95cdeee0ae15dd91e9f604501d4d96c84",
+      "size": 116500,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedBlack.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedBlack"
+      ],
+      "sha256": "7e7c9ed31a8a2078b7cd0fc0470a73e9cffdf235db2ef1588c4dd62f250a8481",
+      "size": 119228,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedBold.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedBold"
+      ],
+      "sha256": "f7ffcc62fe54e5f37b58ee2f1954ce2acd5b523f992540dab404f37be60d063f",
+      "size": 117168,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedExtraBold"
+      ],
+      "sha256": "992e69b01f376539723b210cf834e3b362bf5de2db12d324d37a29cd82982ebb",
+      "size": 119440,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedExtraLight"
+      ],
+      "sha256": "8c9c732d62740ba93bf7a1992dcd2747ccbfa51b1e5ce7cb395e36c91b067544",
+      "size": 118248,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedLight.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedLight"
+      ],
+      "sha256": "beb8d4b3101ba35c64c08b9d698821e85c624e124abd8bc262a914513119c951",
+      "size": 118384,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedMedium.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedMedium"
+      ],
+      "sha256": "0de1e3bdefdccfa27f4dd2d66134ec782d66dcb8fa5bc054ab839232f6deeb9c",
+      "size": 117952,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedSemiBold"
+      ],
+      "sha256": "a538af364a324d3a29cc163c1c5de5841be3b1f9ea5ea41fdaa76abaa01b6db9",
+      "size": 118248,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedThin.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedThin"
+      ],
+      "sha256": "53a5abb57d7caf5aba8c5445357b340c375c3dc3d34f62d0917304ea203e711c",
+      "size": 117164,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/otf/NotoSansMyanmarUI/NotoSansMyanmarUI-Thin.otf",
+      "postscript": [
+        "NotoSansMyanmarUI-Thin"
+      ],
+      "sha256": "23d27860d6a44c5a28f539ea360bda386b4d440b19ec3867cc39032a1dee3eac",
+      "size": 112620,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "unhinted/Myanmar/slim-variable-ttf/NotoSansMyanmarUI-VF.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-Regular"
+      ],
+      "sha256": "eccf6c1b24d6b5df3e9394133fec0488a6dee635d46827d939ded13978607708",
+      "size": 228908,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-Black.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-Black"
+      ],
+      "sha256": "b6ae4d4c5c09c26e23e42cdcda67bf568839d96bd6ef142722de44b6752b5cee",
+      "size": 146744,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-Bold.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-Bold"
+      ],
+      "sha256": "19bf068db364958d6004f4c2c1f37e8944f92cb2ce141959dbb88b2149a55af7",
+      "size": 145132,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-Condensed.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-Condensed"
+      ],
+      "sha256": "f64d18f2cb930c80bdbe3e752273bd258da3db7c152ef6a45ad198d694af07d6",
+      "size": 146588,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedBlack"
+      ],
+      "sha256": "d6278900864e7b2c8ab844cc6ac104ab4a540156dbfe2579d191814954d22c05",
+      "size": 146220,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedBold.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedBold"
+      ],
+      "sha256": "a5418214b602121e2ef39bf75d8288c750b2b02e05c79dfe1a454ab72a0aa92c",
+      "size": 145916,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedExtraBold"
+      ],
+      "sha256": "a8cc06f00a28d64d7522303bf36b975171bb05fa4efcc65ffed90d7a873fd9c7",
+      "size": 146264,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedExtraLight"
+      ],
+      "sha256": "10c9aac4964ea6d3fc0598ab26a0d83d0d89a4924d713c482f3bc9ca62a541ec",
+      "size": 149564,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedLight.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedLight"
+      ],
+      "sha256": "50b894e05548645a33a0a7e98093649e01ee986dba286899d5609768899c9d9b",
+      "size": 147452,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedMedium"
+      ],
+      "sha256": "356f016422a6618131e2c2c9320e21a0aa265004793e2c15edfd2ab69d637c9f",
+      "size": 145984,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedSemiBold"
+      ],
+      "sha256": "eb2c19f386f13de57f6ee2746363cd3d39e1b1109142863f043f512ba7badae9",
+      "size": 145880,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-CondensedThin.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-CondensedThin"
+      ],
+      "sha256": "308b9ae13196ea730e0b5237be7def47807f97c837b45227a47f81e29626e750",
+      "size": 150720,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraBold"
+      ],
+      "sha256": "f42b81e3ade2c705d2c1f1875187f4a9e17fd6288cc5bb6866ccb5ccb70bcc46",
+      "size": 145184,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensed"
+      ],
+      "sha256": "341501d09eb4cbee5c77a4ed8c25aaa8c2af833dc65c0630aef92bf1642d31c0",
+      "size": 146560,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedBlack"
+      ],
+      "sha256": "326b129ab1cc883331131f6f77ccf8ceba3a6caa67e96f2dfe9f7898006e2757",
+      "size": 146388,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedBold"
+      ],
+      "sha256": "4775d4476a96078debe6afcffc92ebc50076b9cc7e4c96667a13833e36c80d8f",
+      "size": 146208,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedExtraBold"
+      ],
+      "sha256": "74e7ad6110ede54686958f216f99d7093776f38be8069b0ade5683beb1ebfddf",
+      "size": 146140,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedExtraLight"
+      ],
+      "sha256": "79b131ebc82cc9071b29316b45de1ee3fb3633e18c0db45a5e0fd0e727eb4a21",
+      "size": 148476,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedLight.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedLight"
+      ],
+      "sha256": "dfd01564ed55a0248f97aa48273b4a9b07afbc27c32291f2d6034cc18dc76c07",
+      "size": 146804,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedMedium"
+      ],
+      "sha256": "3dc92d535e0b29ef5c55f877176a1d7f6b6059c84b76629da3181064d08dc3d5",
+      "size": 145856,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedSemiBold"
+      ],
+      "sha256": "242d091205c180c289692dd93bf30cc5f5b19da9081a4706a1a0425761939f13",
+      "size": 146052,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraCondensedThin"
+      ],
+      "sha256": "8e9cf580263e6f9e4cc10f279d05cf5abd4059f14c0b8892b27e3d73412446fa",
+      "size": 149684,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-ExtraLight.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-ExtraLight"
+      ],
+      "sha256": "d924fbce09f4e46d5dc134ca03ea7a6571f4b53a23287fa51bbf9e8a686ba55d",
+      "size": 150584,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-Light.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-Light"
+      ],
+      "sha256": "29a146d3e662c98296d1c888ff9c66fb5195678cb0f43d4087f213cb8a692609",
+      "size": 148852,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-Medium.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-Medium"
+      ],
+      "sha256": "ef5288a2f20c572686ffdbfd256a4c7b2382ca030bbb4c594afedfd38e4f781c",
+      "size": 146664,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-Regular.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-Regular"
+      ],
+      "sha256": "e42d3d4402191def03e1935a3c5a837551bce83b50a531986f3d299b61f3143d",
+      "size": 147480,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiBold.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiBold"
+      ],
+      "sha256": "232e7ebe89a9f7c9d069b766936d767ccfcdce1aa55d4038f556cb3baedc653d",
+      "size": 145884,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensed"
+      ],
+      "sha256": "4cdb6ee1126e436da81421fe6b765cf2c2bf4219c3242b83c40ee924b79a9b3b",
+      "size": 146880,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedBlack"
+      ],
+      "sha256": "daab4acf90a8f0c5fb0197c7eb06f7e706209614f29c7d571c6f12d406ceaf54",
+      "size": 146384,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedBold.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedBold"
+      ],
+      "sha256": "eaf94c1ec68bc179130a8502a153fa607a7f06b2eeaa8bcec9532081cdee2226",
+      "size": 145508,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedExtraBold"
+      ],
+      "sha256": "73cdf210e88e2ff2ff3130ba6e439351d84e6047122565d648d16c3aee401b49",
+      "size": 145452,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedExtraLight"
+      ],
+      "sha256": "bfd1f987b560527223310255ed2bcc6bda4b0aa42f958c622b8393fe0866b04a",
+      "size": 149808,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedLight.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedLight"
+      ],
+      "sha256": "09e73a049ca1350a4a9bf1a48dde0b232e283a2e60c015ce22667ec01ad4e9a4",
+      "size": 147788,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedMedium"
+      ],
+      "sha256": "a11588ee9fcae5d40bcbfadc4267f84ec50412dae4ea1348a7d4b973b70102ef",
+      "size": 146224,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedSemiBold"
+      ],
+      "sha256": "4e32bd2f39a0d04025e8fee235d7a655852562fcbcce066a8a74709992af2981",
+      "size": 145836,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-SemiCondensedThin.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-SemiCondensedThin"
+      ],
+      "sha256": "b1982199801f684e112e1bdcd4ac37afeb52942082a2bf2bbbbaaa957d7a451d",
+      "size": 151460,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "unhinted/Myanmar/ttf/NotoSansMyanmarUI/NotoSansMyanmarUI-Thin.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-Thin"
+      ],
+      "sha256": "5c44637d593fde4fd64d68f1de3e6b3b5fbc1fab34175a9f7b65dcd180a97c34",
+      "size": 152380,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 70,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 100
+          },
+          "name": "SemiCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 200
+          },
+          "name": "SemiCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 300
+          },
+          "name": "SemiCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 400
+          },
+          "name": "SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 500
+          },
+          "name": "SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 600
+          },
+          "name": "SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 700
+          },
+          "name": "SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 800
+          },
+          "name": "SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 89,
+            "wght": 900
+          },
+          "name": "SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 400
+          },
+          "name": "Condensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 79,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 100
+          },
+          "name": "ExtraCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 200
+          },
+          "name": "ExtraCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 300
+          },
+          "name": "ExtraCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 400
+          },
+          "name": "ExtraCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 500
+          },
+          "name": "ExtraCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 600
+          },
+          "name": "ExtraCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 700
+          },
+          "name": "ExtraCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 800
+          },
+          "name": "ExtraCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 70,
+            "wght": 900
+          },
+          "name": "ExtraCondensed Black"
+        }
+      ],
+      "path": "unhinted/Myanmar/variable-ttf/NotoSansMyanmarUI-VF.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-Regular"
+      ],
+      "sha256": "51f6e451871ac8a9961d452104959dfa6b621a12113e5aa2a55af201a8a3b155",
+      "size": 655336,
       "style": "normal",
       "weight": 400
     }
@@ -36,15 +1323,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -60,11 +1347,11 @@
   "schema": 1,
   "slug": "noto-sans-myanmar-ui",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.09"
+  "version": "2.000"
 }

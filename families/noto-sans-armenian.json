@@ -2,77 +2,1336 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "copyright": "Copyright 2015-2019 Google LLC. All Rights Reserved.",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Armenian",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,531-556,559-55f,561-587,589-58a,58f,fb13-fb17,feff",
-      "copyright": "Copyright 2014 Google Inc. All Rights Reserved.",
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
       "fstype": 0,
-      "path": "Noto/Noto Sans Armenian 2/TTF/NotoSansArmenian-Bold.ttf",
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-Black.otf",
+      "postscript": [
+        "NotoSansArmenian-Black"
+      ],
+      "sha256": "fea9ebf6a77a170e8e14fe84e8a772de02a5d2ea96cc98138e1667e07a80a678",
+      "size": 15388,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-Bold.otf",
       "postscript": [
         "NotoSansArmenian-Bold"
       ],
-      "sha256": "cfdbc8100eaa88e03fc62be239e7e41a8a42ce29c3988e31e4fad61816941554",
-      "size": 25396,
+      "sha256": "b2a812a41eaeda45766e8f58f47ba3b4ed07bfbdf8547592b7be868ca8c5376d",
+      "size": 15256,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "0,d,20,a0,531-556,559-55f,561-587,589-58a,58f,fb13-fb17,feff",
-      "copyright": "Copyright 2014 Google Inc. All Rights Reserved.",
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
       "fstype": 0,
-      "path": "Noto/Noto Sans Armenian 2/TTF/NotoSansArmenian-Regular.ttf",
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-Condensed.otf",
       "postscript": [
-        "NotoSansArmenian"
+        "NotoSansArmenian-Condensed"
       ],
-      "sha256": "23c329e94bcbd7ba3d31cb680568f15327bf4f1ae3ab36eea0d4f9ddf692bf63",
-      "size": 24724,
+      "sha256": "4436de516f7f097ecac32ad799e542d4d44b8a6f1a98a3a424fd092d813ce25a",
+      "size": 15448,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-CondensedBlack.otf",
+      "postscript": [
+        "NotoSansArmenian-CondensedBlack"
+      ],
+      "sha256": "270bcc7e2c810947958ad678c9c15067df01e5e935bf4a62e855c34c425245db",
+      "size": 15640,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-CondensedBold.otf",
+      "postscript": [
+        "NotoSansArmenian-CondensedBold"
+      ],
+      "sha256": "99e887206f9a51a657a2c5aed29bd3ec8fbec6b88d98859a9a8d8d2897dd26ed",
+      "size": 15548,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-CondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansArmenian-CondensedExtraBold"
+      ],
+      "sha256": "4203ff306fb2785578144078d545c73ce8cfdce118c02e86e8f5495dfef77e5a",
+      "size": 15612,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-CondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansArmenian-CondensedExtraLight"
+      ],
+      "sha256": "5f21bdb0de3aa2f8bb2e3ed75c12b4c9025bf6249e26515d119cbefbde0488e1",
+      "size": 15820,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-CondensedLight.otf",
+      "postscript": [
+        "NotoSansArmenian-CondensedLight"
+      ],
+      "sha256": "ed117793c4188f5355ffd8e10e2a26b41d11b696a960a9a454873faf3262c2f4",
+      "size": 15812,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-CondensedMedium.otf",
+      "postscript": [
+        "NotoSansArmenian-CondensedMedium"
+      ],
+      "sha256": "381edbdf0774472221bf0ab2f65edc9aa58f610b7e581c16d35a5ddeace458c6",
+      "size": 15656,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-CondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansArmenian-CondensedSemiBold"
+      ],
+      "sha256": "e96eb422b38ec0c685925bfa139b93b0fd544281c7c0df687e633b692b0e1317",
+      "size": 15584,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-CondensedThin.otf",
+      "postscript": [
+        "NotoSansArmenian-CondensedThin"
+      ],
+      "sha256": "567aeb3cdea37d8002649402406fed9a473e28252a80a0238b095045f4f38cc6",
+      "size": 15564,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-ExtraBold.otf",
+      "postscript": [
+        "NotoSansArmenian-ExtraBold"
+      ],
+      "sha256": "a108db0653520f6e35d8db2dbc9b4cb9b8e14189cfef92c5ff1308c2e44cb472",
+      "size": 15600,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-ExtraCondensed.otf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensed"
+      ],
+      "sha256": "bab326c5c07f7050518b824ab90b4b2bb9413b303cee87da963b6c1f8a405ed4",
+      "size": 14456,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedBlack.otf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedBlack"
+      ],
+      "sha256": "a2e389c6bfd1f94c373e907d27dea8a6f17b1978abb784aa8184a7de4bb87e63",
+      "size": 14552,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedBold.otf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedBold"
+      ],
+      "sha256": "56a0f8a7415665689ea54ea7860716a2f0e55d3e9851cb958955a75bf416e7dd",
+      "size": 14624,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedExtraBold"
+      ],
+      "sha256": "f476a81e96ecfd3fa9b3c714b1f15135d5140d103091ba51840de1513afa18ef",
+      "size": 15044,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedExtraLight"
+      ],
+      "sha256": "9064adaea126d7e8c2d0282e87e4936a527b9485e80735c05361f5d72369648f",
+      "size": 14940,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedLight.otf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedLight"
+      ],
+      "sha256": "030783a2e29ea818c394d6b83d36d43a0e9910d5cb4f143f9080b364d3a44f57",
+      "size": 14880,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedMedium.otf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedMedium"
+      ],
+      "sha256": "014d597922153e6aca023ef85b3bc4963c36a4f6c9c3bfab8c653cb534e32ad8",
+      "size": 14964,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedSemiBold"
+      ],
+      "sha256": "699bd6c6d2d0dc67889f1fccbf920ebf4bcc6851e0df3bb2e486059e862e6baa",
+      "size": 15012,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedThin.otf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedThin"
+      ],
+      "sha256": "a00465b8b04238a8ccd94f431f5b4ceb204a54e85781f51a453a568743ec221a",
+      "size": 14220,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-ExtraLight.otf",
+      "postscript": [
+        "NotoSansArmenian-ExtraLight"
+      ],
+      "sha256": "5a821ba86f5e9b2f75ccf0ee1c9cd2cbaf2128931d7392d3065067ae7c01ad8c",
+      "size": 15828,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-Light.otf",
+      "postscript": [
+        "NotoSansArmenian-Light"
+      ],
+      "sha256": "c0ab4efdbc019907e4fe0e105f1b59ba35d9bd27bb0a9fdc92d8cce5ccd3b9be",
+      "size": 15632,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-Medium.otf",
+      "postscript": [
+        "NotoSansArmenian-Medium"
+      ],
+      "sha256": "483853350ca3d216e4f15e83da053f5b5c76f8f2b25bdbce9b7ce7ffb49e1661",
+      "size": 15396,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-Regular.otf",
+      "postscript": [
+        "NotoSansArmenian-Regular"
+      ],
+      "sha256": "172f1ec2f256359e9eacbb0e66f480a40c4fe3a40bd890c22f92f3fb64e5fc8b",
+      "size": 15176,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20,a0,531-556,559-55f,561-587,589-58a,58f,fb13-fb17,feff",
-      "fstype": 8,
-      "path": "Noto/Noto Sans Armenian/TTF/NotoSansArmenian-Bold.ttf",
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-SemiBold.otf",
+      "postscript": [
+        "NotoSansArmenian-SemiBold"
+      ],
+      "sha256": "0f96258144078733af694bb29c173ac29c676efd7ba6aa242975aaba497ffc4d",
+      "size": 15480,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-SemiCondensed.otf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensed"
+      ],
+      "sha256": "235da4e71ffdf840e969d1e0bcd4b1e0d0938f7aed6324422bfdbf5557f9fae9",
+      "size": 15512,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-SemiCondensedBlack.otf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedBlack"
+      ],
+      "sha256": "96252319998b3486234d22758c123aefb21cab159863f76f8a9c5dd3482127bc",
+      "size": 15800,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-SemiCondensedBold.otf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedBold"
+      ],
+      "sha256": "aa21bef0c0cf0fb2cf44f67e243a47d50487f3c60bfbd59cef6765d104931c4d",
+      "size": 15728,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-SemiCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedExtraBold"
+      ],
+      "sha256": "022ee140b9e2a26244201f661fa3ccf7d03ad07c632da72f088d29cbdab235ce",
+      "size": 15720,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-SemiCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedExtraLight"
+      ],
+      "sha256": "5dbeb03183a20dcbd2827d72c8b7997f9c3f74a6b0934e5f34bdca1af81d0673",
+      "size": 15892,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-SemiCondensedLight.otf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedLight"
+      ],
+      "sha256": "e8a5c00942c1801dc0287ce94d0aebecb1335eb405717cef66681499fbfbf86d",
+      "size": 15972,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-SemiCondensedMedium.otf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedMedium"
+      ],
+      "sha256": "94e721df28c5b3486c889dba7881cbc5fb6852a1896d25e8341dbe79f9851421",
+      "size": 15636,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-SemiCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedSemiBold"
+      ],
+      "sha256": "de8749d58dc3e6e0592adcedb6a18cf58dbf4e6d1d0c6bb8d28481eddbdb11bc",
+      "size": 15676,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-SemiCondensedThin.otf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedThin"
+      ],
+      "sha256": "5252a3fbf44d2539233a230b3eab9d57ab863c4e2b0f95db04abc5875a88d2f1",
+      "size": 15700,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/otf/NotoSansArmenian/NotoSansArmenian-Thin.otf",
+      "postscript": [
+        "NotoSansArmenian-Thin"
+      ],
+      "sha256": "7fd85c5fd5544e434a111b0a805fb1ecf2526d3389c15eec001b7537e1065ca6",
+      "size": 15280,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "unhinted/Armenian/slim-variable-ttf/NotoSansArmenian-VF.ttf",
+      "postscript": [
+        "NotoSansArmenian-Regular"
+      ],
+      "sha256": "a8d87f00a25efca093614c24a0e4d4ab854f758ad4f7ab0bd5aae52504781661",
+      "size": 33820,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-Black.ttf",
+      "postscript": [
+        "NotoSansArmenian-Black"
+      ],
+      "sha256": "12ae25880239b60ff6151097acd4a45419c270c8c876c78561ef19411b0c12a5",
+      "size": 19104,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-Bold.ttf",
       "postscript": [
         "NotoSansArmenian-Bold"
       ],
-      "sha256": "476c360d850d662a6f501fbfa4382785f067ae157a9458159d19d9a3d4edf35d",
-      "size": 22708,
+      "sha256": "daade34fc124927a6cbf503299207091402f8e6bd8813cb30daa65937f28d90a",
+      "size": 18776,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "0,d,20,a0,531-556,559-55f,561-587,589-58a,58f,fb13-fb17,feff",
-      "fstype": 8,
-      "path": "Noto/Noto Sans Armenian/TTF/NotoSansArmenian-Regular.ttf",
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-Condensed.ttf",
       "postscript": [
-        "NotoSansArmenian"
+        "NotoSansArmenian-Condensed"
       ],
-      "sha256": "2af4a762ab5f2ffe8a932050b848c8e0e058db20bf241d6b4070cfe9f7fb9a50",
-      "size": 22972,
+      "sha256": "6f56fa41a0a9deb30af5861272d33f04f73cd9900503e7daace296337d5506a0",
+      "size": 18732,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSansArmenian-CondensedBlack"
+      ],
+      "sha256": "617a24e433d9e97b4c67c534466c07f0e8bb6696f4e4c69b82d469ea6c4d7d1e",
+      "size": 18752,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-CondensedBold.ttf",
+      "postscript": [
+        "NotoSansArmenian-CondensedBold"
+      ],
+      "sha256": "66efe311ae6799b7ccff490c2cf477a44d893534b4c40498913703131a9b520c",
+      "size": 18712,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-CondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansArmenian-CondensedExtraBold"
+      ],
+      "sha256": "19ef6c79ffc529b1075b20b96d63d903f2aff46e26f6c6b4cbc61b866874928a",
+      "size": 18708,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-CondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansArmenian-CondensedExtraLight"
+      ],
+      "sha256": "8149e515c617f5201b1d8d06b8b3fceb64cf044b4812a3bb2a67160913368dd9",
+      "size": 19332,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-CondensedLight.ttf",
+      "postscript": [
+        "NotoSansArmenian-CondensedLight"
+      ],
+      "sha256": "ff51fd04686c973ef172a91fb34311fa7825b9692ee097088e55014aa2d288ad",
+      "size": 19204,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-CondensedMedium.ttf",
+      "postscript": [
+        "NotoSansArmenian-CondensedMedium"
+      ],
+      "sha256": "97117c00d0da77930a17de5238d1aee9d68501c758d69e6eb30f709bd5a22f6c",
+      "size": 18800,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-CondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansArmenian-CondensedSemiBold"
+      ],
+      "sha256": "0d614db6b3f71787fa40a9aaf310a7f66dc13c252a5313de9c20d3a8180b881b",
+      "size": 18752,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-CondensedThin.ttf",
+      "postscript": [
+        "NotoSansArmenian-CondensedThin"
+      ],
+      "sha256": "60e3800932ec70258da38bfd79e25158c75cc551b79867fd56ab54094a1e3d75",
+      "size": 19228,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansArmenian-ExtraBold"
+      ],
+      "sha256": "c46fb2423dcb8c20d6f6c2197b3074d299e65083da5ec3e51d669f57db3b091a",
+      "size": 19036,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensed"
+      ],
+      "sha256": "ce638f8e34125b0ecc0731c3e9c5ad75a9411c2acde0aaa7a416e0165ebf76e5",
+      "size": 18068,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedBlack"
+      ],
+      "sha256": "24374298b18d6383dc2f89b8da4b875778936e70fb06399ad2f7ce9f5e20bf80",
+      "size": 18060,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedBold"
+      ],
+      "sha256": "77467de990da7a95202d752e694ca3e182e6410bfab879ccf15bb8a8b28ec38f",
+      "size": 18028,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedExtraBold"
+      ],
+      "sha256": "ca838e6a991f013b82d04f6c15745b6a35b43b410631292871a66896a908921d",
+      "size": 18248,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedExtraLight"
+      ],
+      "sha256": "94e6e0262a9df542c869ca2c5fe736fe86152454fda93b1912317716e6c83b82",
+      "size": 18744,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedLight.ttf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedLight"
+      ],
+      "sha256": "65f8c81947f817f201a517d3b0ce4abf019609c067fd394229914095b974c8f5",
+      "size": 18572,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedMedium"
+      ],
+      "sha256": "cc4e3efb03fb0dcc03dda004f9b80192d3d7fd864581d76391a63d962c8ccf5e",
+      "size": 18296,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedSemiBold"
+      ],
+      "sha256": "9c8d784b7f74be06bb4741195ed467c23e26546f184682a1e7567cb3aa36db4f",
+      "size": 18292,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSansArmenian-ExtraCondensedThin"
+      ],
+      "sha256": "3b31beb35544d36715149f289562e609b30071cdafd91b2c08400696d7d1bd6d",
+      "size": 18524,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-ExtraLight.ttf",
+      "postscript": [
+        "NotoSansArmenian-ExtraLight"
+      ],
+      "sha256": "669e84352441af8ace0e6ee06bdae3922ca1d3f5111615a205bfea6aec141b8b",
+      "size": 19492,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-Light.ttf",
+      "postscript": [
+        "NotoSansArmenian-Light"
+      ],
+      "sha256": "d78fdf25f229e66acfde7cddd5b4fe85d60dbdf947eb415dc1e28c04a9c36628",
+      "size": 19256,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-Medium.ttf",
+      "postscript": [
+        "NotoSansArmenian-Medium"
+      ],
+      "sha256": "1feba298aa3f0f7e12a57d4f8a080d274f8ebf4903b77b2b017f7af3527c6495",
+      "size": 18872,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-Regular.ttf",
+      "postscript": [
+        "NotoSansArmenian-Regular"
+      ],
+      "sha256": "cfc41addd2251901d58ce4c7c6d183108871347f205c3d48b6d60ed1068aace6",
+      "size": 18796,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-SemiBold.ttf",
+      "postscript": [
+        "NotoSansArmenian-SemiBold"
+      ],
+      "sha256": "1c8417f2ce3d57941c9016a0b4d0c7b07bc66a59060f4eadbcb60911c85e25ff",
+      "size": 18896,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensed"
+      ],
+      "sha256": "705ab7e5cbf442a5b6f3cf93a924b14cf929cca70b961fb3fc4c46d7b4551e93",
+      "size": 18812,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-SemiCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedBlack"
+      ],
+      "sha256": "ca5ff1444bca1e39f998c7f545350e6fc4f2d713fa5ddadade32b9e4041e7754",
+      "size": 18992,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-SemiCondensedBold.ttf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedBold"
+      ],
+      "sha256": "b2387d177432c575d8af5b8c28c4df22aacfe958f24a7e744f5134d12a602f4d",
+      "size": 18756,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-SemiCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedExtraBold"
+      ],
+      "sha256": "0c5278ce535caf86c892c0260bfe3534cf582f19bc7f88750e965743d29cf7c1",
+      "size": 18824,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-SemiCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedExtraLight"
+      ],
+      "sha256": "ddc5ce6416f7bc6d41c83066ad50238a8e09ba034f03d6e1b1ea2af3cbaa7d57",
+      "size": 19412,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-SemiCondensedLight.ttf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedLight"
+      ],
+      "sha256": "93542a091387681449e61097d5c91d7d40d0215a9bc24b401704d15bbc52d28c",
+      "size": 19264,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-SemiCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedMedium"
+      ],
+      "sha256": "2814498cdb313689c6931d46ea783c4cd1dee5fbae5913ddf439670b9d5d733c",
+      "size": 18904,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-SemiCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedSemiBold"
+      ],
+      "sha256": "fafc1bee9ac3fffe48a1df1f20fd82463dfad207e13b0b77bbbb272e3ebbb37e",
+      "size": 18868,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-SemiCondensedThin.ttf",
+      "postscript": [
+        "NotoSansArmenian-SemiCondensedThin"
+      ],
+      "sha256": "46d4a42e208b0bf6c8524b63f3a527f4260a24a3f1d19be64e32787468659ceb",
+      "size": 19284,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "path": "unhinted/Armenian/ttf/NotoSansArmenian/NotoSansArmenian-Thin.ttf",
+      "postscript": [
+        "NotoSansArmenian-Thin"
+      ],
+      "sha256": "4757996a3fe9bb5086752827c53f0cbc4d668a3bb2b2ff3eed6d5851888c2e70",
+      "size": 19416,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 62.5,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "0,d,20,2d,a0,308,531-556,559-58a,58d-58f,2010,25cc,fb13-fb17",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 100
+          },
+          "name": "SemiCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 200
+          },
+          "name": "SemiCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 300
+          },
+          "name": "SemiCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 400
+          },
+          "name": "SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 500
+          },
+          "name": "SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 600
+          },
+          "name": "SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 700
+          },
+          "name": "SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 800
+          },
+          "name": "SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 900
+          },
+          "name": "SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 100
+          },
+          "name": "ExtraCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 200
+          },
+          "name": "ExtraCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 300
+          },
+          "name": "ExtraCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 400
+          },
+          "name": "ExtraCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 500
+          },
+          "name": "ExtraCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 600
+          },
+          "name": "ExtraCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 700
+          },
+          "name": "ExtraCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 800
+          },
+          "name": "ExtraCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 900
+          },
+          "name": "ExtraCondensed Black"
+        }
+      ],
+      "path": "unhinted/Armenian/variable-ttf/NotoSansArmenian-VF.ttf",
+      "postscript": [
+        "NotoSansArmenian-Regular"
+      ],
+      "sha256": "6016ae9307a075315b40e7c881313bfe1a4470c2af5b58e5f63673ff507b83a6",
+      "size": 94440,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Armn",
@@ -81,21 +1340,18 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "fsType differs across the family: {0, 8}",
-    "reasons": [
-      "fstype"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "noto-sans-armenian",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.01"
+  "version": "2.005"
 }

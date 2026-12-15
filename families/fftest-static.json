@@ -1,0 +1,83 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "FFTest Static",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,31,61-63",
+      "fstype": 4,
+      "path": "test/fonts/FFTest-Misaligned.otf",
+      "postscript": [
+        "FFTestStatic-BoldItalic"
+      ],
+      "sha256": "092cedd5caa6503a9808ae9caf049429199fc1334209ccb4152ca213bc07b9ca",
+      "size": 967,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,31,61-63",
+      "fstype": 4,
+      "path": "test/fonts/FFTest-Static.otf",
+      "postscript": [
+        "FFTestStatic-BoldItalic"
+      ],
+      "sha256": "bd8c1e17fc30742eb8800e68f1939f07f1f2d04a0f1b17b0214112c095c2fc03",
+      "size": 964,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,31,61-63",
+      "fstype": 4,
+      "path": "test/fonts/FFTest-ZeroWin.otf",
+      "postscript": [
+        "FFTestStatic-BoldItalic"
+      ],
+      "sha256": "bf4ce60b1a5a5ab77133531b2c13f498229e286a54b2dd244c1e526529c9a3fb",
+      "size": 964,
+      "style": "italic",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.md",
+      "sha256": "8f812fb9939a95fc9cbba7313af4e1ec706b4356df2af325526ff4709b9ae5c3",
+      "size": 1087
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "test/fonts/FFTest-Misaligned.otf: fsType 4; test/fonts/FFTest-Static.otf: fsType 4; test/fonts/FFTest-ZeroWin.otf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "fftest-static",
+  "upstream": {
+    "allowlist": "mutsuntsai-fontfreeze",
+    "commit": "44778f5b9bd7d8afba7a2adc78346555d398453e",
+    "kind": "git",
+    "tag": "2.0.1",
+    "url": "https://github.com/MuTsunTsai/fontfreeze"
+  },
+  "version": "2.000"
+}

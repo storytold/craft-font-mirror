@@ -2,33 +2,480 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Jelle Bosma - Monotype Design Team",
   "family": "Noto Sans Bengali",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,981-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,feff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
       "fstype": 0,
-      "path": "Noto/Noto Sans Bengali/TTF/NotoSansBengali-Bold.ttf",
+      "path": "unhinted/Bengali/otf/NotoSansBengali/NotoSansBengali-Black.otf",
+      "postscript": [
+        "NotoSansBengali-Black"
+      ],
+      "sha256": "a16a72a4817fcdbe1853c452ca604709105e72a54b0cd222439580e07ca796e9",
+      "size": 81196,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/otf/NotoSansBengali/NotoSansBengali-Bold.otf",
       "postscript": [
         "NotoSansBengali-Bold"
       ],
-      "sha256": "2d678b240f85d27f1ea9ef9a35bdaa73b766f92da270ec35e0968615a6883c3f",
-      "size": 182596,
+      "sha256": "052bebccfe3f6dd25182ceb97df00aa2b9be548ec66da9915090114ff35c18fa",
+      "size": 81828,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,981-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,feff",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
       "fstype": 0,
-      "path": "Noto/Noto Sans Bengali/TTF/NotoSansBengali-Regular.ttf",
+      "path": "unhinted/Bengali/otf/NotoSansBengali/NotoSansBengali-Condensed.otf",
       "postscript": [
-        "NotoSansBengali"
+        "NotoSansBengali-Condensed"
       ],
-      "sha256": "651a2e4f386a9002cc3306a150cadf4be391d2e6563cd369c32fe6bcfc0757cc",
-      "size": 176072,
+      "sha256": "8df20a242c3bb6a555ec37dec9cb7ad85e9493b1b5a0e5c831c5456b31f26b20",
+      "size": 85000,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/otf/NotoSansBengali/NotoSansBengali-ExtraBold.otf",
+      "postscript": [
+        "NotoSansBengali-ExtraBold"
+      ],
+      "sha256": "603bb8019aca8180082494fe4085abc72983aa23714ad8573ed349d8a8abba77",
+      "size": 89980,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/otf/NotoSansBengali/NotoSansBengali-ExtraCondensed.otf",
+      "postscript": [
+        "NotoSansBengali-ExtraCondensed"
+      ],
+      "sha256": "97dd79242fd8cf8ae5d4d56d03a622b31a39561710f314122ae177730691f69b",
+      "size": 74252,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/otf/NotoSansBengali/NotoSansBengali-ExtraLight.otf",
+      "postscript": [
+        "NotoSansBengali-ExtraLight"
+      ],
+      "sha256": "33f0582b8fa664af32b226a8f89ae1f7d2f5ccf1690ed3acf5a3205d074236f5",
+      "size": 85388,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/otf/NotoSansBengali/NotoSansBengali-Light.otf",
+      "postscript": [
+        "NotoSansBengali-Light"
+      ],
+      "sha256": "4d2090e3d1a5d40920df44f908c606533a9635c713b94863212b1e90fe1e5fa5",
+      "size": 83860,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/otf/NotoSansBengali/NotoSansBengali-Medium.otf",
+      "postscript": [
+        "NotoSansBengali-Medium"
+      ],
+      "sha256": "4471f5435104e62f0798ab65c9413a721c6f34066eee620eb5ae80f371f0b26f",
+      "size": 88632,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/otf/NotoSansBengali/NotoSansBengali-Regular.otf",
+      "postscript": [
+        "NotoSansBengali-Regular"
+      ],
+      "sha256": "3d22537a8076321c7f5cb3d55ce5d78a3fc0b55cf13fe149d856b6522b36080c",
+      "size": 79780,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/otf/NotoSansBengali/NotoSansBengali-SemiBold.otf",
+      "postscript": [
+        "NotoSansBengali-SemiBold"
+      ],
+      "sha256": "902dc28af22973c0203c6314f472bca0586d7669e1995a9b4c6e61fa75d50ce5",
+      "size": 88836,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/otf/NotoSansBengali/NotoSansBengali-SemiCondensed.otf",
+      "postscript": [
+        "NotoSansBengali-SemiCondensed"
+      ],
+      "sha256": "1ca1883e09e532b22b69cc83c92703d98b398640b7fb3f59f183ac65f1c17760",
+      "size": 86356,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/otf/NotoSansBengali/NotoSansBengali-Thin.otf",
+      "postscript": [
+        "NotoSansBengali-Thin"
+      ],
+      "sha256": "40dccba0b51f4fb1486f604943aad086337cdd99655b1e422e27d4ec2f643170",
+      "size": 73972,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a8f1",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "unhinted/Bengali/slim-variable-ttf/NotoSansBengali-VF.ttf",
+      "postscript": [
+        "NotoSansBengali-Regular"
+      ],
+      "sha256": "5c03d8f65100e68ac171d3a028dc436a7d40f71f8473e44f6e03495466e5cd01",
+      "size": 235436,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/ttf/NotoSansBengali/NotoSansBengali-Black.ttf",
+      "postscript": [
+        "NotoSansBengali-Black"
+      ],
+      "sha256": "9672a4921f1a72f0187a255788625f08f526501b892395eca3e6b08c6458e3e7",
+      "size": 121908,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/ttf/NotoSansBengali/NotoSansBengali-Bold.ttf",
+      "postscript": [
+        "NotoSansBengali-Bold"
+      ],
+      "sha256": "557c27fed3a41c08160d94595b6c85a96d4e94b0db21d52b650020a15c93ad5e",
+      "size": 123304,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/ttf/NotoSansBengali/NotoSansBengali-Condensed.ttf",
+      "postscript": [
+        "NotoSansBengali-Condensed"
+      ],
+      "sha256": "6270ff03e3b1a5a95ac4ec1a9037b1d3fa4afd0d9c3ae6e886ed4acf5c878441",
+      "size": 123372,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/ttf/NotoSansBengali/NotoSansBengali-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansBengali-ExtraBold"
+      ],
+      "sha256": "a76ac5d84a0e241c6dfad121548b25744f850ebf097fbd2b80bca9726b6809ec",
+      "size": 121888,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/ttf/NotoSansBengali/NotoSansBengali-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansBengali-ExtraCondensed"
+      ],
+      "sha256": "750cdeefd9e172d7829135ab82fbbbe46bdd792f853fc4e1888d99c68cf472f3",
+      "size": 122968,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/ttf/NotoSansBengali/NotoSansBengali-ExtraLight.ttf",
+      "postscript": [
+        "NotoSansBengali-ExtraLight"
+      ],
+      "sha256": "e7d48bb153d2c8e0adc69ac6d0955a0fc7d3b2ecf5d94cb0c686e4996de3e3b3",
+      "size": 126552,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/ttf/NotoSansBengali/NotoSansBengali-Light.ttf",
+      "postscript": [
+        "NotoSansBengali-Light"
+      ],
+      "sha256": "8e4f784c2acf2a9e38629a8d05c8af69d3040f0fc5a7e9ab68d7dc372c1261d4",
+      "size": 125552,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/ttf/NotoSansBengali/NotoSansBengali-Medium.ttf",
+      "postscript": [
+        "NotoSansBengali-Medium"
+      ],
+      "sha256": "59d397d19900dac2de55217a64aff1e1e335f44116a28e9ac8793f9129184c37",
+      "size": 124336,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/ttf/NotoSansBengali/NotoSansBengali-Regular.ttf",
+      "postscript": [
+        "NotoSansBengali-Regular"
+      ],
+      "sha256": "2a0898d95b09e990d7fd9f2ea188e0f2f6bd4c6e81b21e7736894dcab1dd10ca",
+      "size": 125436,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/ttf/NotoSansBengali/NotoSansBengali-SemiBold.ttf",
+      "postscript": [
+        "NotoSansBengali-SemiBold"
+      ],
+      "sha256": "7812bb6aa88521f53cafe0a6d7b13b59d0d219b63104a2b916279ba3eef96c85",
+      "size": 123436,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/ttf/NotoSansBengali/NotoSansBengali-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSansBengali-SemiCondensed"
+      ],
+      "sha256": "ae2cc88db311cb4f616c16b9c4b606927a5067a0d698ff4b4b4cf4d114d30374",
+      "size": 124504,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "fstype": 0,
+      "path": "unhinted/Bengali/ttf/NotoSansBengali/NotoSansBengali-Thin.ttf",
+      "postscript": [
+        "NotoSansBengali-Thin"
+      ],
+      "sha256": "ae1efe72e55afc28a8f5be316f6723057deafa39890bfd55a945336556ff5ebd",
+      "size": 127356,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 62.5,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,2bc,951-952,964-965,980-983,985-98c,98f-990,993-9a8,9aa-9b0,9b2,9b6-9b9,9bc-9c4,9c7-9c8,9cb-9ce,9d7,9dc-9dd,9df-9e3,9e6-9fb,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a8f1",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 400
+          },
+          "name": "SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 400
+          },
+          "name": "ExtraCondensed"
+        }
+      ],
+      "path": "unhinted/Bengali/variable-ttf/NotoSansBengali-VF.ttf",
+      "postscript": [
+        "NotoSansBengali-Regular"
+      ],
+      "sha256": "c7e7db4576bfa9cf2afb64df2e88ce48ef55999b8a1f59e8de65af2c9e9260a5",
+      "size": 515632,
       "style": "normal",
       "weight": 400
     }
@@ -36,15 +483,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Beng",
@@ -60,11 +507,11 @@
   "schema": 1,
   "slug": "noto-sans-bengali",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.02"
+  "version": "2.000"
 }

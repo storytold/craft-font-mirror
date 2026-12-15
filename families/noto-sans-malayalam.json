@@ -3,19 +3,19 @@
     "SANS_SERIF"
   ],
   "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Malayalam",
   "files": [
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,964-965,d02-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4e,d57,d60-d63,d66-d75,d79-d7f,200b-200d,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,feff",
       "fstype": 0,
-      "path": "Noto/Noto Sans Malayalam/TTF/NotoSansMalayalam-Bold.ttf",
+      "path": "unhinted/Malayalam/font-v1x-ttf/NotoSansMalayalam-Bold.ttf",
       "postscript": [
         "NotoSansMalayalam-Bold"
       ],
-      "sha256": "6b13448427590201fa36a48fe10e2529f955b014271342fd5d35120c8a9c1026",
-      "size": 93888,
+      "sha256": "3eb54e4b1da1cf0468818038582710233363332bc21bf415a65b8af644a626b0",
+      "size": 61004,
       "style": "normal",
       "weight": 700
     },
@@ -23,12 +23,1399 @@
       "axes": [],
       "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,964-965,d02-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4e,d57,d60-d63,d66-d75,d79-d7f,200b-200d,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,feff",
       "fstype": 0,
-      "path": "Noto/Noto Sans Malayalam/TTF/NotoSansMalayalam-Regular.ttf",
+      "path": "unhinted/Malayalam/font-v1x-ttf/NotoSansMalayalam-Regular.ttf",
       "postscript": [
         "NotoSansMalayalam"
       ],
-      "sha256": "8ee355d517cc8713ea1440ca71463d91f6817533aadad7467f568a492bbcf51a",
-      "size": 92064,
+      "sha256": "8efbc6dcc49345df429cf25af568d9a27e0ea165a4d663a92f83506dffde0a35",
+      "size": 61200,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-Black.otf",
+      "postscript": [
+        "NotoSansMalayalam-Black"
+      ],
+      "sha256": "85d1abb47c79df0d411423af5bf1d92a8e8db60440cb0e475eef798977be6a1a",
+      "size": 46848,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-Bold.otf",
+      "postscript": [
+        "NotoSansMalayalam-Bold"
+      ],
+      "sha256": "c26fea9b2fda3b07adb556f968f1116b39683084c68192aac8f52e33a95a08ac",
+      "size": 47752,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-Condensed.otf",
+      "postscript": [
+        "NotoSansMalayalam-Condensed"
+      ],
+      "sha256": "07ccf4286b6fd9b91e7b39f9f06cc71bcd75f48d552a10585426658591ca9ca1",
+      "size": 52472,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-CondensedBlack.otf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedBlack"
+      ],
+      "sha256": "4b6d5bd31391e1a4b5f10499723f94bcc08f9dfed17f2422170efb7665dc1ac5",
+      "size": 52948,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-CondensedBold.otf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedBold"
+      ],
+      "sha256": "a15e12cd749fa68a775bcc5d8053b46bf4d682a4f60012d3d06d307204d4a908",
+      "size": 54452,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-CondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedExtraBold"
+      ],
+      "sha256": "779d06532697a5de3ebc62a2da7df18fba7644b13212be12f037b0a259e718c9",
+      "size": 54720,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-CondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedExtraLight"
+      ],
+      "sha256": "f808e00b9c247ff6f9cec5eafdf98bdf744766a8f82c5cca31c1abdced9f8dc2",
+      "size": 53276,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-CondensedLight.otf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedLight"
+      ],
+      "sha256": "a22102407db981f7db45e1cb05137bbbb74bc5078fd68b4720b12a3f0501bd0e",
+      "size": 53160,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-CondensedMedium.otf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedMedium"
+      ],
+      "sha256": "7fbd267b59b7d83d0cd1ee8785295c63e4dc2fd1d2926c301b5c3b7273f98b8b",
+      "size": 53944,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-CondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedSemiBold"
+      ],
+      "sha256": "9eafa8ce82a3ff255bd518f57393f8275f1a97a8215bffe03a6e18007eb84162",
+      "size": 53832,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-CondensedThin.otf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedThin"
+      ],
+      "sha256": "cfd48262a0501134ba793f6df05edc336dc815dd4a15872adff46448724da695",
+      "size": 51972,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-ExtraBold.otf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraBold"
+      ],
+      "sha256": "4a4ee35a30b859982aa33b82a3dbfeb1a1d28ac58df6319bc1e6342afe665b93",
+      "size": 53244,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensed.otf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensed"
+      ],
+      "sha256": "b83d08b1e0e58da9e4d1c39038242a6b732f3816516501695ac5d0add4adbb5c",
+      "size": 46668,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedBlack.otf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedBlack"
+      ],
+      "sha256": "2207b035e6931068e2c8dea46a69c0819e1c7ae8b8e2f4471a1c91dc7df5f659",
+      "size": 47132,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedBold.otf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedBold"
+      ],
+      "sha256": "0c634aeefb675f0944faa79fc13802aa2f83be1820cb6d414ed70d171666fb71",
+      "size": 54960,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedExtraBold"
+      ],
+      "sha256": "bd925e5691f03d5a7a35542434304700e2a7692333caf2310aafe78432a51715",
+      "size": 54484,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedExtraLight"
+      ],
+      "sha256": "9d4f9c501600c47dab57cd0d536336ba1b625bc1d36700b327022264b7debe00",
+      "size": 51768,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedLight.otf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedLight"
+      ],
+      "sha256": "610192fd7f8164aca28a73ea5611cc3fd0319e885fd35cf7eaa92ad72e1424c3",
+      "size": 50508,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedMedium.otf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedMedium"
+      ],
+      "sha256": "c61bf780ce9b3a885c477d2fa69d5ce6ee02378189aec92a7629d9bd934010c5",
+      "size": 53924,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedSemiBold"
+      ],
+      "sha256": "89eca748e2e8d9057f869bbb18bd01391713db3e373238c612ed720c41d3d5ff",
+      "size": 55012,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedThin.otf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedThin"
+      ],
+      "sha256": "c5512e2cc2f714aa262ea90648fccc5aa7fa70e30c9e6f81369aa9e9a1a6a118",
+      "size": 45820,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-ExtraLight.otf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraLight"
+      ],
+      "sha256": "43468e8fc6fe5e05b36dc1270550d632adc68420855c10fde05cab523bd4967f",
+      "size": 53064,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-Light.otf",
+      "postscript": [
+        "NotoSansMalayalam-Light"
+      ],
+      "sha256": "da766d193f273526719665b76f01de7ff34f2c8087b3e4c7b888f08a9d6fb63b",
+      "size": 51280,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-Medium.otf",
+      "postscript": [
+        "NotoSansMalayalam-Medium"
+      ],
+      "sha256": "eab578db1e073702064e6b374bf09624880aa39688db6a1bded6cc898c026fa3",
+      "size": 53320,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-Regular.otf",
+      "postscript": [
+        "NotoSansMalayalam-Regular"
+      ],
+      "sha256": "c306c9dd9dc122e943512c1be6626ccc471c83662667c593f9d5f424a6f926da",
+      "size": 47816,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-SemiBold.otf",
+      "postscript": [
+        "NotoSansMalayalam-SemiBold"
+      ],
+      "sha256": "da56292971bbb8dee47ca48032f9eaf322659d42684fe533ee18d8b3b7b1e840",
+      "size": 53376,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensed.otf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensed"
+      ],
+      "sha256": "1512bfc4786768892dbc82dbc1a75b9eeaebf103c4063b0c8eac3bdedc763468",
+      "size": 52796,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedBlack.otf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedBlack"
+      ],
+      "sha256": "8a155310b26e3508c535f858a2e5c77437004a480373744ff656c16c4a639457",
+      "size": 53128,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedBold.otf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedBold"
+      ],
+      "sha256": "a42a00277f650b077f54a778228fe5fb715f9241a216aca8153bb39da6766ac8",
+      "size": 54664,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedExtraBold.otf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedExtraBold"
+      ],
+      "sha256": "db9f43bd29448caf382c99cdf26cfe8d63d69863e51d4bb888d4474803a2ddf5",
+      "size": 54788,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedExtraLight.otf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedExtraLight"
+      ],
+      "sha256": "c1f6ca81e5d941cbdddeca102c730d2bdf344d7c0136d4a356dface7b8c213fb",
+      "size": 52792,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedLight.otf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedLight"
+      ],
+      "sha256": "168c61f1cbdb4158d4b9d6486c2c841cf836182004f77a0c8894efa9fd9b7c20",
+      "size": 53284,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedMedium.otf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedMedium"
+      ],
+      "sha256": "71bfbc6b737012d5f792caa2de25efcc688b05bb984cf2caaa65cc9ea77ca639",
+      "size": 54360,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedSemiBold.otf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedSemiBold"
+      ],
+      "sha256": "bec1f0058dd20e80ccb4149f54382c7a8d1d06abe39c8a1f6dab33114d4f1c54",
+      "size": 54656,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedThin.otf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedThin"
+      ],
+      "sha256": "3010ea9dd725705e7bf15ff2f1586b392a154c738769a2e4706d07601cedc0a9",
+      "size": 51804,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/otf/NotoSansMalayalam/NotoSansMalayalam-Thin.otf",
+      "postscript": [
+        "NotoSansMalayalam-Thin"
+      ],
+      "sha256": "4825e222acb522e2f3ca0e4760edea31708a8b2d4e340f2b5c660dbdb988f5fa",
+      "size": 45780,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "unhinted/Malayalam/slim-variable-ttf/NotoSansMalayalam-VF.ttf",
+      "postscript": [
+        "NotoSansMalayalam-Regular"
+      ],
+      "sha256": "e8327dc012838eca80df7f9d9e18b9a65dc1054750966b6f8f83a975c60b4fbe",
+      "size": 135356,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-Black.ttf",
+      "postscript": [
+        "NotoSansMalayalam-Black"
+      ],
+      "sha256": "3508d27924b24dac3439db54358c64365b3dcb942b035fb7bc26b98fc10276e4",
+      "size": 71920,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-Bold.ttf",
+      "postscript": [
+        "NotoSansMalayalam-Bold"
+      ],
+      "sha256": "4260a469e76c5ce05af186b5d32ba53fb48d20dfe719c6ee49edba4f4822e613",
+      "size": 72232,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-Condensed.ttf",
+      "postscript": [
+        "NotoSansMalayalam-Condensed"
+      ],
+      "sha256": "15d43c99e7e7601601057050fdc61e2870ec61a7d16a9e8865e0a4bb8227d8d3",
+      "size": 72124,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedBlack"
+      ],
+      "sha256": "3f3d7890f772ffa125dc7fd2c0807f98427ebe412a771066432420ee3398dd5c",
+      "size": 70936,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-CondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedBold"
+      ],
+      "sha256": "2e1ccc5d952b04810a6704cf5931924503647630d432de07bf91f4a461a1aafd",
+      "size": 72256,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-CondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedExtraBold"
+      ],
+      "sha256": "a10e6b598b60bc1e68c7dcd4ace8a756a6e4396201b78a836f6cf583c080c772",
+      "size": 71088,
+      "style": "normal",
+      "weight": 800,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-CondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedExtraLight"
+      ],
+      "sha256": "6726c25e677176aca2f69a43c63d5a6f58538fe59386a2019f21352e76da4269",
+      "size": 73608,
+      "style": "normal",
+      "weight": 200,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-CondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedLight"
+      ],
+      "sha256": "2b3a305624eae1439b28c2c7ad2dcb2e9e5ea90d69479b292e6dcfd002488c5b",
+      "size": 72468,
+      "style": "normal",
+      "weight": 300,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-CondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedMedium"
+      ],
+      "sha256": "f1cb8d7c750170342ecc887b51d6d19ce59e6233c659cd5c8023c9afb7f7b201",
+      "size": 71752,
+      "style": "normal",
+      "weight": 500,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-CondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedSemiBold"
+      ],
+      "sha256": "aafca860c34765a20456f0edd7618cce7505a99713b591b48032ae9a30c829ed",
+      "size": 71784,
+      "style": "normal",
+      "weight": 600,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-CondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalam-CondensedThin"
+      ],
+      "sha256": "d280aa95ddd62a1b238668f8562c5d70c724c44ec7a35f91dc18dd9db2fbe1f9",
+      "size": 74228,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-ExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraBold"
+      ],
+      "sha256": "8697aaa19645d33fa0caf3c560343bc7ac24646b3cad8c3e979d09ae1b670289",
+      "size": 71628,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensed"
+      ],
+      "sha256": "2c61c2119c0caac866ce71618cee85ebc9a505263ed4614059f8cb9d4952a339",
+      "size": 72020,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedBlack"
+      ],
+      "sha256": "db010afd6bed2f02ab2ad70666e05ae5c97dafb37e5494f5c5965f821f4fc807",
+      "size": 70912,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedBold"
+      ],
+      "sha256": "3f2b3983d72324b6f48ab988cd24a41e822428fbc7b666cf267b99edd43043de",
+      "size": 72288,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedExtraBold"
+      ],
+      "sha256": "3e574361c04192aa252a89764a07706716f8df18b1adf644f07f17b49f45fcfb",
+      "size": 71344,
+      "style": "normal",
+      "weight": 800,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedExtraLight"
+      ],
+      "sha256": "420b4a68c4dab64946e09fc2e211ba1a0e818ebe7f8a78750d00fb83ff96d363",
+      "size": 73532,
+      "style": "normal",
+      "weight": 200,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedLight"
+      ],
+      "sha256": "824224065fa56f633966ea79a83604c8752c62c5df2e554bf1056e2eb7f469d3",
+      "size": 72500,
+      "style": "normal",
+      "weight": 300,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedMedium"
+      ],
+      "sha256": "47c4727fdfd078db446dd12d1f72d80fe7f9e22fac8a7686366e7f53e3c9ef56",
+      "size": 71644,
+      "style": "normal",
+      "weight": 500,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedSemiBold"
+      ],
+      "sha256": "538cb5f1cc2c4e20de8fe68d5c756f1556bdc445a74dbbf945507aea7256530f",
+      "size": 71840,
+      "style": "normal",
+      "weight": 600,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraCondensedThin"
+      ],
+      "sha256": "ff772260b9b10b7dcfec83b513a3e9eea8da967e10bcefa0d21de009b59c608f",
+      "size": 74432,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-ExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalam-ExtraLight"
+      ],
+      "sha256": "32a7c398cb5814b2622d02e1c8d6d45a4229dc928083da0cec79c776653a023d",
+      "size": 74560,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-Light.ttf",
+      "postscript": [
+        "NotoSansMalayalam-Light"
+      ],
+      "sha256": "e4e906867cc9d496c2c520dc9b7176a4d02fc1599e9a16215ccd89d3882f1dbf",
+      "size": 73716,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-Medium.ttf",
+      "postscript": [
+        "NotoSansMalayalam-Medium"
+      ],
+      "sha256": "a2a3852900c03c717a7a838c21cd9bc3975f2d9086349d2b9ef6ee33193c5944",
+      "size": 73164,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-Regular.ttf",
+      "postscript": [
+        "NotoSansMalayalam-Regular"
+      ],
+      "sha256": "b76a3ddef6fff8af1010ff9d70b08c67d86b0a9772791a75283a7bdcbb7225af",
+      "size": 73540,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-SemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalam-SemiBold"
+      ],
+      "sha256": "475e60f89ed15c9d71584c2ab57c956cb4a3357b32b49d8f0e7143b765c7af8d",
+      "size": 72784,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensed.ttf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensed"
+      ],
+      "sha256": "c0b16c2f903290c9561802ef370d22c29672d06461539d68c71126601959f7ac",
+      "size": 72756,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedBlack"
+      ],
+      "sha256": "d139a023a64805905024bb0676b753f817864e9eb4ab00a206e5ec96c49252c0",
+      "size": 71296,
+      "style": "normal",
+      "weight": 900,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedBold.ttf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedBold"
+      ],
+      "sha256": "511238b222545e1a7abc4fb10aa94569afac9a6e82b4dd08e015475008512986",
+      "size": 72160,
+      "style": "normal",
+      "weight": 700,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedExtraBold.ttf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedExtraBold"
+      ],
+      "sha256": "2ddb2ce3fe4701e65992d61e262c1782505fa8ed54ad563aefb4cd19121c2f28",
+      "size": 71284,
+      "style": "normal",
+      "weight": 800,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedExtraLight.ttf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedExtraLight"
+      ],
+      "sha256": "1897c4986b417d2f36cde149860c1e6572cb3f2e1cccd5dc1c66b2e847cfb713",
+      "size": 74124,
+      "style": "normal",
+      "weight": 200,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedLight.ttf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedLight"
+      ],
+      "sha256": "b76832da034f920ddd9ee2c5ee7684f8f508ddc7952fe67a1dbca54493448c26",
+      "size": 73036,
+      "style": "normal",
+      "weight": 300,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedMedium.ttf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedMedium"
+      ],
+      "sha256": "1be2902aa2688e74d6105227f9b0abdc418e3612d3d4961e3c12c0faff05347a",
+      "size": 72320,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedSemiBold.ttf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedSemiBold"
+      ],
+      "sha256": "1bf428ee242fa7db28abaa46fc59127aba33b9da26f62273f258ff5c54002d11",
+      "size": 72148,
+      "style": "normal",
+      "weight": 600,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-SemiCondensedThin.ttf",
+      "postscript": [
+        "NotoSansMalayalam-SemiCondensedThin"
+      ],
+      "sha256": "c6afb3aeb0c0af4805383987b4302a35f998a90ee1cae292ac8a71db826de2aa",
+      "size": 74636,
+      "style": "normal",
+      "weight": 100,
+      "width": 87.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Malayalam/ttf/NotoSansMalayalam/NotoSansMalayalam-Thin.ttf",
+      "postscript": [
+        "NotoSansMalayalam-Thin"
+      ],
+      "sha256": "3bf07bfe115f213ae1c4049e4e3858fd1ebc98841fd9765effe0cb3b2b30e4f8",
+      "size": 75364,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 62.5,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,307,323,951-952,964-965,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 100
+          },
+          "name": "SemiCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 200
+          },
+          "name": "SemiCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 300
+          },
+          "name": "SemiCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 400
+          },
+          "name": "SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 500
+          },
+          "name": "SemiCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 600
+          },
+          "name": "SemiCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 700
+          },
+          "name": "SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 800
+          },
+          "name": "SemiCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 87.5,
+            "wght": 900
+          },
+          "name": "SemiCondensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 100
+          },
+          "name": "ExtraCondensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 200
+          },
+          "name": "ExtraCondensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 300
+          },
+          "name": "ExtraCondensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 400
+          },
+          "name": "ExtraCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 500
+          },
+          "name": "ExtraCondensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 600
+          },
+          "name": "ExtraCondensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 700
+          },
+          "name": "ExtraCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 800
+          },
+          "name": "ExtraCondensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 62.5,
+            "wght": 900
+          },
+          "name": "ExtraCondensed Black"
+        }
+      ],
+      "path": "unhinted/Malayalam/variable-ttf/NotoSansMalayalam-VF.ttf",
+      "postscript": [
+        "NotoSansMalayalam-Regular"
+      ],
+      "sha256": "c1c26ca6ecc2b278bf4ad5d46afdb45b950152feef08c7b5cf70c722bf10fa63",
+      "size": 389076,
       "style": "normal",
       "weight": 400
     }
@@ -36,15 +1423,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -60,11 +1447,11 @@
   "schema": 1,
   "slug": "noto-sans-malayalam",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.03"
+  "version": "1.04 uh"
 }

@@ -1,0 +1,64 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2010 j. 'mach' wust with Reserved Font Name UnifrakturCook.\nCopyright (c) 2009 Peter Wiegel.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.",
+  "designer": "j. 'mach' wust",
+  "family": "UnifrakturCook",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-f6,f8-ff,152-153,160-161,178,17d-17f,192,2c6-2c7,2da,2dc,300-304,308,30a,30c,327,1e9e,200c-200d,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,20ac,20b0,2114,2116,2122,2133,338f,a75b,f520,f522,fb00-fb05",
+      "fstype": 0,
+      "path": "sources/refs/UnifrakturCook-Bold.ttf",
+      "postscript": [
+        "UnifrakturCook-Bold"
+      ],
+      "sha256": "b9ed8da80463792a29675199b0f6580871025c35b2c539cad7d5de050d216a0c",
+      "size": 36884,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "48bda7cef30a554c5bd506e78c237447e38eaab54bff175c9666e96b195660c5",
+      "size": 4402
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "e195124c62eac725a100f5ef646feb505f3c474a38b7859af7364de810f35c53",
+      "size": 46
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "UnifrakturCook"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "unifrakturcook",
+  "upstream": {
+    "allowlist": "mitradranirban-blockbone",
+    "commit": "f13722dcdf7c6803f7c3ac36577e4f45b0e0d34e",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/mitradranirban/blockbone"
+  },
+  "version": "2011-09-01"
+}

@@ -1,6 +1,6 @@
 {
   "categories": [],
-  "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
   "designer": "Ek Type & Mukund Gokhale",
   "family": "Noto Sans Masaram Gondi",
   "files": [
@@ -8,54 +8,25 @@
       "axes": [],
       "cmap": "0,d,20-22,25,27-2f,3a-3f,d7,f7,964-965,2018-2019,201c-201d,2026,2212,25cc,11d00-11d06,11d08-11d09,11d0b-11d36,11d3a,11d3c-11d3d,11d3f-11d47,11d50-11d59",
       "fstype": 0,
-      "path": "archive/unhinted/NotoSansMasaramGondi/NotoSansMasaramGondi-Regular.ttf",
+      "path": "unhinted/MasaramGondi/otf/NotoSansMasaramGondi/NotoSansMasaramGondi-Regular.otf",
       "postscript": [
         "NotoSansMasaramGondi-Regular"
       ],
-      "sha256": "6b56c1d3ef2aa1c9b94b603ec137279cb4c87df74ab8c319a86d8d3987d5d03a",
-      "size": 28508,
+      "sha256": "7a093fcf01db901313da5abacefbd29eebb82d395311ba4ac5d181177b2db02f",
+      "size": 23016,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20-22,25,27-2f,3a-3f,a0,d7,f7,964-965,2018-2019,201c-201d,2026,2212,25cc,11d00-11d06,11d08-11d09,11d0b-11d36,11d3a,11d3c-11d3d,11d3f-11d47,11d50-11d59",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "cmap": "0,d,20-22,25,27-2f,3a-3f,d7,f7,964-965,2018-2019,201c-201d,2026,2212,25cc,11d00-11d06,11d08-11d09,11d0b-11d36,11d3a,11d3c-11d3d,11d3f-11d47,11d50-11d59",
       "fstype": 0,
-      "path": "hinted/ttf/NotoSansMasaramGondi/NotoSansMasaramGondi-Regular.ttf",
+      "path": "unhinted/MasaramGondi/ttf/NotoSansMasaramGondi/NotoSansMasaramGondi-Regular.ttf",
       "postscript": [
         "NotoSansMasaramGondi-Regular"
       ],
-      "sha256": "1909b77e13d9e6293e2cef46f1bbe77654a8a22572195752ba5bc210aaf963ba",
-      "size": 30828,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-22,25,27-2f,3a-3f,a0,d7,f7,964-965,2018-2019,201c-201d,2026,2212,25cc,11d00-11d06,11d08-11d09,11d0b-11d36,11d3a,11d3c-11d3d,11d3f-11d47,11d50-11d59",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansMasaramGondi/NotoSansMasaramGondi-Regular.otf",
-      "postscript": [
-        "NotoSansMasaramGondi-Regular"
-      ],
-      "sha256": "68244b2572d3e43de23835d6f8e855e719e15ce4c7a23ebc37ce54da8d088eb5",
-      "size": 23052,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-22,25,27-2f,3a-3f,a0,d7,f7,964-965,2018-2019,201c-201d,2026,2212,25cc,11d00-11d06,11d08-11d09,11d0b-11d36,11d3a,11d3c-11d3d,11d3f-11d47,11d50-11d59",
-      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansMasaramGondi/NotoSansMasaramGondi-Regular.ttf",
-      "postscript": [
-        "NotoSansMasaramGondi-Regular"
-      ],
-      "sha256": "8fd87b82dc08f25ea0ce70ec7f8c50f77f1a75640612c15ebd066aa3f22ff5ba",
-      "size": 30804,
+      "sha256": "a2faaa67402d04d9d6d2af0ac5f99d8d4adb16a11c9e8b10bc45627cce2d54d5",
+      "size": 30772,
       "style": "normal",
       "weight": 400
     }
@@ -64,8 +35,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -87,11 +58,11 @@
   "schema": 1,
   "slug": "noto-sans-masaram-gondi",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.000"
+  "version": "1.002"
 }

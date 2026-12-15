@@ -1,0 +1,70 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "test1",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,31-39,4f,30a1-30f6,30fc-30fe,4e01,4e03,4e07-4e0b,4e0d-4e0e,4e11,4e14,4e16,4e18-4e19,4e1e,4e21,4e26,4e2d,4e32,4e38-4e39,4e3b-4e3c,4e43,4e45,4e4b,4e4d-4e4f,4e57,4e59,4e5d-4e5f,4e71,4e73,4e7e,4e80,4e86,4e88-4e89,4e8b-4e8c,4e91-4e92,4e94-4e95,4e98-4e99,4e9b-4e9c,4ea1,4ea4-4ea6,4ea8,4eab-4eae,4eba,4ec0-4ec1,4ec7,4eca-4ecb,4ecf,4ed4-4ed6,4ed8-4ed9,4edd,4ee3-4ee5,4eee,4ef0,4ef2,4ef6,4efb,4f0a,4f0d-4f0e,9b5a",
+      "fstype": 4,
+      "path": "ttf/color/dev/COLRkit1/a.ttf",
+      "postscript": [
+        "test1-Regular"
+      ],
+      "sha256": "bd1a55e65d2694eea308b290a13c7c20fbc1c31e1635bd0e04d3644057af2a4d",
+      "size": 3840840,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,4e16,4e7e,4e9c",
+      "fstype": 4,
+      "path": "ttf/color/dev/OpentypeSvgKitG/Font.ttf",
+      "postscript": [
+        "test1-Regular"
+      ],
+      "sha256": "25742726e2cb5079112522d90b3ce4f60ed381163b69779d64d5c9095f037429",
+      "size": 33840,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "ttf/color/LICENSE_OFL.txt",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Kana",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "ttf/color/dev/COLRkit1/a.ttf: fsType 4; ttf/color/dev/OpentypeSvgKitG/Font.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "test1",
+  "upstream": {
+    "allowlist": "mikanixonable-igyoumincho",
+    "commit": "c368a7d4df394e3ade3675d439f3f09888705e74",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Mikanixonable/IgyouMincho"
+  },
+  "version": "1.000"
+}

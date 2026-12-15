@@ -1,0 +1,73 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2025, Dr Anirban Mitra",
+  "designer": "Dr Anirban Mitra",
+  "family": "Oisac",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 1,
+          "min": -1,
+          "tag": "ANGL"
+        }
+      ],
+      "cmap": "20-22,25,27,2a-5a,5c",
+      "fstype": 0,
+      "path": "fonts/variable/Oisac-VF.ttf",
+      "postscript": [
+        "Oisac-Regular"
+      ],
+      "sha256": "2bd93019321bdb94e368ff7cbf220c4ad2daab6ba82036a1e60c3b94769c1f64",
+      "size": 19596,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "a884937c38b4c9306ac29f5e9614fcd48a77895ffcfe2c72ceb030a0fdc0737c",
+      "size": 4404
+    },
+    "name_table": {
+      "id13": "This font is released under SIL Open Font Licence Version 1.1. The Licence is available with a FAQ at https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "e195124c62eac725a100f5ef646feb505f3c474a38b7859af7364de810f35c53",
+      "size": 46
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "oisac",
+  "upstream": {
+    "allowlist": "mitradranirban-oisac",
+    "commit": "6d1b239a84344225dce58025379350e4d21ba77f",
+    "kind": "git",
+    "tag": "v0.001",
+    "url": "https://github.com/mitradranirban/oisac"
+  },
+  "version": "0.100"
+}

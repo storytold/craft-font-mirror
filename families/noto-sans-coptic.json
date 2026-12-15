@@ -3,19 +3,47 @@
     "SANS_SERIF"
   ],
   "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Coptic",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,14b,1c1,251,254,259,25b,25f,261,272,27e,283,292,2a4,2a7,2c7,2d0,2d8-2db,2dd,300-302,304-305,307-308,323,33f,361,3e2-3ef,1dcd,2c80-2cf3,2cf9-2cff,fe24-fe26,feff",
-      "fstype": 8,
-      "path": "Noto/Noto Sans Coptic/TTF/NotoSansCoptic-Regular.ttf",
+      "cmap": "0,d,20,a0,300-302,304-305,307-308,323,33f,361,374-375,3e2-3ef,1dcd,25cc,2c80-2cf3,2cf9-2cff,fe24-fe26,feff",
+      "fstype": 0,
+      "path": "unhinted/Coptic/font-v1x-ttf/NotoSansCoptic-Regular.ttf",
       "postscript": [
         "NotoSansCoptic"
       ],
-      "sha256": "f0cafff38b7521e759b48a08331cbe8d3f1d1bb51ff78900ae80758fa616af08",
-      "size": 22808,
+      "sha256": "574e5303bf30137808bf75dcfe1881d4467880a1832bf488b4f35148c2f81d79",
+      "size": 26436,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,300-302,304-305,307-308,323,33f,361,374-375,3e2-3ef,1dcd,2010,25cc,2c80-2cf3,2cf9-2cff,fe24-fe26,102e0-102fb",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Coptic/otf/NotoSansCoptic/NotoSansCoptic-Regular.otf",
+      "postscript": [
+        "NotoSansCoptic-Regular"
+      ],
+      "sha256": "8381ba8d7dd43697006d76a54dc8a61b703ad8b669164a5f8efb06e5f50815f9",
+      "size": 21428,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,300-302,304-305,307-308,323,33f,361,374-375,3e2-3ef,1dcd,2010,25cc,2c80-2cf3,2cf9-2cff,fe24-fe26,102e0-102fb",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Coptic/ttf/NotoSansCoptic/NotoSansCoptic-Regular.ttf",
+      "postscript": [
+        "NotoSansCoptic-Regular"
+      ],
+      "sha256": "f754d25781397e6c30d921c883f84c2ad4efe998dec7d68da95ee4cb8d587673",
+      "size": 28016,
       "style": "normal",
       "weight": 400
     }
@@ -23,15 +51,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Grek",
@@ -47,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-coptic",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.00"
+  "version": "1.03 uh"
 }

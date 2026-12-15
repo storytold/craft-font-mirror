@@ -3,19 +3,47 @@
     "SANS_SERIF"
   ],
   "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design team",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Osmanya",
   "files": [
     {
       "axes": [],
       "cmap": "0,d,20,a0,feff,10480-1049d,104a0-104a9",
-      "fstype": 8,
-      "path": "Noto/Noto Sans Osmanya/TTF/NotoSansOsmanya-Regular.ttf",
+      "fstype": 0,
+      "path": "unhinted/Osmanya/font-v1x-ttf/NotoSansOsmanya-Regular.ttf",
       "postscript": [
         "NotoSansOsmanya"
       ],
-      "sha256": "85a0097cd5c8933e3d22824fec1654089a83d2c7eca6249392c54f03f9edbf63",
-      "size": 7212,
+      "sha256": "38e7d786b350a66cc8f58f3e4e49880f8d383086099734e7a04cf756f45c846f",
+      "size": 7472,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Osmanya/otf/NotoSansOsmanya/NotoSansOsmanya-Regular.otf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "20cb45b0d2ac7bccc3dffbf52731245c86cf1a2d3fca41444862450a641be217",
+      "size": 6784,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Osmanya/ttf/NotoSansOsmanya/NotoSansOsmanya-Regular.ttf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "43f5b0f534f021eafc727c32a545358bfbc7ef146492221b506251fb165cc7f1",
+      "size": 8512,
       "style": "normal",
       "weight": 400
     }
@@ -23,15 +51,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
     },
     "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -47,11 +75,11 @@
   "schema": 1,
   "slug": "noto-sans-osmanya",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/notofonts/get-noto"
   },
-  "version": "1.01"
+  "version": "1.03 uh"
 }

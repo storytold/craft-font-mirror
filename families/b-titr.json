@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "(c) 2000 Borna Rayaneh",
+  "designer": "",
+  "family": "B Titr",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,25,28-3a,3d,5b,5d,7b,7d,ab,b7,bb,d7,f7,2d9,60c,61b,61f,621-63a,640-652,660-669,67e,686,698,6a9,6af,6c0,6cc,6f0-6f9,200c-200f,2018-2019,201c-201d,2039-203a,2219,e818,e820-e82d,fb56-fb59,fb7a-fb7d,fb8a-fb8b,fb8e-fb95,fba4-fba5,fbfc-fbff,fc5e-fc62,fdf2,fe81-fefc",
+      "fstype": 0,
+      "path": "dist/fonts/BFonts/BTitrBold.ttf",
+      "postscript": [
+        "BTitrBold"
+      ],
+      "sha256": "4026b428a3ee21432ff7aed81d71154229e5726e20c3d8c6ee5e3413f525dea6",
+      "size": 58072,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e0ecae2966459246ae5909c445d558ba4d5a8918856a56d77446803700862e77",
+      "size": 1073
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Arab",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "b-titr",
+  "upstream": {
+    "allowlist": "msavarian-microlib-persian-fonts",
+    "commit": "c2243f74f28f57151ddb0acf146b6a92a3bcc243",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/msavarian/microlib-persian-fonts"
+  },
+  "version": "2.01 - Build 1379"
+}
