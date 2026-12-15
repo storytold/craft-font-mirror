@@ -1,0 +1,3719 @@
+# Upstreams a person decides on before they can enter allowlist.toml. Not read by the pipeline.
+schema = 1
+
+[[review]]
+id = "ach-k-cubic-11"
+url = "https://github.com/ACh-K/Cubic-11"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "adobe-fonts-source-arabic-sans"
+url = "https://github.com/adobe-fonts/source-arabic-sans"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "adobe-fonts-source-han-sans"
+url = "https://github.com/adobe-fonts/source-han-sans"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (source-han-sans-vf)", "fedora (adobe-source-han-sans-cn-fonts, adobe-source-han-sans-jp-fonts, adobe-source-han-sans-kr-fonts, ...)"]
+
+[[review]]
+id = "adobe-fonts-source-han-serif"
+url = "https://github.com/adobe-fonts/source-han-serif"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (source-han-serif-vf)", "fedora (adobe-source-han-serif-cn-fonts, adobe-source-han-serif-jp-fonts, adobe-source-han-serif-kr-fonts, ...)"]
+
+[[review]]
+id = "adobe-fonts-source-hebrew-sans"
+url = "https://github.com/adobe-fonts/source-hebrew-sans"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "adobe-fonts-variable-font-collection-test"
+url = "https://github.com/adobe-fonts/variable-font-collection-test"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "adobe-type-tools-adobe-kr"
+url = "https://github.com/adobe-type-tools/Adobe-KR"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "adobe-type-tools-afdko"
+url = "https://github.com/adobe-type-tools/afdko"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "adrakaris-guqin-jianzipu-font"
+url = "https://github.com/Adrakaris/guqin-jianzipu-font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "agentyzmin-road-ua-font"
+url = "https://github.com/agentyzmin/Road-UA-Font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "agentyzmin-road-ui-font"
+url = "https://github.com/agentyzmin/Road-UI-Font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "akahuku-ufo"
+url = "https://github.com/akahuku/ufo"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "akryukov-oldstand"
+url = "https://github.com/akryukov/oldstand"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "alexeiva-jura"
+url = "https://github.com/alexeiva/jura"
+license = "GPL AND MIT AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-jura heuristic-text-match)"]
+
+[[review]]
+id = "alexeiva-mathfont"
+url = "https://github.com/alexeiva/MathFont"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "alexhajdu-visual-studio-fonts"
+url = "https://github.com/alexhajdu/visual-studio-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "aliftype-amiri-typewriter"
+url = "https://github.com/aliftype/amiri-typewriter"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "aliftype-hussaini-nastaleeq"
+url = "https://github.com/aliftype/hussaini-nastaleeq"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "aliifam-blinkmacsystemfont"
+url = "https://github.com/aliifam/BlinkMacSystemFont"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "altinn-altinn-din"
+url = "https://github.com/Altinn/altinn-din"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "amiryxe-next-persian-fonts"
+url = "https://github.com/amiryxe/next-persian-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "andrewgioia-keyrune"
+url = "https://github.com/andrewgioia/keyrune"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ansilove-blockzone"
+url = "https://github.com/ansilove/BlockZone"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "antijingoist-open-dyslexic"
+url = "https://github.com/antijingoist/open-dyslexic"
+license = "Bitstream-Vera AND CC-BY-3.0"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-opendyslexic)"]
+
+[[review]]
+id = "aras-p-unitystbeasyfont"
+url = "https://github.com/aras-p/UnityStbEasyFont"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "aravindavk-gubbi"
+url = "https://github.com/aravindavk/Gubbi"
+license = "GPL-2.0+ AND GPL-with-exception"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-gubbi)", "fedora (gubbi-fonts)"]
+
+[[review]]
+id = "arrowtype-charsets"
+url = "https://github.com/arrowtype/charsets"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "arrowtype-nli-test"
+url = "https://github.com/arrowtype/NLI-test"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "arrowtype-recursive-minisite"
+url = "https://github.com/arrowtype/recursive-minisite"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "arrowtype-recursive-specimen-content"
+url = "https://github.com/arrowtype/recursive-specimen-content"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "arrowtype-web-font-test-templates"
+url = "https://github.com/arrowtype/web-font-test-templates"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "artifexsoftware-urw-base35-fonts"
+url = "https://github.com/ArtifexSoftware/urw-base35-fonts"
+license = "AGPL-3.0 AND CC-BY-4.0 AND GPL-with-exception"
+reasons = ["license-class-review", "license-conflict"]
+sources = ["debian (fonts-urw-base35)", "fedora (urw-base35-fonts)"]
+
+[[review]]
+id = "ayss2188-custom-font-switcher"
+url = "https://github.com/ayss2188/custom-font-switcher"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ayss2188-porsche-font"
+url = "https://github.com/ayss2188/porsche-font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "bboxtype-firago"
+url = "https://github.com/bBoxType/FiraGO"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (firago)"]
+
+[[review]]
+id = "bboxtype-firasans"
+url = "https://github.com/bBoxType/FiraSans"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "bcgov-bc-sans"
+url = "https://github.com/bcgov/bc-sans"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "bdiogo-bdiogo-github-io"
+url = "https://github.com/BDiogo/BDiogo.github.io"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "be5invis-dxfontpreview"
+url = "https://github.com/be5invis/DxFontPreview"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "be5invis-verdandi-modern"
+url = "https://github.com/be5invis/Verdandi-Modern"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "betsol-lato-font"
+url = "https://github.com/betsol/lato-font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "bkader-sharedmedia"
+url = "https://github.com/bkader/SharedMedia"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "blobject-agave"
+url = "https://github.com/blobject/agave"
+license = "OFL-1.1"
+reasons = ["license-conflict"]
+sources = ["github", "fontsource (agave)", "debian (fonts-agave)"]
+
+[[review]]
+id = "bourgeoisbear-daddytimemono"
+url = "https://github.com/BourgeoisBear/DaddyTimeMono"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "brianbruggeman-deferral"
+url = "https://github.com/brianbruggeman/Deferral"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "brutalism-brutalist"
+url = "https://github.com/BRUTALISM/Brutalist"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "buernia-noto-shs-magisk-module"
+url = "https://github.com/Buernia/Noto-SHS-Magisk-module"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "buttaiwan-diapro"
+url = "https://github.com/ButTaiwan/diapro"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "buttaiwan-evilsung"
+url = "https://github.com/ButTaiwan/evilsung"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "buttaiwan-genryu-font"
+url = "https://github.com/ButTaiwan/genryu-font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "buttaiwan-genseki-font"
+url = "https://github.com/ButTaiwan/genseki-font"
+license = "none"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (gensekigothic2-tw)"]
+
+[[review]]
+id = "buttaiwan-gensen-font"
+url = "https://github.com/ButTaiwan/gensen-font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "buttaiwan-genwan-font"
+url = "https://github.com/ButTaiwan/genwan-font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "buttaiwan-genyo-font"
+url = "https://github.com/ButTaiwan/genyo-font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "buttaiwan-genyog-font"
+url = "https://github.com/ButTaiwan/genyog-font"
+license = "none"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (genkigothic2-tw)"]
+
+[[review]]
+id = "buttaiwan-googlefonttest"
+url = "https://github.com/ButTaiwan/googlefonttest"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "byte-foundry-prototypo"
+url = "https://github.com/byte-foundry/prototypo"
+license = "MPL-2.0"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "calcom-sans-ui"
+url = "https://github.com/calcom/sans-ui"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "canonical-headscale-snap"
+url = "https://github.com/canonical/headscale-snap"
+license = "BSD-3-Clause"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "canonical-ubuntu-sans-fonts"
+url = "https://github.com/canonical/Ubuntu-Sans-fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "canonical-ubuntu-sans-mono-fonts"
+url = "https://github.com/canonical/Ubuntu-Sans-Mono-fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ceteio-styled-components-rhythm"
+url = "https://github.com/ceteio/styled-components-rhythm"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "chairzard-wp-fonts"
+url = "https://github.com/Chairzard/WP-Fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "chiefmikek-ttf-symbola"
+url = "https://github.com/ChiefMikeK/ttf-symbola"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "chris-short-apple-san-francisco-pro-fonts"
+url = "https://github.com/chris-short/apple-san-francisco-pro-fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "chrissimpkins-codeface"
+url = "https://github.com/chrissimpkins/codeface"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "clovaai-fewshot-font-generation"
+url = "https://github.com/clovaai/fewshot-font-generation"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "clovaai-lffont"
+url = "https://github.com/clovaai/lffont"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "clovaai-mxfont"
+url = "https://github.com/clovaai/mxfont"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "codeberg-m-casanova-passa38"
+url = "https://codeberg.org/m-casanova/PassA38"
+license = "CC-BY-4.0 AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["fontsource (pass-a38)"]
+
+[[review]]
+id = "codetiger-font23d"
+url = "https://github.com/codetiger/Font23D"
+license = "Unlicense"
+reasons = ["license-not-allowed"]
+sources = ["github"]
+
+[[review]]
+id = "contigen-non-geist"
+url = "https://github.com/contigen/non.geist"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "cormullion-know-your-fonts"
+url = "https://github.com/cormullion/know-your-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "cr4sh-msfontsfuzz"
+url = "https://github.com/Cr4sh/MsFontsFuzz"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "cssobral2013-argentum-sans"
+url = "https://github.com/cssobral2013/Argentum-Sans"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (argentum-sans)"]
+
+[[review]]
+id = "ctrlcctrlv-besley-small-caps"
+url = "https://github.com/ctrlcctrlv/Besley-Small-Caps"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ctrlcctrlv-frbavantgarde"
+url = "https://github.com/ctrlcctrlv/FRBAvantGarde"
+license = "LPPL-1.3c"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ctrlcctrlv-frbkulitan"
+url = "https://github.com/ctrlcctrlv/FRBKulitan"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ctrlcctrlv-kcc-redstaros-3-0-fonts-ttf"
+url = "https://github.com/ctrlcctrlv/KCC-RedStarOS-3.0-Fonts.ttf"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "daisukesuzuki-vlgothic"
+url = "https://github.com/daisukesuzuki/VLGothic"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "damianvila-font-atascii"
+url = "https://github.com/damianvila/font-atascii"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "damianvila-font-bescii"
+url = "https://github.com/damianvila/font-bescii"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "damianvila-font-cpc464"
+url = "https://github.com/damianvila/font-cpc464"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "damianvila-font-lexis"
+url = "https://github.com/damianvila/font-lexis"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "danielhartuk-dot-matrix-typeface"
+url = "https://github.com/DanielHartUK/Dot-Matrix-Typeface"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "deathbeds-jupyterlab-fonts"
+url = "https://github.com/deathbeds/jupyterlab-fonts"
+license = "BSD-3-Clause"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "dedidata-yekan-font"
+url = "https://github.com/DediData/Yekan-Font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "dejavu-fonts-dejavu-fonts"
+url = "https://github.com/dejavu-fonts/dejavu-fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (dejavu-math, dejavu-mono, dejavu-sans, ...)"]
+
+[[review]]
+id = "dejavu-fonts-dejavu-fonts-github-io"
+url = "https://github.com/dejavu-fonts/dejavu-fonts.github.io"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "delinx-fixedsys-core"
+url = "https://github.com/delinx/Fixedsys-Core"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "derat-font-config-info"
+url = "https://github.com/derat/font-config-info"
+license = "BSD-3-Clause"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "dim13-gallant"
+url = "https://github.com/dim13/gallant"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "dirdam-fonts"
+url = "https://github.com/dirdam/fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "dokutan-legacy-computing-font"
+url = "https://github.com/dokutan/legacy_computing-font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "dreamrs-gfonts"
+url = "https://github.com/dreamRs/gfonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "drxie-osfcc"
+url = "https://github.com/DrXie/OSFCC"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "dse-routed-gothic"
+url = "https://github.com/dse/routed-gothic"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "debian (fonts-routed-gothic)"]
+
+[[review]]
+id = "dw5-metropolis"
+url = "https://github.com/dw5/Metropolis"
+license = "Unlicense"
+reasons = ["license-class-review", "license-not-allowed"]
+sources = ["github", "fontsource (metropolis)"]
+
+[[review]]
+id = "dwnfonts-muzaipixel"
+url = "https://github.com/DWNfonts/MuzaiPixel"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "dwnfonts-xiaoyapixel-classic"
+url = "https://github.com/DWNfonts/XiaoyaPixel-Classic"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "dy-font-atlas-sdf"
+url = "https://github.com/dy/font-atlas-sdf"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ebensorkin-merriweather-sans"
+url = "https://github.com/EbenSorkin/Merriweather-Sans"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "eigilnikolajsen-commit-mono"
+url = "https://github.com/eigilnikolajsen/commit-mono"
+license = "MIT"
+reasons = ["license-conflict"]
+sources = ["github", "fontsource (commit-mono)"]
+
+[[review]]
+id = "ekm507-erfan-font"
+url = "https://github.com/ekm507/erfan-font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ektype-baloo"
+url = "https://github.com/EkType/Baloo"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ektype-baloo2"
+url = "https://github.com/EkType/Baloo2"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ektype-jaini"
+url = "https://github.com/EkType/Jaini"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ektype-modak"
+url = "https://github.com/EkType/Modak"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ektype-mukta"
+url = "https://github.com/EkType/Mukta"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fedora (ektype-mukta-fonts)"]
+
+[[review]]
+id = "eonu-goldfish"
+url = "https://github.com/eonu/goldfish"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "epi-type-remus"
+url = "https://github.com/EPI-Type/remus"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "erikflowers-weather-icons"
+url = "https://github.com/erikflowers/weather-icons"
+license = "CC-BY-3.0 AND MIT AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-weather-icons)"]
+
+[[review]]
+id = "ethannakache-sprat-type"
+url = "https://github.com/EthanNakache/Sprat-type"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "etunni-graduate-variable-font"
+url = "https://github.com/etunni/Graduate-Variable-Font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "exqt-pixel-font-maker"
+url = "https://github.com/exqt/pixel-font-maker"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "fabrizioschiavi-pragmatapro"
+url = "https://github.com/fabrizioschiavi/pragmatapro"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "fcambus-spleen"
+url = "https://github.com/fcambus/spleen"
+license = "BSD-2-Clause"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-spleen)"]
+
+[[review]]
+id = "fefelixa-macfonts"
+url = "https://github.com/fefelixa/macfonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "fitzgerald-porthmouth-koenigsegg-planschrift-project"
+url = "https://github.com/Fitzgerald-Porthmouth-Koenigsegg/Planschrift_Project"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "fontist-fontist"
+url = "https://github.com/fontist/fontist"
+license = "BSD-2-Clause"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "fontself-typewithpride"
+url = "https://github.com/Fontself/TypeWithPride"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "forkawesome-fork-awesome"
+url = "https://github.com/ForkAwesome/Fork-Awesome"
+license = "CC-BY-3.0 AND MIT AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-fork-awesome)"]
+
+[[review]]
+id = "franktisellano-datatype"
+url = "https://github.com/franktisellano/datatype"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "fwhp-enfun-mixed-vswekai"
+url = "https://github.com/FWHP-Enfun/Mixed-VsWeKai"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "gansm-finalcut"
+url = "https://github.com/gansm/finalcut"
+license = "LGPL-3.0"
+reasons = ["license-class-review"]
+sources = ["debian (finalcut)"]
+
+[[review]]
+id = "georgd-eb-garamond"
+url = "https://github.com/georgd/EB-Garamond"
+license = "OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["github", "debian (fonts-ebgaramond)"]
+
+[[review]]
+id = "getfrontend-ua-fonts-skill"
+url = "https://github.com/getFrontend/ua-fonts-skill"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "gitbutlerapp-but-head"
+url = "https://github.com/gitbutlerapp/but-head"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "gitlab-dkg-dkg-handwriting"
+url = "https://gitlab.com/dkg/dkg-handwriting"
+license = "GPL-3.0+ AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (dkg-handwriting)"]
+
+[[review]]
+id = "gitlab-mitradranirban-yudit-fonts"
+url = "https://gitlab.com/mitradranirban/yudit-fonts"
+license = "GPL"
+reasons = ["license-class-review"]
+sources = ["fedora (yudit-fonts)"]
+
+[[review]]
+id = "gitlab-screwtapello-topaz-unicode"
+url = "https://gitlab.com/Screwtapello/topaz-unicode"
+license = "ISC"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-topaz-unicode)"]
+
+[[review]]
+id = "gitlab-smc-fonts-anjalioldlipi"
+url = "https://gitlab.com/smc/fonts/anjalioldlipi"
+license = "CC0-1.0 AND GPL-3.0+ AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-smc-anjalioldlipi)"]
+
+[[review]]
+id = "gitlab-smc-fonts-dyuthi"
+url = "https://gitlab.com/smc/fonts/dyuthi"
+license = "CC0-1.0 AND GPL-3.0+ AND GPL-with-exception AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-smc-dyuthi)"]
+
+[[review]]
+id = "gitlab-smc-fonts-gayathri"
+url = "https://gitlab.com/smc/fonts/gayathri"
+license = "CC0-1.0 AND GPL-3.0+ AND MIT AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-smc-gayathri)"]
+
+[[review]]
+id = "gitlab-smc-fonts-karumbi"
+url = "https://gitlab.com/smc/fonts/karumbi"
+license = "CC0-1.0 AND GPL-3.0+ AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-smc-karumbi)"]
+
+[[review]]
+id = "gitlab-smc-fonts-keraleeyam"
+url = "https://gitlab.com/smc/fonts/keraleeyam"
+license = "CC0-1.0 AND GPL-3.0+ AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-smc-keraleeyam)"]
+
+[[review]]
+id = "gitlab-smc-fonts-manjari"
+url = "https://gitlab.com/smc/fonts/manjari"
+license = "CC0-1.0 AND GPL-3.0+ AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-smc-manjari)"]
+
+[[review]]
+id = "gitlab-smc-fonts-meera"
+url = "https://gitlab.com/smc/fonts/meera"
+license = "CC0-1.0 AND GPL-3.0+ AND GPL-with-exception AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-smc-meera)"]
+
+[[review]]
+id = "gitlab-smc-fonts-rachana"
+url = "https://gitlab.com/smc/fonts/rachana"
+license = "CC0-1.0 AND GPL-3.0+ AND GPL-with-exception AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-smc-rachana)"]
+
+[[review]]
+id = "gitlab-smc-fonts-raghumalayalamsans"
+url = "https://gitlab.com/smc/fonts/raghumalayalamsans"
+license = "CC0-1.0 AND GPL-2.0 AND GPL-3.0+"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-smc-raghumalayalamsans)"]
+
+[[review]]
+id = "gitlab-smc-fonts-suruma"
+url = "https://gitlab.com/smc/fonts/suruma"
+license = "CC0-1.0 AND GPL-3.0+ AND GPL-with-exception"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-smc-suruma)"]
+
+[[review]]
+id = "gitlab-smc-fonts-uroob"
+url = "https://gitlab.com/smc/fonts/uroob"
+license = "CC0-1.0 AND GPL-3.0+ AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-smc-uroob)"]
+
+[[review]]
+id = "gnome-cantarell-fonts"
+url = "https://github.com/GNOME/cantarell-fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-dynapuff"
+url = "https://github.com/googlefonts/dynapuff"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-estonia-nouveau"
+url = "https://github.com/googlefonts/estonia-nouveau"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-fez"
+url = "https://github.com/googlefonts/fez"
+license = "BSD-3-Clause"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-firagfversion"
+url = "https://github.com/googlefonts/FiraGFVersion"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-fontc-crater"
+url = "https://github.com/googlefonts/fontc_crater"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-fontra-docs"
+url = "https://github.com/googlefonts/fontra-docs"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-fontra-test"
+url = "https://github.com/googlefonts/fontra-test"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-glory"
+url = "https://github.com/googlefonts/glory"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-googlefontsdirectory-old"
+url = "https://github.com/googlefonts/googlefontsdirectory-old"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-holiday"
+url = "https://github.com/googlefonts/holiday"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-ibarrareal"
+url = "https://github.com/googlefonts/ibarrareal"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-latogfversion"
+url = "https://github.com/googlefonts/LatoGFVersion"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-mooniakfontsgfversion"
+url = "https://github.com/googlefonts/MooniakFontsGFVersion"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-muktagfversion"
+url = "https://github.com/googlefonts/MuktaGFVersion"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-nanumbrushscript"
+url = "https://github.com/googlefonts/nanumbrushscript"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-nanumpenscript"
+url = "https://github.com/googlefonts/nanumpenscript"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-non-source-fonts"
+url = "https://github.com/googlefonts/non-source-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-opensans"
+url = "https://github.com/googlefonts/opensans"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-roboto-2"
+url = "https://github.com/googlefonts/roboto-2"
+license = "Apache-2.0"
+reasons = ["license-class-review"]
+sources = ["github", "debian (fonts-roboto)"]
+
+[[review]]
+id = "googlefonts-science-gothic"
+url = "https://github.com/googlefonts/science-gothic"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-smarties"
+url = "https://github.com/googlefonts/smarties"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-sourceserifprogfversion"
+url = "https://github.com/googlefonts/SourceSerifProGFVersion"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-suwannaphum"
+url = "https://github.com/googlefonts/suwannaphum"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-variable-components-in-ufo"
+url = "https://github.com/googlefonts/variable-components-in-ufo"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "googlefonts-vtt-deficiencies"
+url = "https://github.com/googlefonts/VTT-Deficiencies"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "gshn-fonts"
+url = "https://github.com/gshn/fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "guiwonder-huayingmincho"
+url = "https://github.com/GuiWonder/HuayingMincho"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "guiwonder-lanternming"
+url = "https://github.com/GuiWonder/LanternMing"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "guiwonder-tcfontcreator"
+url = "https://github.com/GuiWonder/TCFontCreator"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "gutenberg-labo-dingbatfonts"
+url = "https://github.com/Gutenberg-Labo/DingbatFonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "hellogreg-firava"
+url = "https://github.com/hellogreg/firava"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "helsinkitypestudio-finlandica"
+url = "https://github.com/HelsinkiTypeStudio/Finlandica"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "hermann-s-designs-goodmountain"
+url = "https://github.com/Hermann-S-Designs/Goodmountain"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "hfactor-rufscript"
+url = "https://github.com/hfactor/rufscript"
+license = "GPL-with-exception"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-rufscript)"]
+
+[[review]]
+id = "hikikomori82-osifont"
+url = "https://github.com/hikikomori82/osifont"
+license = "GPL-with-exception"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-osifont)"]
+
+[[review]]
+id = "himei29a-figletfonts"
+url = "https://github.com/hIMEI29A/FigletFonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "hlorenzi-font-js"
+url = "https://github.com/hlorenzi/font-js"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "honchokomodo-honchokomono"
+url = "https://github.com/honchokomodo/honchokomono"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "honoka55-noroshi"
+url = "https://github.com/Honoka55/noroshi"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "hotovec-rapid-arrows-font"
+url = "https://github.com/hotovec/rapid-arrows-font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ichitenfont-i-ming"
+url = "https://github.com/ichitenfont/I.Ming"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ifvictr-helvetica-neue"
+url = "https://github.com/ifvictr/helvetica-neue"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ignatov-haack"
+url = "https://github.com/ignatov/Haack"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "imechemi-monlam-bodyig"
+url = "https://github.com/imechemi/monlam-bodyig"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "impallari-blockynotso"
+url = "https://github.com/impallari/blockynotso"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "impallari-font-testing-page"
+url = "https://github.com/impallari/Font-Testing-Page"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "impallari-libreparametricfonts"
+url = "https://github.com/impallari/LibreParametricFonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "indestructible-type-gnomon"
+url = "https://github.com/indestructible-type/Gnomon"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "indestructible-type-jones"
+url = "https://github.com/indestructible-type/Jones"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "indestructible-type-jost"
+url = "https://github.com/indestructible-type/Jost"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "indestructible-type-miedinger"
+url = "https://github.com/indestructible-type/Miedinger"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "inkstitch-embroidery-fonts"
+url = "https://github.com/inkstitch/embroidery-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "inshapardaz-urdu-web-fonts"
+url = "https://github.com/inshapardaz/urdu-web-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ipython-xkcd-font"
+url = "https://github.com/ipython/xkcd-font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "irenevlachou-polytonic-tutorial"
+url = "https://github.com/irenevlachou/Polytonic-tutorial"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "itmarki-jyunsaikaai"
+url = "https://github.com/ItMarki/jyunsaikaai"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ivangrozny-livingpath"
+url = "https://github.com/ivangrozny/LivingPath"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jakeloganuk-sinhala-unicode-fonts"
+url = "https://github.com/JakeLoganUK/Sinhala-Unicode-Fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jeffmcneill-beteckna"
+url = "https://github.com/jeffmcneill/beteckna"
+license = "GPL-3.0"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-beteckna)"]
+
+[[review]]
+id = "jeffmcneill-thai-font-collection"
+url = "https://github.com/jeffmcneill/thai-font-collection"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jeffreyxuan-toneoz-font-tsuipita"
+url = "https://github.com/jeffreyxuan/toneoz-font-tsuipita"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jellybrick-segufont"
+url = "https://github.com/JellyBrick/SeguFont"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jenskutilek-comic-jens-font"
+url = "https://github.com/jenskutilek/Comic-Jens-Font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jenskutilek-drawbotplotter"
+url = "https://github.com/jenskutilek/DrawBotPlotter"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jenskutilek-firasystemfontreplacement"
+url = "https://github.com/jenskutilek/FiraSystemFontReplacement"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jenskutilek-garamond-no8-fonts"
+url = "https://github.com/jenskutilek/Garamond-No8-Fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jenskutilek-glyphs-wernerherzog"
+url = "https://github.com/jenskutilek/Glyphs-WernerHerzog"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jenskutilek-inst2ufo"
+url = "https://github.com/jenskutilek/inst2ufo"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jenskutilek-quarantine-fonts"
+url = "https://github.com/jenskutilek/quarantine-fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jenskutilek-ravaged-ant-font"
+url = "https://github.com/jenskutilek/ravaged-ant-font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jenskutilek-redarrow"
+url = "https://github.com/jenskutilek/RedArrow"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jenskutilek-redarrow-glyphs"
+url = "https://github.com/jenskutilek/RedArrow-Glyphs"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jenskutilek-rfunicodeinfo"
+url = "https://github.com/jenskutilek/RFUnicodeInfo"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jenskutilek-robochrome"
+url = "https://github.com/jenskutilek/RoboChrome"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jetbrains-jetbrainsmono"
+url = "https://github.com/JetBrains/JetBrainsMono"
+license = "OFL-1.1"
+reasons = ["license-conflict"]
+sources = ["github", "debian (fonts-jetbrains-mono)"]
+
+[[review]]
+id = "jingmatrix-magiskfonts"
+url = "https://github.com/JingMatrix/MagiskFonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jonpinhorn-atithi"
+url = "https://github.com/jonpinhorn/atithi"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jpt-barlow-www"
+url = "https://github.com/jpt/barlow-www"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jpt-meow"
+url = "https://github.com/jpt/meow"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "juanaguillon-fonts-programming"
+url = "https://github.com/juanaguillon/fonts-programming"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "justfont-elffont"
+url = "https://github.com/justfont/Elffont"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "justfont-open-huninn-font"
+url = "https://github.com/justfont/open-huninn-font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "jz5-fonts-vfdigit"
+url = "https://github.com/jz5/fonts-vfdigit"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "kalaschnik-adobe-fonts-revealer"
+url = "https://github.com/kalaschnik/adobe-fonts-revealer"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "kaspernordkvist-uncut-plan8"
+url = "https://github.com/kaspernordkvist/uncut_plan8"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "kaspernordkvist-uncut-sans"
+url = "https://github.com/kaspernordkvist/uncut_sans"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (uncut-sans)"]
+
+[[review]]
+id = "kazukikimurajp-kazukireiwa"
+url = "https://github.com/KazukiKimuraJP/KazukiReiwa"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "kde-oxygen-fonts"
+url = "https://github.com/KDE/oxygen-fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "kemie-source-sans-yosemite-system-font-replacement"
+url = "https://github.com/kemie/Source-Sans-Yosemite-System-Font-Replacement"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "khalidalabdullah-hijazifont"
+url = "https://github.com/khalidalabdullah/hijazifont"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "kisonecat-lerminus"
+url = "https://github.com/kisonecat/lerminus"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "kmar-sweet16font"
+url = "https://github.com/kmar/Sweet16Font"
+license = "BSL-1.0"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "kokoye2007-fonts-myanmar"
+url = "https://github.com/kokoye2007/fonts-myanmar"
+license = "Apache-2.0 AND GPL-3.0+ AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (fonts-myanmar)"]
+
+[[review]]
+id = "korywka-fonts-pbf"
+url = "https://github.com/korywka/fonts.pbf"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "kosmynkab-between-prompt-and-font-workshop"
+url = "https://github.com/kosmynkab/between-prompt-and-font-workshop"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "kreativekorp-open-relay"
+url = "https://github.com/kreativekorp/open-relay"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "kyles-world-eurostile-font"
+url = "https://github.com/Kyles-World/Eurostile-Font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "kyles-world-futura-font"
+url = "https://github.com/Kyles-World/Futura-Font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "kyles-world-helvetica-font"
+url = "https://github.com/Kyles-World/Helvetica-Font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "l10n-tw-zenjia-fonts"
+url = "https://github.com/l10n-tw/zenjia-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lafkon-fontain"
+url = "https://github.com/lafkon/fontain"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "larsenwork-animalnoteheads"
+url = "https://github.com/larsenwork/animalnoteheads"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "larsenwork-gidole"
+url = "https://github.com/larsenwork/Gidole"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "larsenwork-larsenwork-github-io"
+url = "https://github.com/larsenwork/larsenwork.github.io"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "larsenwork-monoid"
+url = "https://github.com/larsenwork/monoid"
+license = "none"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "debian (fonts-monoid)"]
+
+[[review]]
+id = "larsenwork-monomusic"
+url = "https://github.com/larsenwork/monomusic"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "larsenwork-storybook-ios-debug"
+url = "https://github.com/larsenwork/storybook-ios-debug"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "letterror-editthatnextmaster"
+url = "https://github.com/LettError/editThatNextMaster"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "letterror-robofogexport"
+url = "https://github.com/LettError/robofogExport"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "liberationfonts-liberation-1-7-fonts"
+url = "https://github.com/liberationfonts/liberation-1.7-fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "liberationfonts-liberation-fonts"
+url = "https://github.com/liberationfonts/liberation-fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "debian (fonts-liberation)", "fedora (liberation-fonts)"]
+
+[[review]]
+id = "liberationfonts-liberation-sans-narrow"
+url = "https://github.com/liberationfonts/liberation-sans-narrow"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict"]
+sources = ["github", "debian (fonts-liberation-sans-narrow)", "fedora (liberation-narrow-fonts)"]
+
+[[review]]
+id = "lingdong-tk-fangsong-font"
+url = "https://github.com/LingDong-/tk-fangsong-font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "linus-sch-mind-map-wizard"
+url = "https://github.com/linus-sch/Mind-Map-Wizard"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lisnoti-lisnoti"
+url = "https://github.com/Lisnoti/Lisnoti"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ludus-leonis-nipajin-dingbats"
+url = "https://github.com/ludus-leonis/nipajin-dingbats"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-975hazygo"
+url = "https://github.com/lxgw/975HazyGo"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-b5xizhi"
+url = "https://github.com/lxgw/B5XiZhi"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-blog-comments"
+url = "https://github.com/lxgw/blog-comments"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-ext-characters"
+url = "https://github.com/lxgw/ext-characters"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-fanmei"
+url = "https://github.com/lxgw/Fanmei"
+license = "0BSD"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-inter-font-magisk-module"
+url = "https://github.com/lxgw/inter-font-magisk-module"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-lxgw"
+url = "https://github.com/lxgw/lxgw"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-lxgwfasmartgothic"
+url = "https://github.com/lxgw/LxgwFasmartGothic"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-lxgwheartserif"
+url = "https://github.com/lxgw/LxgwHeartSerif"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-lxgwneoxihei"
+url = "https://github.com/lxgw/LxgwNeoXiHei"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-lxgwneoxiheitc"
+url = "https://github.com/lxgw/LxgwNeoXiHeiTC"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-lxgwneoxizhi-fusion"
+url = "https://github.com/lxgw/LxgwNeoXiZhi-Fusion"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-lxgwneoxizhi-screen"
+url = "https://github.com/lxgw/LxgwNeoXiZhi-Screen"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-lxgwneozhisong"
+url = "https://github.com/lxgw/LxgwNeoZhiSong"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-lxgwpinyinfont"
+url = "https://github.com/lxgw/LxgwPinyinFont"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-lxgwxihei"
+url = "https://github.com/lxgw/LxgwXiHei"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-lxgwzhisong"
+url = "https://github.com/lxgw/LxgwZhiSong"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-neoxihei-code"
+url = "https://github.com/lxgw/NeoXiHei-Code"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-origin-fonts"
+url = "https://github.com/lxgw/origin-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-plangothic-magisk-module"
+url = "https://github.com/lxgw/Plangothic-magisk-module"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-simxizhi"
+url = "https://github.com/lxgw/SimXiZhi"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "lxgw-wubi86-super"
+url = "https://github.com/lxgw/wubi86-super"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "m13253-fonts-conf"
+url = "https://github.com/m13253/fonts.conf"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "maateen-bangla-web-fonts"
+url = "https://github.com/maateen/bangla-web-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "marcologous-open-sauce-fonts"
+url = "https://github.com/marcologous/Open-Sauce-Fonts"
+license = "none"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (open-sauce-one, open-sauce-sans, open-sauce-two)"]
+
+[[review]]
+id = "marcsabatella-campania"
+url = "https://github.com/MarcSabatella/Campania"
+license = "MIT AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (campania heuristic-text-match)", "fedora (marcsabatella-campania-fonts)"]
+
+[[review]]
+id = "mark2mark-gintronic"
+url = "https://github.com/Mark2Mark/gintronic"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "mathjax-mathjax"
+url = "https://github.com/mathjax/MathJax"
+license = "Apache-2.0 AND GFL AND GPL-2.0+ AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["debian (mathjax)"]
+
+[[review]]
+id = "max32002-bakudaifont"
+url = "https://github.com/max32002/bakudaifont"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "max32002-pop-gothic"
+url = "https://github.com/max32002/pop-gothic"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "megumi-b-anime-font-library"
+url = "https://github.com/Megumi-B/Anime_Font_Library"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "mehant-kr-google-sans-mono"
+url = "https://github.com/mehant-kr/Google-Sans-Mono"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "microsoft-fonts"
+url = "https://github.com/microsoft/fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "mihailjp-minchovariant"
+url = "https://github.com/MihailJP/minchovariant"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "mihailjp-muktamsiddham"
+url = "https://github.com/MihailJP/Muktamsiddham"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "mitradranirban-amoebic"
+url = "https://github.com/mitradranirban/amoebic"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "mitradranirban-fbf-ani-fonts"
+url = "https://github.com/mitradranirban/fbf-ani-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "mitradranirban-fbf-mitra-fonts"
+url = "https://github.com/mitradranirban/fbf-mitra-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "mitradranirban-fbf-mukti-fonts"
+url = "https://github.com/mitradranirban/fbf-mukti-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "mitradranirban-fontrapak-deb"
+url = "https://github.com/mitradranirban/Fontrapak-deb"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "mitradranirban-fonts-mukti"
+url = "https://github.com/mitradranirban/fonts-mukti"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict"]
+sources = ["github", "fedora (fbf-mukti-fonts)"]
+
+[[review]]
+id = "mitradranirban-freebanglafont"
+url = "https://github.com/mitradranirban/freebanglafont"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "mitradranirban-kern-convertor"
+url = "https://github.com/mitradranirban/kern-convertor"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "mitradranirban-uniol-fonts"
+url = "https://github.com/mitradranirban/uniol-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "mixfont-lens"
+url = "https://github.com/mixfont/lens"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "monokano-glyphs-template"
+url = "https://github.com/monokano/Glyphs-Template"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "monotype-androidappfontdemo"
+url = "https://github.com/Monotype/AndroidAppFontDemo"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "monotype-appfontdemo"
+url = "https://github.com/Monotype/AppFontDemo"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "monotype-c2pa-font-ux-js"
+url = "https://github.com/Monotype/c2pa-font-ux-js"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "monotype-fonts-mcp"
+url = "https://github.com/Monotype/fonts-mcp"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "monotype-pattern-cicd-fonts-usage"
+url = "https://github.com/Monotype/pattern-cicd-fonts-usage"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "monotype-pattern-saas-fonts-embedding"
+url = "https://github.com/Monotype/pattern-saas-fonts-embedding"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "moonlitowen-cactusserif"
+url = "https://github.com/MoonlitOwen/CactusSerif"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "moonlitowen-chocolatesans"
+url = "https://github.com/MoonlitOwen/ChocolateSans"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "moonspam-nanumsquare"
+url = "https://github.com/moonspam/NanumSquare"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "mozilla-fira"
+url = "https://github.com/mozilla/Fira"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ms-studio-karmilla"
+url = "https://github.com/ms-studio/karmilla"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (karmilla)", "debian (fonts-karmilla)"]
+
+[[review]]
+id = "multitheftauto-unifont"
+url = "https://github.com/multitheftauto/unifont"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "my1l-coqubeli"
+url = "https://github.com/MY1L/CoQuBeLi"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "my1l-ctrl"
+url = "https://github.com/MY1L/Ctrl"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "my1l-fontgame"
+url = "https://github.com/MY1L/FontGame"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "my1l-hanitalic"
+url = "https://github.com/MY1L/HanItalic"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "my1l-monu"
+url = "https://github.com/MY1L/Monu"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "my1l-unicode"
+url = "https://github.com/MY1L/Unicode"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "my1l-vert"
+url = "https://github.com/MY1L/vert"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "n-r-k-nrk-mono"
+url = "https://github.com/N-R-K/NRK-Mono"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "national-park-service-fonts"
+url = "https://github.com/national-park-service/fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "naveen521kk-manim-fonts"
+url = "https://github.com/naveen521kk/manim-fonts"
+license = "BSD-3-Clause"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ndvbd-niv"
+url = "https://github.com/ndvbd/NIV"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "neodgm-neodgm-pro"
+url = "https://github.com/neodgm/neodgm-pro"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "neutaaaaan-termingus"
+url = "https://github.com/neutaaaaan/termingus"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "neverpanic-google-font-download"
+url = "https://github.com/neverpanic/google-font-download"
+license = "BSD-2-Clause"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "nicoacosta-gotham-fonts"
+url = "https://github.com/NicoAcosta/gotham-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "nicoverbruggen-ebook-fonts"
+url = "https://github.com/nicoverbruggen/ebook-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "nicoverbruggen-libron"
+url = "https://github.com/nicoverbruggen/libron"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (libron)"]
+
+[[review]]
+id = "nicoverbruggen-readerly"
+url = "https://github.com/nicoverbruggen/readerly"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "notofonts-allstar"
+url = "https://github.com/notofonts/.allstar"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "notofonts-android-comparison"
+url = "https://github.com/notofonts/android-comparison"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "notofonts-github"
+url = "https://github.com/notofonts/.github"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "notofonts-install-diffenator3-action"
+url = "https://github.com/notofonts/install-diffenator3-action"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "notofonts-install-harfbuzz-action"
+url = "https://github.com/notofonts/install-harfbuzz-action"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "notofonts-noto-aosp"
+url = "https://github.com/notofonts/noto-aosp"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "notofonts-noto-cjk"
+url = "https://github.com/notofonts/noto-cjk"
+license = "none"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "debian (fonts-noto-cjk)"]
+
+[[review]]
+id = "notofonts-noto-cjk-varco"
+url = "https://github.com/notofonts/noto-cjk-varco"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "notofonts-notosansduployan"
+url = "https://github.com/notofonts/NotoSansDuployan"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "numbersf-makefontsgreatagain"
+url = "https://github.com/Numbersf/MakeFontsGreatAgain"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "nuqayah-kitab-font"
+url = "https://github.com/nuqayah/kitab-font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "nushu-script-nyushu"
+url = "https://github.com/nushu-script/Nyushu"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "nzeemin-robotron-dotmatrix-font"
+url = "https://github.com/nzeemin/robotron-dotmatrix-font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "omenad-fonts"
+url = "https://github.com/omenad/fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "omnibus-type-archivoblack"
+url = "https://github.com/Omnibus-Type/ArchivoBlack"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "omnibus-type-barrio"
+url = "https://github.com/Omnibus-Type/Barrio"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "omnibus-type-pragatinarrow"
+url = "https://github.com/Omnibus-Type/PragatiNarrow"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "openinstitutecambodia-open-khmer-school"
+url = "https://github.com/OpenInstituteCambodia/open-khmer-school"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "openmaptiles-fonts"
+url = "https://github.com/openmaptiles/fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "opensourcedesign-fonts"
+url = "https://github.com/opensourcedesign/fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "opentype-opentype-variations"
+url = "https://github.com/OpenType/opentype-variations"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "opentype-testfont"
+url = "https://github.com/OpenType/TestFont"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "organicplanning-hackedfonts"
+url = "https://github.com/organicplanning/hackedfonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "orioncactus-pretendard"
+url = "https://github.com/orioncactus/pretendard"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (pretendard, pretendard-gov, pretendard-jp, ...)", "debian (fonts-pretendard)"]
+
+[[review]]
+id = "pal3love-source-han-truetype"
+url = "https://github.com/Pal3love/Source-Han-TrueType"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "pangpang-studio-monoxide"
+url = "https://github.com/Pangpang-Studio/monoxide"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "paper-design-paper-mono"
+url = "https://github.com/paper-design/paper-mono"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (paper-mono)"]
+
+[[review]]
+id = "parlr-ruby-font-creator"
+url = "https://github.com/parlr/ruby-font-creator"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "pebble-dev-renaissance"
+url = "https://github.com/pebble-dev/renaissance"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "pelock-willy-monospaced-font"
+url = "https://github.com/PELock/Willy-Monospaced-Font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "petykowski-london-underground-dot-matrix-typeface"
+url = "https://github.com/petykowski/London-Underground-Dot-Matrix-Typeface"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "phoikoi-perplexed"
+url = "https://github.com/phoikoi/perplexed"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "pixel-font-legacy-hzk-pixel-font"
+url = "https://github.com/pixel-font-legacy/hzk-pixel-font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "pixel-font-legacy-winxp-pixel-font"
+url = "https://github.com/pixel-font-legacy/winxp-pixel-font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "pixeldroid-fonts"
+url = "https://github.com/pixeldroid/fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "pocketfood-fontpkg-pxplus-ibm-vga8"
+url = "https://github.com/pocketfood/Fontpkg-PxPlus_IBM_VGA8"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "polarsys-b612"
+url = "https://github.com/polarsys/b612"
+license = "OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["github", "debian (fonts-b612)"]
+
+[[review]]
+id = "pomax-cff-glyphlet-fonts"
+url = "https://github.com/Pomax/CFF-glyphlet-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "pomax-cursive-swash-typeface"
+url = "https://github.com/Pomax/Cursive-swash-typeface"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "pomax-fontkit-colrv1"
+url = "https://github.com/Pomax/fontkit-colrv1"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "pomax-quick-glyph-maker"
+url = "https://github.com/Pomax/quick-glyph-maker"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "pov-ray-povray"
+url = "https://github.com/POV-Ray/povray"
+license = "AGPL-3.0+ AND BSD-3-clause-ILM AND BSL-1.0 AND CC-BY-3.0 AND CC-BY-SA-3.0 AND other-IJG-libjpeg9 AND other-libpng AND other-libtiff AND other-zlib"
+reasons = ["license-class-review"]
+sources = ["debian (povray)"]
+
+[[review]]
+id = "propublica-weepeople"
+url = "https://github.com/propublica/weepeople"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "protesilaos-hack-font-mod"
+url = "https://github.com/protesilaos/hack-font-mod"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "py-zhao-mplus-hzk-12"
+url = "https://github.com/py-zhao/mplus_hzk_12"
+license = "Unlicense"
+reasons = ["license-not-allowed"]
+sources = ["github"]
+
+[[review]]
+id = "qrac-yakuhanjp"
+url = "https://github.com/qrac/yakuhanjp"
+license = "none"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (yakuhanjp, yakuhanjps, yakuhanmp, ...)"]
+
+[[review]]
+id = "r-lib-systemfonts"
+url = "https://github.com/r-lib/systemfonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "rbanffy-3270font"
+url = "https://github.com/rbanffy/3270font"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict"]
+sources = ["github", "debian (3270font)", "fedora (rbanffy-3270-fonts)"]
+
+[[review]]
+id = "reddit-redditsans"
+url = "https://github.com/reddit/redditsans"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "redhatbrand-overpass"
+url = "https://github.com/RedHatBrand/overpass"
+license = "LGPL AND OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["fedora (overpass-fonts)"]
+
+[[review]]
+id = "redhatofficial-redhatfont"
+url = "https://github.com/RedHatOfficial/RedHatFont"
+license = "OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["github", "fedora (redhat-fonts)"]
+
+[[review]]
+id = "rektdeckard-departure-mono"
+url = "https://github.com/rektdeckard/departure-mono"
+license = "MIT"
+reasons = ["license-conflict"]
+sources = ["github", "fontsource (departure-mono)"]
+
+[[review]]
+id = "rendello-templeos-font"
+url = "https://github.com/rendello/templeos_font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "restuta-favorite-fonts"
+url = "https://github.com/Restuta/favorite-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "rjorge99-monaco-fonts"
+url = "https://github.com/rjorge99/Monaco-Fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "rsms-fontctrl-web"
+url = "https://github.com/rsms/fontctrl-web"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "rsms-inter-derivative-example"
+url = "https://github.com/rsms/inter-derivative-example"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "rsms-sigi-pixel-font"
+url = "https://github.com/rsms/sigi-pixel-font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "rsperberg-foundation-logo"
+url = "https://github.com/rsperberg/foundation-logo"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "rsperberg-foundation-titles-hand"
+url = "https://github.com/rsperberg/foundation-titles-hand"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "sandhi-iitbombay-shobhika"
+url = "https://github.com/Sandhi-IITBombay/Shobhika"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "sanemat-homebrew-font"
+url = "https://github.com/sanemat/homebrew-font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "satbyy-go-noto-universal"
+url = "https://github.com/satbyy/go-noto-universal"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "shadcn-labs-goeist-font"
+url = "https://github.com/shadcn-labs/goeist-font"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (goeist, goeist-mono)"]
+
+[[review]]
+id = "shavian-info-interalia"
+url = "https://github.com/Shavian-info/interalia"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "shinchanz-3500"
+url = "https://github.com/shinchanZ/-3500-"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "shoorick-russian-road-sign-font"
+url = "https://github.com/shoorick/russian-road-sign-font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-anvil"
+url = "https://github.com/silnrsi/anvil"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-fdbp"
+url = "https://github.com/silnrsi/FDBP"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-feax"
+url = "https://github.com/silnrsi/feax"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-font-abyssinica"
+url = "https://github.com/silnrsi/font-abyssinica"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-abyssinica)", "debian (fonts-sil-abyssinica)"]
+
+[[review]]
+id = "silnrsi-font-awami"
+url = "https://github.com/silnrsi/font-awami"
+license = "OFL-1.1"
+reasons = ["license-class-review"]
+sources = ["github", "sil-github (font-awami)", "debian (fonts-sil-awami-nastaliq)"]
+
+[[review]]
+id = "silnrsi-font-bjcree"
+url = "https://github.com/silnrsi/font-bjcree"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-bjcree)"]
+
+[[review]]
+id = "silnrsi-font-cr-udom"
+url = "https://github.com/silnrsi/font-cr-udom"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-cr-udom)"]
+
+[[review]]
+id = "silnrsi-font-doulos-alu"
+url = "https://github.com/silnrsi/font-doulos-alu"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-doulos-alu)"]
+
+[[review]]
+id = "silnrsi-font-doulos-sil-cipher"
+url = "https://github.com/silnrsi/font-doulos-sil-cipher"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-doulos-sil-cipher)"]
+
+[[review]]
+id = "silnrsi-font-eeyek"
+url = "https://github.com/silnrsi/font-eeyek"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-eeyek)", "debian (fonts-eeyek)"]
+
+[[review]]
+id = "silnrsi-font-harmattan"
+url = "https://github.com/silnrsi/font-harmattan"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-harmattan)", "debian (fonts-sil-harmattan)"]
+
+[[review]]
+id = "silnrsi-font-idiqlat"
+url = "https://github.com/silnrsi/font-idiqlat"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-idiqlat)"]
+
+[[review]]
+id = "silnrsi-font-japa-sans-oriya"
+url = "https://github.com/silnrsi/font-japa-sans-oriya"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-japa-sans-oriya)"]
+
+[[review]]
+id = "silnrsi-font-kayphodu"
+url = "https://github.com/silnrsi/font-kayphodu"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-kayphodu)"]
+
+[[review]]
+id = "silnrsi-font-kedebideri"
+url = "https://github.com/silnrsi/font-kedebideri"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-kedebideri)"]
+
+[[review]]
+id = "silnrsi-font-lateef"
+url = "https://github.com/silnrsi/font-lateef"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-lateef)"]
+
+[[review]]
+id = "silnrsi-font-lcg"
+url = "https://github.com/silnrsi/font-lcg"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-font-mingzat"
+url = "https://github.com/silnrsi/font-mingzat"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-mingzat)", "debian (fonts-sil-mingzat)"]
+
+[[review]]
+id = "silnrsi-font-narnoor"
+url = "https://github.com/silnrsi/font-narnoor"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-narnoor)"]
+
+[[review]]
+id = "silnrsi-font-padauk"
+url = "https://github.com/silnrsi/font-padauk"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-padauk)", "debian (fonts-sil-padauk)"]
+
+[[review]]
+id = "silnrsi-font-ramsina"
+url = "https://github.com/silnrsi/font-ramsina"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-ramsina)"]
+
+[[review]]
+id = "silnrsi-font-shimenkan"
+url = "https://github.com/silnrsi/font-shimenkan"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-shimenkan)", "debian (fonts-sil-shimenkan)"]
+
+[[review]]
+id = "silnrsi-font-sympub"
+url = "https://github.com/silnrsi/font-sympub"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-sympub)"]
+
+[[review]]
+id = "silnrsi-font-tagmukay"
+url = "https://github.com/silnrsi/font-tagmukay"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "sil-github (font-tagmukay)", "debian (fonts-sil-tagmukay)"]
+
+[[review]]
+id = "silnrsi-font-ttf"
+url = "https://github.com/silnrsi/font-ttf"
+license = "Artistic-2.0"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-font-ttf-scripts"
+url = "https://github.com/silnrsi/font-ttf-scripts"
+license = "Artistic-2.0"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-fontdocs"
+url = "https://github.com/silnrsi/fontdocs"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-graphite"
+url = "https://github.com/silnrsi/graphite"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-langtags"
+url = "https://github.com/silnrsi/langtags"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-perl-encodeutr22c"
+url = "https://github.com/silnrsi/perl-encodeutr22c"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-script-miao"
+url = "https://github.com/silnrsi/script-miao"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-silfontdev"
+url = "https://github.com/silnrsi/silfontdev"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-team-scratch"
+url = "https://github.com/silnrsi/team-scratch"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-temp-test"
+url = "https://github.com/silnrsi/temp_test"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-text-unicode-equivalents"
+url = "https://github.com/silnrsi/text-unicode-equivalents"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-typetunerweb"
+url = "https://github.com/silnrsi/typetunerweb"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "silnrsi-wirl"
+url = "https://github.com/silnrsi/wirl"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "skr-zero-flyflowersong"
+url = "https://github.com/Skr-ZERO/FlyFlowerSong"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "skr-zero-maokenassortedsans-tc"
+url = "https://github.com/Skr-ZERO/MaokenAssortedSans-TC"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "skr-zero-xuandong-kaishu"
+url = "https://github.com/Skr-ZERO/Xuandong-Kaishu"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "slkth-rijksoverheidfonts"
+url = "https://github.com/SLKTH/rijksoverheidfonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "snappertt-sdl-stb-font"
+url = "https://github.com/SnapperTT/sdl-stb-font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "sohrabtaee-standard-persian-fonts"
+url = "https://github.com/sohrabtaee/standard-persian-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "solidzoro-zpix-pixel-font"
+url = "https://github.com/SolidZORO/zpix-pixel-font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "somq-consolas-ligaturized"
+url = "https://github.com/somq/consolas-ligaturized"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "source-foundry-font-unicode"
+url = "https://github.com/source-foundry/font-unicode"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "source-foundry-hack"
+url = "https://github.com/source-foundry/Hack"
+license = "NOASSERTION"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "debian (fonts-hack)"]
+
+[[review]]
+id = "spacerace-romfont"
+url = "https://github.com/spacerace/romfont"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "speedyorc-c-hoyo-glyphs"
+url = "https://github.com/SpeedyOrc-C/HoYo-Glyphs"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "stanlapru-rus-carplates-font"
+url = "https://github.com/stanlapru/rus-carplates-font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "stefanpeev-linguistics-pro"
+url = "https://github.com/StefanPeev/Linguistics-Pro"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "steinbergmedia-smufl"
+url = "https://github.com/steinbergmedia/smufl"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "steve-yuu-yshimincho"
+url = "https://github.com/Steve-Yuu/YShiMincho"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "sundyme-punctum"
+url = "https://github.com/sundyme/punctum"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "supercomputra-sf-mono-font"
+url = "https://github.com/supercomputra/SF-Mono-Font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "swordfish90-cool-retro-term"
+url = "https://github.com/Swordfish90/cool-retro-term"
+license = "GPL-3.0 AND MIT AND OFL-1.1 AND dfsg-compliant-text"
+reasons = ["license-class-review"]
+sources = ["debian (cool-retro-term)"]
+
+[[review]]
+id = "takushun-wu-wenjinmincho"
+url = "https://github.com/takushun-wu/WenJinMincho"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "takwolf-fusion-pixel-font"
+url = "https://github.com/TakWolf/fusion-pixel-font"
+license = "MIT"
+reasons = ["license-conflict"]
+sources = ["github", "fontsource (fusion-pixel-10px-monospaced-jp, fusion-pixel-10px-monospaced-kr, fusion-pixel-10px-monospaced-sc, ...)"]
+
+[[review]]
+id = "televo-kingdom-hearts-recollection"
+url = "https://github.com/Televo/kingdom-hearts-recollection"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "templarian-materialdesign-font"
+url = "https://github.com/Templarian/MaterialDesign-Font"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "theleagueof-blackout"
+url = "https://github.com/theleagueof/blackout"
+license = "none"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (blackout-midnight, blackout-sunrise, blackout-two-am)"]
+
+[[review]]
+id = "theleagueof-chunk"
+url = "https://github.com/theleagueof/chunk"
+license = "none"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (chunk-five)"]
+
+[[review]]
+id = "theleagueof-fanwood"
+url = "https://github.com/theleagueof/fanwood"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "theleagueof-goudy-bookletter-1911"
+url = "https://github.com/theleagueof/goudy-bookletter-1911"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "theleagueof-junction"
+url = "https://github.com/theleagueof/junction"
+license = "none"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (junction)"]
+
+[[review]]
+id = "theleagueof-knewave"
+url = "https://github.com/theleagueof/knewave"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "theleagueof-league-gothic"
+url = "https://github.com/theleagueof/league-gothic"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "theleagueof-league-script-number-one"
+url = "https://github.com/theleagueof/league-script-number-one"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "theleagueof-linden-hill"
+url = "https://github.com/theleagueof/linden-hill"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "theleagueof-orbitron"
+url = "https://github.com/theleagueof/orbitron"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "theleagueof-ostrich-sans"
+url = "https://github.com/theleagueof/ostrich-sans"
+license = "none"
+reasons = ["license-class-review", "license-conflict", "license-not-allowed"]
+sources = ["github", "fontsource (ostrich-sans)"]
+
+[[review]]
+id = "theleagueof-prociono"
+url = "https://github.com/theleagueof/prociono"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "theleagueof-raleway"
+url = "https://github.com/theleagueof/raleway"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "theleagueof-sniglet"
+url = "https://github.com/theleagueof/sniglet"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "theleagueof-sorts-mill-goudy"
+url = "https://github.com/theleagueof/sorts-mill-goudy"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "theleagueof-the-neue-black"
+url = "https://github.com/theleagueof/the-neue-black"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "thetruetruth-quran-data-kfgqpc"
+url = "https://github.com/thetruetruth/quran-data-kfgqpc"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "thundernixon-drawbot-varfont-issue"
+url = "https://github.com/thundernixon/drawbot-varfont-issue"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "thundernixon-fix-gf-metadata"
+url = "https://github.com/thundernixon/fix-gf-metadata"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "thundernixon-font-visual-size-matching"
+url = "https://github.com/thundernixon/font-visual-size-matching"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "thundernixon-robofont-big-fonts"
+url = "https://github.com/thundernixon/robofont--big-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "thundernixon-robofont-drawing-helpers"
+url = "https://github.com/thundernixon/robofont-drawing-helpers"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "thundernixon-robofont-scaling-scripts"
+url = "https://github.com/thundernixon/robofont-scaling-scripts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "tracyone-program-font"
+url = "https://github.com/tracyone/program_font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "tw93-luo"
+url = "https://github.com/tw93/Luo"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "twilio-twilio-sans-mono"
+url = "https://github.com/twilio/twilio-sans-mono"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ubuntu-font-ubuntu"
+url = "https://github.com/ubuntu/font-ubuntu"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ubuntu-gnome-font-viewer"
+url = "https://github.com/ubuntu/gnome-font-viewer"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "usetrmnl-byos-fastapi"
+url = "https://github.com/usetrmnl/byos_fastapi"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "uswds-public-sans"
+url = "https://github.com/uswds/public-sans"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "vaughantype-wumpus-mono"
+url = "https://github.com/vaughantype/wumpus-mono"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "vegaprotocol-alpha-lyrae"
+url = "https://github.com/vegaprotocol/alpha-lyrae"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "velvetyne-bilboinc"
+url = "https://github.com/velvetyne/BilboINC"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "velvetyne-marcel"
+url = "https://github.com/velvetyne/marcel"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "velvetyne-resistance-generale"
+url = "https://github.com/velvetyne/resistance-generale"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "velvetyne-sporting-grotesque"
+url = "https://github.com/velvetyne/Sporting-Grotesque"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "velvetyne-velvetyne-notdef"
+url = "https://github.com/velvetyne/Velvetyne-Notdef"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "vernnobile-commefont"
+url = "https://github.com/vernnobile/commeFont"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "vernnobile-nunitofont"
+url = "https://github.com/vernnobile/NunitoFont"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "vladimir15963-honkai-3-mars-font-chinese-font"
+url = "https://github.com/Vladimir15963/Honkai-3-Mars-font-Chinese-font-"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "w3c-cg-smufl"
+url = "https://github.com/w3c-cg/smufl"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "wainshine-guangeti"
+url = "https://github.com/wainshine/guangeti"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "weirdoonthebus-kepler-452b"
+url = "https://github.com/weirdoonthebus/Kepler-452b"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "weiweihuanghuang-times-new-bastard"
+url = "https://github.com/weiweihuanghuang/Times-New-Bastard"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "wenti-d-classwizdisplayfont"
+url = "https://github.com/Wenti-D/ClasswizDisplayFont"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "wenti-d-genshinfonts"
+url = "https://github.com/Wenti-D/GenshinFonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "why-trv-lythmono"
+url = "https://github.com/why-trv/LythMono"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "wienerschriften-primae"
+url = "https://github.com/WienerSchriften/Primae"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "wordshub-free-font"
+url = "https://github.com/wordshub/free-font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "xeji01-nothingfont"
+url = "https://github.com/xeji01/nothingfont"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "y-kim-monoplex"
+url = "https://github.com/y-kim/monoplex"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "yamatoiizuka-gen-interface-jp"
+url = "https://github.com/yamatoiizuka/gen-interface-jp"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "yangcht-hershey-font-ttf"
+url = "https://github.com/yangcht/Hershey_font_TTF"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "yasinchan-typing"
+url = "https://github.com/YasinChan/typing"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "yell0wsuit-new-york-fonts"
+url = "https://github.com/yell0wsuit/New-York-fonts"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "yell0wsuit-zeldaglyphs"
+url = "https://github.com/yell0wsuit/ZeldaGlyphs"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "yixuan-showtext"
+url = "https://github.com/yixuan/showtext"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "ykwe-mnoto-sans-alpha"
+url = "https://github.com/ykwe/MNoto-Sans-alpha"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "yuru7-hackgen"
+url = "https://github.com/yuru7/HackGen"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "yuru7-plemoljp"
+url = "https://github.com/yuru7/PlemolJP"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "zanel1u-ttf-min"
+url = "https://github.com/ZaneL1u/TTF-Min"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "zapolnoch-cousinshug"
+url = "https://github.com/zapolnoch/CousinsHug"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "zedseven-pixellari"
+url = "https://github.com/zedseven/Pixellari"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "zesstype-black-han-sans"
+url = "https://github.com/zesstype/Black-Han-Sans"
+license = "NOASSERTION"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "zhenruyan-codefont"
+url = "https://github.com/zhenruyan/codefont"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "zhimoe-programming-fonts"
+url = "https://github.com/zhimoe/programming-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "zispace-hanzi-fonts"
+url = "https://github.com/zispace/hanzi-fonts"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "zongren-font"
+url = "https://github.com/zongren/font"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]
+
+[[review]]
+id = "zwolken-pingfang"
+url = "https://github.com/ZWolken/PingFang"
+license = "none"
+reasons = ["license-class-review"]
+sources = ["github"]

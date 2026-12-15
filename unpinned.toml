@@ -1,0 +1,164 @@
+# ALLOW upstreams that could not be pinned. Same fields as allowlist.toml minus the pin,
+# plus `reason`. Not read by the pipeline.
+schema = 1
+
+[[unpinned]]
+id = "alexeiva-raleway"
+url = "https://github.com/alexeiva/Raleway"
+license = "OFL-1.1"
+reason = "fork"
+sources = ["fedora (impallari-raleway-fonts)"]
+
+[[unpinned]]
+id = "alif-type-amiri"
+url = "https://github.com/alif-type/amiri"
+license = "OFL-1.1"
+reason = "repository not found"
+sources = ["debian (fonts-hosny-amiri)"]
+
+[[unpinned]]
+id = "aravindavk-navilu"
+url = "https://github.com/aravindavk/Navilu"
+license = "OFL-1.1"
+reason = "fork"
+sources = ["debian (fonts-navilu)", "fedora (navilu-fonts)"]
+
+[[unpinned]]
+id = "dconstruct-bagnard"
+url = "https://github.com/dconstruct/Bagnard"
+license = "OFL-1.1"
+reason = "fork"
+sources = ["fontsource (bagnard, bagnard-sans)"]
+
+[[unpinned]]
+id = "dtinth-comic-mono-font"
+url = "https://github.com/dtinth/comic-mono-font"
+license = "MIT"
+reason = "fork"
+sources = ["fontsource (comic-mono)"]
+
+[[unpinned]]
+id = "gitlab-bonjour-monde-fonderie-syne-typeface"
+url = "https://gitlab.com/bonjour-monde/fonderie/syne-typeface"
+license = "OFL-1.1"
+reason = "HTTP 429"
+sources = ["fontsource (syne-italic)"]
+
+[[unpinned]]
+id = "gitlab-mkobuzan-nyght-serif"
+url = "https://gitlab.com/mkobuzan/nyght-serif"
+license = "OFL-1.1"
+reason = "HTTP 429"
+sources = ["fontsource (nyght-serif)"]
+
+[[unpinned]]
+id = "gitlab-velvetyne-mess"
+url = "https://gitlab.com/velvetyne/Mess"
+license = "OFL-1.1"
+reason = "HTTP 429"
+sources = ["fontsource (mess)"]
+
+[[unpinned]]
+id = "gitlab-velvetyne-mourier"
+url = "https://gitlab.com/velvetyne/mourier"
+license = "OFL-1.1"
+reason = "HTTP 429"
+sources = ["fontsource (mourier)"]
+
+[[unpinned]]
+id = "gitlab-velvetyne-sligoil"
+url = "https://gitlab.com/velvetyne/sligoil"
+license = "OFL-1.1"
+reason = "HTTP 429"
+sources = ["fontsource (sligoil)"]
+
+[[unpinned]]
+id = "gitlab-velvetyne-sporting-grotesque"
+url = "https://gitlab.com/velvetyne/Sporting-Grotesque"
+license = "OFL-1.1"
+reason = "HTTP 429"
+sources = ["fontsource (sporting-grotesque)"]
+
+[[unpinned]]
+id = "gitlab-velvetyne-trickster"
+url = "https://gitlab.com/velvetyne/Trickster"
+license = "OFL-1.1"
+reason = "HTTP 429"
+sources = ["fontsource (trickster)"]
+
+[[unpinned]]
+id = "googlefonts-mulifont"
+url = "https://github.com/googlefonts/mulish"
+license = "OFL-1.1"
+reason = "fork"
+sources = ["fedora (vernnobile-muli-fonts)"]
+
+[[unpinned]]
+id = "googlefonts-nunito"
+url = "https://github.com/googlefonts/nunito"
+license = "OFL-1.1"
+reason = "fork"
+sources = ["fedora (vernnobile-nunito-fonts)"]
+
+[[unpinned]]
+id = "googlefonts-oswaldfont"
+url = "https://github.com/googlefonts/OswaldFont"
+license = "OFL-1.1"
+reason = "fork"
+sources = ["fedora (vernnobile-oswald-fonts)"]
+
+[[unpinned]]
+id = "jenskutilek-fonts-homecomputer"
+url = "https://github.com/jenskutilek/fonts-homecomputer"
+license = "OFL-1.1"
+reason = "repository not found"
+sources = ["debian (fonts-homecomputer)"]
+
+[[unpinned]]
+id = "naver-d2codingfont"
+url = "https://github.com/naver/d2-coding-font"
+license = "OFL-1.1"
+reason = "duplicate of naver-d2-coding-font"
+sources = ["debian (fonts-naver-d2coding)"]
+
+[[unpinned]]
+id = "notofonts-noto-fonts"
+url = "https://github.com/notofonts/noto-fonts"
+license = "OFL-1.1"
+reason = "duplicate of googlei18n-noto-fonts"
+sources = ["fontsource (noto-mono)"]
+
+[[unpinned]]
+id = "notofonts-sunuwar"
+url = "https://github.com/notofonts/sunuwar"
+license = "OFL-1.1"
+reason = "fork"
+sources = ["notofonts (sunuwar)"]
+
+[[unpinned]]
+id = "playbeing-dinish"
+url = "https://github.com/playbeing/dinish"
+license = "OFL-1.1"
+reason = "fork"
+sources = ["fontsource (dinish, dinish-condensed, dinish-expanded)"]
+
+[[unpinned]]
+id = "sorkintype-merriweather-sans"
+url = "https://github.com/SorkinType/Merriweather-Sans"
+license = "OFL-1.1"
+reason = "fork"
+sources = ["fedora (sorkintype-merriweather-sans-fonts)"]
+
+[[unpinned]]
+id = "sursly-league-spartan"
+url = "https://github.com/sursly/league-spartan"
+license = "OFL-1.1"
+reason = "fork"
+sources = ["debian (fonts-league-spartan)"]
+
+[[unpinned]]
+id = "vercel-geist-sans-font"
+url = "https://github.com/vercel/geist-sans-font"
+license = "OFL-1.1"
+reason = "repository not found"
+sources = ["fontsource (geist-sans)"]
