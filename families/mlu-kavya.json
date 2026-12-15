@@ -1,0 +1,60 @@
+{
+  "categories": [
+    "SERIF"
+  ],
+  "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+  "designer": "Indian Type Foundry",
+  "family": "MLU-Kavya",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,d02-d03,d05-d0b,d0e-d10,d12-d28,d2a-d39,d3e-d43,d46-d48,d4a-d4d,d57,d7a-d7e,200b-200d,2018-2019,201c-201d,20b9,2212,25cc,feff",
+      "fstype": 0,
+      "path": "fonts/mlu/MLU-Kavya.ttf",
+      "postscript": [
+        "MLUKavya"
+      ],
+      "sha256": "91d4c29557826f42950878206aa325adc6141ae01c1629188d0c9b489d18d1a5",
+      "size": 51112,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/mlu/MLU-Kavya.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "mlu-kavya",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.01;March 17, 2020;FontCreator 12.0.0.2552 64-bit"
+}

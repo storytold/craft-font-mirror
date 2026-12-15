@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2019, Fredrick R. Brennan <copypaste@kittens.ph>. This font is licensed under the SIL Open Font License version 1.1.",
+  "designer": "",
+  "family": "Quaerite Regnum Dei",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,17f,2dc,204a,2116,a75b,a75d,a779-a77a,e8bf,eba6-eba7,eed6,eee1,f1a6,fb00-fb02,fb05",
+      "fstype": 0,
+      "path": "QuaeriteRegnumDei.otf",
+      "postscript": [
+        "QuaeriteRegnumDei"
+      ],
+      "sha256": "78e3e090884ce87462c13d9f02ae165d009c9776770b7f23d766060b274f518a",
+      "size": 215288,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "0ea667fb557836c9a1f7c802fcced24d781cfcb8696e1a57cab1b0a727957a9c",
+      "size": 4460
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "quaerite-regnum-dei",
+  "upstream": {
+    "allowlist": "ctrlcctrlv-quaeriteregnumdei",
+    "commit": "1f4b582264e344f19be88264bb5d6ec7eea261e6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ctrlcctrlv/QuaeriteRegnumDei"
+  },
+  "version": "001.004"
+}

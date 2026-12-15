@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "Nerd Fonts",
+  "designer": "",
+  "family": "Nerd Font File Types",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,e4fa-e5b8",
+      "fstype": 0,
+      "path": "patcher/src/glyphs/original-source.otf",
+      "postscript": [
+        "NerdFontFileTypes-Regular"
+      ],
+      "sha256": "3fed9b17232a907588d8abf27ba44a00f443c1d48786c4e61d6e12e52270cba2",
+      "size": 167512,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "4e76c39c7bbda93abb57c5ec3fea9326acf77115342521b42631b8371a76cea0",
+      "size": 4377
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "patched by Nerd Fonts",
+    "reasons": [
+      "provenance",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "nerd-font-file-types",
+  "upstream": {
+    "allowlist": "dithernaut-quanta-strike",
+    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
+    "kind": "git",
+    "tag": "v0.6.4",
+    "url": "https://github.com/dithernaut/quanta-strike"
+  },
+  "version": "3.3.0"
+}

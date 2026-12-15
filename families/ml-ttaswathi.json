@@ -1,0 +1,100 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTASWATHI-BOLD. COPYRIGHT (c) 1998-99, CDAC, INDIA.",
+  "designer": "",
+  "family": "ML-TTAswathi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7d,a0-ee,fe,2219",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLAS0BTT.TTF",
+      "postscript": [
+        "ML-TTAswathi-Bold"
+      ],
+      "sha256": "0092d1bfaf1c04c4844f510a968345220a49911b98062cc46c0dbce7979c1891",
+      "size": 69176,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7d,a0-ee,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTASWATHI-ITALIC. COPYRIGHT (c) 1998-99, CDAC, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLAS0ITT.TTF",
+      "postscript": [
+        "ML-TTAswathi-Italic"
+      ],
+      "sha256": "7da0070f6d8ceff800095d80a3ea0f405d4e64257f7de4fe9943cf48d50c12a1",
+      "size": 80604,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7d,a0-ee,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTASWATHI-NORMAL. COPYRIGHT (c) 1998-99, CDAC, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLAS0NTT.TTF",
+      "postscript": [
+        "ML-TTAswathi-Normal"
+      ],
+      "sha256": "b10c70ba8bb775faab70a46aca2c7b58c65e151bf9dacb94a4b0a0b9193193ac",
+      "size": 69888,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7d,a0-ee,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTASWATHI-BOLDITALIC. COPYRIGHT (c) 1998-99, CDAC, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLAS0XTT.TTF",
+      "postscript": [
+        "ML-TTAswathi-BoldItalic"
+      ],
+      "sha256": "6b9ed34ac2aa9e8573b0b2029405cfdb0eb15c4d0420c623651b08c7ad1e72f4",
+      "size": 77064,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/ml-tt/MLAS0BTT.TTF: fsType 1; fonts/ml-tt/MLAS0ITT.TTF: fsType 1; fonts/ml-tt/MLAS0NTT.TTF: fsType 1; fonts/ml-tt/MLAS0XTT.TTF: fsType 1",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ml-ttaswathi",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Fri Sep 04 19:04:13 1998"
+}

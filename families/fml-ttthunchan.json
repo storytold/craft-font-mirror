@@ -1,0 +1,98 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTTHUNCHAN-BOLD, COPYRIGHT (c) 1998-99, C-DAC, PUNE, INDIA.",
+  "designer": "",
+  "family": "FML-TTThunchan",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLTU0BTT.ttf",
+      "postscript": [
+        "FML-TTThunchan-Bold"
+      ],
+      "sha256": "39cbf5888694d131458be7d26e4c50cf769b4087eef3a8a16711563e56b85065",
+      "size": 65456,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTTHUNCHAN-ITALIC, COPYRIGHT (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLTU0ITT.ttf",
+      "postscript": [
+        "FML-TTThunchan-Italic"
+      ],
+      "sha256": "4445aa0e19fa262fc276f7f848ba34d8968b58142cf0068c7fe020532fe8fda0",
+      "size": 72820,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTTHUNCHAN-NORMAL, COPYRIGHT (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLTU0NTT.ttf",
+      "postscript": [
+        "FML-TTThunchan"
+      ],
+      "sha256": "7d10aec0447afcfe55eacc7158735f13b1464b3f4e38c26b770104cc764d130d",
+      "size": 66312,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTTHUNCHAN-BOLDITALIC, COPYRIGHT (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLTU0XTT.ttf",
+      "postscript": [
+        "FML-TTThunchan-BoldItalic"
+      ],
+      "sha256": "51526ef6c4ac76fa7cc671a221afd9ea3b7637ca58124030016b7a0007b77f26",
+      "size": 70612,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fml-ttthunchan",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Sun Aug 16 16:32:07 1998"
+}

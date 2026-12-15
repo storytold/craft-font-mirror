@@ -1,0 +1,62 @@
+{
+  "categories": [],
+  "copyright": "Sébastien Hayez, 2018",
+  "designer": "Sébastien Hayez",
+  "family": "Cantique",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-ab,ae-107,10a-113,116-11b,11e-123,126-12b,12e-131,136-137,139-148,14a-14d,150-15b,15e-16b,16e-17f,192,1a0-1a1,1af-1b0,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-30c,312,31b,323,326-328,335-338,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2190-2193,21d0-21d3,2212,1f480,1f48c",
+      "fstype": 8,
+      "path": "fonts/Cantique-Normal.otf",
+      "postscript": [
+        "Cantique-Normal"
+      ],
+      "sha256": "13d7caef17187d1e74001d21cc042048b36e6d63a5bf97165602ab449179d831",
+      "size": 92496,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+      "size": 4385
+    },
+    "name_table": {
+      "id13": "SIL Open Font License v1.1",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.md",
+      "sha256": "9386f762bfa5a204640faeca7a61679405586fed5c52d5232c22b1ef1d4b0c03",
+      "size": 1042
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "cantique",
+  "upstream": {
+    "allowlist": "gitlab-velvetyne-cantique",
+    "commit": "ff74dccdf7af6c3c4d1af70f44732ef87d75ce61",
+    "kind": "git",
+    "tag": null,
+    "url": "https://gitlab.com/velvetyne/cantique"
+  },
+  "version": "1.000;hotconv 1.0.109;makeotfexe 2.5.65596"
+}

@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "COPYRIGHT (c) 1998-99, C-DAC, PUNE, INDIA. ISFOC- MALAYALAM-TT MANGALA ExBOLD-ITALIC.",
+  "designer": "",
+  "family": "FML-TTMangalaExBold",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLMN0ITT.ttf",
+      "postscript": [
+        "FML-TTMangalaExBold-BoldItalic"
+      ],
+      "sha256": "985f0a698efab256d71aa505f4009c09bee5c746cf0ef1ee89cfe064f8ebde81",
+      "size": 74672,
+      "style": "italic",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "Copyright (c) 1999, C-DAC, PUNE, INDIA. ISFOC-MALAYALAM- TT MANGALA-ExBOLD.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLMN0NTT.ttf",
+      "postscript": [
+        "FML-TTMangalaExBold-Bold"
+      ],
+      "sha256": "493f0b17ea91cfdf4d3e584cf62ed7c0af8cb00813152c4ffcd250f874f78a09",
+      "size": 65860,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fml-ttmangalaexbold",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Tue Jul 13 14:31:36 1999"
+}

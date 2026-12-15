@@ -1,0 +1,59 @@
+{
+  "categories": [],
+  "copyright": "Copyright Nordenx 2013",
+  "designer": "Nordenx",
+  "family": "Baybayin Schoolitan",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,24,28-29,2c-2e,30-32,3d,3f,41-5b,5d,61-7d",
+      "fstype": 4,
+      "path": "tex/ra/fonts/.Nordenx/baybayin_schoolitan.ttf",
+      "postscript": [
+        "Baybayin-Schoolitan"
+      ],
+      "sha256": "8adebec8e3c607890ba553477a176eab3160b9360940038d1d37d0de6752c7e3",
+      "size": 10996,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "0ea667fb557836c9a1f7c802fcced24d781cfcb8696e1a57cab1b0a727957a9c",
+      "size": 4460
+    },
+    "name_table": {
+      "id13": "Creative Commons Attribution Share Alike",
+      "id14": "http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tex/ra/fonts/.Nordenx/baybayin_schoolitan.ttf: name table says CC-BY-SA-4.0 (ID 13/14), licence file says OFL-1.1; tex/ra/fonts/.Nordenx/baybayin_schoolitan.ttf: fsType 4",
+    "reasons": [
+      "fstype",
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "baybayin-schoolitan",
+  "upstream": {
+    "allowlist": "ctrlcctrlv-openbaybayin",
+    "commit": "12d49f4fe4826b62b2b0d10969a0b4cbd527860e",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ctrlcctrlv/OpenBaybayin"
+  },
+  "version": "1.0"
+}

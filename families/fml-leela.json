@@ -1,0 +1,96 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2011 by C-DAC, INDIA. All rights reserved.",
+  "designer": "",
+  "family": "FML-Leela",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FMLLL0BPS.otf",
+      "postscript": [
+        "FML-Leela-Bold"
+      ],
+      "sha256": "f33c1f35b7c78271836afd03f6d240efe942906758740257ebbf93415e3bc868",
+      "size": 19968,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "copyright": "Copyright (c) 2011 by C-DAC, PUNE, INDIA. All rights reserved.",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FMLLL0IPS.otf",
+      "postscript": [
+        "FML-Leela-Italic"
+      ],
+      "sha256": "fd7ef4b36cf426453ecdf369c00473ba493005e80129ca67864d4036ab8dd6bf",
+      "size": 20708,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FMLLL0NPS.otf",
+      "postscript": [
+        "FML-Leela"
+      ],
+      "sha256": "172a4fc9adba2f9d7efe00d5a574d1f82cd45db495fe82bebbe72f4b76664dd8",
+      "size": 20000,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FMLLL0XPS.otf",
+      "postscript": [
+        "FML-Leela-BoldItalic"
+      ],
+      "sha256": "ce00eb6866ad878a8e9759549ca3c695b1e02a77b259922ad344859ca4ca90b1",
+      "size": 20884,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/fml-fonts/FMLLL0BPS.otf: fsType 4; fonts/fml-fonts/FMLLL0IPS.otf: fsType 4; fonts/fml-fonts/FMLLL0NPS.otf: fsType 4; fonts/fml-fonts/FMLLL0XPS.otf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "fml-leela",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": ""
+}

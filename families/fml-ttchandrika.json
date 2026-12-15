@@ -1,0 +1,98 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTCHANDRIKA-BOLD, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+  "designer": "",
+  "family": "FML-TTChandrika",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLCN0BTT.ttf",
+      "postscript": [
+        "FML-TTChandrika-Bold"
+      ],
+      "sha256": "40bc7bad4e843be06efce571587e5ae6ee285cfd9c70fd5131226e7f3b1940fd",
+      "size": 61564,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTCHANDRIKA-ITALIC, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLCN0ITT.ttf",
+      "postscript": [
+        "FML-TTChandrika-Italic"
+      ],
+      "sha256": "1065f9549a21367f8fb87da7240b23d54de864064063fa23632408cf9a75d578",
+      "size": 67040,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTCHANDRIKA-NORMAL, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLCN0NTT.ttf",
+      "postscript": [
+        "FML-TTChandrika"
+      ],
+      "sha256": "85a71a7ac13820d37a9b9bb3b5876dd747738ef8ffcceb99b810853417e80fc6",
+      "size": 61400,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTCHANDRIKA-BOLDITALIC, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLCN0XTT.ttf",
+      "postscript": [
+        "FML-TTChandrika-BoldItalic"
+      ],
+      "sha256": "3b044a3246f9c3c813a48240b4df5c76fcec7c623118f0928c3753654b622fd4",
+      "size": 67148,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fml-ttchandrika",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Fri Aug 14 22:27:02 1998"
+}

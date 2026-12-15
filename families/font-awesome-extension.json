@@ -1,0 +1,58 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "font-awesome-extension",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "e000-e0a9",
+      "fstype": 8,
+      "path": "patcher/src/glyphs/font-awesome-extension.ttf",
+      "postscript": [
+        "font-awesome-extension"
+      ],
+      "sha256": "b3c40985a8f23bbe450926e87b55fb3937b0aee742805ea4a6443242e224ea33",
+      "size": 49316,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "4e76c39c7bbda93abb57c5ec3fea9326acf77115342521b42631b8371a76cea0",
+      "size": 4377
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "font-awesome-extension",
+  "upstream": {
+    "allowlist": "dithernaut-quanta-strike",
+    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
+    "kind": "git",
+    "tag": "v0.6.4",
+    "url": "https://github.com/dithernaut/quanta-strike"
+  },
+  "version": "1.0"
+}

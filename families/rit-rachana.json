@@ -1,0 +1,98 @@
+{
+  "categories": [],
+  "copyright": "Digitized data copyright (c) 2019-2024 Chitrajakumar R, Hussain KH, Rajeesh KV, Rachana Institute of Typography (http://rachana.org.in)",
+  "designer": "Hussain KH",
+  "family": "RIT Rachana",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,c-d,20-7e,a0-ff,131,152-153,2c6,2da,2dc,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,20b9,25cc,f730-f739",
+      "fstype": 0,
+      "path": "fonts/unicode/RIT-Rachana/RIT-Rachana-Bold.ttf",
+      "postscript": [
+        "RITRachana-Bold"
+      ],
+      "sha256": "0f25b7b94b68fbd80e839668c17f4406188820603cea7348143e01705fb120a8",
+      "size": 672828,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,c-d,20-7e,a0-ff,131,152-153,2c6,2da,2dc,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,20b9,25cc,f730-f739",
+      "fstype": 0,
+      "path": "fonts/unicode/RIT-Rachana/RIT-Rachana-BoldItalic.ttf",
+      "postscript": [
+        "RITRachana-BoldItalic"
+      ],
+      "sha256": "28fcdb50b73a6051e86a706b2cd6f7a12926dd80acd13979e6eac320f2354a8c",
+      "size": 393392,
+      "style": "italic",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,c-d,20-7e,a0-ff,131,152-153,2c6,2da,2dc,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,20b9,25cc,f730-f739",
+      "fstype": 0,
+      "path": "fonts/unicode/RIT-Rachana/RIT-Rachana-Italic.ttf",
+      "postscript": [
+        "RITRachana-Italic"
+      ],
+      "sha256": "685505f1dc8f988ac64f78ae4b73655c7e26b40bd7c001e89a5ef01b4198c9b8",
+      "size": 389180,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,c-d,20-7e,a0-ff,131,152-153,2c6,2da,2dc,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,20b9,25cc,f730-f739",
+      "fstype": 0,
+      "path": "fonts/unicode/RIT-Rachana/RIT-Rachana-Regular.ttf",
+      "postscript": [
+        "RITRachana"
+      ],
+      "sha256": "1abe6f86a9d8b35b532ea4ce4e8b541905bd3e2bec50f8fdfdda8a67f1870b43",
+      "size": 366712,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/RIT-Rachana/LICENSE.txt",
+      "sha256": "85fcec1017a7fee14e0e207255aa4a1550fce83b53745fe999a2737ab910b5c6",
+      "size": 4505
+    },
+    "name_table": {
+      "id13": "Digitized data copyright (c) 2019-2023 Chitrajakumar R, Hussain KH, Rajeesh KV, Rachana Institute of Typography (http://rachana.org.in)\n    \nThis program is free software: you can redistribute it and/or modify it under the terms of  SIL Open Font License, Version 1.1."
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "‘RIT Rachana’"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "rit-rachana",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.5.2"
+}

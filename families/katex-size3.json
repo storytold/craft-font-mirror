@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2009-2010 Design Science, Inc.\nCopyright (c) 2014-2018 Khan Academy",
+  "designer": "",
+  "family": "KaTeX_Size3",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,28-29,2f,5b-5d,7b,7d,a0,2c6,2dc,302-303,221a,2308-230b,27e8-27e9,effd-efff",
+      "fstype": 0,
+      "path": "website/__site/libs/katex/fonts/KaTeX_Size3-Regular.ttf",
+      "postscript": [
+        "KaTeX_Size3-Regular"
+      ],
+      "sha256": "00fd6016cebc419cac7143d9c8f6a3279cc6e33009d17c513d64227ac41d44fb",
+      "size": 8120,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "2285d0410866e50ceda90c104763b9dc6e8f0bae9f6e47425c4af4a9ed2a7f92",
+      "size": 4467
+    },
+    "name_table": {
+      "id13": "Copyright (c) 2009-2010, Design Science, Inc. (<www.mathjax.org>)\nCopyright (c) 2014-2018 Khan Academy (<www.khanacademy.org>),\nwith Reserved Font Name KaTeX_Size3.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license available with a FAQ at:\nhttp://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "JuliaMono"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "katex-size3",
+  "upstream": {
+    "allowlist": "cormullion-juliamonomaster",
+    "commit": "adbdde4319b8f9af216e53909c9f3ad9456fed94",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/cormullion/juliamonomaster"
+  },
+  "version": "0.0.4"
+}

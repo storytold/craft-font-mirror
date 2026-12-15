@@ -1,0 +1,101 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2020 The Noto Sans Tagalog Project Authors (https://github.com/ctrlcctrlv/Noto-Sans-Tagalog-v3)",
+  "designer": "Monotype Design Team",
+  "family": "NotoSansTagalog",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "d,20,a0,1700-1715,171f,1734-1736,200b-200d,25cc,fe00",
+      "fstype": 0,
+      "path": "dist/NotoSansTagalog-Bold.ttf",
+      "postscript": [
+        "NotoSansTagalog-Bold"
+      ],
+      "sha256": "43c96d5a10757a8a2ddf13b3b05d125bb92bd0b1a6907d606fb0b71714197e3a",
+      "size": 17260,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "d,20,a0,1700-1715,171f,1734-1736,200b-200d,25cc,fe00",
+      "fstype": 0,
+      "path": "dist/NotoSansTagalog-Medium.ttf",
+      "postscript": [
+        "NotoSansTagalog-Medium"
+      ],
+      "sha256": "317b2a1c7803821081ff22c2844d908d1be9b971c60b21d9894363147ef3da7e",
+      "size": 17144,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "d,20,a0,1700-1715,171f,1734-1736,200b-200d,25cc,fe00",
+      "fstype": 0,
+      "path": "dist/NotoSansTagalog-Regular.ttf",
+      "postscript": [
+        "NotoSansTagalog-Regular"
+      ],
+      "sha256": "272ef58ca798c2170a1752423d05f93213a96a621931cffef4207f79d71601b3",
+      "size": 17152,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "d,20,a0,1700-1715,171f,1734-1736,200b-200d,25cc,fe00",
+      "fstype": 0,
+      "path": "dist/NotoSansTagalog-SemiBold.ttf",
+      "postscript": [
+        "NotoSansTagalog-SemiBold"
+      ],
+      "sha256": "40238f76aaf412becd0622f6c4e8d9d2b375d2b070cb287ddd1f7f7d5a37fd07",
+      "size": 17188,
+      "style": "normal",
+      "weight": 600
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "8f2a4ab1aee9a73aacf0c1ef72bddc86e41beb27c14b993136f7ee43afd7e346",
+      "size": 4362
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS",
+      "sha256": "d552139e1a295fd325e93322b0c25b4a980a1c1ae3dba74bb4f95f862aeda58b",
+      "size": 89
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "notosanstagalog",
+  "upstream": {
+    "allowlist": "ctrlcctrlv-noto-sans-tagalog",
+    "commit": "dc968c7264e024dd3f59269fbc99e26b653a098e",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ctrlcctrlv/Noto-Sans-Tagalog"
+  },
+  "version": "3.000; ttfautohint (v1.8.3)"
+}

@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2023, Unknown",
+  "designer": "",
+  "family": "MTGRC8_D",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0-ff",
+      "fstype": 0,
+      "path": "FONTS/MTGRC8_D.otf",
+      "postscript": [
+        "MTGRC8_D"
+      ],
+      "sha256": "b230fc4ada8a445e5502cc7eb2d89edc2ed36b8204c3d5de4cc1af4b519bf94f",
+      "size": 84068,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "mtgrc8-d",
+  "upstream": {
+    "allowlist": "ctrlcctrlv-vga-text-mode-fonts",
+    "commit": "299554b754d6a1484cc6bf18496a55423824b7ed",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ctrlcctrlv/vga-text-mode-fonts"
+  },
+  "version": "001.000"
+}

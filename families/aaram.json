@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2014 by Tharique Azeez. All rights reserved.",
+  "designer": "Tharique Azeez",
+  "family": "Aaram",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-113,116-125,128-137,139-148,14c-165,16a-173,178-17e,192,1c4-1c5,1c7-1c8,1ca-1cb,1f1-1f2,1f4-1f5,200-20f,218-21b,237,2c6-2c7,2c9,2d8-2dd,30f,3c0,964-965,b82-b83,b85-b8a,b8e-b90,b92-b95,b99-b9a,b9c,b9e-b9f,ba3-ba4,ba8-baa,bae-bb9,bbe-bc2,bc6-bc8,bca-bcd,bd0,bd7,be6-bfa,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2212,25cc,f6c3,fb00-fb02",
+      "fstype": 0,
+      "path": "build/Aaram-Regular.ttf",
+      "postscript": [
+        "Aaram-Regular"
+      ],
+      "sha256": "d998e5a4e0ef7ad10bcca98d61814cb772fb8332258d43d46fa4d585a834dc4d",
+      "size": 79856,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "998974458b01f4dff907828cf020804695ad63dafd87ced28de1e00bb2cf4802",
+      "size": 4373
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "aaram",
+  "upstream": {
+    "allowlist": "enathu-aaram",
+    "commit": "51947661488023c60a70c148e068603d1b2ea7b5",
+    "kind": "git",
+    "tag": "v1.6",
+    "url": "https://github.com/enathu/aaram"
+  },
+  "version": "1.006"
+}

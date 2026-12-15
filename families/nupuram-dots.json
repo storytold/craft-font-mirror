@@ -1,0 +1,58 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2024 The Nupuram Dots Project Authors (https://gitlab.com/smc/fonts/nupuram)",
+  "designer": "Santhosh Thottingal (santhosh.thottingal@gmail.com)",
+  "family": "Nupuram Dots",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5-ac,ae-b1,b4-b8,ba-bb,bf-113,116-12b,12e-133,136-137,139-13e,141-148,14a-14d,150-161,164-165,168-17e,1cd-1ce,218-21b,237,2bb,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,3a9,3c0,951-952,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,1e80-1e85,1e9e,1ef2-1ef3,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,20a9,20ac,20b9,2122,2212,25cc,2e42",
+      "fstype": 0,
+      "path": "fonts/unicode/Nupuram-Dots/Nupuram-Dots.ttf",
+      "postscript": [
+        "NupuramDots-Regular"
+      ],
+      "sha256": "c6827b79b19d6be6056ed11c66f26c5376aeb7c6a386414d2ec5f9f1a921c5ff",
+      "size": 650732,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/Nupuram-Dots/OFL.txt",
+      "sha256": "82c63d52a7d840ec57b76890fe3bdd85171eae405f8cd3d7301ff761ae85f8e2",
+      "size": 4386
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "nupuram-dots",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.000"
+}

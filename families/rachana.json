@@ -1,0 +1,74 @@
+{
+  "categories": [],
+  "copyright": "Digitized data copyright (c) 2015-2017 Hussain KH, Rajeesh K Nambiar, Santhosh Thottingal, Swathanthra Malayalam Computing (http://smc.org.in). Developed with the financial support from International Centre for Free and Open Source Software(ICFOSS), Govt of Kerala in 2014-15",
+  "designer": "Hussain KH",
+  "family": "Rachana",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,c-d,20-7e,a0-f4,152-153,d00-d03,d05-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4e,d57,d5b,d5f-d61,d66-d6f,d76,d7a-d7f,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2074,20ac,20b9,25cc",
+      "fstype": 0,
+      "path": "fonts/unicode/Rachana/Rachana-Bold.ttf",
+      "postscript": [
+        "Rachana-Bold"
+      ],
+      "sha256": "23499c95e2f772a0f6e1bc1295d57a403c610123010ab9d1251b66128686dd5a",
+      "size": 326756,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,c-d,20-7e,a0-ff,131,152-153,2c6,2da,2dc,d00-d03,d05-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4e,d57,d5b,d5f-d63,d66-d76,d79-d7f,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2074,20ac,20b9,2212,25cc",
+      "copyright": "Digitized data copyright (c) 2004-2005 Rachana Akshara Vedi (Chitrajakumar R, Hussain KH, Gangadharan N, Vijayakumaran Nair, Subash Kuraiakose), (c)  2006-2016 Hussain K H, Suresh P, Santhosh Thottingal, Rajeesh K Nambiar, Swathanthra Malayalam Computing (http://smc.org.in)",
+      "fstype": 0,
+      "path": "fonts/unicode/Rachana/Rachana-Regular.ttf",
+      "postscript": [
+        "Rachana-Regular"
+      ],
+      "sha256": "7faf70b4c98f58c96d3091b10a9b662c6fdca14aaa177c0db3e67a21782d01a7",
+      "size": 303964,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/Rachana/LICENSE.txt",
+      "sha256": "8454343e7d16a7b4ee5ddc594ee67761531a4ca84cb47cf2a8196223b3d568ac",
+      "size": 41926
+    },
+    "name_table": {
+      "id13": "OFL v1.1",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "LicenseRef-Personal-Use AND OFL-1.1 AND GPL-2.0-or-later WITH Font-exception-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/unicode/Rachana/Rachana-Bold.ttf: name table says OFL-1.1 (ID 13/14), licence file says LicenseRef-Personal-Use AND OFL-1.1 AND GPL-2.0-or-later WITH Font-exception-2.0; licence LicenseRef-Personal-Use AND OFL-1.1 AND GPL-2.0-or-later WITH Font-exception-2.0 is in the DENY class; allowlist expects MIT, found LicenseRef-Personal-Use AND OFL-1.1 AND GPL-2.0-or-later WITH Font-exception-2.0",
+    "reasons": [
+      "license-mismatch",
+      "license-class-review",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "rachana",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "7.0.0+20221109"
+}

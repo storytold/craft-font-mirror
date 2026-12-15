@@ -1,0 +1,72 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTCHITHIRA-BOLD. Copyright (c) 1998-99, C-DAC, PUNE, INDIA.",
+  "designer": "",
+  "family": "ML-TTChithira",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLCH0BTT.TTF",
+      "postscript": [
+        "ML-TTChithira-Bold"
+      ],
+      "sha256": "2319683d714cf2af8fffaffe5bc40c33c5cc5cba60023f69b60a28b59f2240ce",
+      "size": 46272,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTCHITHIRA-NORMAL. Copyright (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLCH0NTT.TTF",
+      "postscript": [
+        "ML-TTChithira-Normal"
+      ],
+      "sha256": "f6abb086d709771df1b4c92ccee7a7b146d973f27fee9132fa52a9d0ac273e52",
+      "size": 47204,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/ml-tt/MLCH0BTT.TTF: fsType 1; fonts/ml-tt/MLCH0NTT.TTF: fsType 1",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ml-ttchithira",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Fri Aug 21 07:45:37 1998"
+}

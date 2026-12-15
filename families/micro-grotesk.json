@@ -1,0 +1,118 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "Eli Heuer",
+  "family": "Micro Grotesk",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a",
+      "fstype": 8,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "fonts/MicroGrotesk[wght].ttf",
+      "postscript": [
+        "MicroGrotesk-Regular"
+      ],
+      "sha256": "52609e119e74e02844bb2ad1f9ff2d67c32e21dfa22fc69b1d11932b885da7e2",
+      "size": 14736,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "60978a3a39dabcce83229ce5085725b62f5d5e96baebcb51db0a97c4b754ceb7",
+      "size": 4488
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "micro-grotesk",
+  "upstream": {
+    "allowlist": "eliheuer-micro-grotesk",
+    "commit": "86a679272a92339b4998272d0c0db2bba132faf0",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/eliheuer/micro-grotesk"
+  },
+  "version": "1.000"
+}

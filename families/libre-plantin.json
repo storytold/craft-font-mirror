@@ -1,0 +1,64 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Libre Plantin",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,48-4a,4c,50,53,61-62,65,69-6a,6c,6e-6f,72,74",
+      "fstype": 4,
+      "path": "fonts/Libre-Moretus-Bold.otf",
+      "postscript": [
+        "LibrePlantin-Bold"
+      ],
+      "sha256": "f32c7441f5c270655eaac012055a2e5d558898d6dd57a01729e9d84fd5fc6efd",
+      "size": 3136,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "ba48e91df1fa6154052fda77d70a0a8678acb80c0cd461008f1a0731f2889bfe",
+      "size": 4352
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "30fae4014e249126a40bc01aaaa8aad443d200472de9e897affe7c9a4cefc764",
+      "size": 471
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/Libre-Moretus-Bold.otf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "libre-plantin",
+  "upstream": {
+    "allowlist": "davelab6-libre-moretus",
+    "commit": "f53aeed8e3afc48f49f315d842ea256891879748",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/davelab6/libre-moretus"
+  },
+  "version": "1.000;PS 1.0;hotconv 1.0.88;makeotf.lib2.5.647800 DEVELOPMENT"
+}

@@ -1,0 +1,64 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2026 The Thoorigai Project Authors (https://github.com/fawzar/thoorigai), Copyright 2022 The Noto Project Authors (https://github.com/notofonts/tamil), Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
+  "designer": "Fawzar; Noto source designers: Jelle Bosma and Monotype Design Team",
+  "family": "Thoorigai",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-36f,951-952,964-965,b82-b83,b85-b8a,b8e-b90,b92-b95,b99-b9a,b9c,b9e-b9f,ba3-ba4,ba8-baa,bae-bb9,bbe-bc2,bc6-bc8,bca-bcd,bd0,bd7,be6-bfa,1cda,1d00-1df9,1dfb-1eff,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20bf,2100-214f,2212,25cc,2c60-2c7f,a720-a7bf,a7c2-a7cb,a7f5-a7ff,a8f3,ab30-ab6b,11301,11303,1133b-1133c",
+      "fstype": 0,
+      "path": "fonts/ttf/Thoorigai-Regular.ttf",
+      "postscript": [
+        "Thoorigai-Regular"
+      ],
+      "sha256": "064028adbeeacf2edeec1e1d4fd3dd370be23e9a81bbc92c306684f1dabaa344",
+      "size": 399304,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "b419eb2511b26dc8e0d7fa2e809d1f041644408b8a8eb2410bde076c130c7dce",
+      "size": 4558
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "4170dcda363578e8ab5c43132aa1114ad7454dc62d5ddf44049a9a6f01296a3d",
+      "size": 275
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "thoorigai",
+  "upstream": {
+    "allowlist": "fawzar-thoorigai",
+    "commit": "7650375927ee1940f3541c0bef8fbc94457df87d",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/fawzar/thoorigai"
+  },
+  "version": "1.000"
+}

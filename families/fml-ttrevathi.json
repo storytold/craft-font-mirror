@@ -1,0 +1,98 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTREVATHI-BOLD. COPYRIGHT (c) 1998-99, C-DAC, PUNE, INDIA.",
+  "designer": "",
+  "family": "FML-TTRevathi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLRV0BTT.ttf",
+      "postscript": [
+        "FML-TTRevathi-Bold"
+      ],
+      "sha256": "d49831b5e043ec13eba7149395c7f69df3f361a7f9cc7a17200085f1a1031207",
+      "size": 61848,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTREVATHI-ITALIC. COPYRIGHT (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLRV0ITT.ttf",
+      "postscript": [
+        "FML-TTRevathi-Italic"
+      ],
+      "sha256": "3e1b2da4a2ad44b8a5d956bbaffdb0fc03ad232e8ba276e36ed9a6c326425247",
+      "size": 66868,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTREVATHI-NORMAL. COPYRIGHT (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLRV0NTT.ttf",
+      "postscript": [
+        "FML-TTRevathi"
+      ],
+      "sha256": "fb340918349ef038d0a8e034220a2bc89374098c7411984194433a8c0ecfafc2",
+      "size": 60316,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTREVATHI-BOLDITALIC. COPYRIGHT (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLRV0XTT.ttf",
+      "postscript": [
+        "FML-TTRevathi-BoldItalic"
+      ],
+      "sha256": "447b8398fa77744919770c05525ab95f0cff4a0877a120d25b58c41e6b032df8",
+      "size": 67704,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fml-ttrevathi",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Thu Feb 25 04:45:52 1999"
+}

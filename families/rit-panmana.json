@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2020-2024 Hussain KH <hussain@rachana.org.in>, Rajeesh KV <rajeesh@rachana.org.in>,\nRachana Institute of Typography (www.rachana.org.in; info@rachana.org.in); with Reserved Font Name Panmana.",
+  "designer": "Hussain K H",
+  "family": "RIT Panmana",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,c-d,20-7e,a0-ff,131,152-153,2c6,2da,2dc,d02-d03,d05-d0c,d0e-d10,d12-d28,d2a-d39,d3d-d43,d46-d48,d4a-d4e,d57,d60-d61,d66-d6f,d73,d79-d7f,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,2074,20ac,20b9,2212,2215,25cc,e0ff,effd,f000",
+      "fstype": 0,
+      "path": "fonts/unicode/RIT-Panmana/RIT-Panmana-Regular.ttf",
+      "postscript": [
+        "RITPanmana-Regular"
+      ],
+      "sha256": "7553d5f48846c9116c4cfd5c578babacb3a44a4b66aadfe5ddcffc2c9b097d40",
+      "size": 245352,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/RIT-Panmana/LICENSE.txt",
+      "sha256": "8a828f1c319d9cb0cbed81882b1523be178888a92714713ee696e5c94a3d2e9e",
+      "size": 4609
+    },
+    "name_table": {
+      "id13": "OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Panmana"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "rit-panmana",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.4.3"
+}

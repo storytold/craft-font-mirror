@@ -1,0 +1,62 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Digitized data copyright (c) 2005 Centre for Development of Advanced Computing, Mumbai, 2008-2014 Suresh, P , Swathanthra Malayalam Computing. Font Design: Prof.R.K.Joshi and Rajith Kumar K.M., assisted by Nirmal Biswas, Jui Mhatre and Supriya Kharkar.",
+  "designer": "Prof. R.K.Joshi and Rajith Kumar K. M.",
+  "family": "RaghuMalayalamSans",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-40,5b-60,7b-7e,d02-d03,d05-d0c,d0e-d10,d12-d3a,d3e-d43,d46-d48,d4a-d4e,d57,d60-d61,d66-d6f,d71,d79-d7f,200b-200d,2018-2019,201c-201d,25cc",
+      "fstype": 0,
+      "path": "fonts/unicode/Raghu-Malayalam-Sans/RaghuMalayalamSans-Regular.ttf",
+      "postscript": [
+        "RaghuMalayalamSans-Regular"
+      ],
+      "sha256": "d932084b2933e8cc29d997c52eb54e90fc45c5bc2eb4e790c19930accc195e30",
+      "size": 55260,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/Raghu-Malayalam-Sans/LICENSE.txt",
+      "sha256": "a1d6add4fa622693fad018533598b07e169891d5780c418f7c2670af15d18fa3",
+      "size": 19039
+    },
+    "name_table": {
+      "id13": "OFL v1.1",
+      "id14": "http://www.gnu.org/licenses/gpl-2.0.html"
+    },
+    "spdx": "LicenseRef-Personal-Use"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "licence LicenseRef-Personal-Use is in the DENY class; allowlist expects MIT, found LicenseRef-Personal-Use",
+    "reasons": [
+      "license-class-review",
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "raghumalayalamsans",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "2.2.0+20221109"
+}

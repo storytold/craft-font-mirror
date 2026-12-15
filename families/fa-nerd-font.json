@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "Fonticons, Inc",
+  "designer": "",
+  "family": "FA Nerd Font",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,ed00-edff,ee0c-efce,f000-f2ff",
+      "fstype": 0,
+      "path": "patcher/src/glyphs/font-awesome/FontAwesome.otf",
+      "postscript": [
+        "FA-NerdFont-Regular"
+      ],
+      "sha256": "c88532152e2d58a29d3677c8f069ecfc3a4fdbbd618d11f3f914f468792f63df",
+      "size": 976192,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "patcher/src/glyphs/font-awesome/LICENSE.txt",
+      "sha256": "de784a808496d49f5f80dd9d1d6e9a51cff712cfbc339e7c25155631ae3cdb5d",
+      "size": 7427
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1 AND CC-BY-4.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    ": \"Font Awesome"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "patched by Nerd Fonts; allowlist expects OFL-1.1, found OFL-1.1 AND CC-BY-4.0",
+    "reasons": [
+      "provenance",
+      "license-class-review",
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "fa-nerd-font",
+  "upstream": {
+    "allowlist": "dithernaut-quanta-strike",
+    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
+    "kind": "git",
+    "tag": "v0.6.4",
+    "url": "https://github.com/dithernaut/quanta-strike"
+  },
+  "version": "fontawesome-free-6.5.1-desktop.zip; 3.2.0"
+}

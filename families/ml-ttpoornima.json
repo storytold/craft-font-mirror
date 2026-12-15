@@ -1,0 +1,72 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTPOORNIMA-BOLD. Copyright (c) 1998-99, C-DAC, PUNE, INDIA.",
+  "designer": "",
+  "family": "ML-TTPoornima",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLPR0BTT.TTF",
+      "postscript": [
+        "ML-TTPoornima-Bold"
+      ],
+      "sha256": "06e4258843f3a0354af46ebe39c0cf091804f01cde0b3560b914e43bd6ae04f5",
+      "size": 82208,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTPOORNIMA-NORMAL. Copyright (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLPR0NTT.TTF",
+      "postscript": [
+        "ML-TTPoornima-Normal"
+      ],
+      "sha256": "1e421acfb84f1fd998a4d7dbc29ab56c4e416623258ffa49bd993b2fc825db31",
+      "size": 82304,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/ml-tt/MLPR0BTT.TTF: fsType 1; fonts/ml-tt/MLPR0NTT.TTF: fsType 1",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ml-ttpoornima",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Sat Aug 15 00:56:08 1998"
+}

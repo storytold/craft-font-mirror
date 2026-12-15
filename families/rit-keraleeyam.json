@@ -1,0 +1,75 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Digitized data copyright (c) 2025 Chitrajakumar R, Hussain KH, Rajeesh KV, Rachana Institute of Typography (http://rachana.org.in)",
+  "designer": "Hussain K. H.",
+  "family": "RIT Keraleeyam",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,c-d,20-7e,a1-ff,131,152-153,2c6,2da,2dc,d02-d03,d05-d0c,d0e-d10,d12-d28,d2a-d39,d3d-d43,d46-d48,d4a-d4e,d57,d60-d61,d66-d6f,d73,d79-d7f,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,2074,20ac,20b9,2212,2215,25cc",
+      "fstype": 0,
+      "path": "fonts/unicode/RIT-Keraleeyam/RIT-Keraleeyam-Bold.ttf",
+      "postscript": [
+        "RITKeraleeyam-Bold"
+      ],
+      "sha256": "76332aba59f11330d4274ca9cad8e83e513f7c6d3d17abbdca3a347a44d6dcb8",
+      "size": 235204,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,c-d,20-7e,a1-ff,131,152-153,2c6,2da,2dc,d02-d03,d05-d0c,d0e-d10,d12-d28,d2a-d39,d3d-d43,d46-d48,d4a-d4e,d57,d60-d61,d66-d6f,d73,d79-d7f,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,2074,20ac,20b9,2212,2215,25cc",
+      "fstype": 0,
+      "path": "fonts/unicode/RIT-Keraleeyam/RIT-Keraleeyam-BoldItalic.ttf",
+      "postscript": [
+        "RITKeraleeyam-BoldItalic"
+      ],
+      "sha256": "e74d5cafeacfbf931b6698af0c342bcb782760b16311f18463d468b5e84a7afa",
+      "size": 252584,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/RIT-Keraleeyam/LICENSE.txt",
+      "sha256": "05eef36fc03dc3cb4feb8e6cb28acc4b571e14cf26e63c25645e9bf1e91a045a",
+      "size": 4622
+    },
+    "name_table": {
+      "id13": "OFL v1.1",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "RIT Keraleeyam"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "rit-keraleeyam",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "3.2.2"
+}

@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "Created by:\nRahul Bhalerao <b.rahul.pm@gmail.com>, \nSandeep Shedmake <sandeep.shedmake@gmail.com>, \nBageshri Salvi <sbageshri@gmail.com>, \nPravin Satpute <pravin.d.s@gmail.com>\n\nModified by Hiran Venugopalan <hiran.v@gmail.com>\n\nGNU GPL V.3 or later (with Font Exception), Copyright `2005-2006 by  H.B.C.S.E., T.I.F.R.,\nHomi Bhabha Centre For Science Education, \nTata Institute Of Fundamental Research,\nV.N. Purav Marg, Mankhurd, \nMumbai 400 088, INDIA.\n\nAs a special exception, if you create a document which uses this font, and embed this font or unaltered portions of this font into the document, this font does not by itself cause the resulting document to be covered by the GNU General Public License. This exception does not however invalidate any other reasons why the document might be covered by the GNU General Public License. If you modify this font, you may extend this exception to your version of the font, but you are not obligated to do so. If you do not wish to do so, delete this exception statement from your version.  \n\nFor detailed license see: \nwww.gnu.org and\nhttp://www.gnu.org/licenses/gpl-faq.html#FontException\n\nFurther info :http://sarovar.org/projects/samyak/\nwww.gnowledge.org\n\nCONTACTS:\nNagarjuna G.\nEmail:nagarjun@gnowledge.org",
+  "designer": "Rahul Bhalerao\nSandeep Shedmake\nBageshri Salvi\nPravin Satpute",
+  "family": "Samyak Malayalam",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,c,20,d02-d03,d05-d0c,d0e-d10,d12-d28,d2a-d39,d3e-d43,d46-d48,d4a-d4d,d57,d60-d61,200b-200d,25cc",
+      "fstype": 0,
+      "path": "fonts/unicode/Samyak-Malayalam/Samyak-Malayalam.ttf",
+      "postscript": [
+        "Samyak-Malayalam"
+      ],
+      "sha256": "23ac5725bd710966c7f54dbb2edaa7a42ee21c0a0439e3dad0d1d026442a614f",
+      "size": 46408,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/Samyak-Malayalam/LICENSE.txt",
+      "sha256": "fffef1df004d3e3365820326dcd2585a86c2301c171d31354f851b46655f3f07",
+      "size": 35985
+    },
+    "name_table": {
+      "id13": "GNU GPL",
+      "id14": "http://www.gnu.org/licenses/gpl.html"
+    },
+    "spdx": "LicenseRef-Personal-Use AND GPL-2.0-or-later WITH Font-exception-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "licence LicenseRef-Personal-Use AND GPL-2.0-or-later WITH Font-exception-2.0 is in the DENY class; allowlist expects MIT, found LicenseRef-Personal-Use AND GPL-2.0-or-later WITH Font-exception-2.0",
+    "reasons": [
+      "license-class-review",
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "samyak-malayalam",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "Original Version 1.00 (2005)"
+}

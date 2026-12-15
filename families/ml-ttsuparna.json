@@ -1,0 +1,72 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "COPYRIGHT (c) 1999, C-DAC, PUNE, INDIA. ISFOC- MALAYALAM-TT SUPARNA-BOLD.",
+  "designer": "",
+  "family": "ML-TTSuparna",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLSP0BTT.TTF",
+      "postscript": [
+        "ML-TTSuparna-Bold"
+      ],
+      "sha256": "52accb5ce7ef093497e2aba575be004f554affbd6efa567f6fc43cc8aed2eacb",
+      "size": 95168,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "COPYRIGHT (c) 1999, C-DAC, PUNE, INDIA. ISFOC- MALAYALAM-TT SUPARNA-BOLDITALIC.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLSP0XTT.TTF",
+      "postscript": [
+        "ML-TTSuparna-BoldItalic"
+      ],
+      "sha256": "95564c0350a180175bcf7c25dca8c23295eefb1e282b03c24ef51967d1ce05d7",
+      "size": 110740,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/ml-tt/MLSP0BTT.TTF: fsType 1; fonts/ml-tt/MLSP0XTT.TTF: fsType 1",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ml-ttsuparna",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Tue Jul 13 15:22:14 1999"
+}

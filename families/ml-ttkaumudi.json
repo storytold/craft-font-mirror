@@ -1,0 +1,100 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTKAUMUDI-BOLD, COPYRIGHT (c) 1998-99,C-DAC, PUNE. INDIA.",
+  "designer": "",
+  "family": "ML-TTKaumudi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLKM0BTT.TTF",
+      "postscript": [
+        "ML-TTKaumudi-Bold"
+      ],
+      "sha256": "c319d104715a934e66a5209b34ae02e8f0cdcd2680efc4888b81bddfa22d2256",
+      "size": 63016,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTKAUMUDI-ITALIC, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLKM0ITT.TTF",
+      "postscript": [
+        "ML-TTKaumudi-Italic"
+      ],
+      "sha256": "aac272b471bad061e7d17261777c6ed93000678effcce818e7333b8eedf8e642",
+      "size": 69876,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTKAUMUDI-NORMAL, COPYRIGHT (c) 1998-99, C-DAC, PUNE. INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLKM0NTT.TTF",
+      "postscript": [
+        "ML-TTKaumudi-Normal"
+      ],
+      "sha256": "2cfd8bc467895b66691677684a3518cdd3a02a49bde24f86acb1f8231e25f155",
+      "size": 63500,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTKAUMUDI-BOLDITALIC, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLKM0XTT.TTF",
+      "postscript": [
+        "ML-TTKaumudi-BoldItalic"
+      ],
+      "sha256": "8aab6aeab532131677a02f6db14471aecded336d27a28e3f00b33b6c103edb13",
+      "size": 69104,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/ml-tt/MLKM0BTT.TTF: fsType 1; fonts/ml-tt/MLKM0ITT.TTF: fsType 1; fonts/ml-tt/MLKM0NTT.TTF: fsType 1; fonts/ml-tt/MLKM0XTT.TTF: fsType 1",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ml-ttkaumudi",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Sat Aug 15 00:20:16 1998"
+}

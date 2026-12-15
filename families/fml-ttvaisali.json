@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "Copyright (c) 1998-99, C-DAC, PUNE, INDIA. ISFOC- MALAYALAM-TT VAISALI-BOLD.",
+  "designer": "",
+  "family": "FML-TTVaisali",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLVA0BTT.ttf",
+      "postscript": [
+        "FML-TTVaisali-Bold"
+      ],
+      "sha256": "5ca979250c8b457d683bc374b3865ecbda06f6655965d87641e1d6bb94378831",
+      "size": 100868,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "COPYRIGHT (c) 1998-99, C-DAC, PUNE, INDIA. ISFOC- MALAYALAM-TT VAISALI-BOLDITALIC.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLVA0XTT.ttf",
+      "postscript": [
+        "FML-TTVaisali-BoldItalic"
+      ],
+      "sha256": "34baaada795569b8f2a8f080a000be633bdceb5bd22c34fc19a1b7133da70233",
+      "size": 110400,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fml-ttvaisali",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Tue Jul 13 09:51:18 1999"
+}

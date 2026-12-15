@@ -1,0 +1,59 @@
+{
+  "categories": [],
+  "copyright": "Copyright Nordenx 2013",
+  "designer": "Nordenx",
+  "family": "Baybayin McKulit",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,28-29,2b-36,3a-3b,3d,3f,41-5b,5d,60-7e",
+      "fstype": 4,
+      "path": "tex/ra/fonts/.Nordenx/baybayin_mckulit.ttf",
+      "postscript": [
+        "Baybayin-McKulit"
+      ],
+      "sha256": "09575d1593c75a7e587d45d7e1636b0c8eb478427f46613426b314e186298922",
+      "size": 23012,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "0ea667fb557836c9a1f7c802fcced24d781cfcb8696e1a57cab1b0a727957a9c",
+      "size": 4460
+    },
+    "name_table": {
+      "id13": "Creative Commons Attribution Non-commercial Share Alike",
+      "id14": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tex/ra/fonts/.Nordenx/baybayin_mckulit.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1; tex/ra/fonts/.Nordenx/baybayin_mckulit.ttf: fsType 4",
+    "reasons": [
+      "fstype",
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "baybayin-mckulit",
+  "upstream": {
+    "allowlist": "ctrlcctrlv-openbaybayin",
+    "commit": "12d49f4fe4826b62b2b0d10969a0b4cbd527860e",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ctrlcctrlv/OpenBaybayin"
+  },
+  "version": "1.0"
+}

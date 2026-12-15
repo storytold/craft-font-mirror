@@ -1,0 +1,98 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTASWATHI-BOLD. COPYRIGHT (c) 1998-99, CDAC, INDIA.",
+  "designer": "",
+  "family": "FML-TTAswathi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7d,a0-ef,fe,2219",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLAS0BTT.ttf",
+      "postscript": [
+        "FML-TTAswathi-Bold"
+      ],
+      "sha256": "daa318b2a9cb301adbabc46e6873dedb26e9977758992de02f097276fad9d1a4",
+      "size": 72480,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7d,a0-ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTASWATHI-ITALIC. COPYRIGHT (c) 1998-99, CDAC, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLAS0ITT.ttf",
+      "postscript": [
+        "FML-TTAswathi-Italic"
+      ],
+      "sha256": "0ec00120b2e8f931390239f91252d565b2f4e96a24186c1b3344564c0af85459",
+      "size": 83964,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7d,a0-ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTASWATHI-NORMAL. COPYRIGHT (c) 1998-99, CDAC, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLAS0NTT.ttf",
+      "postscript": [
+        "FML-TTAswathi"
+      ],
+      "sha256": "b8bfc4fa1b2733213eaa7f85b23d4ca6984c01bae5a71fe2f9b22f98587ab0cb",
+      "size": 72956,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7d,a0-ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTASWATHI-BOLDITALIC. COPYRIGHT (c) 1998-99, CDAC, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLAS0XTT.ttf",
+      "postscript": [
+        "FML-TTAswathi-BoldItalic"
+      ],
+      "sha256": "d417d09221fafbfc05245865682c747cbeb63dacfe493a35e26647aa029770d7",
+      "size": 80492,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fml-ttaswathi",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Fri Sep 04 19:04:13 1998"
+}

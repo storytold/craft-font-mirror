@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "Baybayin Modern © Nordenx. 2009-2010. All Rights Reserved",
+  "designer": "",
+  "family": "Baybayin Modern Divine",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,a9,ad,b2-b4,b7,b9,d1,f1,37e,1700-170c,170e-1714,1735-1736,2018-2019,201c-201d,2026,20b1,2212,2219,25e6,263a,263c,2665",
+      "fstype": 8,
+      "path": "tex/ra/fonts/Baybayin_Div.ttf",
+      "postscript": [
+        "BaybayinModernDivine"
+      ],
+      "sha256": "3a36f5874ac6e642a8593b1081695f1bd5e28d53fba0fbea893cce3622dd3e4e",
+      "size": 18480,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "0ea667fb557836c9a1f7c802fcced24d781cfcb8696e1a57cab1b0a727957a9c",
+      "size": 4460
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "baybayin-modern-divine",
+  "upstream": {
+    "allowlist": "ctrlcctrlv-openbaybayin",
+    "commit": "12d49f4fe4826b62b2b0d10969a0b4cbd527860e",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ctrlcctrlv/OpenBaybayin"
+  },
+  "version": "V.1.02"
+}

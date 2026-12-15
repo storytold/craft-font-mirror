@@ -1,0 +1,100 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTVISAKHAM-BOLD. Copyright (c) 1998-99, C-DAC, PUNE, INDIA.",
+  "designer": "",
+  "family": "ML-TTVisakham",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLVS0BTT.TTF",
+      "postscript": [
+        "ML-TTVisakham-Bold"
+      ],
+      "sha256": "610d019171d0c247fbd1f552c5fee436b18041b1e64500b985fdf195c12a0403",
+      "size": 59136,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTVISAKHAM-ITALIC. Copyright (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLVS0ITT.TTF",
+      "postscript": [
+        "ML-TTVisakham-Italic"
+      ],
+      "sha256": "f65a5c82be49580acb9c252b1d771fc1b55019cabcac00d908eacc62f04a0367",
+      "size": 63860,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTVISAKHAM-NORMAL. Copyright (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLVS0NTT.TTF",
+      "postscript": [
+        "ML-TTVisakham-Normal"
+      ],
+      "sha256": "796fdf8d07d7f71bcec5445097703729f976585a39806c4bd85675904daf70f1",
+      "size": 59276,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTVISAKHAM-BOLDITALIC. Copyright (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLVS0XTT.TTF",
+      "postscript": [
+        "ML-TTVisakham-BoldItalic"
+      ],
+      "sha256": "9c6c4b7a69267c868b5700def703ae1b9178fa6ab95567782d897a482970e98f",
+      "size": 62020,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/ml-tt/MLVS0BTT.TTF: fsType 1; fonts/ml-tt/MLVS0ITT.TTF: fsType 1; fonts/ml-tt/MLVS0NTT.TTF: fsType 1; fonts/ml-tt/MLVS0XTT.TTF: fsType 1",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ml-ttvisakham",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Sun Aug 16 16:40:29 1998"
+}

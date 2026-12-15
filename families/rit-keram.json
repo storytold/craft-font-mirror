@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2025 Rachana Institute of Typography (https://rachana.org.in), Sanesh MV",
+  "designer": "Sanesh MV",
+  "family": "RIT Keram",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,20-5d,5f,61-7d,d02-d03,d05-d0b,d0e-d10,d12-d39,d3e-d43,d46-d48,d4a-d4e,d57,d62-d63,d66-d6f,d7a-d7f,200c-200d,2013-2014,2018-201a,201c-201d,2022,2026,20b9",
+      "fstype": 0,
+      "path": "fonts/unicode/RIT-Keram/RIT-Keram-Bold.ttf",
+      "postscript": [
+        "RITKeram-Bold"
+      ],
+      "sha256": "fa67b6a59a9560da1441286a25aa92cda0628ecd035f7a50cf751cfe6486dbf7",
+      "size": 189912,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/RIT-Keram/LICENSE.txt",
+      "sha256": "810b7392c418ddf50d5101046da2377ec752259a68eabd3429a119073ffb6b14",
+      "size": 4671
+    },
+    "name_table": {
+      "id13": "OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Karuna"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "rit-keram",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0"
+}

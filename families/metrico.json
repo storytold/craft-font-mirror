@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2019 Florian Kretlow",
+  "designer": "",
+  "family": "Metrico",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,27-29,2b-3e,5b,5d,5f,64-65,68-69,6d,70-71,73-74,77,7c,2013,e01b,e100-e11d,e204-e212,e230-e23a,e2a0-e2a1",
+      "fstype": 0,
+      "path": "Metrico.otf",
+      "postscript": [
+        "Metrico"
+      ],
+      "sha256": "8b910a85218186935cbfc045815e72a95fc72e6f0b91bf340cbcf342cd14b75f",
+      "size": 17108,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "77605e592d60fb56cc40e6ef241fe44cf39cd1e34c852eee7a030f2e9603df21",
+      "size": 4375
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Metrico"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "metrico",
+  "upstream": {
+    "allowlist": "fkretlow-metrico",
+    "commit": "2b587f1c54f328f93e007d7f13ed45dfab0fe0bf",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/fkretlow/metrico"
+  },
+  "version": "0.1.3.1"
+}

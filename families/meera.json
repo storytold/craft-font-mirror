@@ -1,0 +1,61 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Digitized data copyright (c) 2007-2017 Hussain K H, Suresh P, Santhosh Thottingal, Rajeesh K Nambiar, Swathanthra Malayalam Computing (http://smc.org.in)",
+  "designer": "Hussain KH and Suresh P for Swathanthra Malayalam Computing (SMC)",
+  "family": "Meera",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-ff,131,152-153,2c6,2da,2dc,d00-d03,d05-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4e,d57,d5f-d63,d66-d75,d79-d7f,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,2074,20ac,20b9,2212,2215,25cc,e0ff,effd,f000",
+      "fstype": 0,
+      "path": "fonts/unicode/Meera/Meera-Regular.ttf",
+      "postscript": [
+        "Meera-Regular"
+      ],
+      "sha256": "1e20dc85e4d6e5139d301fe02a52d2ef005c8d97eb6a878b4b0686e4092c5d30",
+      "size": 304860,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/Meera/LICENSE.txt",
+      "sha256": "6e2243d6c1de055b8e625b6c33a6c29880e56df33b601482d9856562ff9b95a1",
+      "size": 41424
+    },
+    "name_table": {
+      "id13": "OFL v1.1",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "LicenseRef-Personal-Use AND OFL-1.1 AND GPL-2.0-or-later WITH Font-exception-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/unicode/Meera/Meera-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says LicenseRef-Personal-Use AND OFL-1.1 AND GPL-2.0-or-later WITH Font-exception-2.0; licence LicenseRef-Personal-Use AND OFL-1.1 AND GPL-2.0-or-later WITH Font-exception-2.0 is in the DENY class; allowlist expects MIT, found LicenseRef-Personal-Use AND OFL-1.1 AND GPL-2.0-or-later WITH Font-exception-2.0",
+    "reasons": [
+      "license-mismatch",
+      "license-class-review"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "meera",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "7.0.0+20221109"
+}

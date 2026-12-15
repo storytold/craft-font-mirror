@@ -1,0 +1,100 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTCHANDRIKA-BOLD, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+  "designer": "",
+  "family": "ML-TTChandrika",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLCN0BTT.TTF",
+      "postscript": [
+        "ML-TTChandrika-Bold"
+      ],
+      "sha256": "5eb132f1800afe792c8dc002542c8000a00a030846ca54906dacdba9eaab6c0c",
+      "size": 57352,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTCHANDRIKA-ITALIC, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLCN0ITT.TTF",
+      "postscript": [
+        "ML-TTChandrika-Italic"
+      ],
+      "sha256": "02908a33a1f1124e0355bbfd4f73b47d7622f9a645b08b844f7ce2095f542c57",
+      "size": 62756,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTCHANDRIKA-NORMAL, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLCN0NTT.TTF",
+      "postscript": [
+        "ML-TTChandrika-Normal"
+      ],
+      "sha256": "30e962f236846c51e9e6a8887dce358359109e780b6485cf38dfeee79890d179",
+      "size": 57148,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTCHANDRIKA-BOLDITALIC, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLCN0XTT.TTF",
+      "postscript": [
+        "ML-TTChandrika-BoldItalic"
+      ],
+      "sha256": "554deb46ea3cb03f4d76dc4dfc7e82f990c10d0158e2fe4d17acc7233391bf36",
+      "size": 62880,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/ml-tt/MLCN0BTT.TTF: fsType 1; fonts/ml-tt/MLCN0ITT.TTF: fsType 1; fonts/ml-tt/MLCN0NTT.TTF: fsType 1; fonts/ml-tt/MLCN0XTT.TTF: fsType 1",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ml-ttchandrika",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Fri Aug 14 22:27:02 1998"
+}

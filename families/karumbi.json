@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "Digitized data copyright (c) 2005-2016 Kevin & Siji (c) 2016 Santhosh Thottingal (c) 2015-2016 Swathanthra Malayalam Computing(http://smc.org.in) with Reserved Font Name Karumbi.",
+  "designer": "Kevin & Siji",
+  "family": "Karumbi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,c-d,20-7e,a0-ff,131,152-153,2c6,2da,2dc,d02-d03,d05-d0c,d0e-d10,d12-d28,d2a-d39,d3d-d43,d46-d48,d4a-d4e,d57,d60-d61,d66-d6f,d73,d79-d7f,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,2074,20ac,2212,2215,25cc,e0ff,effd,f000",
+      "fstype": 0,
+      "path": "fonts/unicode/Karumbi/Karumbi-Regular.ttf",
+      "postscript": [
+        "Karumbi-Regular"
+      ],
+      "sha256": "6c65e35ec32f2c831170561e5c42d02dfffdc8caee553392ba3bccbbcd079e16",
+      "size": 455472,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/Karumbi/LICENSE.txt",
+      "sha256": "48fe3b4f7d6cee2b51ca9254228edb3128f3e06d04f7743d19400187d18639b5",
+      "size": 4500
+    },
+    "name_table": {
+      "id13": "OFL v1.1",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Karumbi"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "karumbi",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.1.0+20221109"
+}

@@ -1,0 +1,98 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTBHAVANA-BOLD. Copyright (c) 1998-99, C- DAC, PUNE, INDIA.",
+  "designer": "",
+  "family": "FML-TTBhavana",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLBH0BTT.ttf",
+      "postscript": [
+        "FML-TTBhavana-Bold"
+      ],
+      "sha256": "7febb24e7ae96c54d1acff6bc14fbd6835e9fdc2b7831940ce5423c44290b419",
+      "size": 76288,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTBHAVANA-ITALIC. Copyright (c) 1998-99, C- DAC, PUNE, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLBH0ITT.ttf",
+      "postscript": [
+        "FML-TTBhavana-Italic"
+      ],
+      "sha256": "e13f599fea9e8f04888b611c8833c9154302e35dc1f7f1005904d6f67d411420",
+      "size": 82848,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTBHAVANA-NORMAL. Copyright (c) 1998-99, C- DAC, PUNE, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLBH0NTT.ttf",
+      "postscript": [
+        "FML-TTBhavana"
+      ],
+      "sha256": "e2abe68f711e88af4a23a37380720f4c70493f7edcf91880385c5cc31333481f",
+      "size": 77744,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTBHAVANA-BOLDITALIC. Copyright (c) 1998-99, C- DAC, PUNE, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLBH0XTT.ttf",
+      "postscript": [
+        "FML-TTBhavana-BoldItalic"
+      ],
+      "sha256": "87811ce33baa5b04a27e8753af9fa40c15f0c1ef47d4d58b830ba3b1f1b1574a",
+      "size": 80972,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fml-ttbhavana",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Fri Aug 14 22:08:32 1998"
+}

@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2023, Unknown",
+  "designer": "",
+  "family": "ASCII_HX",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0-ff",
+      "fstype": 0,
+      "path": "FONTS/ASCII_HX.otf",
+      "postscript": [
+        "ASCII_HX"
+      ],
+      "sha256": "e59c3cb32bcc55426bcf11b6557af34b13e948e42b4f5a4f96259891fd4c5092",
+      "size": 82524,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "ascii-hx",
+  "upstream": {
+    "allowlist": "ctrlcctrlv-vga-text-mode-fonts",
+    "commit": "299554b754d6a1484cc6bf18496a55423824b7ed",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ctrlcctrlv/vga-text-mode-fonts"
+  },
+  "version": "001.000"
+}

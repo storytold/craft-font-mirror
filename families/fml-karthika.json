@@ -1,0 +1,95 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2011 by C-DAC, PUNE. All rights reserved.",
+  "designer": "",
+  "family": "FML-Karthika",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FMLKR0BPS.otf",
+      "postscript": [
+        "FML-Karthika-Bold"
+      ],
+      "sha256": "4cfc64d202a428df0177839a9ae1623738eac7f3b11633e248ffc7cb5a1b605a",
+      "size": 23676,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FMLKR0IPS.otf",
+      "postscript": [
+        "FML-Karthika-Italic"
+      ],
+      "sha256": "951f39f2047026936048d6dffecf16e750b8ba4bd45d610b97d44fd7c5a6a395",
+      "size": 21932,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FMLKR0NPS.otf",
+      "postscript": [
+        "FML-Karthika"
+      ],
+      "sha256": "773cdf4439e5ca86febdcfad678d4fa04d078efc6837c92b507f22971304b6d7",
+      "size": 20804,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FMLKR0XPS.otf",
+      "postscript": [
+        "FML-Karthika-BoldItalic"
+      ],
+      "sha256": "9317d78988b8e774d9e3255a4c13a9578bef80e598b91e30e644952754ef7aaf",
+      "size": 25440,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/fml-fonts/FMLKR0BPS.otf: fsType 4; fonts/fml-fonts/FMLKR0IPS.otf: fsType 4; fonts/fml-fonts/FMLKR0NPS.otf: fsType 4; fonts/fml-fonts/FMLKR0XPS.otf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "fml-karthika",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "001.000"
+}

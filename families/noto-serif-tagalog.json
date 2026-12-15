@@ -1,0 +1,89 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2020 The Noto Sans Tagalog Project Authors (https://github.com/ctrlcctrlv/Noto-Sans-Tagalog-v3)",
+  "designer": "Monotype Design Team",
+  "family": "Noto Serif Tagalog",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "d,20,a0,1700-1715,171f,1734-1736,200b-200d,25cc,fe00",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "dist/NotoSerifTagalog[wght].ttf",
+      "postscript": [
+        "NotoSerifTagalog-Regular"
+      ],
+      "sha256": "9e951bc9416d3b65f0500cfac73358ba852c10b51815e05c5a47482118523e69",
+      "size": 16776,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "f710b65096ba325a2fc0b4861c9ba4c559957026cfcda642e9849ed9f89fda11",
+      "size": 4357
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-serif-tagalog",
+  "upstream": {
+    "allowlist": "ctrlcctrlv-noto-serif-tagalog",
+    "commit": "c0ef378d91ed4dc1e1a08c5e61f621a74c3d1edf",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ctrlcctrlv/Noto-Serif-Tagalog"
+  },
+  "version": "3.000"
+}

@@ -1,0 +1,71 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Interlope",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,23-5d,5f,61-7d,a0-a3,a5-a7,ab,b0-b1,b6-b7,bb,bf-c2,c4-cf,d1-dd,df-ef,f1-fd,ff,133,152-153,178,1a3,300-304,306-308,30a-30c,312,326-328,1e9e,2009,2013-2014,2018-2019,201c-201d,2020,2022,2026,20ac,2190-2199,2212,221e,2248,2264-2265,25ca,a761",
+      "fstype": 0,
+      "path": "font/otf/Interlope-Regular.otf",
+      "postscript": [
+        "Interlope-Regular"
+      ],
+      "sha256": "ade318724bc386dcf341be03d6b741b3efe984dde6d74505930dc1bd89ac19fc",
+      "size": 166584,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,23-5d,5f,61-7d,a0-a3,a5-a7,ab,b0-b1,b6-b7,bb,bf-c2,c4-cf,d1-dd,df-ef,f1-fd,ff,133,152-153,178,1a3,300-304,306-308,30a-30c,312,326-328,1e9e,2009,2013-2014,2018-2019,201c-201d,2020,2022,2026,20ac,2190-2199,2212,221e,2248,2264-2265,25ca,a761",
+      "fstype": 0,
+      "path": "font/ttf/Interlope-Regular.ttf",
+      "postscript": [
+        "Interlope-Regular"
+      ],
+      "sha256": "3c40d76173e77b1d6cebb6de1f69de2b2e8390de5609603b030eb4706b0e1158",
+      "size": 466040,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "2bf34f1841f5f8ba764f3a71daa6ff58544e0f2b594cacc1f2030740ac06bf57",
+      "size": 4506
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Interlope"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "interlope",
+  "upstream": {
+    "allowlist": "gitlab-velvetyne-interlope",
+    "commit": "1b7c0ef818ae62620c749de80ac35a05b04ba9bc",
+    "kind": "git",
+    "tag": null,
+    "url": "https://gitlab.com/velvetyne/interlope"
+  },
+  "version": "1.000;FEAKit 1.0"
+}

@@ -1,0 +1,61 @@
+{
+  "categories": [],
+  "copyright": "Digitized data copyright(c) 2007-2016 Hiran Venugopalan, Hussain K H, Swathanthra Malayalam Computing (http://smc.org.in). (c) 2007 Suresh P, (c) 2016 Santhosh Thottingal, Rajeesh K Nambiar, Kavya Manohar with Reserved Font Name Dyuthi.",
+  "designer": "Hiran Venugopalan, Hussain K H and Suresh P for Sawthanthra Malayalam Computing (SMC)",
+  "family": "Dyuthi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,c-d,20-7e,a0-ff,131,152-153,2c6,2da,2dc,d02-d03,d05-d0b,d0e-d10,d12-d28,d2a-d39,d3d-d43,d46-d48,d4a-d4e,d57,d66-d6f,d79-d7f,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,2074,20ac,2212,2215,25cc,e0ff,effd,f000",
+      "fstype": 0,
+      "path": "fonts/unicode/Dyuthi/Dyuthi-Regular.ttf",
+      "postscript": [
+        "Dyuthi-Regular"
+      ],
+      "sha256": "2af458df4da1c27b781aeba77f45ac842fe8ac659983f481cecc047ec274d114",
+      "size": 234916,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/Dyuthi/LICENSE.txt",
+      "sha256": "3c039a91d61ba6b48397d0c1b1af9306686c79cfd0bd0735089b8499955a3e30",
+      "size": 40752
+    },
+    "name_table": {
+      "id13": "OFL v1.1",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "LicenseRef-Personal-Use AND OFL-1.1 AND GPL-2.0-or-later WITH Font-exception-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Dyuthi"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/unicode/Dyuthi/Dyuthi-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says LicenseRef-Personal-Use AND OFL-1.1 AND GPL-2.0-or-later WITH Font-exception-2.0; licence LicenseRef-Personal-Use AND OFL-1.1 AND GPL-2.0-or-later WITH Font-exception-2.0 is in the DENY class; allowlist expects MIT, found LicenseRef-Personal-Use AND OFL-1.1 AND GPL-2.0-or-later WITH Font-exception-2.0",
+    "reasons": [
+      "license-mismatch",
+      "license-class-review"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "dyuthi",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "3.0.0+20221109"
+}

@@ -1,0 +1,63 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "Eli Heuer",
+  "family": "Epistle",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-ff,131,2c6,2d8,2da,2dc,300-304,306,308,30a,327,401,403-40a,40c,40e-44f,451,453-45c,2018-2019",
+      "fstype": 0,
+      "path": "fonts/Epistle-Regular.ttf",
+      "postscript": [
+        "Epistle-Regular"
+      ],
+      "sha256": "70cab5c76ebc1bbd5edaae6059dcbe720caeab67c7a7e3f19928538fd63667f1",
+      "size": 68692,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "2443f42e0486e2812735c1d9dd5a81ac388a9bd49ca25dce72d21954ea3c7af7",
+      "size": 4461
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "5afee972a8415efbe1833c0a8673aedc82ef13aebfbc408a1fed40a2173f0848",
+      "size": 803
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "epistle",
+  "upstream": {
+    "allowlist": "eliheuer-epistle",
+    "commit": "e43fcebfd9b3874f11aa1839ce0035156bd7997b",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/eliheuer/epistle"
+  },
+  "version": "1.000; ttfautohint (v1.8.2) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\""
+}

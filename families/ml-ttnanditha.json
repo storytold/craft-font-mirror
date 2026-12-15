@@ -1,0 +1,100 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "Copyright (c) 1999, C-DAC, PUNE, INDIA. ISFOC-MALAYALAM- TT NANDITHA-BOLD.",
+  "designer": "",
+  "family": "ML-TTNanditha",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLND0BTT.TTF",
+      "postscript": [
+        "ML-TTNanditha-Bold"
+      ],
+      "sha256": "4047da17ae4b76edd1cde2334b0d425ca76a382795371ce239641d9754649a6a",
+      "size": 62480,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "Copyright (c) 1999, C-DAC, PUNE, INDIA. ISFOC-MALAYALAM- TT NANDITHA-ITALIC.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLND0ITT.TTF",
+      "postscript": [
+        "ML-TTNanditha-Italic"
+      ],
+      "sha256": "4976fea82b88abf80e3d8e2cf39595104901485aa13b2ec6c5fc8e5e6ff2e52b",
+      "size": 66264,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "Copyright (c) 1999, C-DAC, PUNE, INDIA. ISFOC-MALAYALAM- TT NANDITHA-NORMAL.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLND0NTT.TTF",
+      "postscript": [
+        "ML-TTNanditha-Normal"
+      ],
+      "sha256": "0b21755b6669833f3538b6b9e36171e9a3fde9187543d1a8add64625833cad5c",
+      "size": 64816,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,fe,2219",
+      "copyright": "Copyright (c) 1999, C-DAC, PUNE, INDIA. ISFOC-MALAYALAM- TT NANDITHA-BOLDITALIC.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLND0XTT.TTF",
+      "postscript": [
+        "ML-TTNanditha-BoldItalic"
+      ],
+      "sha256": "7b8229d01eba551ca961e90b12402234d6db543b08f6c0702ca015dc8d6b5f7a",
+      "size": 63488,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/ml-tt/MLND0BTT.TTF: fsType 1; fonts/ml-tt/MLND0ITT.TTF: fsType 1; fonts/ml-tt/MLND0NTT.TTF: fsType 1; fonts/ml-tt/MLND0XTT.TTF: fsType 1",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ml-ttnanditha",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Tue Jul 13 14:47:21 1999"
+}

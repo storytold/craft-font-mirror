@@ -1,0 +1,98 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTRAVIVARMA-BOLD, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+  "designer": "",
+  "family": "FML-TTRavivarma",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLRA0BTT.ttf",
+      "postscript": [
+        "FML-TTRavivarma-Bold"
+      ],
+      "sha256": "8ab75efea91fec7d2c2180fb25027402d21a83ca76da3e71ea89ca41e1f5ee1a",
+      "size": 77804,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-2c,2e-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTRAVIVARMA-ITALIC, COPYRIGHT (C) 1998-99, C-DAC, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLRA0ITT.ttf",
+      "postscript": [
+        "FML-TTRavivarma-Italic"
+      ],
+      "sha256": "3d0168e0e52086bad0a73ee0e3a21815fa07f3b0d70a2528442707da1050934a",
+      "size": 77380,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7c,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTRAVIVARMA-NORMAL, COPYRIGHT (C) 1998-99, C-DAC, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLRA0NTT.ttf",
+      "postscript": [
+        "FML-TTRavivarma"
+      ],
+      "sha256": "0af1cb445890486ca5cd8f04f975a8d010ad67278446b7ad1ae2187dcda506dd",
+      "size": 79780,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTRAVIVARMA-BOLDITALIC, COPYRIGHT (c) 1998-99, C-DAC INDIA",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLRA0XTT.ttf",
+      "postscript": [
+        "FML-TTRavivarma-BoldItalic"
+      ],
+      "sha256": "9036439a2aa87d29a1e8828960464ade6e6c68f7d38eb0b889a348f4d37eeb55",
+      "size": 75856,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fml-ttravivarma",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Sat Aug 15 01:01:24 1998"
+}

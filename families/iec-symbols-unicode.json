@@ -1,0 +1,58 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "IEC symbols Unicode",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "23fb-23fe,2b58",
+      "fstype": 8,
+      "path": "patcher/src/glyphs/Unicode_IEC_symbol_font.otf",
+      "postscript": [
+        "UnicodeIECsymbol"
+      ],
+      "sha256": "6fac775371f33ea71d2136d5c516ea46287c8627576fb673de1a21bd1b0a7f89",
+      "size": 3168,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "4e76c39c7bbda93abb57c5ec3fea9326acf77115342521b42631b8371a76cea0",
+      "size": 4377
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "iec-symbols-unicode",
+  "upstream": {
+    "allowlist": "dithernaut-quanta-strike",
+    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
+    "kind": "git",
+    "tag": "v0.6.4",
+    "url": "https://github.com/dithernaut/quanta-strike"
+  },
+  "version": "1.0"
+}

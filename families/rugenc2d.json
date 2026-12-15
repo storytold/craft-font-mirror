@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2023, Unknown",
+  "designer": "",
+  "family": "RUGENC2D",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0-ff",
+      "fstype": 0,
+      "path": "FONTS/RUGENC2D.otf",
+      "postscript": [
+        "RUGENC2D"
+      ],
+      "sha256": "bf63d2b055596558c63b9a14602bbc3306cec144b97113f047d0ad54ee38bfd9",
+      "size": 72308,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "rugenc2d",
+  "upstream": {
+    "allowlist": "ctrlcctrlv-vga-text-mode-fonts",
+    "commit": "299554b754d6a1484cc6bf18496a55423824b7ed",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ctrlcctrlv/vga-text-mode-fonts"
+  },
+  "version": "001.000"
+}

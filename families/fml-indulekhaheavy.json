@@ -1,0 +1,69 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2011 by C-DAC INDIA. All rights reserved.",
+  "designer": "",
+  "family": "FML-IndulekhaHeavy",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FMLIH0BPS.otf",
+      "postscript": [
+        "FML-IndulekhaHeavy-Bold"
+      ],
+      "sha256": "d1dfa8d6182dd00d1edb7862cfc94425ea572af848072f576e0b97e1d1236f9e",
+      "size": 19976,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FMLIH0XPS.otf",
+      "postscript": [
+        "FML-IndulekhaHeavy-BoldItalic"
+      ],
+      "sha256": "95722111851955fd4c823ea55cca4b3ffa5968fbaa3c63c834bfc9d571809cd6",
+      "size": 22296,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/fml-fonts/FMLIH0BPS.otf: fsType 4; fonts/fml-fonts/FMLIH0XPS.otf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "fml-indulekhaheavy",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "001.000"
+}

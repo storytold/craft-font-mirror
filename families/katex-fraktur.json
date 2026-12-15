@@ -1,0 +1,70 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2009-2010 Design Science, Inc.\nCopyright (c) 2014-2018 Khan Academy",
+  "designer": "",
+  "family": "KaTeX_Fraktur",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-22,26-3b,3d,3f,41-5b,5d-5e,61-7a,a0,2018-2019,e301-e305,e308-e309,effd-efff",
+      "fstype": 0,
+      "path": "website/__site/libs/katex/fonts/KaTeX_Fraktur-Bold.ttf",
+      "postscript": [
+        "KaTeX_Fraktur-Bold"
+      ],
+      "sha256": "9968ac3c9756403afc0c0f168509edd39e6b7ddca3a3e78e890da3718a5dafd7",
+      "size": 35660,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-22,26-3b,3d,3f,41-5b,5d-5e,61-7a,a0,2018-2019,e300-e307,effd-efff",
+      "fstype": 0,
+      "path": "website/__site/libs/katex/fonts/KaTeX_Fraktur-Regular.ttf",
+      "postscript": [
+        "KaTeX_Fraktur-Regular"
+      ],
+      "sha256": "8dfd4f60ba0a35f62c7503f019e96d54ba5f509cd20453d66ea0bb89b898234b",
+      "size": 34352,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "2285d0410866e50ceda90c104763b9dc6e8f0bae9f6e47425c4af4a9ed2a7f92",
+      "size": 4467
+    },
+    "name_table": {
+      "id13": "Copyright (c) 2009-2010, Design Science, Inc. (<www.mathjax.org>)\nCopyright (c) 2014-2018 Khan Academy (<www.khanacademy.org>),\nwith Reserved Font Name KaTeX_Fraktur.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license available with a FAQ at:\nhttp://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "JuliaMono"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "katex-fraktur",
+  "upstream": {
+    "allowlist": "cormullion-juliamonomaster",
+    "commit": "adbdde4319b8f9af216e53909c9f3ad9456fed94",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/cormullion/juliamonomaster"
+  },
+  "version": "0.0.4"
+}

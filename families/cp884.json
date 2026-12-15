@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2023, Unknown",
+  "designer": "",
+  "family": "CP884",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0-ff",
+      "fstype": 0,
+      "path": "FONTS/CP884.otf",
+      "postscript": [
+        "CP884"
+      ],
+      "sha256": "1e400fe1d32011f76a5e6bb76ab4953266e08926a2bbd2df9cd3e27872b4da20",
+      "size": 64936,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "cp884",
+  "upstream": {
+    "allowlist": "ctrlcctrlv-vga-text-mode-fonts",
+    "commit": "299554b754d6a1484cc6bf18496a55423824b7ed",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ctrlcctrlv/vga-text-mode-fonts"
+  },
+  "version": "001.000"
+}

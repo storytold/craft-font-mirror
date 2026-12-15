@@ -1,0 +1,83 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "Copyright © 2014 by Dharma Type.",
+  "designer": "Ryoichi Tsunekawa",
+  "family": "Bebas Kai",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,192,1fc-1ff,218-21b,237,2c6-2c7,2d8-2dd,326,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,20b9,2117,2122,2153-2154,215b-215e,2212,2219,221e,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/otf/BebasKai.otf",
+      "postscript": [
+        "BebasKai"
+      ],
+      "sha256": "72a7f2a04a5080b7462511e54bf153ac7a1077e9ee296cccc519e524da3ad072",
+      "size": 32516,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17e,192,1fc-1ff,218-21b,237,2c6-2c7,2d8-2dd,326,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,20b9,2117,2122,2153-2154,215b-215e,2212,2219,221e,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/ttf/BebasKai.ttf",
+      "postscript": [
+        "BebasKai"
+      ],
+      "sha256": "35a74556f4a07d2e8402321fb1388310f0d3654b0276dd7c77b2d6b58290daef",
+      "size": 46468,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "34538917b07bfed487639af88594901822f02ac19aa1f85f6d20c58c5c229607",
+      "size": 4337
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "081d6434ae1b79b8f51c3c27315de7c22251d5b1c0b48666c97c1340bd7f354a",
+      "size": 472
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "1adf31dc2a94b5c8172eca5a7d92ca32b3dfb383dc06b185fd0d043536055c6b",
+      "size": 886
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "bebas-kai",
+  "upstream": {
+    "allowlist": "dharmatype-bebas-kai",
+    "commit": "f94118f4686b548f721ae364c0eae4dfe287c057",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/dharmatype/Bebas-Kai"
+  },
+  "version": "1.002;PS 001.002;hotconv 1.0.88;makeotf.lib2.5.64775"
+}

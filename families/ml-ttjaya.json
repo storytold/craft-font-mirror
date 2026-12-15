@@ -1,0 +1,99 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTJAYA-BOLD. COPYRIGHT (C) 1998-99, C-DAC, PUNE, INDIA.",
+  "designer": "",
+  "family": "ML-TTJaya",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7d,a0-ee,fe,2219",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLJA0BTT.TTF",
+      "postscript": [
+        "ML-TTJaya-Bold"
+      ],
+      "sha256": "7dd93ff0b1753ef56b87b98601686ae7ad8963170315972c46e7adabf41451f0",
+      "size": 80060,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7d,a0-ee,fe,2219",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLJA0ITT.TTF",
+      "postscript": [
+        "ML-TTJaya-Bold"
+      ],
+      "sha256": "f19d832c44df24d46cb9c6a37f9cb048e4a1cf80146fdd4f7694ca0da42a005b",
+      "size": 80060,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7d,a0-ee,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTJAYA-NORMAL. COPYRIGHT (C) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLJA0NTT.TTF",
+      "postscript": [
+        "ML-TTJaya-Normal"
+      ],
+      "sha256": "625c53d923fec39948ed53d5b7df226b420f0f0f36b8dacbce420543b3b265fb",
+      "size": 80556,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7d,a0-ee,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTJAYA-BOLDITALIC. COPYRIGHT (C) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 1,
+      "path": "fonts/ml-tt/MLJA0XTT.TTF",
+      "postscript": [
+        "ML-TTJaya-BoldItalic"
+      ],
+      "sha256": "bb187b386b194847f3eecf96ec09f481364df3b9622255460536915760c163bc",
+      "size": 80416,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/ml-tt/MLJA0BTT.TTF: fsType 1; fonts/ml-tt/MLJA0ITT.TTF: fsType 1; fonts/ml-tt/MLJA0NTT.TTF: fsType 1; fonts/ml-tt/MLJA0XTT.TTF: fsType 1",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ml-ttjaya",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Tue Sep 22 09:33:30 1998"
+}

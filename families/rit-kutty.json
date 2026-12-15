@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2021-2024 Rachana Institute of Typography, Trivandrum (www.rachana.org.in; info@rachana.org.in) with Reserved Font Name Kutty.\n\nContributors:\n1. Artist Kutty Kodungallur (Ibrahimkutty TK)\n2. Hussain KH <hussain@rachana.org.in>\n3. Rajeesh KV <rajeesh@rachana.org.in>\n4. Radhakrishnan CV <cvr@rachana.org.in>",
+  "designer": "Artist Kutty Kodungallur",
+  "family": "RIT Kutty",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,c-d,20-7e,d02-d03,d05-d0c,d0e-d10,d12-d28,d2a-d39,d3d-d43,d46-d48,d4a-d4e,d57,d60-d61,d66-d6f,d7a-d7f,200c-200d,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,2074,20ac,20b9,2212,2215,25cc",
+      "fstype": 0,
+      "path": "fonts/unicode/RIT-Kutty/RIT-Kutty-Bold.ttf",
+      "postscript": [
+        "RITKutty-Bold"
+      ],
+      "sha256": "be1aaaa8e2675a67f11c45105f1bae46c847eed6f060d751ee296bb2ed4eb35a",
+      "size": 261908,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/RIT-Kutty/LICENSE.txt",
+      "sha256": "78c07e6d3f36ec9fc058a665b59122280078c3151f192c645710ee05d202e73c",
+      "size": 4652
+    },
+    "name_table": {
+      "id13": "OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Kutty"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "rit-kutty",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.3.2"
+}

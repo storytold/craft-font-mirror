@@ -1,0 +1,71 @@
+{
+  "categories": [],
+  "copyright": "(c) David Jonathan Ross 2008–2015",
+  "designer": "David Jonathan Ross",
+  "family": "Bungee",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-ac,ae-17e,18f,192,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,218-219,237,251,259,261,2bb-2bc,2be-2bf,2c6-2cc,2d8-2dd,300-303,306-30c,31b,323-324,326-328,32e,331,3bc,3c0,1e0c-1e0f,1e20-1e21,1e24-1e25,1e2a-1e2b,1e36-1e3b,1e42-1e49,1e5a-1e63,1e6c-1e6f,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1e9e,1ea0-1ef9,2000-2001,2007,2012-2015,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2070,2074-2079,207d-2089,208d-208e,20a1,20a4,20a6-20a7,20ab-20ac,20b1-20b2,20b5,20b9-20ba,20bd,2113,2117,2120,2122,2126,212e,2153-2154,215b-215e,2190-2193,2196-2199,21aa-21ab,21b0-21b3,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2588,25a0,25b2-25b3,25b6-25b7,25bc-25bd,25c0-25c1,25c6,25ca,25d6-25d7,25dc-25df,261a-261f,27a1,2b1b,2b24,e100-e155,e157-e25e,fb01-fb02,ff01-ff02,ff05-ff07,ff0a,ff10-ff1b,ff1f,ff21-ff3e",
+      "fstype": 4,
+      "path": "sandbox/block-tracking.01/Bungee-Regular.otf",
+      "postscript": [
+        "Bungee-Regular"
+      ],
+      "sha256": "8fdae2a9d18c85920475962270854a28d0bac8d6a4a838cf1e504f7b03a1c670",
+      "size": 207220,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "ff43f39d2143afa2ef0a7009629d25f62de23f0614ecdaea6dd07f6c58c5d2b1",
+      "size": 4380
+    },
+    "name_table": {
+      "id13": "SIL Open Font License, http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "f9ee1250ab9fa37840358f66527ad4e59f1e70637d3633147860ad46809d944d",
+      "size": 614
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.md",
+      "sha256": "864f5dbe7f6c1cd8f622573768fd589fbfed162a49a9b78efcc7e911720f7696",
+      "size": 1730
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "sandbox/block-tracking.01/Bungee-Regular.otf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "bungee",
+  "upstream": {
+    "allowlist": "djrrb-bungee",
+    "commit": "dbf8a1c45c455bae96d8751554aa708ef689f665",
+    "kind": "git",
+    "tag": "v2.001",
+    "url": "https://github.com/djrrb/Bungee"
+  },
+  "version": "1.000;PS 1.0;hotconv 1.0.72;makeotf.lib2.5.5900"
+}

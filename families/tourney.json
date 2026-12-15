@@ -1,0 +1,1981 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2020 The Tourney Project Authors (https://github.com/Etcetera-Type-Co/Tourney)",
+  "designer": "Tyler Finck",
+  "family": "Tourney",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-Bold.otf",
+      "postscript": [
+        "Tourney-Bold"
+      ],
+      "sha256": "eb1ca265af83574c0f0b47536bde0baed6674a8b1d75e28f8c15b2dfdc40626f",
+      "size": 49804,
+      "style": "normal",
+      "weight": 700,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-BoldItalic.otf",
+      "postscript": [
+        "Tourney-BoldItalic"
+      ],
+      "sha256": "817a5abed73e707bf762fb6f6f70c1e9fced80a71f44b05050c7cea78b3f0b9c",
+      "size": 52944,
+      "style": "italic",
+      "weight": 700,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-Condensed.otf",
+      "postscript": [
+        "Tourney-Condensed"
+      ],
+      "sha256": "f9b092208bba8fa26ddfb569bbadfd659fdc1fa7c4cdf47016d80c7db2b6e383",
+      "size": 49264,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedBold.otf",
+      "postscript": [
+        "Tourney-CondensedBold"
+      ],
+      "sha256": "173e4a1fc25ef13208023878f9f26212ffee9a75e8e8b92f8a37ae97fd8158d7",
+      "size": 49632,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedBoldItalic.otf",
+      "postscript": [
+        "Tourney-CondensedBoldItalic"
+      ],
+      "sha256": "9e459133ca13d20e76c2d3da5b58a6199c67dbdf24b5b845a2c1b770701a49a8",
+      "size": 52600,
+      "style": "italic",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedExtraBold.otf",
+      "postscript": [
+        "Tourney-CondensedExtraBold"
+      ],
+      "sha256": "6da8184ed763e7da64bbfe91e066716edef6aee243b2851a93a773a23caa6a09",
+      "size": 50068,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedExtraBoldItalic.otf",
+      "postscript": [
+        "Tourney-CondensedExtraBoldItalic"
+      ],
+      "sha256": "34a676f05f3d8af1fa67cb94fbe03590940fd5896dd3b0b180bf01cec49a7c5e",
+      "size": 53108,
+      "style": "italic",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedExtraLight.otf",
+      "postscript": [
+        "Tourney-CondensedExtraLight"
+      ],
+      "sha256": "b994091ffe33e7cd57a8787cdc736474f3f57db435351644a135cf166b37d046",
+      "size": 49284,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedExtraLightItalic.otf",
+      "postscript": [
+        "Tourney-CondensedExtraLightItalic"
+      ],
+      "sha256": "64ba03582fce2e3a6e886af0d40c86023e52e387d14aa35d5f3458f3326d71ab",
+      "size": 52892,
+      "style": "italic",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedHeavy.otf",
+      "postscript": [
+        "Tourney-CondensedHeavy"
+      ],
+      "sha256": "593e892b27cf3a3d88bf98a102216e8999b9e9d492bf5d554618d856aa9d77e6",
+      "size": 38056,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedHeavyItalic.otf",
+      "postscript": [
+        "Tourney-CondensedHeavyItalic"
+      ],
+      "sha256": "5ecd55d52f692a8d20dbccad046c6cceac3a5315a101040238f9cc6baead382d",
+      "size": 40288,
+      "style": "italic",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedItalic.otf",
+      "postscript": [
+        "Tourney-CondensedItalic"
+      ],
+      "sha256": "a8cdbc67cc76fea252eaccafb08805320fad6b52dfd91f07c4acbc28591ec055",
+      "size": 52680,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedLight.otf",
+      "postscript": [
+        "Tourney-CondensedLight"
+      ],
+      "sha256": "756a5cad967886c078fc223f85ad8c6855b6d5a596bc31a539e8c0510ae7adb6",
+      "size": 49380,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedLightItalic.otf",
+      "postscript": [
+        "Tourney-CondensedLightItalic"
+      ],
+      "sha256": "7a47bf0c881ca403d3702dac72f71483c69a9d1a11a965f2fae87bcbfc9ed1b1",
+      "size": 52672,
+      "style": "italic",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedMedium.otf",
+      "postscript": [
+        "Tourney-CondensedMedium"
+      ],
+      "sha256": "8ca78e261c6bec1865877e3f1559818abdec97dadafcbb4f9aa7716df92f676d",
+      "size": 49240,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedMediumItalic.otf",
+      "postscript": [
+        "Tourney-CondensedMediumItalic"
+      ],
+      "sha256": "ea68afc4865cd86f6f847ff2ada0174c9a72ed75d7bb34b90c04d96524674926",
+      "size": 52512,
+      "style": "italic",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedSemiBold.otf",
+      "postscript": [
+        "Tourney-CondensedSemiBold"
+      ],
+      "sha256": "0eab15ad818a7b1948c3f7706fecb0e24ebc214a23a9cc462cfc5b03d140cc6f",
+      "size": 49716,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedSemiBoldItalic.otf",
+      "postscript": [
+        "Tourney-CondensedSemiBoldItalic"
+      ],
+      "sha256": "46f9d199d9fc1351efeddff60548f5cddb127a35398cc7197d43d5ba4476fc39",
+      "size": 52972,
+      "style": "italic",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedThin.otf",
+      "postscript": [
+        "Tourney-CondensedThin"
+      ],
+      "sha256": "4744516c92fcc370f38cecbbde13279f5fdb2a652e842b2e26ffa6918dceb8c6",
+      "size": 48668,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-CondensedThinItalic.otf",
+      "postscript": [
+        "Tourney-CondensedThinItalic"
+      ],
+      "sha256": "dc10a564c290d88e161917a8fa86a77e741d05939dc15d6be6efdcc729d488d7",
+      "size": 51976,
+      "style": "italic",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-ExtraBold.otf",
+      "postscript": [
+        "Tourney-ExtraBold"
+      ],
+      "sha256": "dd9490d5d1f16aa126d5bc3082a09aa427c80978c5e5fa38323bca3f1f80a52d",
+      "size": 51096,
+      "style": "normal",
+      "weight": 800,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-ExtraBoldItalic.otf",
+      "postscript": [
+        "Tourney-ExtraBoldItalic"
+      ],
+      "sha256": "4a115235c5a473687a494a82eaa43316e9f1ad493dce5204c66f08b8410df9d4",
+      "size": 54168,
+      "style": "italic",
+      "weight": 800,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-ExtraLight.otf",
+      "postscript": [
+        "Tourney-ExtraLight"
+      ],
+      "sha256": "bb28dfbce38d77b0fdf08bf30674fd83f7168d7436d29be2c2b4c04cb6d92711",
+      "size": 50964,
+      "style": "normal",
+      "weight": 200,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-ExtraLightItalic.otf",
+      "postscript": [
+        "Tourney-ExtraLightItalic"
+      ],
+      "sha256": "749388295742cff7cdba7034c434845fd8241466027d5c203216b8a74c3a400b",
+      "size": 54796,
+      "style": "italic",
+      "weight": 200,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-Heavy.otf",
+      "postscript": [
+        "Tourney-Heavy"
+      ],
+      "sha256": "242a88be6f0644301a379c974a85fd70a1eee025e542373d54731bf6442524ed",
+      "size": 38248,
+      "style": "normal",
+      "weight": 900,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-HeavyItalic.otf",
+      "postscript": [
+        "Tourney-HeavyItalic"
+      ],
+      "sha256": "3067db2de80af64b9d056d56a7102d1314e97feb572f5b6b992ed6ef9ed83713",
+      "size": 40476,
+      "style": "italic",
+      "weight": 900,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-Italic.otf",
+      "postscript": [
+        "Tourney-Italic"
+      ],
+      "sha256": "3771d1c78b9b8c80fbbc76d48dad968c6f7595e0b742f238e262e7f76248ec4a",
+      "size": 54292,
+      "style": "italic",
+      "weight": 400,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-Light.otf",
+      "postscript": [
+        "Tourney-Light"
+      ],
+      "sha256": "91eaeafcec10caa1cdb4c94cd9fd8d6ca1a9156fa241ff5b2ed9b5819d3e8044",
+      "size": 50716,
+      "style": "normal",
+      "weight": 300,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-LightItalic.otf",
+      "postscript": [
+        "Tourney-LightItalic"
+      ],
+      "sha256": "235394eaf98a5db29a81285f1a185fe592b7a3f578c0001ca3bc9ca35765554c",
+      "size": 54380,
+      "style": "italic",
+      "weight": 300,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-Medium.otf",
+      "postscript": [
+        "Tourney-Medium"
+      ],
+      "sha256": "fa0755d2a26911641a71345ca9c4ce0991ba7ec4588dd0cb702c24667029144d",
+      "size": 50564,
+      "style": "normal",
+      "weight": 500,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-MediumItalic.otf",
+      "postscript": [
+        "Tourney-MediumItalic"
+      ],
+      "sha256": "c06b21626de7531cab39566a33671449976c20c8a973c53db862c53857ab13d5",
+      "size": 53916,
+      "style": "italic",
+      "weight": 500,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-Regular.otf",
+      "postscript": [
+        "Tourney-Regular"
+      ],
+      "sha256": "73f3814c22979ffce933c25522db1d01db9b6193dbe48ae8d55bce7f7d1dc3cb",
+      "size": 50568,
+      "style": "normal",
+      "weight": 400,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-SemiBold.otf",
+      "postscript": [
+        "Tourney-SemiBold"
+      ],
+      "sha256": "aad304b72c14fe782fc5f66483786272a86d15379ff041b1b8e3916657b52338",
+      "size": 51172,
+      "style": "normal",
+      "weight": 600,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-SemiBoldItalic.otf",
+      "postscript": [
+        "Tourney-SemiBoldItalic"
+      ],
+      "sha256": "5dbcb7dce2de825451a53f9320d4b6d2a7602f9730931ec80cc9460315474dc2",
+      "size": 54356,
+      "style": "italic",
+      "weight": 600,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-Thin.otf",
+      "postscript": [
+        "Tourney-Thin"
+      ],
+      "sha256": "93990fab16874ee7c7971cb4c3e3c490683c3a8b8d799b6b9a13743407f72b4a",
+      "size": 48972,
+      "style": "normal",
+      "weight": 100,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-ThinItalic.otf",
+      "postscript": [
+        "Tourney-ThinItalic"
+      ],
+      "sha256": "1bb13907ffd67f83317d5b0ca38a7d5496b0af5aa28bdd17ff730aa874fc391b",
+      "size": 52368,
+      "style": "italic",
+      "weight": 100,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-Wide.otf",
+      "postscript": [
+        "Tourney-Wide"
+      ],
+      "sha256": "82b94524baf58de076d61c913237352683ee75876ee6193fe99d31190d11e729",
+      "size": 49928,
+      "style": "normal",
+      "weight": 400,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideBold.otf",
+      "postscript": [
+        "Tourney-WideBold"
+      ],
+      "sha256": "4d54a845289a429f788d70e4af205af2ea7143957d561a1d652897127f9d04ee",
+      "size": 50048,
+      "style": "normal",
+      "weight": 700,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideBoldItalic.otf",
+      "postscript": [
+        "Tourney-WideBoldItalic"
+      ],
+      "sha256": "dbb3bbc768579c7a704728b7e6586dcd60e8f5e133f58b7f70a22b023f387cd0",
+      "size": 53160,
+      "style": "italic",
+      "weight": 700,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideExtraBold.otf",
+      "postscript": [
+        "Tourney-WideExtraBold"
+      ],
+      "sha256": "8395a7be20bfdc9e1bd06bbceee160c0c4abca7774d51850c18de4dc285d5810",
+      "size": 50460,
+      "style": "normal",
+      "weight": 800,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideExtraBoldItalic.otf",
+      "postscript": [
+        "Tourney-WideExtraBoldItalic"
+      ],
+      "sha256": "083137568e7475e2264ab7fe06461e7c7f2799bd34e337085d09d22742a27137",
+      "size": 53456,
+      "style": "italic",
+      "weight": 800,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideExtraLight.otf",
+      "postscript": [
+        "Tourney-WideExtraLight"
+      ],
+      "sha256": "cf5b01015611a4e629d83d6804b0c6d86bafe560872c04a74f972f2a7c254760",
+      "size": 50016,
+      "style": "normal",
+      "weight": 200,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideExtraLightItalic.otf",
+      "postscript": [
+        "Tourney-WideExtraLightItalic"
+      ],
+      "sha256": "231651dc8cdcdce688964e5cc5d88f5e689c0d304c76d583dcdeb4a26a93efd6",
+      "size": 53756,
+      "style": "italic",
+      "weight": 200,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideHeavy.otf",
+      "postscript": [
+        "Tourney-WideHeavy"
+      ],
+      "sha256": "9149b89c87192aeb54424088f3914993719986d91eda96fa96f99a32ae9a5fb8",
+      "size": 38484,
+      "style": "normal",
+      "weight": 900,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideHeavyItalic.otf",
+      "postscript": [
+        "Tourney-WideHeavyItalic"
+      ],
+      "sha256": "e24b20c1a6a404c3d3893f6741e852781bd27ebca1334a8fc493b6e2be33f579",
+      "size": 40708,
+      "style": "italic",
+      "weight": 900,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideItalic.otf",
+      "postscript": [
+        "Tourney-WideItalic"
+      ],
+      "sha256": "7f7286cdd75d049949161de5a4b0fec0a5574edb4c6df31af91af6520d5e18fc",
+      "size": 53200,
+      "style": "italic",
+      "weight": 400,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideLight.otf",
+      "postscript": [
+        "Tourney-WideLight"
+      ],
+      "sha256": "8855266ac8717c39d6b2c27e34f76f2d3c15458950164c7f9a55d86ef9aaa0dd",
+      "size": 50036,
+      "style": "normal",
+      "weight": 300,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideLightItalic.otf",
+      "postscript": [
+        "Tourney-WideLightItalic"
+      ],
+      "sha256": "098a4748210c1f439bc60957b8b5fb8c360645d92b841704c40228593dbde3b1",
+      "size": 53204,
+      "style": "italic",
+      "weight": 300,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideMedium.otf",
+      "postscript": [
+        "Tourney-WideMedium"
+      ],
+      "sha256": "f4a38cd4890bf1eaf2e5c6d5ef95540a06b70024df0f416111a3cc75ed256a4c",
+      "size": 49836,
+      "style": "normal",
+      "weight": 500,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideMediumItalic.otf",
+      "postscript": [
+        "Tourney-WideMediumItalic"
+      ],
+      "sha256": "2fdc2fd5cd8a1146df2bdaa37f2ee8141cb725afac22f32fca1378f4994775be",
+      "size": 53036,
+      "style": "italic",
+      "weight": 500,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideSemiBold.otf",
+      "postscript": [
+        "Tourney-WideSemiBold"
+      ],
+      "sha256": "d987518e9dce1ae3791c61ddd3d4e67db9658ca8d91c92d6043890ce5fdfc981",
+      "size": 50360,
+      "style": "normal",
+      "weight": 600,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideSemiBoldItalic.otf",
+      "postscript": [
+        "Tourney-WideSemiBoldItalic"
+      ],
+      "sha256": "02836c0867e1533b477cf35358ed802e0d2fb82b6d03352b8a3154ba6de2895b",
+      "size": 53412,
+      "style": "italic",
+      "weight": 600,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideThin.otf",
+      "postscript": [
+        "Tourney-WideThin"
+      ],
+      "sha256": "1c19937f65dcaad46c8516055ebbb4d2dd9d35a6d1ed9d1656e82baa111d5a56",
+      "size": 49232,
+      "style": "normal",
+      "weight": 100,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/otf/Tourney-WideThinItalic.otf",
+      "postscript": [
+        "Tourney-WideThinItalic"
+      ],
+      "sha256": "a5c199a9937589c5f6435d415d9e3d4a6093da8695445bcd9d71d4198aa3a8d1",
+      "size": 52668,
+      "style": "italic",
+      "weight": 100,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-Bold.ttf",
+      "postscript": [
+        "Tourney-Bold"
+      ],
+      "sha256": "456d0c68269ae1e149f8481626d573421d224d468f5359a673e7d740733c5bef",
+      "size": 91436,
+      "style": "normal",
+      "weight": 700,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-BoldItalic.ttf",
+      "postscript": [
+        "Tourney-BoldItalic"
+      ],
+      "sha256": "1f79a821b6b2becda2fcd88d97ece48ccc165aee6df31c6d3554e7a51d0c600d",
+      "size": 91748,
+      "style": "italic",
+      "weight": 700,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-Condensed.ttf",
+      "postscript": [
+        "Tourney-Condensed"
+      ],
+      "sha256": "f26864832d00e3964d42f0f7b3afe09b36befd40904334b130620f198e76c341",
+      "size": 87884,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedBold.ttf",
+      "postscript": [
+        "Tourney-CondensedBold"
+      ],
+      "sha256": "5e292512e6fa016e275def115df495f5b0965444cbcadde566e61e7a679e2510",
+      "size": 91508,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedBoldItalic.ttf",
+      "postscript": [
+        "Tourney-CondensedBoldItalic"
+      ],
+      "sha256": "169e907c2738a2f167ff146a2cc92450a4256d4a4e80889e3b21eec87e1ff3bb",
+      "size": 91980,
+      "style": "italic",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedExtraBold.ttf",
+      "postscript": [
+        "Tourney-CondensedExtraBold"
+      ],
+      "sha256": "596005663a6dca67a06951493b3480247949c749802fd2837bcd4644dbaefb8b",
+      "size": 93952,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedExtraBoldItalic.ttf",
+      "postscript": [
+        "Tourney-CondensedExtraBoldItalic"
+      ],
+      "sha256": "eecae5ae0e3738ff6a7ec11420c0be443e6b1983f65d452d40c48281390438dd",
+      "size": 96676,
+      "style": "italic",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedExtraLight.ttf",
+      "postscript": [
+        "Tourney-CondensedExtraLight"
+      ],
+      "sha256": "2772f03d583bc85d8d083a6f02dfb6f71f670d0698074d8c7e76cbdff6360f07",
+      "size": 86908,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedExtraLightItalic.ttf",
+      "postscript": [
+        "Tourney-CondensedExtraLightItalic"
+      ],
+      "sha256": "3899c0e236a23711606154c0c0185de7ed1884a18cba877436f822601c094baa",
+      "size": 87984,
+      "style": "italic",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedHeavy.ttf",
+      "postscript": [
+        "Tourney-CondensedHeavy"
+      ],
+      "sha256": "e309315b229416e6d856fd7f3b6045af521a4297bff951dc27e01ec5612480c6",
+      "size": 69072,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedHeavyItalic.ttf",
+      "postscript": [
+        "Tourney-CondensedHeavyItalic"
+      ],
+      "sha256": "f71152c3454141d21631fd0e522e75403dca81bda4cbee30f0fc9f88ce79b0df",
+      "size": 69960,
+      "style": "italic",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedItalic.ttf",
+      "postscript": [
+        "Tourney-CondensedItalic"
+      ],
+      "sha256": "f1b78c2a5c3d0ef68e7f51a29b30a8b60eecdb2f3d706d3ebc43ac7cad6bfa0d",
+      "size": 89064,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedLight.ttf",
+      "postscript": [
+        "Tourney-CondensedLight"
+      ],
+      "sha256": "133c71ee215072649da4632d6123cbfdd6bf85275f34f6003d307e9b7387db2b",
+      "size": 87744,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedLightItalic.ttf",
+      "postscript": [
+        "Tourney-CondensedLightItalic"
+      ],
+      "sha256": "36ee249538148e62c3d70fd9053617e4d40af3fdc92fab5cbb2298a8f1bb6994",
+      "size": 88700,
+      "style": "italic",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedMedium.ttf",
+      "postscript": [
+        "Tourney-CondensedMedium"
+      ],
+      "sha256": "1ebcf374bc383f9f3c8955f1f865112ca32158cd79df649be121f96fe937079a",
+      "size": 89068,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedMediumItalic.ttf",
+      "postscript": [
+        "Tourney-CondensedMediumItalic"
+      ],
+      "sha256": "5a4b5f39379371ee196c005f1587a195418d6aa245ef4341789ca56800ce41a4",
+      "size": 90328,
+      "style": "italic",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedSemiBold.ttf",
+      "postscript": [
+        "Tourney-CondensedSemiBold"
+      ],
+      "sha256": "3ad0a16d9fd4baabc8f46b9fa704d2711f326a42da9b96c0c6d4f0ac984c503c",
+      "size": 89872,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedSemiBoldItalic.ttf",
+      "postscript": [
+        "Tourney-CondensedSemiBoldItalic"
+      ],
+      "sha256": "f3495f77c1d23e2f58a5e8bca2bd24c702813d511309e0bf8858769f0f5f7206",
+      "size": 91292,
+      "style": "italic",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedThin.ttf",
+      "postscript": [
+        "Tourney-CondensedThin"
+      ],
+      "sha256": "d15e44aa1f461b791109fa89fef7baf94464af00012ca54e0b50ebcb2cc08678",
+      "size": 87260,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-CondensedThinItalic.ttf",
+      "postscript": [
+        "Tourney-CondensedThinItalic"
+      ],
+      "sha256": "590b8458eda6ee4e1476cd5b276cc881fe2aa50c559e5ceb375d64d7deceae49",
+      "size": 88056,
+      "style": "italic",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-ExtraBold.ttf",
+      "postscript": [
+        "Tourney-ExtraBold"
+      ],
+      "sha256": "3878e50cdca1df16691cc7a8733072266ae6ede0e2cb8a3bb7ee20a2d28471c7",
+      "size": 94236,
+      "style": "normal",
+      "weight": 800,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-ExtraBoldItalic.ttf",
+      "postscript": [
+        "Tourney-ExtraBoldItalic"
+      ],
+      "sha256": "b06222f600b92a2634370d84dcdee4ad914a7f7fe563d6070369fc1f88c56d23",
+      "size": 96908,
+      "style": "italic",
+      "weight": 800,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-ExtraLight.ttf",
+      "postscript": [
+        "Tourney-ExtraLight"
+      ],
+      "sha256": "0686d27b973edb15302a87f837bc42dbb5fe509c2a4be2de831c790aca6a7a3f",
+      "size": 87188,
+      "style": "normal",
+      "weight": 200,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-ExtraLightItalic.ttf",
+      "postscript": [
+        "Tourney-ExtraLightItalic"
+      ],
+      "sha256": "cd5ef2ffbba789df0c83a6eb164daa5fdd1773df4349463c98f7bf63b0b11cd5",
+      "size": 88252,
+      "style": "italic",
+      "weight": 200,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-Heavy.ttf",
+      "postscript": [
+        "Tourney-Heavy"
+      ],
+      "sha256": "fbebf179d24a61b4da9f9f78338ec90bdcb638187498ca357bb83de2f17cb89e",
+      "size": 69268,
+      "style": "normal",
+      "weight": 900,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-HeavyItalic.ttf",
+      "postscript": [
+        "Tourney-HeavyItalic"
+      ],
+      "sha256": "359bb4f41d875e7bfcb5298c022a9f60ca7b9f557d667625d44c7fded946488f",
+      "size": 70128,
+      "style": "italic",
+      "weight": 900,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-Italic.ttf",
+      "postscript": [
+        "Tourney-Italic"
+      ],
+      "sha256": "42465a86dca8ef06449c7f7cbd4b28ac9e850e9c8ec02851c1435ba536bfee9d",
+      "size": 89284,
+      "style": "italic",
+      "weight": 400,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-Light.ttf",
+      "postscript": [
+        "Tourney-Light"
+      ],
+      "sha256": "c3cc949faae8e01b44a4b42d3992f733ebfbc6c65a23ef11d78336f59939ae6a",
+      "size": 88008,
+      "style": "normal",
+      "weight": 300,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-LightItalic.ttf",
+      "postscript": [
+        "Tourney-LightItalic"
+      ],
+      "sha256": "411c8dc0d6c44682b67216806b5e723969e4e481aa8b90f7164e48319fd6ce19",
+      "size": 88952,
+      "style": "italic",
+      "weight": 300,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-Medium.ttf",
+      "postscript": [
+        "Tourney-Medium"
+      ],
+      "sha256": "4b27fc3a8ac9304963d347ea21fb3a0b2e6b47f51893d1b1435e59401017a068",
+      "size": 89360,
+      "style": "normal",
+      "weight": 500,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-MediumItalic.ttf",
+      "postscript": [
+        "Tourney-MediumItalic"
+      ],
+      "sha256": "5726ba63290a6391d965159efc131d70ccf0f652714ae315aac1660955d77bd8",
+      "size": 90640,
+      "style": "italic",
+      "weight": 500,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-Regular.ttf",
+      "postscript": [
+        "Tourney-Regular"
+      ],
+      "sha256": "2cfca574c5b2ce56cdec8f798b32c2ae9006914388d394044c2411d254e4db57",
+      "size": 88168,
+      "style": "normal",
+      "weight": 400,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-SemiBold.ttf",
+      "postscript": [
+        "Tourney-SemiBold"
+      ],
+      "sha256": "0f5564485627b0d46cf79fc5a43ebe612cc57372866db5308eb1a5ce18348adb",
+      "size": 90076,
+      "style": "normal",
+      "weight": 600,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-SemiBoldItalic.ttf",
+      "postscript": [
+        "Tourney-SemiBoldItalic"
+      ],
+      "sha256": "a601acb3d7b3a20aa4c9aa34c02095f9c056551d4acf91bc3075f7c12c2c432c",
+      "size": 91408,
+      "style": "italic",
+      "weight": 600,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-Thin.ttf",
+      "postscript": [
+        "Tourney-Thin"
+      ],
+      "sha256": "0b6480152cf98debb4eba1f9c4bc129852c6dc4076c3a2f876723534eeeff62e",
+      "size": 87516,
+      "style": "normal",
+      "weight": 100,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-ThinItalic.ttf",
+      "postscript": [
+        "Tourney-ThinItalic"
+      ],
+      "sha256": "908c4948ce15072ccb4ac1244c8391120aec49ebfdd59a7d72d7b8a2ef4e9b2f",
+      "size": 88300,
+      "style": "italic",
+      "weight": 100,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-Wide.ttf",
+      "postscript": [
+        "Tourney-Wide"
+      ],
+      "sha256": "6baa616202556b6b5777df9949ab743e399756bac897d334e475d366bed9a2f3",
+      "size": 88372,
+      "style": "normal",
+      "weight": 400,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideBold.ttf",
+      "postscript": [
+        "Tourney-WideBold"
+      ],
+      "sha256": "bfeeef6e36b253137a193d9564cf22e592e99427116d341bd9614366f46a3956",
+      "size": 91692,
+      "style": "normal",
+      "weight": 700,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideBoldItalic.ttf",
+      "postscript": [
+        "Tourney-WideBoldItalic"
+      ],
+      "sha256": "61d5c1ca64f178db027294b5c68d02b64ad61c54c0a9d79539f4bba033f6c2f9",
+      "size": 92028,
+      "style": "italic",
+      "weight": 700,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideExtraBold.ttf",
+      "postscript": [
+        "Tourney-WideExtraBold"
+      ],
+      "sha256": "ffc5e40bdf4333898440cf83fea99553f1bb252d5aefec14700636d9fe21063f",
+      "size": 94436,
+      "style": "normal",
+      "weight": 800,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideExtraBoldItalic.ttf",
+      "postscript": [
+        "Tourney-WideExtraBoldItalic"
+      ],
+      "sha256": "a8a9b470bd542b476c6387db25640594cf949594e8cfae24e756b69055eeb74a",
+      "size": 97124,
+      "style": "italic",
+      "weight": 800,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideExtraLight.ttf",
+      "postscript": [
+        "Tourney-WideExtraLight"
+      ],
+      "sha256": "87f036e3dacaea91887c6a4285c6448706ec6bf5e248b0092c2c3c14805072c0",
+      "size": 87372,
+      "style": "normal",
+      "weight": 200,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideExtraLightItalic.ttf",
+      "postscript": [
+        "Tourney-WideExtraLightItalic"
+      ],
+      "sha256": "dd5a368521256caa7020badd4485a0302bc7c8392422278e69d7184ef4224c80",
+      "size": 88468,
+      "style": "italic",
+      "weight": 200,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideHeavy.ttf",
+      "postscript": [
+        "Tourney-WideHeavy"
+      ],
+      "sha256": "8d4e7c3d71792d0fbc5dd27449ae367294d23dba80459f55f20d8c1f216519b1",
+      "size": 69400,
+      "style": "normal",
+      "weight": 900,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideHeavyItalic.ttf",
+      "postscript": [
+        "Tourney-WideHeavyItalic"
+      ],
+      "sha256": "45d4f57efa982c12375154fbdd3fd3f2a90d568bb68f7be21a8c62c28d8a3c8c",
+      "size": 70296,
+      "style": "italic",
+      "weight": 900,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideItalic.ttf",
+      "postscript": [
+        "Tourney-WideItalic"
+      ],
+      "sha256": "46b9e4df73307ff17784a8bdd9d09ccd87a5d05d517529835ca6ecdc748ac465",
+      "size": 89560,
+      "style": "italic",
+      "weight": 400,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideLight.ttf",
+      "postscript": [
+        "Tourney-WideLight"
+      ],
+      "sha256": "0173b940048e2a03a27b4b90706954650c8e6e5ab0b78ff94957b6ed9426a919",
+      "size": 88204,
+      "style": "normal",
+      "weight": 300,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideLightItalic.ttf",
+      "postscript": [
+        "Tourney-WideLightItalic"
+      ],
+      "sha256": "f6ae1e9369739d69c44372cf155f1feb09bf4fff222644d94f9ed493cb35acbb",
+      "size": 89184,
+      "style": "italic",
+      "weight": 300,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideMedium.ttf",
+      "postscript": [
+        "Tourney-WideMedium"
+      ],
+      "sha256": "7c3b7dfb5f5ac63fa47285bc1a44bdbc451bc170e1dba79e343588ea8bb5e4f3",
+      "size": 89580,
+      "style": "normal",
+      "weight": 500,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideMediumItalic.ttf",
+      "postscript": [
+        "Tourney-WideMediumItalic"
+      ],
+      "sha256": "36f504711362928e28ddb391597101d01e2970853b8b2bdddfc3b18e26b933ff",
+      "size": 90868,
+      "style": "italic",
+      "weight": 500,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideSemiBold.ttf",
+      "postscript": [
+        "Tourney-WideSemiBold"
+      ],
+      "sha256": "cf9e50f595067725c20a16c5fe9c5cd403f088576d0ddc815e869eb9126e8e0e",
+      "size": 90304,
+      "style": "normal",
+      "weight": 600,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideSemiBoldItalic.ttf",
+      "postscript": [
+        "Tourney-WideSemiBoldItalic"
+      ],
+      "sha256": "3b99a97ff9067581d838bc484f9f6da3cae070c15bc43cd12d7c260ad1b0fa1f",
+      "size": 91644,
+      "style": "italic",
+      "weight": 600,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideThin.ttf",
+      "postscript": [
+        "Tourney-WideThin"
+      ],
+      "sha256": "1f050cba4674f11d974a74d78a1a56e729befda10d6412d7e7b1040fffda3175",
+      "size": 87684,
+      "style": "normal",
+      "weight": 100,
+      "width": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/static/ttf/Tourney-WideThinItalic.ttf",
+      "postscript": [
+        "Tourney-WideThinItalic"
+      ],
+      "sha256": "cf4be049b667615b5f854c1a720e3772d480e5c2758c1487d68ea70587366f2a",
+      "size": 88512,
+      "style": "italic",
+      "weight": 100,
+      "width": 200
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 400,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "ital"
+        }
+      ],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,1e80-1e85,1e9e,1ea0-1ef9,2000-2003,2009-200a,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,fb01-fb02",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Condensed"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Condensed Heavy"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 250,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 250,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 250,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 250,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 250,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 250,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 250,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 250,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 250,
+            "wght": 900
+          },
+          "name": "Heavy"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 400,
+            "wght": 100
+          },
+          "name": "Wide Thin"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 400,
+            "wght": 200
+          },
+          "name": "Wide ExtraLight"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 400,
+            "wght": 300
+          },
+          "name": "Wide Light"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 400,
+            "wght": 400
+          },
+          "name": "Wide"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 400,
+            "wght": 500
+          },
+          "name": "Wide Medium"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 400,
+            "wght": 600
+          },
+          "name": "Wide SemiBold"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 400,
+            "wght": 700
+          },
+          "name": "Wide Bold"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 400,
+            "wght": 800
+          },
+          "name": "Wide ExtraBold"
+        },
+        {
+          "coordinates": {
+            "ital": 0,
+            "wdth": 400,
+            "wght": 900
+          },
+          "name": "Wide Heavy"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Condensed Thin Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Condensed Light Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Condensed Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Condensed Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Condensed Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Condensed Heavy Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 250,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 250,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 250,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 250,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 250,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 250,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 250,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 250,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 250,
+            "wght": 900
+          },
+          "name": "Heavy Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 400,
+            "wght": 100
+          },
+          "name": "Wide Thin Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 400,
+            "wght": 200
+          },
+          "name": "Wide ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 400,
+            "wght": 300
+          },
+          "name": "Wide Light Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 400,
+            "wght": 400
+          },
+          "name": "Wide Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 400,
+            "wght": 500
+          },
+          "name": "Wide Medium Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 400,
+            "wght": 600
+          },
+          "name": "Wide SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 400,
+            "wght": 700
+          },
+          "name": "Wide Bold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 400,
+            "wght": 800
+          },
+          "name": "Wide ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "ital": 1,
+            "wdth": 400,
+            "wght": 900
+          },
+          "name": "Wide Heavy Italic"
+        }
+      ],
+      "path": "fonts/variable/TourneyVariable.ttf",
+      "postscript": [
+        "Tourney-Heavy"
+      ],
+      "sha256": "0ea0055edf9417124b5e6912abcf5e3875705aa8b3fe495e180e287c3e4b802d",
+      "size": 198028,
+      "style": "normal",
+      "weight": 900
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "71d048cfa1ea1f7effe7d507b1180814b1e2f3255a5abe8c9ed2a6ec9ac55f38",
+      "size": 4424
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "tourney",
+  "upstream": {
+    "allowlist": "etcetera-type-co-tourney",
+    "commit": "9c446c4a0d9cdb34d42ffa603b9f9aad1d259e66",
+    "kind": "git",
+    "tag": "beta",
+    "url": "https://github.com/Etcetera-Type-Co/Tourney"
+  },
+  "version": "0.950"
+}

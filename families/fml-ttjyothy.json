@@ -1,0 +1,98 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTJYOTHY-BOLD. Copyright (c) 1998-99, C-DAC, PUNE, INDIA.",
+  "designer": "",
+  "family": "FML-TTJyothy",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLJY0BTT.ttf",
+      "postscript": [
+        "FML-TTJyothy-Bold"
+      ],
+      "sha256": "8be175b586b5bfeea8ae378c212e56e466024392b8a6cb20583751010bc69b59",
+      "size": 66204,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTJYOTHY-ITALIC. Copyright (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLJY0ITT.ttf",
+      "postscript": [
+        "FML-TTJyothy-Italic"
+      ],
+      "sha256": "2d6a9a98ac72b5d1c6be938ae93708c487d86ecbefa3ef3b3076566e6ad9b3e4",
+      "size": 72560,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTJYOTHY-NORMAL. Copyright (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLJY0NTT.ttf",
+      "postscript": [
+        "FML-TTJyothy"
+      ],
+      "sha256": "63a5b7d7a5873401d59e364a13b78af0af0987fbef6984e5e6e3c0b925780c03",
+      "size": 65880,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTJYOTHY-BOLDITALIC. Copyright (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLJY0XTT.ttf",
+      "postscript": [
+        "FML-TTJyothy-BoldItalic"
+      ],
+      "sha256": "4df4a565a6d3ade91c0aa5ac4dda9aa24c7aadc5e6533641b581df240bb8afbc",
+      "size": 70656,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fml-ttjyothy",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Sat Aug 15 00:04:05 1998"
+}

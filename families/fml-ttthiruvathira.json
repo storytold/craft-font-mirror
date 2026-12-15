@@ -1,0 +1,98 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTTHIRUVATHIRA-BOLD, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+  "designer": "",
+  "family": "FML-TTThiruvathira",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLTH0BTT.ttf",
+      "postscript": [
+        "FML-TTThiruvathira-Bold"
+      ],
+      "sha256": "984b54a5c8baaacaab82849670babd6be5378b55022692654dc2e399077f97a3",
+      "size": 69592,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTTHIRUVATHIRA-NORMALITALIC, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLTH0ITT.ttf",
+      "postscript": [
+        "FML-TTThiruvathira-Italic"
+      ],
+      "sha256": "f6b730f2b9a74e5e7094d892763726deb9e8993a464c1004d273f0ca50935544",
+      "size": 73428,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTTHIRUVATHIRA-NORMAL, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLTH0NTT.ttf",
+      "postscript": [
+        "FML-TTThiruvathira"
+      ],
+      "sha256": "e64ae6c8eb83e9da16078d81e5266d545dde850423a366c326fb820a73455b22",
+      "size": 70508,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTTHIRUVATHIRA-BOLDITALIC, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLTH0XTT.ttf",
+      "postscript": [
+        "FML-TTThiruvathira-BoldItalic"
+      ],
+      "sha256": "2288bb44500de11f2bcfe33da40e0a749a8f8ba7ce73737130adfb5dae32eb48",
+      "size": 72408,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fml-ttthiruvathira",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Sun Aug 16 16:18:05 1998"
+}

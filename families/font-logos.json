@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2014-2024, Lukas W",
+  "designer": "",
+  "family": "font-logos",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,f300-f381",
+      "fstype": 0,
+      "path": "patcher/src/glyphs/font-logos.ttf",
+      "postscript": [
+        "font-logos"
+      ],
+      "sha256": "7f0b055275bb3710afee586519884f3e302ec295a2f4ff4158daacf437c49852",
+      "size": 48592,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "4e76c39c7bbda93abb57c5ec3fea9326acf77115342521b42631b8371a76cea0",
+      "size": 4377
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "font-logos",
+  "upstream": {
+    "allowlist": "dithernaut-quanta-strike",
+    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
+    "kind": "git",
+    "tag": "v0.6.4",
+    "url": "https://github.com/dithernaut/quanta-strike"
+  },
+  "version": "1.3.0"
+}

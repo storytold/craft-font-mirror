@@ -1,0 +1,101 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)",
+  "designer": "Maithili Shingre, Unnati Kotecha and Ek Type",
+  "family": "Baloo Chettan 2",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 800,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "d,20-7f,a0-17e,18f,192,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,251,259,261,2bb-2bc,2be-2bf,2c6-2cc,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,3c0,d01-d03,d05-d0c,d0e-d10,d12-d3a,d3d-d44,d46-d48,d4a-d4e,d57,d5f-d63,d66-d75,d79-d7f,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e3b,1e42-1e49,1e4c-1e53,1e5a-1e69,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1e9e,1ea0-1ef9,2007-200d,2010,2012-2015,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2070,2074-2079,207d-2089,208d-208e,20a1,20a3-20a4,20a6-20a7,20a9-20ae,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2113,2116-2117,2120,2122,2126,212e,2153-2154,215b-215e,2190-2193,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25a0,25b2-25b3,25b6-25b7,25bc-25bd,25c0-25c1,25c6,25ca,25cc,fb00-fb04",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        }
+      ],
+      "path": "fonts/unicode/Baloo-Chettan-2/BalooChettan2[wght].ttf",
+      "postscript": [
+        "BalooChettan2-Regular",
+        "BalooChettan2-Regular",
+        "BalooChettan2-Medium",
+        "BalooChettan2-SemiBold",
+        "BalooChettan2-Bold",
+        "BalooChettan2-ExtraBold"
+      ],
+      "sha256": "8f0de4f81b40d314a129c55a3a9e58411868ca9a452edb57537488853f46db86",
+      "size": 339860,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/Baloo-Chettan-2/OFL.txt",
+      "sha256": "ad09b05dc8bc678c9daf7c4c5f7ef1f55e5726127f4330b2e98e40b9dffcb860",
+      "size": 4384
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "baloo-chettan-2",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.700"
+}

@@ -1,0 +1,64 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2014-2017 Indian Type Foundry (info@indiantypefoundry.com) with Reserved Font Name 'Poppins'. Copyright 2019 Google LLC.",
+  "designer": "Colophon Foundry, Jonny Pinhorn",
+  "family": "DM Sans",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-107,10a-11b,11e-123,128-131,136-137,139-148,14c-15b,15e-165,168-17e,18f,192,1fc-1fd,218-21b,259,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,327-328,3c0,1e80-1e85,1ebc-1ebd,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a8,20ac,20bd,2113,2122,2126,212e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
+      "fstype": 0,
+      "path": "docs/VM-test/fonts/DMSans-Medium.ttf",
+      "postscript": [
+        "DMSans-Medium"
+      ],
+      "sha256": "2f436049344215f77f1ee8d7eb1118b48a38b0d293c2f51b0d305c86ce046836",
+      "size": 71676,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "3b00031e7de1fd7d8cce0a7a4638a38a8988e16a8950210ebf8e57f688b14c4d",
+      "size": 4493
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "0e7fe78bb6bc5ad2aca3820b95cf03bdd9cc01bf576d9970443b9c65e0ea4de0",
+      "size": 610
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Poppins"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "dm-sans",
+  "upstream": {
+    "allowlist": "floriankarsten-montagu-slab",
+    "commit": "317bc2344f39f20620fae2424afc645aff7ab0ef",
+    "kind": "git",
+    "tag": "1.0.0",
+    "url": "https://github.com/floriankarsten/montagu-slab"
+  },
+  "version": "1.200; ttfautohint (v1.8.3)"
+}

@@ -1,0 +1,131 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2026 The M+ FONTS Project Authors (https://github.com/coz-m/MPLUS_FONTS)",
+  "designer": "Coji Morishita",
+  "family": "M PLUS F Latin",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 60,
+          "min": 0,
+          "tag": "MORF"
+        }
+      ],
+      "cmap": "20-7e,a0-ac,ae-107,10a-11b,11e-123,126-133,136-137,139-148,14a-17f,18f,192,1b7,1cd-1ce,1d3-1d4,1e4-1e9,1ee-1ef,1f4-1f5,1fe-1ff,218-21b,21e-21f,237,259,292,2bb,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,3a9,3c0,e3f,1e20-1e21,1e80-1e85,1e9e,1ebc-1ebd,1ef2-1ef3,1ef8-1ef9,2013-2014,2016,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2074-2079,2081-2089,20a1,20a6,20a8-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bf,2113,2116,2122,2126,212e,2153-2154,2190-2199,2202,2205-2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2500-25a1,25aa-25ab,25b2-25b9,25bc-25c3,25c6-25c7,25ca-25cc,25cf,25e6,27e8-27e9,a78b-a78c,fb01-fb02",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "MORF": 0,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "MORF": 0,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "MORF": 0,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "MORF": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "MORF": 0,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "MORF": 0,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "MORF": 0,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "MORF": 0,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "MORF": 0,
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "fonts/MPLUSF/variable/MPLUSFLatin[MORF,wght].ttf",
+      "postscript": [
+        "MPLUSFLatin-Medium"
+      ],
+      "sha256": "4ef4c9971aeb4bc06c91594ed58ff7ac4e6b921c44502e6aa55820bdecd20006",
+      "size": 232176,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "04971e3fcee60b247395150d93b3616f6a0b092572332c96187b472976553abc",
+      "size": 4387
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "m-plus-f-latin",
+  "upstream": {
+    "allowlist": "coz-m-mplus-fonts",
+    "commit": "073cb16789879d03b3c98448392283a654abbd0a",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/coz-m/MPLUS_FONTS"
+  },
+  "version": "1.000"
+}

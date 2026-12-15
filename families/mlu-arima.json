@@ -1,0 +1,69 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "MLU-Arima",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,ad,d02-d03,d05-d0b,d0e-d10,d12-d28,d2a-d39,d3e-d43,d46-d48,d4a-d4d,d57,d79-d7e,200c-200d,2018-2019,201c-201d,20b9,25cc",
+      "fstype": 0,
+      "path": "fonts/mlu/MLU-Arima Bold.ttf",
+      "postscript": [
+        "MLUArima-Bold"
+      ],
+      "sha256": "a43f430001e475ab18cbab3dd8cf8585e939e973d8c744c98b02b76b7447a322",
+      "size": 78764,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,ad,d02-d03,d05-d0b,d0e-d10,d12-d28,d2a-d39,d3e-d43,d46-d48,d4a-d4d,d57,d79-d7e,200c-200d,2018-2019,201c-201d,20b9,25cc",
+      "fstype": 0,
+      "path": "fonts/mlu/MLU-Arima.ttf",
+      "postscript": [
+        "MLUArima"
+      ],
+      "sha256": "9620dfee7701079bbaaae7e43e95155a6cf0ebeca3697b7fa80c933d1eb4b13e",
+      "size": 78432,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "mlu-arima",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.00;March 28, 2020;FontCreator 12.0.0.2552 64-bit"
+}

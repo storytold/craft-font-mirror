@@ -1,0 +1,126 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2025 The Nata Sans Project Authors (https://github.com/dnlzqn/nata-sans)",
+  "designer": "Daniel Uzquiano Cruz",
+  "family": "Nata Sans",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,a0-ac,ae-17f,181,186,18a,18e-190,192,197-199,19d,19f-1a1,1af-1b0,1b3-1b4,1b7,1c4-1d4,1dd,1e4-1e7,1ea-1eb,1ee-1ef,1f1-1f5,1fa-21b,232-233,237,245,253-254,257,259,25b,268,272,275,28c,292,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30d,30f-313,31b,323-329,32d-32e,330-331,335,358,394,3a9,3bc,3c0,400-45f,462-463,46a-46b,472-475,490-49d,4a0-4a5,4aa-4ab,4ae-4b3,4b6-4bb,4c0-4c2,4c9-4cc,4cf-4d9,4dc-4df,4e2-4e9,4ee-4f9,51a-51d,e3f,1e04-1e05,1e0c-1e0d,1e20-1e21,1e24-1e27,1e2c-1e2f,1e44-1e47,1e56-1e57,1e62-1e63,1e80-1e85,1e8c-1e8d,1e92-1e93,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2028-2029,2030,2032-2033,2039-203a,2043-2044,2047-2049,20a1,20a3,20a6,20a8-20aa,20ac,20ae,20b2,20b4-20b5,20b8-20ba,20bc-20bd,2122,215b-215e,2190-2199,21d0-21d4,2200,2202-2203,2205-2209,220f,2211-2212,221a,221d-221e,2220,2225,2227-222b,2248,2260,2264-2265,2282-2283,2286-2287,22a5,2323,25ca,25cc,e132-e133,fb01-fb02,1f445,1f48c",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "NataSans[wght].ttf",
+      "postscript": [
+        "NataSans-Regular",
+        "NataSans-Thin",
+        "NataSans-ExtraLight",
+        "NataSans-Light",
+        "NataSans-Regular",
+        "NataSans-Medium",
+        "NataSans-SemiBold",
+        "NataSans-Bold",
+        "NataSans-ExtraBold",
+        "NataSans-Black"
+      ],
+      "sha256": "f8867b7b2d02c3513398412d06f6bc264f414a90753943297fc44d53cfb60559",
+      "size": 434804,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "2ccdb70afd2dc2b5aa5a45058caf525a6cf4b47fd2d5388fb32b81370f02d67c",
+      "size": 4386
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "nata-sans",
+  "upstream": {
+    "allowlist": "dnlzqn-nata-sans",
+    "commit": "dd4741f58266ea26270ff1e487856b1ea73eb5b8",
+    "kind": "git",
+    "tag": "v2.2",
+    "url": "https://github.com/dnlzqn/nata-sans"
+  },
+  "version": "1.001"
+}

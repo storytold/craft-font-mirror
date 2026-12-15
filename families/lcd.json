@@ -1,0 +1,93 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2015 Fredrick Brennan <copypaste@kittens.ph>\n\nLicensed under the SIL OFL 1.1 <http://scripts.sil.org/OFL>",
+  "designer": "",
+  "family": "LCD",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "1-7e,9e-ff,108-109,110-111,11c-11d,124-125,128-129,131,134-135,139-13a,141-144,152-155,15c-15f,168-169,16c-16f,174-17a,2c6,2da,300,303,384-386,388-38a,38c,38e-3a1,3a3-3ce,400-463,472-473,5d0-5ea,16a0-16eb,16ee-16f8,2013-2014,2018-201e,2022,2026,2039-203a,2044,2074,2190-2193,2212,2215,2500-257f,2588,3098-309c,30a1-30fa,30fc",
+      "fstype": 0,
+      "path": "otf/LCD14.otf",
+      "postscript": [
+        "LCD14"
+      ],
+      "sha256": "f7b32ed079296d5f6754fbae1e1811f7e56a38eabce23b5890258af3db06a301",
+      "size": 34916,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "1-7e,9e-ff,108-109,110-111,11c-11d,124-125,128-129,131,134-135,139-13a,141-144,152-155,15c-15f,168-169,16c-16f,174-17a,2c6,2da,300,303,384-386,388-38a,38c,38e-3a1,3a3-3ce,400-463,472-473,5d0-5ea,16a0-16eb,16ee-16f8,2013-2014,2018-201e,2022,2026,2039-203a,2044,2074,2190-2193,2212,2215,2500-257f,2588,3098-309c,30a1-30fa,30fc",
+      "fstype": 0,
+      "path": "otf/LCD14Condensed.otf",
+      "postscript": [
+        "LCD14Condensed"
+      ],
+      "sha256": "ff4ac145cebb8c83e56d2bc39d281c7d2504f410f63f4becb6ffc5af6317198b",
+      "size": 36656,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "1-7e,9e-ff,108-109,110-111,11c-11d,124-125,128-129,131,134-135,139-13a,141-144,152-155,15c-15f,168-169,16c-16f,174-17a,2c6,2da,300,303,384-386,388-38a,38c,38e-3a1,3a3-3ce,400-463,472-473,5d0-5ea,16a0-16eb,16ee-16f8,2013-2014,2018-201e,2022,2026,2039-203a,2044,2074,2190-2193,2212,2215,2500-257f,2588,3098-309c,30a1-30fa,30fc",
+      "fstype": 0,
+      "path": "otf/LCD14Italic.otf",
+      "postscript": [
+        "LCD14Italic"
+      ],
+      "sha256": "5f3131560c58ceb81b866e7dd72d9ad67655bc5190d2e253a5e72cde12f5f48c",
+      "size": 50372,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "1-7e,9e-ff,108-109,110-111,11c-11d,124-125,128-129,131,134-135,139-13a,141-144,152-155,15c-15f,168-169,16c-16f,174-17a,2c6,2da,300,303,384-386,388-38a,38c,38e-3a1,3a3-3ce,400-463,472-473,5d0-5ea,16a0-16eb,16ee-16f8,2013-2014,2018-201e,2022,2026,2039-203a,2044,2074,2190-2193,2212,2215,2500-257f,2588,3098-309c,30a1-30fa,30fc",
+      "fstype": 0,
+      "path": "otf/LCD14ItalicCondensed.otf",
+      "postscript": [
+        "LCD14ItalicCondensed"
+      ],
+      "sha256": "18fa2e27a04b08cc7a435d9bc71626c056598f97638e4bad16ae6c57bec6dbd1",
+      "size": 50012,
+      "style": "italic",
+      "weight": 400,
+      "width": 75
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": null,
+    "name_table": {},
+    "spdx": null
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "",
+    "reasons": [
+      "no-license-file",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "lcd",
+  "upstream": {
+    "allowlist": "ctrlcctrlv-lcd-font",
+    "commit": "686587fa2876c64878bf625d0a3de04331d9e58d",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ctrlcctrlv/lcd-font"
+  },
+  "version": "002.000"
+}

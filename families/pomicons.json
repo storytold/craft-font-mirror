@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2014 by Davide Bignotti. All rights reserved.",
+  "designer": "Davide Bignotti",
+  "family": "Pomicons",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,a0,e000-e00a",
+      "fstype": 4,
+      "path": "patcher/src/glyphs/pomicons/Pomicons.otf",
+      "postscript": [
+        "Pomicons"
+      ],
+      "sha256": "b215bcfb88927419b81c8e86ae8948ad83a9ca34870d71566962032e5afd75a9",
+      "size": 4028,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "patcher/src/glyphs/pomicons/LICENSE",
+      "sha256": "cb4797a9745683f287c28833db596e9d68ec43082d59359b3a49c504f0f610ce",
+      "size": 4395
+    },
+    "name_table": {
+      "id14": "Free"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Pomicons"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "patcher/src/glyphs/pomicons/Pomicons.otf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "pomicons",
+  "upstream": {
+    "allowlist": "dithernaut-quanta-strike",
+    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
+    "kind": "git",
+    "tag": "v0.6.4",
+    "url": "https://github.com/dithernaut/quanta-strike"
+  },
+  "version": "1.000"
+}

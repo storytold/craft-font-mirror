@@ -1,0 +1,93 @@
+{
+  "categories": [],
+  "copyright": "Emran Alhaddad",
+  "designer": "Emran Alhaddad",
+  "family": "saudi_riyal",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "41-44,20c0-20c1,e001-e002,e900",
+      "fstype": 0,
+      "path": "fonts/bold/saudi_riyal.otf",
+      "postscript": [
+        "saudi_riyalbold"
+      ],
+      "sha256": "85d9ecb6fb4cab75daf2f2f7aeee0d925e4bfbafd08167f73903bfb4be46d48f",
+      "size": 3172,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-44,20c0-20c1,e001-e002,e900",
+      "fstype": 0,
+      "path": "fonts/bold/saudi_riyal.ttf",
+      "postscript": [
+        "saudi_riyalbold"
+      ],
+      "sha256": "5ed1e7f9c8c76af4c4c5d22d93e5cadc4e46c58f34c7d544d29fe8fb406da3c1",
+      "size": 2876,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-44,20c0-20c1,e001-e002,e900",
+      "fstype": 0,
+      "path": "fonts/regular/saudi_riyal.otf",
+      "postscript": [
+        "saudi_riyalregular"
+      ],
+      "sha256": "74238b85dfc7b380ea13c679fd7f7de5a427295b37f322ca88f2608ac46e4fa9",
+      "size": 3204,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-44,20c0-20c1,e001-e002,e900",
+      "fstype": 0,
+      "path": "fonts/regular/saudi_riyal.ttf",
+      "postscript": [
+        "saudi_riyalregular"
+      ],
+      "sha256": "e3449bada8a339507601e76ad182ce408c20535afe768ced588b06512f705546",
+      "size": 2916,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "dce30b92b54f44417b04ee27a53e33c65c14bf5da9d4b1ae510f2b81f13c65e0",
+      "size": 4013
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "saudi-riyal",
+  "upstream": {
+    "allowlist": "emran-alhaddad-saudi-riyal-font",
+    "commit": "bc0499f69f031288014ce8a6a1c481287b8f66ad",
+    "kind": "git",
+    "tag": "v1.1.1",
+    "url": "https://github.com/emran-alhaddad/Saudi-Riyal-Font"
+  },
+  "version": "1"
+}

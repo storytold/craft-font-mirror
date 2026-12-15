@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2025 Rachana Institute of Typography (https://rachana.org.in), Sudheer S.",
+  "designer": "Sudheer S",
+  "family": "RIT Indira",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-2e,30-39,3f,41-5b,5d,61-7a,a0,d02-d03,d05-d0b,d0e-d10,d12-d28,d2a-d39,d3e-d43,d46-d48,d4a-d4b,d4d-d4e,d57,d62-d63,d66-d6f,d79-d7f,200c-200d,2013-2014,2018-201a,201c-201d,2022,2026,2039-203a,2044,20ac,20b9",
+      "fstype": 0,
+      "path": "fonts/unicode/RIT-Indira/RIT-Indira-Bold.ttf",
+      "postscript": [
+        "RITIndira"
+      ],
+      "sha256": "8e4fbcf4c4de47cffc40ec6d377bb8826fecd57d1dfa5b2574e3197598b66d72",
+      "size": 201552,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/RIT-Indira/LICENSE.txt",
+      "sha256": "85fcec1017a7fee14e0e207255aa4a1550fce83b53745fe999a2737ab910b5c6",
+      "size": 4505
+    },
+    "name_table": {
+      "id13": "OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "‘RIT Rachana’"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "rit-indira",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "0.9"
+}

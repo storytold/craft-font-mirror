@@ -1,0 +1,59 @@
+{
+  "categories": [],
+  "copyright": "Copyright Nordenx 2013",
+  "designer": "Nordenx",
+  "family": "Baybayin Modern Laso",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,28-34,3a-3b,3d,3f,41-5b,5d,60-7e",
+      "fstype": 4,
+      "path": "tex/ra/fonts/baybayin_modern_laso.ttf",
+      "postscript": [
+        "Baybayin-Modern-Laso"
+      ],
+      "sha256": "f4e6062af47fad06a5b6616315ca65b789d24315aaaedb366b4654357d12a761",
+      "size": 502140,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "0ea667fb557836c9a1f7c802fcced24d781cfcb8696e1a57cab1b0a727957a9c",
+      "size": 4460
+    },
+    "name_table": {
+      "id13": "Creative Commons Attribution Non-commercial Share Alike",
+      "id14": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tex/ra/fonts/baybayin_modern_laso.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1; tex/ra/fonts/baybayin_modern_laso.ttf: fsType 4",
+    "reasons": [
+      "fstype",
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "baybayin-modern-laso",
+  "upstream": {
+    "allowlist": "ctrlcctrlv-openbaybayin",
+    "commit": "12d49f4fe4826b62b2b0d10969a0b4cbd527860e",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ctrlcctrlv/OpenBaybayin"
+  },
+  "version": "1.0"
+}

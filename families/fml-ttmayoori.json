@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "Copyright (c) 1999, C-DAC, PUNE, INDIA. ISFOC- MALAYALAM-TT MAYOORI-BOLD,",
+  "designer": "",
+  "family": "FML-TTMayoori",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,178,2219",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLMY0BTT.ttf",
+      "postscript": [
+        "FML-TTMayoori-Bold"
+      ],
+      "sha256": "b8c852433599efa60ef947b1e5920191146c0312dacb6226c6ccb1dc0a782492",
+      "size": 144764,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,178,2219",
+      "copyright": "COPYRIGHT (c) 1999, C-DAC, PUNE, INDIA. ISFOC- MALAYALAM-TT MAYOORI-BOLDITALIC.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLMY0XTT.ttf",
+      "postscript": [
+        "FML-TTMayoori-BoldItalic"
+      ],
+      "sha256": "586b885b9b2f74af76d5b22b70e948bf29740ebda796803ef292f3522bcb4126",
+      "size": 173740,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fml-ttmayoori",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Tue Jul 13 14:41:01 1999"
+}

@@ -1,0 +1,108 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2020 The Arima Project Authors (https://github.com/NDISCOVER/Arima-Font)",
+  "designer": "Joana Correia and Natanael Gama",
+  "family": "Arima",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "d,20-7e,a0-12b,12e-131,134-149,14c-14d,150-165,168-17e,18f,192,1a0-1a1,1af-1b0,1cd-1dc,1e6-1e7,218-21b,237,251,259,261,2bc,2c6-2c7,2d8-2dd,300-304,306-30c,312,31b,323-324,326-328,32e,331,374-375,37a,37e,384-38a,38c,38e-3a1,3a3-3cf,3d7,964-965,b82-b83,b85-b8a,b8e-b90,b92-b95,b99-b9a,b9c,b9e-b9f,ba3-ba4,ba8-baa,bae-bb9,bbe-bc2,bc6-bc8,bca-bcd,bd0,bd7,be6-bfa,d00-d0c,d0e-d10,d12-d44,d46-d48,d4a-d4f,d54-d63,d66-d7f,fd5,1e0c-1e0f,1e20-1e21,1e24-1e25,1e2a-1e2b,1e36-1e3b,1e42-1e49,1e5a-1e63,1e6c-1e6f,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2002-2003,2007,2009-200d,2010,2012-2015,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2070,2074-2079,207d-2089,208d-208e,20a1,20a4,20a6-20a7,20ab-20ac,20b1-20b2,20b5,20b9-20ba,2113,2117,2120,2122,212e,2153-2154,215b-215e,2190-2193,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25a0,25b2-25b3,25b6-25b7,25bc-25bd,25c0-25c1,25c6,25ca,25cc,fb01-fb02",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "fonts/unicode/Arima/Arima[wght].ttf",
+      "postscript": [
+        "Arima-Thin"
+      ],
+      "sha256": "c6b0db0d4343e9d08b8e79f9c6f868576c94bc0c839d349535f030b011884e45",
+      "size": 348480,
+      "style": "normal",
+      "weight": 100
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/Arima/OFL.txt",
+      "sha256": "aae6749568fe746a578b16cb6ca8ca9a22729b0c738254e17c21b23a61972bd0",
+      "size": 4386
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "arima",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.101;gftools[0.9.23]"
+}

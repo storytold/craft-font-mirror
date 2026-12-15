@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2011 by C-DAC, Pune. All rights reserved.",
+  "designer": "",
+  "family": "FML-Akhila",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FML-Akhila-Bold.otf",
+      "postscript": [
+        "FML-Akhila-Bold"
+      ],
+      "sha256": "9b7ee38d1b129a3182aa1f80a9760071e7893c2cce70306027e6d35a56e25d6e",
+      "size": 26060,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/fml-fonts/FML-Akhila-Bold.otf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "fml-akhila",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": ""
+}

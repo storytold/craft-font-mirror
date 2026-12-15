@@ -1,0 +1,98 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTAMBILI-BOLD, COPYRIGHT (c) 1998-99, C-DAC, INDIA",
+  "designer": "",
+  "family": "FML-TTAmbili",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLAM0BTT.ttf",
+      "postscript": [
+        "FML-TTAmbili-Bold"
+      ],
+      "sha256": "d2d18af1aaebd339c3c64dd07af79acf30d80032c3bc559bbde233f2234ef1ec",
+      "size": 71228,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTAMBILI-ITALIC, COPYRIGHT (c) 1998-99, C-DAC, INDIA",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLAM0ITT.ttf",
+      "postscript": [
+        "FML-TTAmbili-Italic"
+      ],
+      "sha256": "7ca18ac041d8b152d3de29024e5ced88286b637c8ec75cdb513c6938d19c1923",
+      "size": 76724,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTAMBILI-NORMAL, COPYRIGHT (c) 1998-99, C-DAC, INDIA",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLAM0NTT.ttf",
+      "postscript": [
+        "FML-TTAmbili"
+      ],
+      "sha256": "9ca0143bfc650f34941e7f8b5a23d99827a2847c5b2f6e76e3f709acd1027130",
+      "size": 70068,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTAMBILI-BOLDITALIC, COPYRIGHT (c) 1998-99, C-DAC, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLAM0XTT.ttf",
+      "postscript": [
+        "FML-TTAmbili-BoldItalic"
+      ],
+      "sha256": "e74f5620129f644f5b5430b0749df785f0694b6870996b4755068fceda5cb289",
+      "size": 77472,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fml-ttambili",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Fri Sep 25 02:55:07 1998"
+}

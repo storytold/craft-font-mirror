@@ -1,0 +1,535 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2026 The Sixrow Project Authors (https://github.com/excellent-so/sixrow)",
+  "designer": "Matt Waite",
+  "family": "Sixrow Mono",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-Bold.ttf",
+      "postscript": [
+        "SixrowMono-Bold"
+      ],
+      "sha256": "d1dfa3d747dbe5b311e6abf294ee24b54b37b4f113c077b2cd6355d296d68113",
+      "size": 31228,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-BoldItalic.ttf",
+      "postscript": [
+        "SixrowMono-BoldItalic"
+      ],
+      "sha256": "1a3c3da28ade030c42d66d6951c846df8a5e96814688d76c8fc19ed382f1bcae",
+      "size": 31492,
+      "style": "italic",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-ExtraBold.ttf",
+      "postscript": [
+        "SixrowMono-ExtraBold"
+      ],
+      "sha256": "c9e5924c8ddd12c31f8dbaf7cabfa930bcb1ce4e10fd07c51da4a19957449f0f",
+      "size": 31288,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-ExtraBoldItalic.ttf",
+      "postscript": [
+        "SixrowMono-ExtraBoldItalic"
+      ],
+      "sha256": "b9f626a177ff92ad0a4b38b87d7f36b23dd6416fa779bd1b578d319f52ed35e4",
+      "size": 31572,
+      "style": "italic",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-ExtraLight.ttf",
+      "postscript": [
+        "SixrowMono-ExtraLight"
+      ],
+      "sha256": "e527bb535fe5c3e7194d38549555c46848f368a85de1a4816485c66119284127",
+      "size": 31812,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-ExtraLightItalic.ttf",
+      "postscript": [
+        "SixrowMono-ExtraLightItalic"
+      ],
+      "sha256": "52c144edfecdad0b1d848453a943b9903c21773f930a5e87a6c80543b815e859",
+      "size": 32036,
+      "style": "italic",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-Italic.ttf",
+      "postscript": [
+        "SixrowMono-Italic"
+      ],
+      "sha256": "5622766289300481f9105d6873ec024150250c6fb56e5b4392204c0cdb723feb",
+      "size": 31552,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-Light.ttf",
+      "postscript": [
+        "SixrowMono-Light"
+      ],
+      "sha256": "44ee59aceea5569583bc270c66900f72251ab285f2b300bff0c7f92d2a698e3b",
+      "size": 31488,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-LightItalic.ttf",
+      "postscript": [
+        "SixrowMono-LightItalic"
+      ],
+      "sha256": "1ef89a369d6ad86d5de3e568493ed6729b5ca523732294e29843f003c610319d",
+      "size": 31716,
+      "style": "italic",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-Medium.ttf",
+      "postscript": [
+        "SixrowMono-Medium"
+      ],
+      "sha256": "3416bcae885878d35ca6e92b5c5e8b57c7632a88e612ae5f4238325f9afe4bec",
+      "size": 31428,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-MediumItalic.ttf",
+      "postscript": [
+        "SixrowMono-MediumItalic"
+      ],
+      "sha256": "cf64f2b3e82d5e68e6cf58cb8c83564db6abfeb1193f74f82b002ad7e6846f5d",
+      "size": 31672,
+      "style": "italic",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-Regular.ttf",
+      "postscript": [
+        "SixrowMono-Regular"
+      ],
+      "sha256": "9515c5c064db29c6824564406530d9ca51473f82a4e8ec49d8c1707dc866ae1a",
+      "size": 31404,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-SemiBold.ttf",
+      "postscript": [
+        "SixrowMono-SemiBold"
+      ],
+      "sha256": "b243ed57620a98d7c9850675cb4d956bba9e788e3635e4d6db60c1d69695c828",
+      "size": 31428,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-SemiBoldItalic.ttf",
+      "postscript": [
+        "SixrowMono-SemiBoldItalic"
+      ],
+      "sha256": "33102fc895717c288a961596b8cb261867311ff11dc52d9682e4ed36c1f6ab50",
+      "size": 31696,
+      "style": "italic",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-Thin.ttf",
+      "postscript": [
+        "SixrowMono-Thin"
+      ],
+      "sha256": "ae69b8ce3b9392dffa86034c599f6f6f8e7c1cd0bb7f1b89550ac2cc0d999aab",
+      "size": 31792,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "path": "fonts/static/SixrowMono/SixrowMono-ThinItalic.ttf",
+      "postscript": [
+        "SixrowMono-ThinItalic"
+      ],
+      "sha256": "abedcfb53120308943ca35140409f41f9c471471dc8be8ea61d1e83db30f950e",
+      "size": 31980,
+      "style": "italic",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 800,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 150,
+          "min": 75,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": -16,
+          "tag": "slnt"
+        },
+        {
+          "max": 30,
+          "min": 0,
+          "tag": "SCAN"
+        }
+      ],
+      "cmap": "20-7e,a0-17f,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,2605,e000",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": -16,
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": -16,
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": -16,
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": -16,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": -16,
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": -16,
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": -16,
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": -16,
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 87.5,
+            "wght": 400
+          },
+          "name": "SemiCondensed"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 87.5,
+            "wght": 700
+          },
+          "name": "SemiCondensed Bold"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 112.5,
+            "wght": 400
+          },
+          "name": "SemiExpanded"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 112.5,
+            "wght": 700
+          },
+          "name": "SemiExpanded Bold"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 125,
+            "wght": 400
+          },
+          "name": "Expanded"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 125,
+            "wght": 700
+          },
+          "name": "Expanded Bold"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 150,
+            "wght": 400
+          },
+          "name": "ExtraExpanded"
+        },
+        {
+          "coordinates": {
+            "SCAN": 10,
+            "slnt": 0,
+            "wdth": 150,
+            "wght": 700
+          },
+          "name": "ExtraExpanded Bold"
+        }
+      ],
+      "path": "fonts/variable/SixrowMono[SCAN,slnt,wdth,wght].ttf",
+      "postscript": [
+        "SixrowMono-Regular"
+      ],
+      "sha256": "b7be886acf150477276dbf767982dfc4ac38598e3996cd7865f67aaa278a19f3",
+      "size": 93940,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "21f1406a0b02cd1a18c21de86bd15c1a7f638881dcca6d9d390c56911938daec",
+      "size": 4385
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "afd8c24f7a44045cfd780b8376069085a7baf0c8aabc03f7815dd09be36c269e",
+      "size": 503
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "94a2c7d70bcdb2f46698e2097f62bb04b9cc51c1d2b8b3e1d42daf354d658223",
+      "size": 9679
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "sixrow-mono",
+  "upstream": {
+    "allowlist": "excellent-so-sixrow",
+    "commit": "a81534c59508b0b0ec571ad06e2b68724e0da7d8",
+    "kind": "git",
+    "tag": "v1.000",
+    "url": "https://github.com/excellent-so/sixrow"
+  },
+  "version": "1.000"
+}

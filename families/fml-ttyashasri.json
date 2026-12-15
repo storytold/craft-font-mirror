@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTYASHASRI-BOLD. Copyright (c) 1997-98, C-DAC, PUNE, INDIA.",
+  "designer": "",
+  "family": "FML-TTYashasri",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLYS0BTT.ttf",
+      "postscript": [
+        "FML-TTYashasri-Bold"
+      ],
+      "sha256": "676f6fb8ee35e64cb34a39057fa7ef74bf1b69768e5e8b5f6fc08738734f19af",
+      "size": 60252,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTYASHASRI-BOLDITALIC. Copyright (c) 1997-98, C-DAC, PUNE, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLYS0XTT.ttf",
+      "postscript": [
+        "FML-TTYashasri-BoldItalic"
+      ],
+      "sha256": "ced7916127ab8095b0d0597628d6c1f4b90e1e80dde28f250d860ba01b316824",
+      "size": 69280,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fml-ttyashasri",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Fri Oct 16 21:34:27 1998"
+}

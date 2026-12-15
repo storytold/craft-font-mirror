@@ -1,0 +1,95 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2011 by C-DAC, Pune. All rights reserved.",
+  "designer": "",
+  "family": "FML-Mohini",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FML-Mohini-Bold.otf",
+      "postscript": [
+        "FML-Mohini-Bold"
+      ],
+      "sha256": "4d64c89f59e54ecab4550a1657d179c679375d08b832276eca3743eb993e792a",
+      "size": 20408,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FML-Mohini-BoldItalic.otf",
+      "postscript": [
+        "FML-Mohini-BoldItalic"
+      ],
+      "sha256": "578865e0f2b3c29fe1789de1c9c28e570d1c83f55636e690c5482298fbf25fd9",
+      "size": 21572,
+      "style": "italic",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FML-Mohini-Italic.otf",
+      "postscript": [
+        "FML-Mohini-Italic"
+      ],
+      "sha256": "21ebde56d4a7a6bb7298aaeae5c1f52a0b12e6d7c01838a140f38187319602ee",
+      "size": 21720,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,a1-ac,ae-e5,ef,fe,2212",
+      "fstype": 4,
+      "path": "fonts/fml-fonts/FML-Mohini.otf",
+      "postscript": [
+        "FML-Mohini"
+      ],
+      "sha256": "abceb4fb4ba77e37ea1cd8ede67dbb9cbeab378570b61cf7206fa00017b60b41",
+      "size": 20852,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/fml-fonts/FML-Mohini-Bold.otf: fsType 4; fonts/fml-fonts/FML-Mohini-BoldItalic.otf: fsType 4; fonts/fml-fonts/FML-Mohini-Italic.otf: fsType 4; fonts/fml-fonts/FML-Mohini.otf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "fml-mohini",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "001.000"
+}

@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "© Nordenx 2006.",
+  "designer": "Norman de los Santos",
+  "family": "Baybayin Modern LoCaNo",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,1d,20-7e,c0-c5,c7-cf,d1-d6,d9-dd,e0-e5,e7-ef,f1-f6,f9-fd,ff,160-161,178,17d-17e,2dc,1700-1714,1734-1736,2010,2018-2019,201c-201d",
+      "fstype": 4,
+      "path": "tex/ra/fonts/Baybayin_Loc.otf",
+      "postscript": [
+        "BaybayinLoCaNo"
+      ],
+      "sha256": "2dc3be71aed56a3b37dec020b9e06937a545c28ecb662924e6e20d29ab25d0b1",
+      "size": 49752,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "0ea667fb557836c9a1f7c802fcced24d781cfcb8696e1a57cab1b0a727957a9c",
+      "size": 4460
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tex/ra/fonts/Baybayin_Loc.otf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "baybayin-modern-locano",
+  "upstream": {
+    "allowlist": "ctrlcctrlv-openbaybayin",
+    "commit": "12d49f4fe4826b62b2b0d10969a0b4cbd527860e",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ctrlcctrlv/OpenBaybayin"
+  },
+  "version": "Version: 1.10"
+}

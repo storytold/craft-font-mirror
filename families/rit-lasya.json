@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2025 Rachana Institute of Typography (https://rachana.org.in), Latin glyphs inspired by Akaya Kannada, Krishnakumar P.V.",
+  "designer": "Krishnakumar P.V.",
+  "family": "RIT Lasya",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,20-3f,41-5d,61-7d,ae,d01-d03,d05-d0c,d0e-d10,d12-d28,d2a-d39,d3e-d44,d46-d48,d4a-d4e,d57,d66-d69,d6b-d6e,d7a-d7e,200c-200d,2018-2019,201c-201d,2022,2026,20b9",
+      "fstype": 0,
+      "path": "fonts/unicode/RIT-Lasya/RIT-Lasya.ttf",
+      "postscript": [
+        "RITLasya"
+      ],
+      "sha256": "357c2d67800c02c46c5f1ed4c63b195e3250ac93e4458d56315d29af51774ebe",
+      "size": 197988,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "fonts/unicode/RIT-Lasya/LICENSE.txt",
+      "sha256": "810b7392c418ddf50d5101046da2377ec752259a68eabd3429a119073ffb6b14",
+      "size": 4671
+    },
+    "name_table": {
+      "id13": "OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Karuna"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "rit-lasya",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0"
+}

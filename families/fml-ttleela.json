@@ -1,0 +1,98 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "ISFOC-MALAYALAM-TTLEELA-BOLD, Copyright (c) 1998-99, C-DAC, INDIA.",
+  "designer": "",
+  "family": "FML-TTLeela",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLLL0BTT.ttf",
+      "postscript": [
+        "FML-TTLeela-Bold"
+      ],
+      "sha256": "b3b47f68a3e70a1df9eadc0ab03933d81d8d9e158019e0f3ed0e1caab00415f1",
+      "size": 58792,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTLEELA-ITALIC, Copyright (c) 1998-99, C-DAC, PUNE, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLLL0ITT.ttf",
+      "postscript": [
+        "FML-TTLeela-Italic"
+      ],
+      "sha256": "32ea403f4666f474e03b98561a7d674c17364e7ea89d82afddd0fb77d033a618",
+      "size": 67004,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTLEELA-NORMAL, Copyright (c) 1998-99, C-DAC, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLLL0NTT.ttf",
+      "postscript": [
+        "FML-TTLeela"
+      ],
+      "sha256": "532aa9bbd4aeb87bd411de8e19e6678e92d86e1e5b324035062f6eb7a5079878",
+      "size": 61128,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7b,a0-e5,ef,fe,2219",
+      "copyright": "ISFOC-MALAYALAM-TTLEELA-BOLDITALIC, Copyright (c) 1998-99, C-DAC, INDIA.",
+      "fstype": 0,
+      "path": "fonts/fml-fonts/FMLLL0XTT.ttf",
+      "postscript": [
+        "FML-TTLeela-BoldItalic"
+      ],
+      "sha256": "01072a89b853f32522611d98660277b20c9413156afd42d7e0fb0d36a843eb11",
+      "size": 64876,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50b3bd02f76bb986a987198977bb64a7e57088e01cb855c5d1cd9a194e17dd4a",
+      "size": 1086
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fml-ttleela",
+  "upstream": {
+    "allowlist": "dexters-hub-kalkandam",
+    "commit": "2cc3165d779950b1f869712f89f4d862b0079171",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Dexters-Hub/kalkandam"
+  },
+  "version": "1.0 Thu Oct 15 19:50:59 1998"
+}

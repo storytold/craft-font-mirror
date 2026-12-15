@@ -1,0 +1,58 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2014 Daniel Pimley.",
+  "designer": "Daniel Pimley",
+  "family": "Isserley",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-12b,12e-149,14c-17f,192,218-21b,237,2c6-2c7,2c9,2d8-2dd,394,3a9,3bc,3c0,1e80-1e85,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20a3-20a4,20a7,20ac,2113,2122,2126,212e,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb05",
+      "fstype": 0,
+      "path": "sample/src/main/assets/Isserley-Regular.ttf",
+      "postscript": [
+        "Isserley-Regular"
+      ],
+      "sha256": "5079f51ae27962e339a9b1cb85d25c3bb07c4be512b83a711b57e3aac8616511",
+      "size": 166664,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.md",
+      "sha256": "a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae",
+      "size": 11324
+    },
+    "name_table": {
+      "id13": "Copyright (c) 2014 Daniel Pimley, with Reserved Font Name \"Isserley\"\r\rThis Font Software is licensed under the SIL Open Font License, Version 1.1.\rThis license is copied below, and is also available with a FAQ at:\rhttp://scripts.sil.org/OFL\r\r\r-----------------------------------------------------------\rSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\r-----------------------------------------------------------\r\rPREAMBLE\rThe goals of the Open Font License (OFL) are to stimulate worldwide\rdevelopment of collaborative font projects, to support the font creation\refforts of academic and linguistic communities, and to provide a free and\ropen framework in which fonts may be shared and improved in partnership\rwith others.\r\rThe OFL allows the licensed fonts to be used, studied, modified and\rredistributed freely as long as they are not sold by themselves. The\rfonts, including any derivative works, can be bundled, embedded, \rredistributed and/or sold with any software provided that any reserved\rnames are not used by derivative works. The fonts and derivatives,\rhowever, cannot be released under any other type of license. The\rrequirement for fonts to remain under this license does not apply\rto any document created using the fonts or their derivatives.\r\rDEFINITIONS\r\"Font Software\" refers to the set of files released by the Copyright\rHolder(s) under this license and clearly marked as such. This may\rinclude source files, build scripts and documentation.\r\r\"Reserved Font Name\" refers to any names specified as such after the\rcopyright statement(s).\r\r\"Original Version\" refers to the collection of Font Software components as\rdistributed by the Copyright Holder(s).\r\r\"Modified Version\" refers to any derivative made by adding to, deleting,\ror substituting -- in part or in whole -- any of the components of the\rOriginal Version, by changing formats or by porting the Font Software to a\rnew environment.\r\r\"Author\" refers to any designer, engineer, programmer, technical\rwriter or other person who contributed to the Font Software.\r\rPERMISSION & CONDITIONS\rPermission is hereby granted, free of charge, to any person obtaining\ra copy of the Font Software, to use, study, copy, merge, embed, modify,\rredistribute, and sell modified and unmodified copies of the Font\rSoftware, subject to the following conditions:\r\r1) Neither the Font Software nor any of its individual components,\rin Original or Modified Versions, may be sold by itself.\r\r2) Original or Modified Versions of the Font Software may be bundled,\rredistributed and/or sold with any software, provided that each copy\rcontains the above copyright notice and this license. These can be\rincluded either as stand-alone text files, human-readable headers or\rin the appropriate machine-readable metadata fields within text or\rbinary files as long as those fields can be easily viewed by the user.\r\r3) No Modified Version of the Font Software may use the Reserved Font\rName(s) unless explicit written permission is granted by the corresponding\rCopyright Holder. This restriction only applies to the primary font name as\rpresented to the users.\r\r4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\rSoftware shall not be used to promote, endorse or advertise any\rModified Version, except to acknowledge the contribution(s) of the\rCopyright Holder(s) and the Author(s) or with their explicit written\rpermission.\r\r5) The Font Software, modified or unmodified, in part or in whole,\rmust be distributed entirely under this license, and must not be\rdistributed under any other license. The requirement for fonts to\rremain under this license does not apply to any document created\rusing the Font Software.\r\rTERMINATION\rThis license becomes null and void if any of the above conditions are\rnot met.\r\rDISCLAIMER\rTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\rEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\rMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\rOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\rCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\rINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\rDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\rFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\rOTHER DEALINGS IN THE FONT SOFTWARE.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "sample/src/main/assets/Isserley-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "isserley",
+  "upstream": {
+    "allowlist": "drivemode-typefacehelper",
+    "commit": "86bef9ce16b9626b7076559e846db1b9f043c008",
+    "kind": "git",
+    "tag": "1.2.2",
+    "url": "https://github.com/Drivemode/TypefaceHelper"
+  },
+  "version": "1.5"
+}

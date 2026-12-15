@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2023, Unknown",
+  "designer": "",
+  "family": "CHESSPT1",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0-ff",
+      "fstype": 0,
+      "path": "FONTS/CHESSPT1.otf",
+      "postscript": [
+        "CHESSPT1"
+      ],
+      "sha256": "28bf86aa9b3f922e4432fd99de1004e0ddf6d94c2e5e02205f3a5f95d623ee24",
+      "size": 50004,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "chesspt1",
+  "upstream": {
+    "allowlist": "ctrlcctrlv-vga-text-mode-fonts",
+    "commit": "299554b754d6a1484cc6bf18496a55423824b7ed",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ctrlcctrlv/vga-text-mode-fonts"
+  },
+  "version": "001.000"
+}
