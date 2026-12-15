@@ -61,7 +61,12 @@ pub fn slug_of(name: &str) -> String {
             out.push('-');
         }
     }
-    out.trim_matches('-').to_string()
+    let out = out.trim_matches('-').to_string();
+    if out.is_empty() {
+        // A name with no ASCII letters or digits (a non-Latin family) still needs a stable file name.
+        return format!("family-{}", &sha256_hex(name.as_bytes())[..8]);
+    }
+    out
 }
 
 fn num(v: f64) -> Value {

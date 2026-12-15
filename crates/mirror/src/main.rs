@@ -140,11 +140,25 @@ fn run(
                         fams.push(json!({"family": f.name, "state": f.state, "reasons": f.reasons, "notes": f.notes}));
                         continue;
                     }
-                    let text = pipeline::manifest_text(&f.manifest)?;
-                    let path = families_dir.join(format!("{}.json", f.slug));
+                    // Two upstreams can ship the same family name. Never overwrite another upstream's
+                    // manifest: the later one is stored as <slug>--<upstream id> for a reviewer.
+                    let mut path = families_dir.join(format!("{}.json", f.slug));
+                    let mut slug = f.slug.clone();
+                    if let Ok(prev) = std::fs::read_to_string(&path) {
+                        let owner = serde_json::from_str::<serde_json::Value>(&prev)
+                            .ok()
+                            .and_then(|v| v["upstream"]["allowlist"].as_str().map(String::from));
+                        if owner.as_deref() != Some(up.id.as_str()) {
+                            slug = format!("{}--{}", f.slug, up.id);
+                            path = families_dir.join(format!("{slug}.json"));
+                        }
+                    }
+                    let mut manifest = f.manifest.clone();
+                    manifest["slug"] = json!(slug);
+                    let text = pipeline::manifest_text(&manifest)?;
                     std::fs::write(&path, text).map_err(|e| format!("{}: {e}", path.display()))?;
                     fams.push(json!({
-                        "family": f.name, "slug": f.slug, "state": f.state, "reasons": f.reasons,
+                        "family": f.name, "slug": slug, "state": f.state, "reasons": f.reasons,
                         "notes": f.notes, "spdx": f.spdx, "files": f.file_shas.len(),
                     }));
                 }
