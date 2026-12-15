@@ -1,6 +1,6 @@
 //! From a fetched tree to family manifests: SPEC sections 3, 4 and 10.
 
-use crate::allowlist::Upstream;
+use crate::allowlist::{Kind, Upstream};
 use crate::fetch::sha256_hex;
 use crate::font::{self, FontInfo, Format};
 use crate::licence::{self, Class, Found};
@@ -16,7 +16,23 @@ pub fn put(v: &mut Value, key: &str, x: Value) {
     }
 }
 
-pub const RULES_VERSION: u32 = 1;
+pub const RULES_VERSION: u32 = 2;
+
+/// Reason codes that are recorded but don't stop an automatic acceptance.
+const INFORMATIONAL: &[&str] = &["name-table-license-absent"];
+
+/// The upstream repository at a `release-zip` entry's tag, where its licence files are found
+/// when the archive has none.
+pub struct Repo<'a> {
+    pub root: Option<&'a Path>,
+    /// Why there is no `root`.
+    pub error: Option<&'a str>,
+}
+
+/// OS/2 `fsType` values that pass: installable embedding (0) and editable embedding (8).
+fn fstype_passes(v: u16) -> bool {
+    v == 0 || v == 8
+}
 
 pub struct Family {
     pub slug: String,
@@ -120,7 +136,12 @@ fn name_table_spdx(info: &FontInfo) -> (Option<String>, bool) {
     }
 }
 
-pub fn analyse(up: &Upstream, root: &Path, retrieved: &str) -> Result<Analysis, String> {
+pub fn analyse(
+    up: &Upstream,
+    root: &Path,
+    repo: &Repo,
+    retrieved: &str,
+) -> Result<Analysis, String> {
     let include = globs(&up.paths)?;
     let exclude = globs(&up.exclude)?;
     let mut all = Vec::new();
@@ -186,7 +207,7 @@ pub fn analyse(up: &Upstream, root: &Path, retrieved: &str) -> Result<Analysis, 
     for (name, files) in groups {
         analysis
             .families
-            .push(build_family(up, root, retrieved, name, files));
+            .push(build_family(up, root, repo, retrieved, name, files));
     }
     Ok(analysis)
 }
@@ -200,6 +221,7 @@ fn read_text(root: &Path, rel: &Path) -> String {
 fn build_family(
     up: &Upstream,
     root: &Path,
+    repo: &Repo,
     retrieved: &str,
     name: String,
     files: Vec<Parsed>,
@@ -223,16 +245,55 @@ fn build_family(
         .parent()
         .map(Path::to_path_buf)
         .unwrap_or_default();
-    let found: Found = licence::find_files(root, &font_dir);
+    let found_zip: Found = licence::find_files(root, &font_dir);
+    let in_zip = up.kind == Kind::ReleaseZip;
+    let repo_root = repo.root.filter(|_| in_zip);
+    let found_repo: Found = repo_root
+        .map(|r| licence::find_files(r, Path::new("")))
+        .unwrap_or_default();
+    // The archive's own licence file wins; else the repository at the tag.
+    let (lic_root, licences, lic_source): (&Path, &[PathBuf], Option<&str>) =
+        match repo_root.filter(|_| found_zip.licences.is_empty()) {
+            Some(r) if !found_repo.licences.is_empty() => {
+                (r, &found_repo.licences, Some("repository at tag"))
+            }
+            _ => (root, &found_zip.licences, in_zip.then_some("zip")),
+        };
+    // Notice files likewise, a kind from the archive first.
+    let mut notices: Vec<(&Path, &PathBuf, licence::NoticeKind, Option<&str>)> = found_zip
+        .notices
+        .iter()
+        .map(|(p, k)| (root, p, *k, in_zip.then_some("zip")))
+        .collect();
+    if let Some(r) = repo_root {
+        for (p, k) in &found_repo.notices {
+            if !notices.iter().any(|(_, _, nk, _)| nk == k) {
+                notices.push((r, p, *k, Some("repository at tag")));
+            }
+        }
+    }
+    notices.sort_by(|a, b| a.1.cmp(b.1));
+    let repo_unavailable = in_zip && repo_root.is_none();
+    if repo_unavailable {
+        reason("provenance", &mut reasons);
+        notes.push(format!(
+            "repository at tag {}: {}",
+            up.tag.as_deref().unwrap_or("?"),
+            repo.error.unwrap_or("not fetched")
+        ));
+    }
     let mut file_spdx: Option<String> = None;
     let mut licence_file = Value::Null;
     let mut reserved: Vec<String> = Vec::new();
-    for (i, rel) in found.licences.iter().enumerate() {
-        let text = read_text(root, rel);
+    for (i, rel) in licences.iter().enumerate() {
+        let text = read_text(lic_root, rel);
         let spdx = licence::identify(&text);
         reserved.extend(licence::reserved_names(&text));
         if i == 0 {
-            if let Some((v, _)) = file_value(root, rel) {
+            if let Some((mut v, _)) = file_value(lic_root, rel) {
+                if let Some(s) = lic_source {
+                    put(&mut v, "source", json!(s));
+                }
                 licence_file = v;
             }
             file_spdx = spdx;
@@ -240,8 +301,7 @@ fn build_family(
             reason("license-mismatch", &mut reasons);
             notes.push(format!(
                 "{} names {} but {} names {}",
-                found
-                    .licences
+                licences
                     .first()
                     .map(|p| p.display().to_string())
                     .unwrap_or_default(),
@@ -251,9 +311,12 @@ fn build_family(
             ));
         }
     }
-    if found.licences.is_empty() {
-        reason("no-license-file", &mut reasons);
-        deny = true;
+    if licences.is_empty() {
+        // Without the repository at the tag the licence file can't be ruled out: review.
+        if !repo_unavailable {
+            reason("no-license-file", &mut reasons);
+            deny = true;
+        }
     } else if file_spdx.is_none() {
         reason("license-mismatch", &mut reasons);
         notes.push("licence file matches no known licence text".into());
@@ -263,6 +326,15 @@ fn build_family(
     let mut name_missing = false;
     let mut name_disagree = false;
     let mut fstypes_ok = true;
+    let fstype_values: std::collections::BTreeSet<u16> =
+        files.iter().map(|f| f.info.fstype).collect();
+    if fstype_values.len() > 1 {
+        reason("fstype", &mut reasons);
+        notes.push(format!(
+            "fsType differs across the family: {fstype_values:?}"
+        ));
+        fstypes_ok = false;
+    }
     for f in &files {
         let (n, present) = name_table_spdx(&f.info);
         if !present && n.is_none() {
@@ -285,7 +357,7 @@ fn build_family(
                 f.path
             ));
             fstypes_ok = false;
-        } else if f.info.fstype != 0 {
+        } else if !fstype_passes(f.info.fstype) {
             reason("fstype", &mut reasons);
             notes.push(format!("{}: fsType {}", f.path, f.info.fstype));
             fstypes_ok = false;
@@ -295,9 +367,6 @@ fn build_family(
             reason("provenance", &mut reasons);
             notes.push("patched by Nerd Fonts".into());
         }
-    }
-    if name_missing {
-        reason("name-table-license-missing", &mut reasons);
     }
     if name_disagree {
         reason("license-mismatch", &mut reasons);
@@ -326,6 +395,18 @@ fn build_family(
             notes.push(format!("allowlist expects {}, found {s}", up.license));
         }
     }
+    // Name table without IDs 13 and 14: tolerated when the licence file names the licence the
+    // allowlist expects, in the ALLOW class.
+    if name_missing {
+        let tolerated = spdx
+            .as_deref()
+            .is_some_and(|s| s == up.license && licence::class_of(s) == Class::Allow);
+        if tolerated {
+            reason("name-table-license-absent", &mut reasons);
+        } else {
+            reason("name-table-license-missing", &mut reasons);
+        }
+    }
     let agree = spdx.is_some()
         && !name_missing
         && !name_disagree
@@ -333,7 +414,7 @@ fn build_family(
         && !reasons.iter().any(|r| r == "license-mismatch");
     let state = if deny {
         "rejected"
-    } else if reasons.is_empty() {
+    } else if reasons.iter().all(|r| INFORMATIONAL.contains(&r.as_str())) {
         "accepted"
     } else {
         "review"
@@ -347,12 +428,14 @@ fn build_family(
     if let Some(v) = &first.info.license_url {
         name_table.insert("id14".into(), json!(v));
     }
-    let notice_files: Vec<Value> = found
-        .notices
+    let notice_files: Vec<Value> = notices
         .iter()
-        .filter_map(|(rel, kind)| {
-            let (mut v, _) = file_value(root, rel)?;
+        .filter_map(|(base, rel, kind, source)| {
+            let (mut v, _) = file_value(base, rel)?;
             put(&mut v, "kind", json!(kind.as_str()));
+            if let Some(s) = source {
+                put(&mut v, "source", json!(s));
+            }
             Some(v)
         })
         .collect();
@@ -477,33 +560,78 @@ mod tests {
     use crate::testfont::{build, Spec};
 
     const OFL_TEXT: &str = "Copyright 2024 The Test Authors\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nPERMISSION & CONDITIONS ...";
+    const OFL_13: &str =
+        "This Font Software is licensed under the SIL Open Font License, Version 1.1.";
+    const APACHE_13: &str = "Licensed under the Apache License, Version 2.0";
 
-    fn upstream() -> Result<Upstream, String> {
-        toml::from_str(
-            r#"id = "test-upstream"
-kind = "git"
-url = "https://example.org/test"
-commit = "0000000000000000000000000000000000000000"
-license = "OFL-1.1"
-notes = "test""#,
-        )
+    const GOOD: Spec = Spec {
+        family: "Test Sans",
+        copyright: "Copyright 2024 The Test Authors",
+        id13: Some(OFL_13),
+        id14: Some("https://openfontlicense.org"),
+        fstype: 0,
+        chars: &[0x41, 0x42, 0x43, 0x61],
+    };
+
+    fn upstream(kind: &str) -> Result<Upstream, String> {
+        let extra = if kind == "release-zip" {
+            "tag = \"v1\"\nasset = \"a.zip\"\nasset_sha256 = \"0000000000000000000000000000000000000000000000000000000000000000\"\n"
+        } else {
+            "commit = \"0000000000000000000000000000000000000000\"\n"
+        };
+        toml::from_str(&format!(
+            "id = \"test-upstream\"\nkind = \"{kind}\"\nurl = \"https://example.org/test\"\n{extra}license = \"OFL-1.1\"\nnotes = \"test\"\n"
+        ))
         .map_err(|e| e.to_string())
     }
 
-    /// Writes one font and one licence file into a fresh directory and analyses it.
-    fn run(case: &str, spec: &Spec, licence: Option<&str>) -> Result<Family, String> {
-        let root = std::env::temp_dir().join(format!(
-            "craft-font-mirror-test-{}-{case}",
+    /// Fonts and an optional licence go in the fetched tree; `repo_licence` is the licence of
+    /// the repository at the tag (`None`: the repository could not be fetched).
+    struct Case<'a> {
+        kind: &'a str,
+        fonts: Vec<Spec<'a>>,
+        tree_licence: Option<&'a str>,
+        repo_licence: Option<&'a str>,
+    }
+
+    impl<'a> Case<'a> {
+        fn git(fonts: Vec<Spec<'a>>, licence: Option<&'a str>) -> Self {
+            Case {
+                kind: "git",
+                fonts,
+                tree_licence: licence,
+                repo_licence: None,
+            }
+        }
+    }
+
+    fn run(name: &str, case: &Case) -> Result<Family, String> {
+        let dir = std::env::temp_dir().join(format!(
+            "craft-font-mirror-test-{}-{name}",
             std::process::id()
         ));
-        let _ = fs::remove_dir_all(&root);
-        fs::create_dir_all(root.join("fonts")).map_err(|e| e.to_string())?;
-        fs::write(root.join("fonts/Test-Regular.ttf"), build(spec)).map_err(|e| e.to_string())?;
-        if let Some(text) = licence {
-            fs::write(root.join("OFL.txt"), text).map_err(|e| e.to_string())?;
+        let _ = fs::remove_dir_all(&dir);
+        let (tree, repo) = (dir.join("tree"), dir.join("repo"));
+        fs::create_dir_all(tree.join("fonts")).map_err(|e| e.to_string())?;
+        fs::create_dir_all(&repo).map_err(|e| e.to_string())?;
+        for (i, spec) in case.fonts.iter().enumerate() {
+            fs::write(tree.join(format!("fonts/Test-{i}.ttf")), build(spec))
+                .map_err(|e| e.to_string())?;
         }
-        let result = analyse(&upstream()?, &root, "2026-12-15");
-        let _ = fs::remove_dir_all(&root);
+        if let Some(text) = case.tree_licence {
+            fs::write(tree.join("OFL.txt"), text).map_err(|e| e.to_string())?;
+        }
+        let have_repo = case.kind == "release-zip" && case.repo_licence.is_some();
+        if let Some(text) = case.repo_licence {
+            fs::write(repo.join("OFL.txt"), text).map_err(|e| e.to_string())?;
+            fs::write(repo.join("FONTLOG.txt"), "log").map_err(|e| e.to_string())?;
+        }
+        let r = Repo {
+            root: have_repo.then_some(repo.as_path()),
+            error: Some("no such tag"),
+        };
+        let result = analyse(&upstream(case.kind)?, &tree, &r, "2026-12-15");
+        let _ = fs::remove_dir_all(&dir);
         result?
             .families
             .into_iter()
@@ -511,19 +639,17 @@ notes = "test""#,
             .ok_or_else(|| "no family".to_string())
     }
 
+    fn one(name: &str, spec: Spec, licence: Option<&str>) -> Result<Family, String> {
+        run(name, &Case::git(vec![spec], licence))
+    }
+
+    fn has(f: &Family, reason: &str) -> bool {
+        f.reasons.iter().any(|r| r == reason)
+    }
+
     #[test]
     fn licence_sources_decide_the_state() -> Result<(), String> {
-        let good = Spec {
-            family: "Test Sans",
-            copyright: "Copyright 2024 The Test Authors",
-            id13: Some(
-                "This Font Software is licensed under the SIL Open Font License, Version 1.1.",
-            ),
-            id14: Some("https://openfontlicense.org"),
-            fstype: 0,
-            chars: &[0x41, 0x42, 0x43, 0x61],
-        };
-        let ok = run("ok", &good, Some(OFL_TEXT))?;
+        let ok = one("ok", GOOD, Some(OFL_TEXT))?;
         assert_eq!(
             (ok.state, ok.reasons.is_empty()),
             ("accepted", true),
@@ -545,33 +671,126 @@ notes = "test""#,
                 .and_then(Value::as_str),
             Some("41-43,61")
         );
-
-        let silent = Spec {
-            id13: None,
-            id14: None,
-            ..good
-        };
-        let r = run("silent", &silent, Some(OFL_TEXT))?;
-        assert_eq!(r.state, "review");
-        assert!(r
-            .reasons
-            .contains(&"name-table-license-missing".to_string()));
-
-        let restricted = Spec { fstype: 2, ..good };
         assert_eq!(
-            run("fstype2", &restricted, Some(OFL_TEXT))?.state,
-            "rejected"
+            ok.manifest.pointer("/review/rules"),
+            Some(&json!(RULES_VERSION))
         );
 
-        let disagree = run(
+        let disagree = one(
             "sa",
-            &good,
+            GOOD,
             Some("Creative Commons Attribution-ShareAlike 4.0 International"),
         )?;
         assert_eq!(disagree.state, "rejected");
-        assert!(disagree.reasons.contains(&"license-mismatch".to_string()));
+        assert!(has(&disagree, "license-mismatch"));
 
-        assert_eq!(run("nofile", &good, None)?.state, "rejected");
+        assert_eq!(one("nofile", GOOD, None)?.state, "rejected");
+        Ok(())
+    }
+
+    #[test]
+    fn fstype_8_passes_and_other_values_do_not() -> Result<(), String> {
+        let with = |fstype| Spec { fstype, ..GOOD };
+        let editable = one("fs8", with(8), Some(OFL_TEXT))?;
+        assert_eq!(editable.state, "accepted", "{:?}", editable.notes);
+        assert_eq!(one("fs4", with(4), Some(OFL_TEXT))?.state, "review");
+        assert_eq!(one("fs100", with(0x100), Some(OFL_TEXT))?.state, "review");
+        assert_eq!(one("fs108", with(0x108), Some(OFL_TEXT))?.state, "review");
+        assert_eq!(one("fs2", with(2), Some(OFL_TEXT))?.state, "rejected");
+
+        let mixed = run(
+            "fsmixed",
+            &Case::git(
+                vec![
+                    with(0),
+                    Spec {
+                        chars: &[0x41, 0x42],
+                        ..with(8)
+                    },
+                ],
+                Some(OFL_TEXT),
+            ),
+        )?;
+        assert_eq!(mixed.state, "review");
+        assert!(has(&mixed, "fstype"));
+        Ok(())
+    }
+
+    #[test]
+    fn a_silent_name_table_is_tolerated_only_for_the_expected_allowed_licence() -> Result<(), String>
+    {
+        let silent = || Spec {
+            id13: None,
+            id14: None,
+            ..GOOD
+        };
+        let r = one("silent", silent(), Some(OFL_TEXT))?;
+        assert_eq!(r.state, "accepted", "{:?}", r.notes);
+        assert_eq!(r.reasons, vec!["name-table-license-absent".to_string()]);
+        assert_eq!(r.manifest.pointer("/review/by"), Some(&json!("auto")));
+
+        // A licence other than the allowlist entry's.
+        let other = one("silent-apache", silent(), Some(APACHE_13))?;
+        assert_eq!(other.state, "review");
+        assert!(has(&other, "name-table-license-missing"));
+
+        // An empty copyright or an fsType that doesn't pass still sends it to review.
+        let bare = Spec {
+            copyright: "",
+            ..silent()
+        };
+        assert_eq!(one("silent-nocopy", bare, Some(OFL_TEXT))?.state, "review");
+        let fs4 = Spec {
+            fstype: 4,
+            ..silent()
+        };
+        assert_eq!(one("silent-fs4", fs4, Some(OFL_TEXT))?.state, "review");
+
+        // Name IDs that name a different licence: review, as before.
+        let named = Spec {
+            id13: Some(APACHE_13),
+            id14: None,
+            ..GOOD
+        };
+        let r = one("named", named, Some(OFL_TEXT))?;
+        assert_eq!(r.state, "review");
+        assert!(has(&r, "license-mismatch"));
+        Ok(())
+    }
+
+    #[test]
+    fn a_release_zip_takes_its_licence_from_the_repository_at_the_tag() -> Result<(), String> {
+        let zip = |tree_licence, repo_licence| Case {
+            kind: "release-zip",
+            fonts: vec![GOOD],
+            tree_licence,
+            repo_licence,
+        };
+        let source = |f: &Family| {
+            f.manifest
+                .pointer("/license/file/source")
+                .and_then(Value::as_str)
+                .map(str::to_string)
+        };
+        let from_repo = run("zip-repo", &zip(None, Some(OFL_TEXT)))?;
+        assert_eq!(from_repo.state, "accepted", "{:?}", from_repo.notes);
+        assert_eq!(source(&from_repo).as_deref(), Some("repository at tag"));
+        assert_eq!(
+            from_repo.manifest.pointer("/notice_files/0/source"),
+            Some(&json!("repository at tag"))
+        );
+
+        let from_zip = run("zip-zip", &zip(Some(OFL_TEXT), Some(OFL_TEXT)))?;
+        assert_eq!(source(&from_zip).as_deref(), Some("zip"));
+
+        // The tag can't be fetched: review for provenance, not a rejection for a missing file.
+        let no_tag = run("zip-notag", &zip(None, None))?;
+        assert_eq!(no_tag.state, "review");
+        assert!(has(&no_tag, "provenance"));
+        assert!(!has(&no_tag, "no-license-file"));
+
+        // A git entry has no `source`.
+        assert_eq!(source(&one("git-nosource", GOOD, Some(OFL_TEXT))?), None);
         Ok(())
     }
 }

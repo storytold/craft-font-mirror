@@ -74,6 +74,21 @@ fn fetch_git(up: &Upstream, tree: &Path) -> Result<(), String> {
     Ok(())
 }
 
+/// Shallow clone of `url` at `tag`, checked out into `tree`.
+fn fetch_git_tag(url: &str, tag: &str, tree: &Path) -> Result<(), String> {
+    run(git(tree).args(["init", "-q"]))?;
+    run(git(tree).args(["remote", "add", "origin", url]))?;
+    let refspec = format!("refs/tags/{tag}:refs/tags/{tag}");
+    run(git(tree).args(["fetch", "-q", "--depth", "1", "origin", &refspec]))?;
+    run(git(tree).args([
+        "checkout",
+        "-q",
+        "--detach",
+        &format!("refs/tags/{tag}^{{commit}}"),
+    ]))?;
+    Ok(())
+}
+
 fn download(url: &str, to: &Path) -> Result<(), String> {
     if !url.starts_with("https://") {
         return Err(format!("not an https url: {url}"));
@@ -240,8 +255,20 @@ pub fn unpack(archive: &Path, root: &Path) -> Result<(), String> {
     }
 }
 
-/// Fetches `up` into `work/<id>/tree` and returns that path. `work/<id>` must not exist.
-pub fn fetch(up: &Upstream, work: &Path) -> Result<PathBuf, String> {
+/// What a fetch produced.
+pub struct Fetched {
+    /// The tree the font files are read from.
+    pub tree: PathBuf,
+    /// `release-zip` only: the upstream repository at the entry's tag, where the licence and
+    /// notice files are looked for.
+    pub repo: Option<PathBuf>,
+    /// Why `repo` is missing (no such tag, no repository).
+    pub repo_error: Option<String>,
+}
+
+/// Fetches `up` into `work/<id>/tree` (a `release-zip` also into `work/<id>/repo`).
+/// `work/<id>` must not exist.
+pub fn fetch(up: &Upstream, work: &Path) -> Result<Fetched, String> {
     let base = work.join(&up.id);
     if base.exists() {
         return Err(format!(
@@ -251,6 +278,8 @@ pub fn fetch(up: &Upstream, work: &Path) -> Result<PathBuf, String> {
     }
     let tree = base.join("tree");
     fs::create_dir_all(&tree).map_err(|e| e.to_string())?;
+    let mut repo = None;
+    let mut repo_error = None;
     match up.kind {
         Kind::Git => fetch_git(up, &tree)?,
         Kind::ReleaseZip | Kind::Distro => {
@@ -266,7 +295,22 @@ pub fn fetch(up: &Upstream, work: &Path) -> Result<PathBuf, String> {
                 ));
             }
             unpack(&archive, &tree)?;
+            if up.kind == Kind::ReleaseZip {
+                let dir = base.join("repo");
+                let tag = up.tag.as_deref().ok_or("no tag")?;
+                let cloned = fs::create_dir_all(&dir)
+                    .map_err(|e| e.to_string())
+                    .and_then(|()| fetch_git_tag(&up.url, tag, &dir));
+                match cloned {
+                    Ok(()) => repo = Some(dir),
+                    Err(e) => repo_error = Some(e),
+                }
+            }
         }
     }
-    Ok(tree)
+    Ok(Fetched {
+        tree,
+        repo,
+        repo_error,
+    })
 }

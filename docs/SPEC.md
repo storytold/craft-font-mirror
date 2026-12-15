@@ -60,7 +60,7 @@ Fields per kind:
 | `kind` | Fields | Pin |
 |---|---|---|
 | `git` | `commit` (40 hex) and, when the release has one, `tag` | The commit is the pin. A tag is recorded for people; the pipeline checks that it still points at `commit` and stops when it doesn't. |
-| `release-zip` | `tag`, `asset` (file name), `asset_sha256` | The archive's hash. `zip`, `tar.gz`, `tar.xz` and `tar.bz2` are read. |
+| `release-zip` | `tag`, `asset` (file name), `asset_sha256` | The archive's hash. `zip`, `tar.gz`, `tar.xz` and `tar.bz2` are read. The archive supplies the font files; the repository at `tag` (fetched shallow) supplies the licence and notice files the archive lacks. |
 | `distro` | `distro` (`debian`, `fedora` or `ctan`), `package`, `version`, `archive_url`, `archive_sha256` | The source archive's hash. Debian and Fedora: the upstream tarball the package is built from, not the binary package. |
 
 A pin changes only in a commit that changes the allowlist. A new pin of an upstream is a pull request of its own, listing the manifests it changes.
@@ -88,7 +88,7 @@ Keys are sorted, indentation is two spaces, and `files` is sorted by `path`.
   "reserved_names": ["Example Sans"],
   "license": {
     "spdx": "OFL-1.1",
-    "file": {"path": "OFL.txt", "sha256": "…", "size": 4382},
+    "file": {"path": "OFL.txt", "sha256": "…", "size": 4382, "source": "repository at tag"},
     "name_table": {"id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1.", "id14": "https://openfontlicense.org"},
     "agree": true
   },
@@ -105,7 +105,7 @@ Keys are sorted, indentation is two spaces, and `files` is sorted by `path`.
     "asset_sha256": "…"
   },
   "retrieved": "2026-12-15",
-  "review": {"state": "accepted", "by": "auto", "date": "2026-12-15", "rules": 1, "reasons": []},
+  "review": {"state": "accepted", "by": "auto", "date": "2026-12-15", "rules": 2, "reasons": []},
   "files": [
     {
       "path": "fonts/ttf/ExampleSans-Regular.ttf",
@@ -135,7 +135,7 @@ Keys are sorted, indentation is two spaces, and `files` is sorted by `path`.
 | `copyright` | string | Name ID 0 of the first file, verbatim. A file whose ID 0 differs carries its own `copyright`. |
 | `reserved_names` | string array | The Reserved Font Names the licence notice declares. Empty when none. |
 | `license` | object | See below |
-| `notice_files` | array | Files shipped beside the fonts that the licence or the authors ask to keep: `NOTICE` (`kind` `notice`), `FONTLOG` (`fontlog`), `AUTHORS` and `CONTRIBUTORS` (`authors`). Each has `path`, `sha256`, `size`, `kind`. |
+| `notice_files` | array | Files shipped beside the fonts that the licence or the authors ask to keep: `NOTICE` (`kind` `notice`), `FONTLOG` (`fontlog`), `AUTHORS` and `CONTRIBUTORS` (`authors`). Each has `path`, `sha256`, `size`, `kind`, and for a `release-zip` upstream `source` as in `license.file`. |
 | `upstream` | object | The allowlist entry's `id` as `allowlist`, plus a copy of its `kind`, `url`, pin fields (`tag`, `commit`, `asset`, `asset_sha256`, `distro`, `package`, `archive_url`, `archive_sha256`) so a manifest stands alone. Pin fields that don't apply to the kind are `null` or absent. |
 | `retrieved` | string | `YYYY-MM-DD`, the day the files were fetched and hashed |
 | `review` | object | See below |
@@ -146,9 +146,9 @@ Keys are sorted, indentation is two spaces, and `files` is sorted by `path`.
 | Field | Meaning |
 |---|---|
 | `spdx` | SPDX expression the checks arrived at (section 4). `LicenseRef-` for a licence SPDX has no id for. |
-| `file` | The licence file: `path` in the upstream tree or archive, `sha256`, `size`. It MUST exist at the pin. |
+| `file` | The licence file: `path` in the upstream tree or archive, `sha256`, `size`. It MUST exist at the pin. For a `release-zip` upstream, also `source`: `zip` when the archive holds the file, `repository at tag` when it comes from the repository at the entry's tag (`path` is then relative to that repository). The archive's own file is preferred. |
 | `name_table` | Name IDs 13 and 14 of the first file, verbatim; a key is absent when the font lacks that name |
-| `agree` | `true` only when the three sources of section 4 agree |
+| `agree` | `true` only when the three sources of section 4 agree; `false` when the name table names no licence, even if the family is accepted under that rule |
 
 `review`:
 
@@ -158,7 +158,7 @@ Keys are sorted, indentation is two spaces, and `files` is sorted by `path`.
 | `by` | A reviewer's GitHub login, or `auto` when the pipeline accepted the family because every rule of section 4 passed |
 | `date` | `YYYY-MM-DD` |
 | `rules` | The version of the section 4 rules the decision used |
-| `reasons` | Short codes for why the state isn't a plain `accepted`: `license-class-review`, `license-mismatch`, `name-table-license-missing`, `fstype`, `no-license-file`, `format`, `provenance`, and `other` with a `note`. Empty for an auto-accepted family. |
+| `reasons` | Short codes for why the state isn't a plain `accepted`: `license-class-review`, `license-mismatch`, `name-table-license-missing`, `fstype`, `no-license-file`, `format`, `provenance`, and `other` with a `note`. Empty for an auto-accepted family, except `name-table-license-absent`, which is recorded on an accepted family (section 4). |
 
 Only the pipeline sets `auto`. A family in `review` or `rejected` stays in `families/` so the decision is on record and a later run doesn't fetch it again; only `accepted` families reach the index. A `rejected` decision that is a removal also needs a tombstone (section 6).
 
@@ -206,16 +206,30 @@ Notes:
 A family is `accepted` only when all three sources name the same licence:
 
 1. The upstream's licence file, matched to a known licence text (the normalised text, with copyright lines and Reserved Font Name clauses removed).
-2. The font's name table: ID 13 (licence description) or ID 14 (licence URL) mapped to a licence by its text or URL. The licence in ID 0 (copyright notice) does not count. When both IDs 13 and 14 are absent, the name table names no licence and the family goes to review.
-3. The OS/2 `fsType` of every file: `0` (installable embedding). `2` (restricted licence embedding) is DENY. Any other value, including the no-subsetting bit `0x100`, goes to review, because it contradicts a free licence or blocks the mirror's preview subsets.
+2. The font's name table: ID 13 (licence description) or ID 14 (licence URL) mapped to a licence by its text or URL. The licence in ID 0 (copyright notice) does not count. When both IDs 13 and 14 are absent, the name table names no licence (see "Name table without a licence" below).
+3. The OS/2 `fsType` of every file: `0` (installable embedding) or `8` (editable embedding). `2` (restricted licence embedding) is DENY. Any other value goes to review: `4` (preview and print embedding) and the no-subsetting bit `0x100` contradict a free licence or block the mirror's preview subsets. All files of a family MUST have the same `fsType`; a family that mixes values goes to review.
 
 Any disagreement (a different licence in the three, a licence file that matches no known text, or a licence the allowlist entry did not expect) sets `state` to `review` with the reasons. Files in a family under different licences are two families.
+
+#### Name table without a licence
+
+Many OFL fonts carry no name ID 13 or 14. Such a family is accepted automatically (`review.by` `auto`) when all of these hold:
+
+- the upstream licence file matches a licence of the ALLOW class, and it is the licence the allowlist entry's `license` expects;
+- the name table's copyright (ID 0) is not empty;
+- the `fsType` rule above passes for every file.
+
+The family's `reasons` then holds `name-table-license-absent`, so a later audit can find these families, and `license.agree` is `false`. If any of the conditions fails, the family goes to review with `name-table-license-missing`. IDs 13 or 14 that are present and name a different licence than the licence file send the family to review as before (`license-mismatch`).
+
+#### Rules version
+
+This is version 2 of the rules. Every manifest's `review.rules` holds the version its decision used; a run under a newer version rewrites the manifests it is asked for.
 
 Further checks, any failure sending the family to review:
 
 - The name table's copyright (ID 0) is not empty.
 - A Reserved Font Name the licence declares is recorded in `reserved_names`.
-- The licence file exists at the pin beside the font files, or above them in the same upstream tree. A font whose licence text is only in its name table has no licence file and is not accepted.
+- The licence file exists at the pin beside the font files, or above them in the same upstream tree. For a `release-zip` upstream whose archive has none, it is the repository's file at the entry's `tag`, at the repository root; when the repository can't be fetched at that tag, the family goes to review with `provenance` instead of being rejected for a missing file. A font whose licence text is only in its name table has no licence file and is not accepted.
 
 ### Unmodified files
 
@@ -303,7 +317,7 @@ The source is **`artcraft-fonts`**, shown as **ArtCraft Fonts**. (Existing ids n
 | `license` | `OFL-1.1` → `OFL`; `Apache-2.0` → `APACHE2`; `Ubuntu-font-1.0` → `UFL`; others as the table below |
 | `license_spdx` | `license.spdx` (1.3) |
 | `license_path` | `null` |
-| `license_file` | `license.file`, with `repo` and `ref` when it isn't in the family's repository at its ref |
+| `license_file` | `license.file` (without `source`), with `repo` and `ref` when it isn't in the family's repository at its ref; a file with `source` `zip` is in the archive and has no URL upstream |
 | `tags` | `curation.toml`, else the category's bare tag, as the README's Tags rules |
 | `copyright` | `copyright` |
 | `reserved_names` | `reserved_names` |
@@ -354,7 +368,7 @@ The job also reads this repository's `removed.json` and deletes what it lists.
 
 The scripts in this repository (separate pull requests) turn an allowlist entry into a manifest:
 
-1. Fetch the upstream at its pin into an empty directory, and check the commit, the tag and the archive's hash.
+1. Fetch the upstream at its pin into an empty directory, and check the commit, the tag and the archive's hash. A `release-zip` upstream also gets its repository fetched at `tag`, shallow, into a second directory that is read for licence and notice files only.
 2. Find the font files by `paths` and `exclude`; hash them; read name, OS/2, `fvar`, `head` and `cmap` tables with a font parser. Nothing from the fetched tree is executed.
 3. Find the licence and notice files, hash them and match the licence text.
 4. Apply section 4 and write the manifest.

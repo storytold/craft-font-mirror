@@ -99,8 +99,8 @@ fn run(
         }
         let fetched = fetch::fetch(up, work);
         let fetch_secs = started.elapsed().as_secs_f64();
-        let tree = match fetched {
-            Ok(t) => t,
+        let fetched = match fetched {
+            Ok(f) => f,
             Err(e) => {
                 pipeline::put(&mut entry, "error", json!(e));
                 pipeline::put(&mut entry, "fetch_seconds", json!(round1(fetch_secs)));
@@ -108,7 +108,15 @@ fn run(
                 continue;
             }
         };
-        let analysed = pipeline::analyse(up, &tree, &retrieved);
+        let analysed = pipeline::analyse(
+            up,
+            &fetched.tree,
+            &pipeline::Repo {
+                root: fetched.repo.as_deref(),
+                error: fetched.repo_error.as_deref(),
+            },
+            &retrieved,
+        );
         pipeline::put(&mut entry, "fetch_seconds", json!(round1(fetch_secs)));
         pipeline::put(
             &mut entry,
