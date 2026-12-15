@@ -1,0 +1,61 @@
+{
+  "categories": [],
+  "copyright": "Created with FontForge 2.0 (http://fontforge.sf.net)\nDesigned by Sebastien Hayez: www.hayez.kudeta-graphic.com\nDistributed by VTF: www.velvetyne.fr",
+  "designer": "",
+  "family": "Runic Sans Plain",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,26-92,a8,b1,b4,c0-c4,c6,c8-cf,d1-d6,d9-dd,e0-e4,e6,e8-ef,f1-f6,f9-fd,ff,106-10f,116-117,11a-11d,120-122,124-125,128-129,130,134-137,139-13e,143-148,152-15d,160-161,164-165,168-169,174-17e,1a0-1a1,1af-1b0,1cd-1d4,1d7-1dc,1e6-1e9,1f0,1f4-1f5,1f8-1f9,1fc-1fd,218-21b,21e-21f,226-227,22e-22f,2d9,2dc,1e02-1e05,1e0a-1e0d,1e12-1e13,1e18-1e1b,1e1e-1e1f,1e22-1e27,1e2c-1e33,1e36-1e37,1e3c-1e47,1e4a-1e4f,1e54-1e5b,1e60-1e6d,1e70-1e79,1e7c-1e93,1e97,1ea0-1ea1,1ea4-1ea7,1eaa-1ead,1eb8-1eb9,1ebc-1ec1,1ec4-1ec7,1eca-1ecd,1ed0-1ed3,1ed6-1edd,1ee0-1ee5,1ee8-1eeb,1eee-1ef5,1ef8-1ef9,1fc0-1fc1,1fed,2260",
+      "fstype": 0,
+      "path": "fonts/Runic_Sans_Plain.otf",
+      "postscript": [
+        "Runic_Sans_Plain"
+      ],
+      "sha256": "7bb6e03a901566378b3961a697453e07607c1f3beab1c07b1d4afd4167b18aac",
+      "size": 64296,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+      "size": 4385
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.md",
+      "sha256": "9ea943c3996def2cc0352f31bbecbb3fc1fa908b1517a688cb82eaf4bdf165dc",
+      "size": 1428
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "runic-sans-plain",
+  "upstream": {
+    "allowlist": "velvetyne-runic",
+    "commit": "51ed441fb970b7e536fd3675163b7b43bde96d99",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/velvetyne/runic"
+  },
+  "version": "001.000"
+}

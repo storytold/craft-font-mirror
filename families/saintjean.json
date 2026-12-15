@@ -1,0 +1,63 @@
+{
+  "categories": [],
+  "copyright": "Velvetyne",
+  "designer": "Collective",
+  "family": "Saintjean",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-6c,6e-7e,a1-a2,a4-ab,ae-b1,b4,b6-b8,ba-c4,c6-ff,128-129,130-133,142,152-153,160-161,168-169,176-179,17d-17e,237,2c6-2c7,2d8-2dd,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2117,2122,2212,221e,2248,2260,2264-2265,ea05-ea21",
+      "fstype": 8,
+      "path": "fonts/saintjean_Desktop_OTF/Saintjean-Regular.otf",
+      "postscript": [
+        "Saintjean-Regular"
+      ],
+      "sha256": "541d83749adce8838b881e56e6329b078c5bd4194c1b909e0e0cf92629f36b5f",
+      "size": 149904,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+      "size": 4385
+    },
+    "name_table": {
+      "id13": "SIL OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.md",
+      "sha256": "8e0056e36fd0220cf113864227ad9703e6e1e9b5e659837190c607f056fd3e54",
+      "size": 852
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "saintjean",
+  "upstream": {
+    "allowlist": "velvetyne-saintjean",
+    "commit": "a5c7a35d478db8da7ecec2085fb47879383708d5",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/velvetyne/saintjean"
+  },
+  "version": "0.000;PS 000.000;hotconv 1.0.88;makeotf.lib2.5.64775"
+}

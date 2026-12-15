@@ -1,19 +1,129 @@
 {
   "categories": [],
-  "copyright": "Copyright 2011 The Pacifico Project Authors (https://github.com/Fonthausen/Pacifico)",
-  "designer": "Vernon Adams",
+  "copyright": "Copyright (c) 2011-12 by vernon adams. All rights reserved.",
+  "designer": "vernon adams",
   "family": "Pacifico",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20-7e,a0-131,134-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,394,3a9,3bc,3c0,400-45f,490-491,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2202,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
+      "cmap": "0,d,20-7e,a1-ac,ae,b0-ff,131,141-142,152-153,160-161,178,17d-17e,192,2c6-2c7,2d9-2dd,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2212,fb00-fb02",
       "fstype": 0,
-      "path": "font_data/Pacifico-Regular.ttf",
+      "path": "1.0/Pacifico.ttf",
+      "postscript": [
+        "Pacifico"
+      ],
+      "sha256": "ff40f02328149d66f0566d3140c7aa3c526d19a8ed3bef8189e0d77c69587f2c",
+      "size": 103228,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a1-ac,ae,b0-ff,131,141-142,152-153,160-161,178,17d-17e,192,2c6-2c7,2d9-2dd,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2212,fb00-fb02",
+      "fstype": 0,
+      "path": "1.0/src/Pacifico-unhinted.ttf",
+      "postscript": [
+        "Pacifico"
+      ],
+      "sha256": "b3b1e3e1a95290adcadf16d008a389da3028d1656d33698b583b9aaac6d3e661",
+      "size": 53048,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a1-ac,ae,b0-ff,131,141-142,152-153,160-161,178,17d-17e,192,2c6-2c7,2d9-2dd,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2212,fb00-fb02",
+      "fstype": 0,
+      "path": "1.0/src/Pacifico.otf",
+      "postscript": [
+        "Pacifico"
+      ],
+      "sha256": "262af2fe4e1b360c9ac5c711b55d5bd30d0536f383f005d49a87137bf6627140",
+      "size": 44440,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-b4,b6-162,164-17e,192,1c4-1d4,1e2-1e3,1e6-1eb,1f0-1f5,1f8-21b,21e-21f,226-229,22e-22f,232-233,237,259,2c6-2c7,2c9,2d8-2dd,307,30f,311-312,326,358,394,3a3,3a9,3bc,3c0,1e02-1e03,1e0a-1e0b,1e1e-1e1f,1e40-1e41,1e56-1e57,1e60-1e61,1e6a-1e6b,1e80-1e85,1ebc-1ebd,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2113,2122,212e,2202,2205,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb01",
+      "copyright": "",
+      "fstype": 8,
+      "path": "2.0/Pacifico-Bold.ttf",
+      "postscript": [
+        "Pacifico-Bold"
+      ],
+      "sha256": "df977065719308c31776235a2a9c93d435c79cefc4087b377fb8f0995db674c3",
+      "size": 40968,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-b4,b6-17e,192,1c4-1d4,1e2-1e3,1e6-1eb,1f0-1f5,1f8-21b,21e-21f,226-229,22e-22f,232-233,237,259,2c6-2c7,2c9,2d8-2dd,307,30f,311-312,326,358,394,3a3,3a9,3bc,3c0,1e02-1e03,1e0a-1e0b,1e1e-1e1f,1e40-1e41,1e56-1e57,1e60-1e61,1e6a-1e6b,1e80-1e85,1ebc-1ebd,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2113,2122,212e,2202,2205,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
+      "copyright": "Copyright (c) 2011-14 by vernon adams. All rights reserved.",
+      "fstype": 8,
+      "path": "2.0/Pacifico-Light.ttf",
+      "postscript": [
+        "Pacifico-Light"
+      ],
+      "sha256": "16352b9cdb1b1420850cfa83ac720f87a5399c9db23d6f81cfc2ed4823df65f4",
+      "size": 41120,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1c4-1d4,1e2-1e3,1e6-1eb,1f0-1f5,1f8-21b,21e-21f,226-229,22e-22f,232-233,237,259,2c6-2c7,2c9,2d8-2dd,307,30f,311-312,326,358,3a3,3c0,1e02-1e03,1e0a-1e0b,1e1e-1e1f,1e40-1e41,1e56-1e57,1e60-1e61,1e6a-1e6b,1e80-1e85,1ebc-1ebd,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2113,2122,2126,212e,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "copyright": "Copyright (c) 2011-14 by vernon adams. All rights reserved.",
+      "fstype": 8,
+      "path": "2.0/Pacifico-Regular.ttf",
       "postscript": [
         "Pacifico-Regular"
       ],
-      "sha256": "5e8c9c1d067ebc5f79edb7fc8e1656ef7ac637f85fec51b167cf51fd79e3161a",
-      "size": 229996,
+      "sha256": "6648a6950f8552688c8e4a605a432bb71ff752e31766023ae1df43fa106c4ff0",
+      "size": 42660,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-b4,b6-162,164-17e,192,1c4-1d4,1e2-1e3,1e6-1eb,1f0-1f5,1f8-21b,21e-21f,226-229,22e-22f,232-233,237,259,2c6-2c7,2c9,2d8-2dd,307,30f,311-312,326,358,394,3a3,3a9,3bc,3c0,1e02-1e03,1e0a-1e0b,1e1e-1e1f,1e40-1e41,1e56-1e57,1e60-1e61,1e6a-1e6b,1e80-1e85,1ebc-1ebd,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2113,2122,212e,2202,2205,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb01",
+      "copyright": "",
+      "fstype": 8,
+      "path": "2.0/sources/Pacifico-Bold.otf",
+      "postscript": [
+        "Pacifico-Bold"
+      ],
+      "sha256": "60369d20b69fe7b32a26083c49a63480ea15b8876a99888075a14c8c216497b7",
+      "size": 172164,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-b4,b6-17e,192,1c4-1d4,1e2-1e3,1e6-1eb,1f0-1f5,1f8-21b,21e-21f,226-229,22e-22f,232-233,237,259,2c6-2c7,2c9,2d8-2dd,307,30f,311-312,326,358,394,3a3,3a9,3bc,3c0,1e02-1e03,1e0a-1e0b,1e1e-1e1f,1e40-1e41,1e56-1e57,1e60-1e61,1e6a-1e6b,1e80-1e85,1ebc-1ebd,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2113,2122,212e,2202,2205,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
+      "copyright": "Copyright (c) 2011-14 by vernon adams. All rights reserved.",
+      "fstype": 8,
+      "path": "2.0/sources/Pacifico-Light.otf",
+      "postscript": [
+        "Pacifico-Light"
+      ],
+      "sha256": "65738f268c1f2c75bf90327a25980bed7da8aacb01d46841e3ccbb241339d99c",
+      "size": 165984,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1c4-1d4,1e2-1e3,1e6-1eb,1f0-1f5,1f8-21b,21e-21f,226-229,22e-22f,232-233,237,259,2c6-2c7,2c9,2d8-2dd,307,30f,311-312,326,358,3a3,3c0,1e02-1e03,1e0a-1e0b,1e1e-1e1f,1e40-1e41,1e56-1e57,1e60-1e61,1e6a-1e6b,1e80-1e85,1ebc-1ebd,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2113,2122,2126,212e,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04",
+      "copyright": "Copyright (c) 2011-14 by vernon adams. All rights reserved.",
+      "fstype": 8,
+      "path": "2.0/sources/Pacifico-Regular.otf",
+      "postscript": [
+        "Pacifico-Regular"
+      ],
+      "sha256": "a6e5abaaeb7ad6d3cb1b0f3c2f3c0adc935eaf088919a6aba92c821a31d29db2",
+      "size": 169964,
       "style": "normal",
       "weight": 400
     }
@@ -21,26 +131,35 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "LICENSE",
-      "sha256": "b1db5fe20d21f924a8edcf8c6b7e1370c8a73329eafac9e58c6fcdbab8d6e41d",
-      "size": 1069
+      "path": "1.0/OFL.txt",
+      "sha256": "298a2b340671abeb93a12f35fdec8e77be9d1ded6959b0c66b71fb2cbd5412d3",
+      "size": 4492
     },
     "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
       "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "MIT"
+    "spdx": "OFL-1.1"
   },
-  "notice_files": [],
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "1.0/FONTLOG.txt",
+      "sha256": "71db900320fbc194af4063f021d254ce798ece24b65dc5f9e116ff4a5fc16b83",
+      "size": 1218
+    }
+  ],
   "primary_script": "Latn",
-  "reserved_names": [],
+  "reserved_names": [
+    "Pacifico"
+  ],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "font_data/Pacifico-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+    "note": "fsType differs across the family: {0, 8}",
     "reasons": [
-      "license-mismatch"
+      "fstype",
+      "name-table-license-absent"
     ],
     "rules": 2,
     "state": "review"
@@ -48,11 +167,11 @@
   "schema": 1,
   "slug": "pacifico",
   "upstream": {
-    "allowlist": "hngskj-font-vae",
-    "commit": "4eeb3f49c44de79c4bb920a502f327e603faaf92",
+    "allowlist": "vernnobile-pacificofont",
+    "commit": "df4e9b34c79b0baf4330048a113b6d2a5847c179",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/hngskj/Font-VAE"
+    "url": "https://github.com/vernnobile/PacificoFont"
   },
-  "version": "2.100"
+  "version": "2.00; ttfautohint (v0.8) -G 200 -r 50 -x"
 }

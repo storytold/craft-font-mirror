@@ -1,0 +1,63 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2023 The Tektur Project Authors (https://www.github.com/hyvyys/Tektur)\nCopyright 2026 Yibin Yang",
+  "designer": "Yibin Yang",
+  "family": "Loci",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-23,25-3b,3d,3f-5a,5f,61-7a,a0,b7,d7,2013",
+      "fstype": 0,
+      "path": "fonts/otf/Loci-Regular.otf",
+      "postscript": [
+        "Loci-Regular"
+      ],
+      "sha256": "9f854cb71130648ef65365b24d9555184716571a32ef52a9317f052c33be0e41",
+      "size": 6628,
+      "style": "normal",
+      "weight": 400,
+      "width": 87.5
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "5e73989a65858990c2b0622b211b8bf7a8a358b28cca0fed9514e41e57baa228",
+      "size": 4411
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "2f1f0eec7a1b96c4853f53d14ef42ed02a5955d2a0a7870d37da03cd2db1cbda",
+      "size": 2722
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "loci",
+  "upstream": {
+    "allowlist": "yang-yibinn-loci-font",
+    "commit": "f36cb3aed4e35f13d9d096dc44aa9374a97d38a3",
+    "kind": "git",
+    "tag": "v1.000",
+    "url": "https://github.com/yang-yibinn/loci-font"
+  },
+  "version": "1.000"
+}

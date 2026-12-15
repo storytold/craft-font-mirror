@@ -1,0 +1,53 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2013 by Jan Kovarik. All rights reserved.",
+  "designer": "Jan Kovarik",
+  "family": "GLYPHICONS Halflings",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,2a-2b,a0,2000-200a,202f,205f,20ac,2212,25fc,2601,2709,270f,e001-e003,e005-e009,e010-e019,e020-e029,e030-e039,e040-e049,e050-e059,e060,e062-e069,e070-e079,e080-e089,e090-e097,e101-e109,e110-e119,e120-e129,e130-e139,e140-e146,e148-e149,e150-e159,e160-e169,e170-e179,e180-e189,e190-e195,e197-e199,e200",
+      "fstype": 4,
+      "path": "web/fonts/glyphicons-halflings-regular.ttf",
+      "postscript": [
+        "GLYPHICONSHalflings-Regular"
+      ],
+      "sha256": "bd18efd3efd70fec8ad09611a20cdbf99440b2c1d40085c29be036f891d65358",
+      "size": 41280,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": null,
+    "name_table": {},
+    "spdx": null
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "web/fonts/glyphicons-halflings-regular.ttf: fsType 4",
+    "reasons": [
+      "no-license-file",
+      "fstype",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "glyphicons-halflings",
+  "upstream": {
+    "allowlist": "wenzhenl-wefont",
+    "commit": "615375b5e52845a3f2cd46c3ce81ec0b3a946753",
+    "kind": "git",
+    "tag": "v0.1",
+    "url": "https://github.com/wenzhenl/wefont"
+  },
+  "version": "1.001;PS 001.001;hotconv 1.0.70;makeotf.lib2.5.58329"
+}

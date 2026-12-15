@@ -1,0 +1,94 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2026 Vatsal Tanna",
+  "designer": "Vatsal Tanna",
+  "family": "Krama Brahmi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,a0,200c-200d,25cc,11000-1104d,11052-11075,1107e-1107f",
+      "fstype": 0,
+      "path": "fonts/ttf/KramaBrahmi-Bold.ttf",
+      "postscript": [
+        "KramaBrahmi-Bold"
+      ],
+      "sha256": "ade5624e4ea5d3f8cbd715469ec2fb67356f82600c9723860a1496a2506f8ad9",
+      "size": 353292,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20,a0,200c-200d,25cc,11000-1104d,11052-11075,1107e-1107f",
+      "fstype": 0,
+      "path": "fonts/ttf/KramaBrahmi-Light.ttf",
+      "postscript": [
+        "KramaBrahmi-Light"
+      ],
+      "sha256": "b303c595591909351e191b7ae5589f1b36bf891d0901ae6bfcd3e706b6d05df3",
+      "size": 307108,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20,a0,200c-200d,25cc,11000-1104d,11052-11075,1107e-1107f",
+      "fstype": 0,
+      "path": "fonts/ttf/KramaBrahmi-Regular.ttf",
+      "postscript": [
+        "KramaBrahmi-Regular"
+      ],
+      "sha256": "0813bc4fe50556ccfd836f572c3e37628854ca672b44bb1cd996d50b8102b168",
+      "size": 370612,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "1569c27c23b58463c310c1c7d80420861b43fe89373ad0798dba93cb0159ffd1",
+      "size": 4331
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "e0c6cab4d1c1bd494e7d5b2f0a0c56e2f49460e1f3d3cec48865a6fd93bf416b",
+      "size": 101
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "11b0bed4c60cb019a18687ae343453f2ec36c7f581b06d0ec3bfd00e43ae9964",
+      "size": 4105
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "krama-brahmi",
+  "upstream": {
+    "allowlist": "vrtrhn-kramabrahmi-font",
+    "commit": "58bca79d834e1d7a2425abf90c01c6ed7ff9cf94",
+    "kind": "git",
+    "tag": "v1.0.0",
+    "url": "https://github.com/vrtrhn/kramabrahmi-font"
+  },
+  "version": "1.000"
+}

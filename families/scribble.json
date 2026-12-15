@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Scribble",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,2c,2e,30-3a,41-5a,61-7a",
+      "fstype": 4,
+      "path": "font/Scribble.ttf",
+      "postscript": [
+        "Scribble"
+      ],
+      "sha256": "99d4c41fd07b5395f755cd0603a3215b2805c3c48cb46a297cd980fe2ff7f1f3",
+      "size": 52360,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "46438f614abb0e3adb8cab6b08f5338fcf5c760cdadd5e5a3ac0fcb90f91b297",
+      "size": 1072
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "font/Scribble.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "scribble",
+  "upstream": {
+    "allowlist": "vladocar-scribble-font",
+    "commit": "c1ba47085db701e368201ea889ef53b58a78a5d4",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/vladocar/Scribble-Font"
+  },
+  "version": ""
+}

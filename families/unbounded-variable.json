@@ -1,0 +1,105 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2022 The Unbounded Project Authors (https://github.com/w3f/unbounded)",
+  "designer": "Luke Prowse, Jean-Baptiste Morizot, Fátima Lázaro, Florian Runge",
+  "family": "Unbounded Variable",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 200,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,a0-b4,b6-181,186-18a,18e-194,196-1a1,1a4-1a5,1a9-1aa,1ac-1b9,1c0-1f5,1f8-220,226-233,237-23e,241-254,256-257,259,25b,25f-261,263-26a,26c,26f,271-272,275,278,27d-27e,283-284,288-28c,28e,292,294-295,298,29d,2a7,2b0-2b3,2b7-2b9,2bb-2bc,2be-2c1,2c6-2c9,2d8-2dd,2e1-2e3,300-304,306-30d,30f,311-313,315,31b,320,323-329,32d-332,335,35c-35d,361,392,395,398,39b,3a9,3b2,3b5,3b8,3bb,3c9,400-45f,490-491,1d7d,1dbb,1dbf,1dc6-1dc7,1e00-1e9b,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2071,2074,207f,2081-2084,2090-209c,20a1,20a3-20a4,20a6,20a9,20ab-20ad,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bd,2116,2122,2184,2190-2199,21a4,21a6,21a9-21aa,2212,2215,2219,2248,2260,2264-2265,2460-2468,24ea,24ff,25a0-25a2,25ae-25af,25b2-25b3,25b6-25b7,25bc-25bd,25c0-25c1,25c6-25c7,25ca-25cb,25cf-25d3,25d6-25d7,25e2-25e5,25e7-25ea,25ec-25ee,25f4-25f7,2611,2616,261d,2714,2718,271a,2776-277e,27f5-27f6,2b12-2b15,2c63-2c66,2c6d-2c70,2c72-2c73,a726-a727,a78b-a78d,a798-a799,a7aa,a7ac-a7ae,a7b2-a7b7,ab53,f8ff,fb01-fb02",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "Variable/Unbounded-Variable.ttf",
+      "postscript": [
+        "UnboundedVariable-Regular",
+        "UnboundedVariable-ExtraLight",
+        "UnboundedVariable-Light",
+        "UnboundedVariable-Regular",
+        "UnboundedVariable-Medium",
+        "UnboundedVariable-Bold",
+        "UnboundedVariable-Black"
+      ],
+      "sha256": "ab80b923b307b6eaf3a2c6574eea0ca5404d86eb5db7133bf891d6635cf89419",
+      "size": 568280,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "37a475d6c62e6a536d5bd1f617f975368e47a1469da28a13f069f9774fa2cb23",
+      "size": 4383
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "unbounded-variable",
+  "upstream": {
+    "allowlist": "w3f-unbounded",
+    "commit": "b32de1cba1743ccdba717843a048f79376044911",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/w3f/unbounded"
+  },
+  "version": "1.600;FEAKit 1.0"
+}

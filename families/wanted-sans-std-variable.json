@@ -1,0 +1,121 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright © 2024 Wanted Lab, Inc.",
+  "designer": "Original Design by Kil Hyung-jin and Kang Hanbin, Wanted Lab, Inc;",
+  "family": "Wanted Sans Std Variable",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 1000,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,a0-113,116-125,127-12b,12e-137,139-13e,141-148,14c-14d,150-165,168-17e,186,189,18e,192,1cd-1d4,1dd,1e6-1e9,1fe-1ff,201,218-21b,227-229,232-233,237,245,250-252,254,258-259,261,268,26f,279,28c-28e,29e,2b0,2b2-2b3,2b7-2b8,2bd,2c6-2c7,2d8-2dd,2e1-2e3,300-304,306-308,30a-30c,30f,312,314,316-317,323-328,32c-331,335,1d43,1d47-1d49,1d4d,1d4f-1d50,1d52,1d56-1d58,1d5b,1d62-1d65,1d9c,1da0,1dbb,1e04-1e05,1e0c-1e0f,1e12-1e13,1e20-1e21,1e24-1e25,1e2a-1e2b,1e34-1e4b,1e5c-1e5f,1e62-1e63,1e6c-1e71,1e80-1e85,1e8e-1e8f,1e92-1e97,1ea0-1ea1,1eac-1ead,1eb6-1eb9,1ebc-1ebd,1ec6-1ec7,1eca-1ecd,1ed8-1ed9,1ee4-1ee5,1ef2-1ef5,1ef8-1ef9,2000-200d,2012-2015,2018-201a,201c-201e,2020-2023,2025-2026,202f-2033,2039-203b,2042-2044,204e,2051,2060,2070-2071,2074-2079,207f-2089,2090-2093,2095-209c,20a9,20ac,20dd-20de,2103,2109,2122,215b-215e,2190-2199,2212,2248,2260,2460-2468,24b6-24cf,24d2,24ea,24ff,25a0-25a2,25cb,25cf,25e6,2605-2606,2661,2665,26a0,2713,2717,2776-277e,2780-2788,278a-2792,2c7c,2e3a-2e3b,3000,3008-3011,3014-3015,fb00-fb04,feff,107a5,1f130-1f149,1f150-1f169,1f170-1f189,f0000-f0003,100000-100001,100092-100093,100128-10012b,10012e-100131,10013e,100184-100185,1001fe-1001ff,1002b4-1002b5,1002c2-1002c3,100479",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wght": 1000
+          },
+          "name": "ExtraBlack"
+        }
+      ],
+      "path": "packages/wanted-sans-std/fonts/variable/WantedSansStdVariable.ttf",
+      "postscript": [
+        "WantedSansStdVariable-Regular",
+        "WantedSansStdVariable-Regular",
+        "WantedSansStdVariable-Medium",
+        "WantedSansStdVariable-SemiBold",
+        "WantedSansStdVariable-Bold",
+        "WantedSansStdVariable-ExtraBold",
+        "WantedSansStdVariable-Black",
+        "WantedSansStdVariable-ExtraBlack"
+      ],
+      "sha256": "a990eb76a9eda7e9fbfe9019d04bd762e49058927d576bb34a62ca7d9f42af25",
+      "size": 266208,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "packages/wanted-sans-std/fonts/OFL.txt",
+      "sha256": "db345ad0216d0b73ba5dd3a540507281da6695f234e0a4e70cf2e1a8f30d4331",
+      "size": 4394
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "944e89888f9b00cad86695d36bd0023d5e7236047d660460fa2da69038efd6d7",
+      "size": 537
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "wanted-sans-std-variable",
+  "upstream": {
+    "allowlist": "wanteddev-wanted-sans",
+    "commit": "f4f2f8fd93c19f1399cf5a7d17d05bb4b103ac14",
+    "kind": "git",
+    "tag": "v1.0.3",
+    "url": "https://github.com/wanteddev/wanted-sans"
+  },
+  "version": "1.003;Glyphs 3.2 (3227)"
+}

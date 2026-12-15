@@ -1,0 +1,61 @@
+{
+  "categories": [],
+  "copyright": "Sebastien Hayez, SIL OFL licence, 2011",
+  "designer": "",
+  "family": "vtf_hngl",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-23,25-29,2b-5d,5f,61-7d,a3,a7,a9,ab,b6,bb,c0-c6,c8-cb,e0-e4,e6,e8-eb,152-153",
+      "fstype": 0,
+      "path": "fonts/hangul_Desktop_OTF/hngl.otf",
+      "postscript": [
+        "hngl"
+      ],
+      "sha256": "8f379f8180917f1753509ec36ddb579ba561876433e407da262dd7f91ef1384e",
+      "size": 20852,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+      "size": 4385
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.md",
+      "sha256": "32d7e4764d4b047c9560369215fb1739dd750f171c77aee849760a98eaac2483",
+      "size": 1342
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "vtf-hngl",
+  "upstream": {
+    "allowlist": "velvetyne-hangul",
+    "commit": "3f04defa470d19c76d82816aaf4ab18ce4c9f23a",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/velvetyne/Hangul"
+  },
+  "version": "001.000"
+}

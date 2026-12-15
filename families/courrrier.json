@@ -1,0 +1,61 @@
+{
+  "categories": [],
+  "copyright": "Created with FontForge 2.0 (http://fontforge.sf.net)",
+  "designer": "",
+  "family": "Courrrier",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0-ff",
+      "fstype": 0,
+      "path": "fonts/Courrrier.otf",
+      "postscript": [
+        "Courrrier"
+      ],
+      "sha256": "0bd158a5e1e24c1d90672c72cc7c39cf7b4faaa041e8cccaba3632e187047780",
+      "size": 31432,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+      "size": 4385
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.md",
+      "sha256": "9ea943c3996def2cc0352f31bbecbb3fc1fa908b1517a688cb82eaf4bdf165dc",
+      "size": 1428
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "courrrier",
+  "upstream": {
+    "allowlist": "velvetyne-courrrier",
+    "commit": "05bd07f8852c53d6258a4b8024f31209638be9a3",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/velvetyne/courrrier"
+  },
+  "version": "001.000"
+}

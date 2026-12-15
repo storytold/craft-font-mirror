@@ -1,34 +1,58 @@
 {
-  "categories": [
-    "MONOSPACE"
-  ],
-  "copyright": "Copyright (c) 2020, Chen",
+  "categories": [],
+  "copyright": "Copyright (c) 2020, Unknown",
   "designer": "",
   "family": "Untitled1",
   "files": [
     {
       "axes": [],
-      "cmap": "30,39,3f,41-43,5b,5d",
+      "cmap": "42,61-7a",
       "fstype": 0,
-      "path": "example/output.otf",
+      "path": "font-testing/testfont.ttf",
       "postscript": [
         "Untitled1"
       ],
-      "sha256": "a82fece1faf5472a3d9bd43352d0bfbae2648a366b2f96fccc214c36c5d60ac2",
-      "size": 5076,
+      "sha256": "e3e57237fb970133ffa341a810594b06d5cdb43883bd6c154f47164a056f1ccc",
+      "size": 5216,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "30,39,3f,41-43,5b,5d",
+      "cmap": "21,23-24,26-29,2b,2d,30-39,3d,3f-5b,5d-5e,60-7a,7e",
       "fstype": 0,
-      "path": "example/output.ttf",
+      "path": "fonts/5240232123.ttf",
       "postscript": [
         "Untitled1"
       ],
-      "sha256": "eb53bbbfb8ff4fa84f04a3ff594d41f28eff4820dd3782204e538493e89d42fb",
-      "size": 2996,
+      "sha256": "cdefe3f9f60692aad0270ba3c92d38c386f46727e3a1a0175f4df5ab7aee1b3e",
+      "size": 18568,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "31,61-7a",
+      "fstype": 0,
+      "path": "fonts/704312777.ttf",
+      "postscript": [
+        "Untitled1"
+      ],
+      "sha256": "e004bac0ddb862240b752d67e119c4f43515ee6a075a764a8f4a6e707c4211b6",
+      "size": 8640,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-79",
+      "fstype": 0,
+      "path": "fonts/8357429178.ttf",
+      "postscript": [
+        "Untitled1"
+      ],
+      "sha256": "adace78e6060f2d605f901f16eb624c8c2c93ff74184ec4ad91584afb0b5cbca",
+      "size": 9592,
       "style": "normal",
       "weight": 400
     }
@@ -37,8 +61,8 @@
     "agree": false,
     "file": {
       "path": "LICENSE",
-      "sha256": "0828af62592bfa7e38efaf1f8cf060332ef71548e2ed898e280a8f5d4d4221f5",
-      "size": 1100
+      "sha256": "f5d194886828235e63bd5cbd719cb75a570fcd64fed667ee3b1cf66037b5e480",
+      "size": 1070
     },
     "name_table": {},
     "spdx": "MIT"
@@ -59,11 +83,11 @@
   "schema": 1,
   "slug": "untitled1",
   "upstream": {
-    "allowlist": "fontpixel-font-template",
-    "commit": "6b613e2d73d7189b754db04fb5c62e198594d882",
+    "allowlist": "willshiao-yerfont",
+    "commit": "84c328bf716bd843d34b3834bbefa2c2c2d904f5",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/fontpixel/font-template"
+    "url": "https://github.com/willshiao/YerFont"
   },
   "version": "001.000"
 }

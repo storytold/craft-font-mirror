@@ -1,0 +1,61 @@
+{
+  "categories": [],
+  "copyright": "Creatd by Eric Mourier in 1973.\nDigitzlized in Nov. 2011 by Sebastien Hayez\nDistributed by VTF\nhttp://www.velvetyne.fr\nCreated with FontForge 2.0 (http://fontforge.sf.net)",
+  "designer": "",
+  "family": "Mourier",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-153",
+      "fstype": 0,
+      "path": "fonts/Mourier.otf",
+      "postscript": [
+        "Mourier"
+      ],
+      "sha256": "68f1bb619af94fa112097aca1880409c01bacb038344a8ff12b02287c03916b8",
+      "size": 13336,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+      "size": 4385
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.md",
+      "sha256": "9ea943c3996def2cc0352f31bbecbb3fc1fa908b1517a688cb82eaf4bdf165dc",
+      "size": 1428
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "mourier",
+  "upstream": {
+    "allowlist": "velvetyne-mourier",
+    "commit": "344849db8495978f01d28cc9230f82a1628da7fe",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/velvetyne/Mourier"
+  },
+  "version": "001.000"
+}

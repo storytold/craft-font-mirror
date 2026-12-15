@@ -1,0 +1,84 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "Olivier Dolbeau",
+  "family": "Daubenton",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-22,26-27,2a,2c-3b,3e-3f,41-5a,5c,5f,61-7a,a0,a8,ab,bb,c0-d6,d8-f3,f5-f6,f8-ff,152-153,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2212",
+      "fstype": 4,
+      "path": "documentation/specimen/Document fonts/Daubenton.ttf",
+      "postscript": [
+        "Daubenton"
+      ],
+      "sha256": "2efa0bd743ea5ca582d2b432c589d54b9c459d2d62147f0d08cc4dc681ee97c1",
+      "size": 40984,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-22,26-27,2a,2c-3b,3e-3f,41-5a,5c,5f,61-7a,a8,ab,bb,c0-d6,d8-f3,f5-f6,f8-ff,152-153,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2212",
+      "copyright": "Copyright (c) 2012 by Alivier Dolbeau All rights reserved.",
+      "fstype": 4,
+      "path": "fonts/Daubenton.otf",
+      "postscript": [
+        "Daubenton"
+      ],
+      "sha256": "7afe8d3edea3c54ceb37afb2ad0f4d601cb3bbcda1b8d21d331024689323a222",
+      "size": 22152,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-22,26-27,2a,2c-3b,3e-3f,41-5a,5c,5f,61-7a,a0,a8,ab,ad,bb,c0-d6,d8-f3,f5-f6,f8-ff,152-153,2000-200a,2010-2014,2018-201a,201c-201e,2022,2026,202f,2039-203a,205f,e000",
+      "fstype": 4,
+      "path": "fonts/webfonts/daubentonwebfont.ttf",
+      "postscript": [
+        "Daubenton"
+      ],
+      "sha256": "875ecc9c03ddfd066cfeef4f6ec772ae87d33af812d3400bb7d68fa19bd7062e",
+      "size": 31320,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+      "size": 4385
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "documentation/specimen/Document fonts/Daubenton.ttf: fsType 4; fonts/Daubenton.otf: fsType 4; fonts/webfonts/daubentonwebfont.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "daubenton",
+  "upstream": {
+    "allowlist": "velvetyne-daubenton",
+    "commit": "71206c4d747b9d37db7b942deff8ed5e54b2f617",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/velvetyne/Daubenton"
+  },
+  "version": ""
+}

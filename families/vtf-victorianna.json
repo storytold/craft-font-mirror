@@ -1,0 +1,102 @@
+{
+  "categories": [],
+  "copyright": "VTF Victorianna\nDesigned by Sebastien Hayez\nProgrammed by Jeremy Landes-Nones\nDistributed by velvetyne.fr\nCreated with FontForge 2.0 (http://fontforge.sf.net)",
+  "designer": "Sébastien Hayez",
+  "family": "VTF Victorianna",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "10,16,20-7d,98,bf-cf,d2-d6,d9-dd,e0-ef,f2-f6,f9-fd,ff,131,152-153,180,197,19c,2018,20ac,25fc,fb00-fb04,fb06",
+      "fstype": 4,
+      "path": "fonts/VictoriannaThin_Desktop_OTF/VTF victorianna thin talic.otf",
+      "postscript": [
+        "VTF_VictoriannaThin_italic"
+      ],
+      "sha256": "33eb31d67939dc5fb27acb4e826942b3d5bd6e38470ca779cb4eca28d310b4d4",
+      "size": 23588,
+      "style": "italic",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7d,98,a3-a6,bf-cf,d2-d6,d9-dd,e0-ef,f2-f6,f9-fd,ff,131,152-153,2018,20ac,25fc,fb00-fb03,fb06",
+      "fstype": 4,
+      "path": "fonts/VictoriannaThin_Desktop_OTF/VTF victorianna thin.otf",
+      "postscript": [
+        "VTFVictoriannaThin"
+      ],
+      "sha256": "99cab7834b99d8ab438cd37f0130da67f946260fb4c93eec2237eb2f9e30bfb7",
+      "size": 68092,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "d,20-7d,98,a3-a6,bf-cf,d2-d6,d9-dd,e0-ef,f2-f6,f9-fd,ff,131,152-153,2018,20ac,25fc,fb00-fb03,fb06",
+      "fstype": 4,
+      "path": "fonts/VictoriannaThint_Web/vtf_victorianna_thin-webfont.ttf",
+      "postscript": [
+        "VTFVictoriannaThin"
+      ],
+      "sha256": "7467c675bf45eae5ba373e8dc9e24e2148b15bb595635bead910c7943d3fed47",
+      "size": 60032,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "10,16,20-7d,98,bf-cf,d2-d6,d9-dd,e0-ef,f2-f6,f9-fd,ff,131,152-153,180,197,19c,2018,20ac,25fc,fb00-fb04,fb06",
+      "fstype": 4,
+      "path": "fonts/VictoriannaThint_Web/vtf_victorianna_thin_talic-webfont.ttf",
+      "postscript": [
+        "VTF_VictoriannaThin_italic"
+      ],
+      "sha256": "906ebaae587ad90fec788e00812398535ecb7f7e60034da3c85f45272589432c",
+      "size": 35252,
+      "style": "italic",
+      "weight": 200
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+      "size": 4385
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.md",
+      "sha256": "13be90a11981938e93b5db4c3be1471b0a535510853fb8760dae558ecfc812ad",
+      "size": 1097
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/VictoriannaThin_Desktop_OTF/VTF victorianna thin talic.otf: fsType 4; fonts/VictoriannaThin_Desktop_OTF/VTF victorianna thin.otf: fsType 4; fonts/VictoriannaThint_Web/vtf_victorianna_thin-webfont.ttf: fsType 4; fonts/VictoriannaThint_Web/vtf_victorianna_thin_talic-webfont.ttf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "vtf-victorianna",
+  "upstream": {
+    "allowlist": "velvetyne-victorianna",
+    "commit": "4f23f75a6de0e8a6389e6d48fd642eed24c871ed",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/velvetyne/Victorianna"
+  },
+  "version": "2.000"
+}

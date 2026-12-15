@@ -1,0 +1,59 @@
+{
+  "categories": [],
+  "copyright": "Laura Pol 2014. All Rights Reserved ©.",
+  "designer": "Laura Pol",
+  "family": "Aqua Grotesque",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2d-39,3c,3e-3f,41-5a,5c,5f,61-7a,7c,a1,bf,ff,2013-2014",
+      "fstype": 4,
+      "path": "examples/fonts/aqua/aqua.ttf",
+      "postscript": [
+        "AquaGrotesque"
+      ],
+      "sha256": "203b3d854d3dc4e6e455e96a6d381be52f353fc86a09553f771ba7040b8078cd",
+      "size": 36408,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "a88944cdd156d506aaf6f539d6a618875c0e0ac8d47e86c6f99499ab1eb4b500",
+      "size": 1060
+    },
+    "name_table": {
+      "id13": "Copyright © 2014 Laura Pol / Pol Designs.\n\nFONT LICENSE\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining a copy of the font software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the font software, subject to the following conditions:\n\n1) Neither the font software nor any of its individual components, in original or modified versions, may be sold by itself.\n\n2) Original or modified versions of the font software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.\n\n3) No modified version of the font software may use the Reserved Name(s) or combinations of Reserved Names with other words unless explicit written permission is granted by the ParaType. This restriction only applies to the primary font name as presented to the users.\n\n4) The name of Laura Pol / Pol Designs (author(s) of the font software) shall not be used to promote, endorse or advertise any modified version, except to acknowledge the contribution(s) of ParaType and the author(s) or with explicit written permission of ParaType.\n\n5) The font software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.\n\nTERMINATION & TERRITORY\nThis license has no limits on time and territory, but it becomes null and void if any of the above conditions are not met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED  WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL PARATYPE BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.\n\nLaura Pol / Pol Designs\nhttp://www.poldesigns.com",
+      "id14": "www.poldesigns.com"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "examples/fonts/aqua/aqua.ttf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "aqua-grotesque",
+  "upstream": {
+    "allowlist": "ycw-three-font-outliner",
+    "commit": "046ce60a1058b1b2e4d76b59b9fdd1c177933c46",
+    "kind": "git",
+    "tag": "v2.0.0",
+    "url": "https://github.com/ycw/three-font-outliner"
+  },
+  "version": "1.000"
+}

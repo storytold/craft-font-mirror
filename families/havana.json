@@ -1,0 +1,66 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "Joanna Angulska",
+  "family": "Havana",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-5d,5f,61-7e,a1-a5,a7,a9,ab,ae,b0,b7,bb,bf,d3,d7,f3,f7,104-107,118-119,141-144,15a-15b,179-17c,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,20ac,2122,2212,2248,2260,2264-2265",
+      "fstype": 8,
+      "path": "Havana-Regular/Havana-Regular.otf",
+      "postscript": [
+        "Havana-Regular"
+      ],
+      "sha256": "f0f4e84f9903c32706691df31e422e0ab919eb9569702100dfc1dff7ca184562",
+      "size": 30012,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-5d,5f,61-7e,a1-a5,a7,a9,ab,ae,b0,b7,bb,bf,d3,d7,f3,f7,104-107,118-119,141-144,15a-15b,179-17c,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,20ac,2122,2212,2248,2260,2264-2265",
+      "fstype": 8,
+      "path": "Havana-Regular/Havana-Regular.ttf",
+      "postscript": [
+        "Havana-Regular"
+      ],
+      "sha256": "f7f537584838b560ae4b30add7cf9fbc85537b74217349774f0369b477a5b416",
+      "size": 99780,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": null,
+    "name_table": {},
+    "spdx": null
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "no-license-file",
+      "other",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "havana",
+  "upstream": {
+    "allowlist": "warszawskie-kroje-havana",
+    "commit": "934ed137fdcc46e261d1d416cbfa549b58870e70",
+    "kind": "git",
+    "tag": "v1.0",
+    "url": "https://github.com/warszawskie-kroje/havana"
+  },
+  "version": "2.002;PS 002.002;hotconv 1.0.70;makeotf.lib2.5.58329"
+}

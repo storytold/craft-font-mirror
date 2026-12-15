@@ -1,0 +1,77 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Boeticher",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,41-5a,61-7a",
+      "fstype": 4,
+      "path": "fonts/Boeticher_Desktop_OTF/Boeticher-Roman.otf",
+      "postscript": [
+        "Boeticher-Regular"
+      ],
+      "sha256": "505cebe4b27f39239eeb556a66dc54198297587c12099d10bae3402f79938cd2",
+      "size": 11680,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,41-5a,61-7a,a0,2000-200a,202f,205f,e000",
+      "fstype": 4,
+      "path": "fonts/Boeticher_Web/boeticher-romanwebfont.ttf",
+      "postscript": [
+        "Boeticher-Regular"
+      ],
+      "sha256": "8025076ef8c3460f8bb8493655fc8ea89ee8b49f7ad4d3b4ee3e109651212703",
+      "size": 25420,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+      "size": 4385
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.md",
+      "sha256": "8c6c3c3cf7f5d4847e764d75540b889190b580a67c71385f08811ff53b3356b1",
+      "size": 1393
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/Boeticher_Desktop_OTF/Boeticher-Roman.otf: fsType 4; fonts/Boeticher_Web/boeticher-romanwebfont.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "boeticher",
+  "upstream": {
+    "allowlist": "velvetyne-boeticher",
+    "commit": "57388369a5a1e2554a93dff872d2c50a62f36bc5",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/velvetyne/Boeticher"
+  },
+  "version": "0.000;PS (version unavailable);hotconv 1.0.57;makeotf.lib2.0.21895 DEVELOPMENT"
+}

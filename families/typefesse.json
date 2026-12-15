@@ -1,0 +1,74 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2019, Océane Juvin <oceane-j@laposte.net>, Velvetyne Type Foundry",
+  "designer": "Océane Juvin",
+  "family": "Typefesse",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,23,25-5d,5f-7a,7c,7e,a1,a6,a8,ab,b4,b7-b8,bb,bf-c5,c7-cf,d1-d4,d7,d9-dd,e0-e5,e7-ef,f1-f4,f7,f9-fd,ff,131,141-142,152-153,178,2c6,2da,2dc,2013-2014,2018-201a,201c-201e,2022,2039-203a,20ac,2212,2665",
+      "fstype": 8,
+      "path": "Fonts/1-otf/Typefesse_Claire-Obscure.otf",
+      "postscript": [
+        "Typefesse-Claire-Obscure"
+      ],
+      "sha256": "a36b2a8e57522dabebb61eb878fb3d02fd2e9a094e0acb2f1ea9bbd7f709a796",
+      "size": 38772,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,23,25-5d,5f-7a,7c,7e,a1,a6,a8,ab,b4,b7-b8,bb,bf-c5,c7-cf,d1-d4,d7,d9-dd,e0-e5,e7-ef,f1-f4,f7,f9-fd,ff,131,141-142,152-153,178,2c6,2da,2dc,2013-2014,2018-201a,201c-201e,2022,2039-203a,20ac,2212,2665",
+      "fstype": 8,
+      "path": "Fonts/1-otf/Typefesse_Pleine.otf",
+      "postscript": [
+        "Typefesse-Pleine"
+      ],
+      "sha256": "8d6b58ba0866e8b6391ca73d544d0fa0ee30acc414e226da942af21590bd3ea4",
+      "size": 24204,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+      "size": 4385
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.md",
+      "sha256": "0f78b0597f2a713e6ba35ddfac5398484e32e60c142e41503feb440616b3ec91",
+      "size": 2252
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "typefesse",
+  "upstream": {
+    "allowlist": "velvetyne-typefesse",
+    "commit": "3a1d99ace34398547315e55dafb7263310148350",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/velvetyne/Typefesse"
+  },
+  "version": "1.000;hotconv 1.0.109;makeotfexe 2.5.65596"
+}

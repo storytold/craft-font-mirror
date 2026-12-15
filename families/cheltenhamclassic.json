@@ -1,0 +1,122 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "CheltenhamClassic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-5f,61-7e,a0-a1,a3,b0-b1,b7,bf,d7,f7,2dc,2013-2014,2018-201a,201c-201e,2022,2026,20ac,2212",
+      "fstype": 4,
+      "path": "docs/font-files/CheltenhamClassic-Bold.ttf",
+      "postscript": [
+        "CheltenhamClassic-Bold"
+      ],
+      "sha256": "ca76a4cbebcd5b75c6b4d369b1cb039b8deef68b4b5f692ebc7ed597e345bb6e",
+      "size": 28020,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-5f,61-7e,a0-a1,a3,b0-b1,b7,bf,d7,f7,2dc,2013-2014,2018-201a,201c-201e,2022,2026,20ac,2212",
+      "fstype": 4,
+      "path": "docs/font-files/CheltenhamClassic-BoldItalic.ttf",
+      "postscript": [
+        "CheltenhamClassic-BoldItalic"
+      ],
+      "sha256": "0b20d6647f44e1604da71106ea7d2430f8ced246127468ddba8dd06ba5bd83c8",
+      "size": 36368,
+      "style": "italic",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-5f,61-7e,a0-a1,a3,b0-b1,b7,bf,d7,f7,2dc,2013-2014,2018-201a,201c-201e,2022,2026,20ac,2212",
+      "fstype": 4,
+      "path": "docs/font-files/CheltenhamClassic-Italic.ttf",
+      "postscript": [
+        "CheltenhamClassic-Italic"
+      ],
+      "sha256": "64d8edcd8b02e543415ec6c5371c75520002d4529021fc04db65841a500dc01c",
+      "size": 28580,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-5f,61-7e,a0-a1,a3,b0-b1,b7,bf,d7,f7,2dc,2013-2014,2018-201a,201c-201e,2022,2026,20ac,2212",
+      "fstype": 4,
+      "path": "docs/font-files/CheltenhamClassic-Medium.ttf",
+      "postscript": [
+        "CheltenhamClassic-Medium"
+      ],
+      "sha256": "5181e89f3bb78632e5262ab0ab8b3e7a0421350cd7ae1d3334ffd1f65848d2f6",
+      "size": 28164,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-5f,61-7e,a0-a1,a3,b0-b1,b7,bf,d7,f7,2dc,2013-2014,2018-201a,201c-201e,2022,2026,20ac,2212",
+      "fstype": 4,
+      "path": "docs/font-files/CheltenhamClassic-MediumItalic.ttf",
+      "postscript": [
+        "CheltenhamClassic-Medium-Italic"
+      ],
+      "sha256": "515008617c4d923b2be95e78c2ebb458db65ffd961420e9eeb8e8e05648aa129",
+      "size": 29036,
+      "style": "italic",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-5f,61-7e,a0-a1,a3,b0-b1,b7,bf,d7,f7,2dc,2013-2014,2018-201a,201c-201e,2022,2026,20ac,2212",
+      "fstype": 4,
+      "path": "docs/font-files/CheltenhamClassic-Regular.ttf",
+      "postscript": [
+        "CheltenhamClassic-Regular"
+      ],
+      "sha256": "0ec40c500efac835a3af875103476254ca9a0cfa2fc3cff69b6ecbabfb92dc69",
+      "size": 27780,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "e78e9bd651aedc8bda635852bed435a52550e5b2f752437597ab869d8a20ce04",
+      "size": 4412
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "docs/font-files/CheltenhamClassic-Bold.ttf: fsType 4; docs/font-files/CheltenhamClassic-BoldItalic.ttf: fsType 4; docs/font-files/CheltenhamClassic-Italic.ttf: fsType 4; docs/font-files/CheltenhamClassic-Medium.ttf: fsType 4; docs/font-files/CheltenhamClassic-MediumItalic.ttf: fsType 4; docs/font-files/CheltenhamClassic-Regular.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "cheltenhamclassic",
+  "upstream": {
+    "allowlist": "vetrivelcsamy-libre-cheltenham",
+    "commit": "eab20a12913c69fec2a65bc7aec57aec42197557",
+    "kind": "git",
+    "tag": "v1.4",
+    "url": "https://github.com/vetrivelcsamy/libre-cheltenham"
+  },
+  "version": "1.0beta"
+}
