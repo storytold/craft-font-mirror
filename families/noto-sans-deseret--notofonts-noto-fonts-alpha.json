@@ -1,0 +1,154 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Deseret",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10400-1044f",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansDeseret-Regular.otf",
+      "postscript": [
+        "NotoSansDeseret-Regular"
+      ],
+      "sha256": "445f0fdc6462f0f71e462f3b2c73c7d696c10a7ae36f4d0466c4b6bc0e35613b",
+      "size": 10100,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10400-1044f",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansDeseret-Regular.ttf",
+      "postscript": [
+        "NotoSansDeseret-Regular"
+      ],
+      "sha256": "bef1d3804bd3e7b4224e0d0c251a170b9be1b2233ddcd2340ea892fc6969ae35",
+      "size": 12304,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10400-1044f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {},
+          "name": "Regular"
+        }
+      ],
+      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansDeseretGX.ttf",
+      "postscript": [
+        "NotoSansDeseret-Regular"
+      ],
+      "sha256": "52dcaa34c12e244475e1b64070ac78c5546bc2c29d599a7197a288ffe3d8c33a",
+      "size": 13288,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10400-1044f",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansDeseret/NotoSansDeseret-Regular.otf",
+      "postscript": [
+        "NotoSansDeseret-Regular"
+      ],
+      "sha256": "957c6bf76a7f9c05117f8c07ebde249c55c64925ce9c284fc7daa4a43b7a3f0e",
+      "size": 8972,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10400-1044f",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansDeseret/NotoSansDeseret-Regular.ttf",
+      "postscript": [
+        "NotoSansDeseret-Regular"
+      ],
+      "sha256": "17c688319cc79bccd234b4f155c898b56619b6575cf55c7a4b07c6611a907090",
+      "size": 11584,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,10400-1044f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansDeseret-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansDeseret-Regular"
+      ],
+      "sha256": "88e180b226287b08d314fa54d692857f0680576507a3847a77ad900c28b4e704",
+      "size": 12304,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-deseret--notofonts-noto-fonts-alpha",
+  "upstream": {
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
+  },
+  "version": "1.900"
+}

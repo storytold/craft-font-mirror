@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2014 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
+  "family": "Noto Naskh Arabic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c,2e,30-3a,a0,ab,bb,600-604,606-61b,61e-6ff,750-77f,8a0,8a2-8ac,8e4-8fe,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Naskh Arabic/TTF/NotoNaskhArabic-Bold.ttf",
+      "postscript": [
+        "NotoNaskhArabic-Bold"
+      ],
+      "sha256": "b373869a765402bd6aa212972eee4b72d7740b554092f2c5fbb39b16bef13c0b",
+      "size": 226932,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c,2e,30-3a,a0,ab,bb,600-604,606-61b,61e-6ff,750-77f,8a0,8a2-8ac,8e4-8fe,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Naskh Arabic/TTF/NotoNaskhArabic-Regular.ttf",
+      "postscript": [
+        "NotoNaskhArabic"
+      ],
+      "sha256": "fcf25a277659d1f3283ff6df52c276ed94e2b9db14c852eab94ef18e61e1a656",
+      "size": 254712,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Arab",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-naskh-arabic--jenskutilek-free-fonts",
+  "upstream": {
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
+  },
+  "version": "1.05"
+}

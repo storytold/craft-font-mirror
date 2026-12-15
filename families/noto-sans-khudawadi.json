@@ -10,11 +10,50 @@
       "axes": [],
       "cmap": "0,d,20,a0,964-965,200c-200d,2013-2014,25cc,a830-a839,112b0-112ea,112f0-112f9",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansKhudawadi-Regular.otf",
+      "path": "archive/hinted/NotoSansKhudawadi/NotoSansKhudawadi-Regular.ttf",
       "postscript": [
         "NotoSansKhudawadi-Regular"
       ],
-      "sha256": "68e61d3a1d51293a578c69d572fffa803adf6ce73b7b21e7a40524226a6d5ad1",
+      "sha256": "ffca093cd80035cb8b4faf0cb1f988bb5260515d679cb559474ef2de19b68207",
+      "size": 19032,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-965,200c-200d,2013-2014,25cc,a830-a839,112b0-112ea,112f0-112f9",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansKhudawadi/NotoSansKhudawadi-Regular.ttf",
+      "postscript": [
+        "NotoSansKhudawadi-Regular"
+      ],
+      "sha256": "37406ba2413ad4753fba389822a203e55359e32eb028ac15be587b2541d11090",
+      "size": 19032,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-965,200c-200d,2013-2014,25cc,a830-a839,112b0-112ea,112f0-112f9",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansKhudawadi/NotoSansKhudawadi-Regular.ttf",
+      "postscript": [
+        "NotoSansKhudawadi-Regular"
+      ],
+      "sha256": "858698f14d4697697b731557d56312180ff5cd6d6010257cc5e84920e8c31cf5",
+      "size": 19056,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-965,200c-200d,2013-2014,25cc,a830-a839,112b0-112ea,112f0-112f9",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansKhudawadi/NotoSansKhudawadi-Regular.otf",
+      "postscript": [
+        "NotoSansKhudawadi-Regular"
+      ],
+      "sha256": "4af584b902ef799bdcca28f052985aa04d9c21d35da110e3cbc45cf317dae4c5",
       "size": 14764,
       "style": "normal",
       "weight": 400
@@ -23,39 +62,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,964-965,200c-200d,2013-2014,25cc,a830-a839,112b0-112ea,112f0-112f9",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansKhudawadi-Regular.ttf",
+      "path": "unhinted/ttf/NotoSansKhudawadi/NotoSansKhudawadi-Regular.ttf",
       "postscript": [
         "NotoSansKhudawadi-Regular"
       ],
-      "sha256": "41024eee69ef6f73051b52f70fb357a15db3a49f8f05f2776a61bbe325e2c0de",
+      "sha256": "3376b76c3d6f5de1d904e84cb4b78319e5462804ced2fc8bb1cfd065d48ebd86",
       "size": 19032,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,964-965,200c-200d,2013-2014,25cc,a830-a839,112b0-112ea,112f0-112f9",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansKhudawadi-VF.ttf",
-      "postscript": [
-        "NotoSansKhudawadi-Regular"
-      ],
-      "sha256": "26a8b6fd7886d50de7da3ce910898ca8eb543212a1ca62a2cb6919eeb3c585fe",
-      "size": 19500,
       "style": "normal",
       "weight": 400
     }
@@ -64,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -87,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-khudawadi",
   "upstream": {
-    "allowlist": "notofonts-notosanskhudawadi",
-    "commit": "15d1776a526c1e100142474e165ddfed91ef9736",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/NotoSansKhudawadi"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.000"
 }

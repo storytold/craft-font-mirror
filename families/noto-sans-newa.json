@@ -3,48 +3,45 @@
     "SANS_SERIF"
   ],
   "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design Team",
+  "designer": "",
   "family": "Noto Sans Newa",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,b7,200c-200d,25cc,11400-11459,1145b,1145d",
+      "cmap": "0,d,20,a0,b7,1dfb,200c-200d,25cc,11400-1145b,1145d-11461",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansNewa/NotoSansNewa-Regular.otf",
+      "path": "skera/test-data/expected/layout.context_format2/NotoSansNewa-Regular.layout-test-retain-gids.all.ttf",
       "postscript": [
         "NotoSansNewa-Regular"
       ],
-      "sha256": "c7da6566c4b517461f8c6d6df01e2dd65608954e4775fadd13c2cfe9dcd20478",
-      "size": 66132,
+      "sha256": "eeca1fce5b8a91c6f814a10d870c6e1487cf0e67d1f5c669af91a9871a3807b5",
+      "size": 142456,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20,a0,b7,200c-200d,25cc,11400-11459,1145b,1145d",
+      "cmap": "0,d,20,a0,b7,1dfb,200c-200d,25cc,11400-1145b,1145d-11461",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansNewa/NotoSansNewa-Regular.ttf",
+      "path": "skera/test-data/fonts/NotoSansNewa-Regular.ttf",
       "postscript": [
         "NotoSansNewa-Regular"
       ],
-      "sha256": "8f6e24a0a0ac709cac7023932c0da4ff09573ce923d047c1701d0a8b2b89b710",
-      "size": 99428,
+      "sha256": "dc8aea050ac05dea01c6a81e6a70d4a7506998a11c6e1ecaaa854b7ff18f9fc6",
+      "size": 150892,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
-    "agree": true,
+    "agree": false,
     "file": {
-      "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
     },
-    "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
-      "id14": "http://scripts.sil.org/OFL"
-    },
-    "spdx": "OFL-1.1"
+    "name_table": {},
+    "spdx": "Apache-2.0"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -53,18 +50,22 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "reasons": [],
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/fonts/NotoSansNewa-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
     "rules": 2,
-    "state": "accepted"
+    "state": "review"
   },
   "schema": 1,
   "slug": "noto-sans-newa",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
   },
-  "version": "2.000"
+  "version": "2.003"
 }

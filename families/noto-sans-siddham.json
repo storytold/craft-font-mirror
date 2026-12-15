@@ -10,11 +10,50 @@
       "axes": [],
       "cmap": "0,d,20,a0,200c-200d,25cc,11580-115b5,115b8-115dd",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansSiddham-Regular.otf",
+      "path": "archive/hinted/NotoSansSiddham/NotoSansSiddham-Regular.ttf",
       "postscript": [
         "NotoSansSiddham-Regular"
       ],
-      "sha256": "420c30d071c6f2442684d87eaa54c1aced5ec2b0088c3214fcec7b710c83fd91",
+      "sha256": "82b51eee7c308c47b17278aef65f0f519de4881d1a1274622d646d8474c4dd0b",
+      "size": 142332,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200c-200d,25cc,11580-115b5,115b8-115dd",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansSiddham/NotoSansSiddham-Regular.ttf",
+      "postscript": [
+        "NotoSansSiddham-Regular"
+      ],
+      "sha256": "027af86f9a9059390575a84e2d8ede3e50a650faf7b9b2a5391465a223804c59",
+      "size": 142328,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200c-200d,25cc,11580-115b5,115b8-115dd",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansSiddham/NotoSansSiddham-Regular.ttf",
+      "postscript": [
+        "NotoSansSiddham-Regular"
+      ],
+      "sha256": "24083ace45349fe5d5bdb589d7a5ec9878e2df892c570edbc708dc098f81faa3",
+      "size": 142356,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200c-200d,25cc,11580-115b5,115b8-115dd",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansSiddham/NotoSansSiddham-Regular.otf",
+      "postscript": [
+        "NotoSansSiddham-Regular"
+      ],
+      "sha256": "4305947b878aab4056e4e14331100e7173777ece4c09d82f2549b33f9c9caf76",
       "size": 92080,
       "style": "normal",
       "weight": 400
@@ -23,11 +62,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,200c-200d,25cc,11580-115b5,115b8-115dd",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansSiddham-Regular.ttf",
+      "path": "unhinted/ttf/NotoSansSiddham/NotoSansSiddham-Regular.ttf",
       "postscript": [
         "NotoSansSiddham-Regular"
       ],
-      "sha256": "83426ea6368c8eebdaaa2879866d7c85487bfc5658d2b538d375cee72c456ef3",
+      "sha256": "f77274ed4e9ee7465300b10254677009e00feed35af17b9c5a8249c17286c9b0",
       "size": 142332,
       "style": "normal",
       "weight": 400
@@ -37,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -60,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-siddham",
   "upstream": {
-    "allowlist": "notofonts-notosanssiddham",
-    "commit": "d58b1a84331992d0968230e949b269a400c7d375",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/NotoSansSiddham"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.001"
 }

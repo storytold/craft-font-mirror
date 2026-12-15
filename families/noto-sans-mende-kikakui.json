@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,1e800-1e8c4,1e8c7-1e8d6",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.otf",
+      "path": "archive/hinted/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.ttf",
       "postscript": [
         "NotoSansMendeKikakui-Regular"
       ],
-      "sha256": "63608f9e6e03d5968ba94b1cf187988c0db61794fa9fe63f29c802cee9f30bfd",
-      "size": 19800,
+      "sha256": "7098bc1aec79e00d21d457dd975ac59662c3a93b87fbde9c32c53ed3eca41c82",
+      "size": 35360,
       "style": "normal",
       "weight": 400
     },
@@ -23,51 +23,51 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,1e800-1e8c4,1e8c7-1e8d6",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.ttf",
+      "path": "archive/unhinted/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.ttf",
       "postscript": [
         "NotoSansMendeKikakui-Regular"
       ],
-      "sha256": "bd261eea1fec3372fb11cc334cba6fc1ad6630f12f85bcefaf7d0dd3326b5388",
-      "size": 30720,
+      "sha256": "04ee7b18ca85d6d7e5d093e2c9c5494994a7d8ce1bddfeee8712490e4a8f08ed",
+      "size": 35360,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
-        }
-      ],
+      "axes": [],
       "cmap": "0,d,20,a0,25cc,1e800-1e8c4,1e8c7-1e8d6",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansMendeKikakui-Regular-VF.ttf",
+      "path": "hinted/ttf/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.ttf",
       "postscript": [
         "NotoSansMendeKikakui-Regular"
       ],
-      "sha256": "0c740b24a38109611e18dbee79584ae08e5f1c7999278d51c13bf2a19039a5a4",
-      "size": 31720,
+      "sha256": "2ba830e8bc28b35d484c182254722a59523dde6b040e6f018b958042ebfcd5a0",
+      "size": 35384,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,1e800-1e8c4,1e8c7-1e8d6",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.otf",
+      "postscript": [
+        "NotoSansMendeKikakui-Regular"
+      ],
+      "sha256": "5f3cc6775f96495cbe287ec07e717b9ececa1a0be5f17e8d20d95e3a47e7fef9",
+      "size": 19664,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,1e800-1e8c4,1e8c7-1e8d6",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.ttf",
+      "postscript": [
+        "NotoSansMendeKikakui-Regular"
+      ],
+      "sha256": "d345d16b06e17387b342507891e4d118fe72bc20c511381ecd0237ca09056c5f",
+      "size": 35360,
       "style": "normal",
       "weight": 400
     }
@@ -76,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-mende-kikakui",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900"
+  "version": "2.000"
 }

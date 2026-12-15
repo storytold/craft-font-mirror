@@ -1,0 +1,137 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Elbasan",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,b7,305,391-3a1,3a3-3a9,3da,3dc,3de,25cc,10500-10527",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansElbasan-Regular.otf",
+      "postscript": [
+        "NotoSansElbasan-Regular"
+      ],
+      "sha256": "f317d0fae1ae671d74654e7ab54ca9255629fad2fc9a6c9c1c79151e5d858a8f",
+      "size": 8684,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,b7,305,391-3a1,3a3-3a9,3da,3dc,3de,25cc,10500-10527",
+      "fstype": 0,
+      "path": "fonts/ttf/hinted/instance_ttf/NotoSansElbasan-Regular.ttf",
+      "postscript": [
+        "NotoSansElbasan-Regular"
+      ],
+      "sha256": "f9abf659342d83e38487b25c96fb7e544e0a4efa501ebb4c56e0c8c25eae9275",
+      "size": 18984,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,b7,305,391-3a1,3a3-3a9,3da,3dc,3de,25cc,10500-10527",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/hinted/variable_ttf/NotoSansElbasan-VF.ttf",
+      "postscript": [
+        "NotoSansElbasan-Regular"
+      ],
+      "sha256": "b5f5ce94da44a8d3361b13180d2cfa1b8236642ac386fa91f19e519ce3cd76dd",
+      "size": 19524,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,b7,305,391-3a1,3a3-3a9,3da,3dc,3de,25cc,10500-10527",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansElbasan-Regular.ttf",
+      "postscript": [
+        "NotoSansElbasan-Regular"
+      ],
+      "sha256": "02c74ab12b1cea252928ce88ab7841c3dc0450ad38535be51d7f5b07455c8f3f",
+      "size": 11172,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,b7,305,391-3a1,3a3-3a9,3da,3dc,3de,25cc,10500-10527",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansElbasan-VF.ttf",
+      "postscript": [
+        "NotoSansElbasan-Regular"
+      ],
+      "sha256": "a1ae98e302cd261b08e2a5f3d589e75858eae2613d838532ab8de0c49f592e6a",
+      "size": 11672,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Grek",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-elbasan--notofonts-notosanselbasan",
+  "upstream": {
+    "allowlist": "notofonts-notosanselbasan",
+    "commit": "3d10964dc7c66724c7c7fc7aab2eeb3e0d8e28f4",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansElbasan"
+  },
+  "version": "2.000"
+}

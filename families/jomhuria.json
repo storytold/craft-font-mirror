@@ -1,6 +1,6 @@
 {
   "categories": [],
-  "copyright": "Copyright 2015 KB-Studio (www.k-b-studio.com|tarobish@gmail.com). Copyright 2015 Lasse Fister (lasse@graphicore.de). Copyright 2015 Sorkin Type Co (www.sorkintype.com). Copyright 2010-2015 Khaled Hosny (khaledhosny@eglug.org).",
+  "copyright": "Copyright 2015 The Jomhuria Project Authors (lasse@graphicore.de)",
   "designer": "Arabic design by Kourosh Beigpour, Latin design by Eben Sorkin, engineering by Lasse Fister and Khaled Hosney",
   "family": "Jomhuria",
   "files": [
@@ -8,12 +8,25 @@
       "axes": [],
       "cmap": "d,20-7e,a0-ae,b0-b6,b8-12f,131-148,14a-15d,160-17e,180,18f,1c4-1d4,1e6-1e7,1ea-1eb,1f1-1f3,1fa-1ff,218-21b,237,243,259,2bb-2bc,2be-2bf,2c6-2c8,2cc,2d8-2db,2dd,300-30c,30f,312-313,315,324-328,32e,331,600-603,606-61b,61e-6ff,750-77f,8a0,8e4-8fe,1e02-1e03,1e0a-1e0f,1e1e-1e21,1e24-1e25,1e2a-1e2b,1e36-1e3b,1e40-1e49,1e56-1e57,1e5a-1e63,1e6a-1e6f,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1ef2-1ef3,200c-2015,2018-2022,2024,2026,202a-202e,2030,2032-2033,2038-203a,203e,2042,2044,2051,20ac,2117,2122,2153-2154,215b-215e,2212-2213,221a,221e,2264-2265,25cc,fb00-fb04,fbb2-fbc1,fd3e-fd3f,fdfc-fdfd,1ee00-1ee03,1ee05-1ee1f,1ee21-1ee22,1ee24,1ee27,1ee29-1ee32,1ee34-1ee37,1ee39,1ee3b,1ee42,1ee47,1ee49,1ee4b,1ee4d-1ee4f,1ee51-1ee52,1ee54,1ee57,1ee59,1ee5b,1ee5d,1ee5f,1ee61-1ee62,1ee64,1ee67-1ee6a,1ee6c-1ee72,1ee74-1ee77,1ee79-1ee7c,1ee7e,1ee80-1ee89,1ee8b-1ee9b,1eea1-1eea3,1eea5-1eea9,1eeab-1eebb",
       "fstype": 0,
-      "path": "html/lib/generated-pages/fonts/Jomhuria-Regular.ttf",
+      "path": "Fonts/Jomhuria-Regular.ttf",
       "postscript": [
         "Jomhuria-Regular"
       ],
-      "sha256": "058a7d3e19160a80cde0c9fbd135857136440a930b452dacdcd91a5f35e0f318",
-      "size": 171588,
+      "sha256": "2556f9c027a883ba0dc23f4d561f2d7adcb821d4ef19eb1c28639e13cdfa408c",
+      "size": 171164,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-ae,b0-b6,b8-12f,131-148,14a-15d,160-17e,180,18f,1c4-1d4,1e6-1e7,1ea-1eb,1f1-1f3,1fa-1ff,218-21b,237,243,259,2bb-2bc,2be-2bf,2c6-2c8,2cc,2d8-2db,2dd,300-30c,30f,312-313,315,324-328,32e,331,600-603,606-61b,61e-6ff,750-77f,8a0,8e4-8fe,1e02-1e03,1e0a-1e0f,1e1e-1e21,1e24-1e25,1e2a-1e2b,1e36-1e3b,1e40-1e49,1e56-1e57,1e5a-1e63,1e6a-1e6f,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1ef2-1ef3,200c-2015,2018-2022,2024,2026,202a-202e,2030,2032-2033,2038-203a,203e,2042,2044,2051,20ac,2117,2122,2153-2154,215b-215e,2212-2213,221a,221e,2264-2265,25cc,fb00-fb04,fbb2-fbc1,fd3e-fd3f,fdfd,1ee00-1ee03,1ee05-1ee1f,1ee21-1ee22,1ee24,1ee27,1ee29-1ee32,1ee34-1ee37,1ee39,1ee3b,1ee42,1ee47,1ee49,1ee4b,1ee4d-1ee4f,1ee51-1ee52,1ee54,1ee57,1ee59,1ee5b,1ee5d,1ee5f,1ee61-1ee62,1ee64,1ee67-1ee6a,1ee6c-1ee72,1ee74-1ee77,1ee79-1ee7c,1ee7e,1ee80-1ee89,1ee8b-1ee9b,1eea1-1eea3,1eea5-1eea9,1eeab-1eebb",
+      "fstype": 0,
+      "path": "Fonts/webfonts/Jomhuria-Regular.ttf",
+      "postscript": [
+        "Jomhuria-Regular"
+      ],
+      "sha256": "091f80eea20851de55a21ec9d4475ff9391da7b0ee9e8e09771c76a63403a2da",
+      "size": 145372,
       "style": "normal",
       "weight": 400
     }
@@ -22,8 +35,8 @@
     "agree": true,
     "file": {
       "path": "OFL.txt",
-      "sha256": "5bfea92fa43a817e694c77d77cdb4b1ba53b746decdcc2bf732c3e95b1273e4d",
-      "size": 4371
+      "sha256": "ab593e5e49c0960d7586cb7c0827219d1ef18948d0e992388936dbbd381ed722",
+      "size": 4461
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
@@ -35,8 +48,8 @@
     {
       "kind": "authors",
       "path": "CONTRIBUTORS.txt",
-      "sha256": "a48e41a2f58eaa1c393959a5d7037afbc5d4be67985e6d9d5e2fc713fece4c9b",
-      "size": 577
+      "sha256": "42520fda4cdde46b73e9605602114f30959a5637a6088ac777bbdb310996e549",
+      "size": 615
     }
   ],
   "primary_script": "Latn",
@@ -52,11 +65,11 @@
   "schema": 1,
   "slug": "jomhuria",
   "upstream": {
-    "allowlist": "tarobish-mirza",
-    "commit": "afd84826f2dcec7ca6c9ab465f365bc1d151999c",
+    "allowlist": "tarobish-jomhuria",
+    "commit": "d4b8f42eaf712178802609bfbe48127bd45be9c8",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/Tarobish/Mirza"
+    "url": "https://github.com/Tarobish/Jomhuria"
   },
   "version": "1.0000"
 }

@@ -1,0 +1,2921 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Roboto",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "61-63",
+      "fstype": 0,
+      "path": "skera/test-data/expected/basics/Roboto-Regular.abc.default.61,62,63.ttf",
+      "postscript": [],
+      "sha256": "e27351506e4a03f572d17cf4024a68f84a274c8e57f7243cd5e1fc92b2bcce95",
+      "size": 2396,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61",
+      "fstype": 0,
+      "path": "skera/test-data/expected/basics/Roboto-Regular.abc.default.61.ttf",
+      "postscript": [],
+      "sha256": "4c44e11ff973f8b0dbbd07fd3dd7b1ea02abd933ae7d5f60268c7ca3aa4ffe55",
+      "size": 1988,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-63",
+      "fstype": 0,
+      "path": "skera/test-data/expected/basics/Roboto-Regular.abc.drop-hints-retain-gids.61,62,63.ttf",
+      "postscript": [],
+      "sha256": "e63b72eb94dfb39b74f54d5bfa4db39888840395581c74cf9599b04cc38706c2",
+      "size": 1136,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61",
+      "fstype": 0,
+      "path": "skera/test-data/expected/basics/Roboto-Regular.abc.drop-hints-retain-gids.61.ttf",
+      "postscript": [],
+      "sha256": "d6cd23bef24935558cfc8df1dc1f38ce41ade858537c1987f279cfc084b3ca00",
+      "size": 924,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "3c,3e,61-63",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/bidi/Roboto-Regular.default.61,62,63,3C.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "857b5323fa583cc1e368e0d6180f0014847ca0b788d298497cf19fd460c748ef",
+      "size": 2768,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "3c,61-63",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/bidi/Roboto-Regular.no_bidi_closure.61,62,63,3C.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "4d6d09d751a0ab47c0c942e65ecef9dea2f8ee4c0cf4b70061cdebf077feaae2",
+      "size": 2688,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "3e,61-63",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/bidi/Roboto-Regular.no_bidi_closure.61,62,63,3E.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "41259b45045434ab185f4c4113e193546c95f679cacbc504f365a6131a0ef976",
+      "size": 2688,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 75,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "1fc",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        }
+      ],
+      "path": "skera/test-data/expected/feature_params_alternate/FeatureParams-variations.feature-params-variations.all.ttf",
+      "postscript": [
+        "Roboto-Regular",
+        "RobotoRoman-Thin",
+        "RobotoRoman-ExtraLight",
+        "RobotoRoman-Light",
+        "RobotoRoman-Regular",
+        "RobotoRoman-Medium",
+        "RobotoRoman-SemiBold",
+        "RobotoRoman-Bold",
+        "RobotoRoman-ExtraBold",
+        "RobotoRoman-Black",
+        "RobotoRoman-CondensedThin",
+        "RobotoRoman-CondensedExtraLight",
+        "RobotoRoman-CondensedLight",
+        "RobotoRoman-CondensedRegular",
+        "RobotoRoman-CondensedMedium",
+        "RobotoRoman-CondensedSemiBold",
+        "RobotoRoman-CondensedBold",
+        "RobotoRoman-CondensedExtraBold",
+        "RobotoRoman-CondensedBlack"
+      ],
+      "sha256": "1787d7b7e1e810638ac4d0f0f32b3a29783c58f2d19ba762639c9107e421a1ba",
+      "size": 9716,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,41,62-63,1fc",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.default.1FC,21,41,20,62,63.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "97745bb5ac80cad38f7bc115a693d869d7e8abf189874e8592c2bce92e2d4ea8",
+      "size": 2984,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-6b",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.default.61,62,63,64,65,66,67,68,69,6A,6B.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "1f4f89f15f572052280a30c12b8492d1ccdd3d333b8bb4b530ee154b5dc1a98a",
+      "size": 4780,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-63",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.default.61,62,63.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "60991abb7dafb59b288d342cb9f350756c8689be9fdcf67282863b5f58164afc",
+      "size": 2616,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "d7-da,de",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.default.D7,D8,D9,DA,DE.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "835c5a0657edf04028857d84d8d392b81806bc6bec1bbeae2ee6e9dcc67c0936",
+      "size": 2944,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,41,62-63,1fc",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.drop-hints.1FC,21,41,20,62,63.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "e50c2b0d30a06a52e6f8ff50598a62711e5f9c79dccbb1a139487467e7743567",
+      "size": 1536,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-6b",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.drop-hints.61,62,63,64,65,66,67,68,69,6A,6B.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "5273ccb170b00193cd0e000405a3c80f9f84f334ce65dee2f1fd4f0a4d7d13a2",
+      "size": 2432,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-63",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.drop-hints.61,62,63.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "2721b3631f0263ad84dd35e43b1ccfc367899ecddc99576e7c4970ba050afbe0",
+      "size": 1356,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "d7-da,de",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.drop-hints.D7,D8,D9,DA,DE.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "ee86db68d881693d7ee5e6b63ff4a079d416adb9abce0e3b3cfbc8b6c8b0378c",
+      "size": 1568,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,41,62-63,1fc",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.filter-scripts-features.1FC,21,41,20,62,63.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "df095695c39bc9d5cbc1f9bb3d57e95582c511c2120e40592456e07f5a8fcc46",
+      "size": 2836,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,41,62-63,1fc",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.filter-scripts-features.2.1FC,21,41,20,62,63.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "636d0b7d2e598cc36064afd0a245bdb3905581df26473559226f52043f82e758",
+      "size": 2836,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-6b",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.filter-scripts-features.2.61,62,63,64,65,66,67,68,69,6A,6B.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "e3700a22d96ef1ec2fce65391be444761c6ee2411311cf4b181fffccabe4bca5",
+      "size": 4540,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-63",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.filter-scripts-features.2.61,62,63.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "01db331448bf9c2b82628f28607fb060a1ac37461054fa6d6df5e58729edb3c8",
+      "size": 2468,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "d7-da,de",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.filter-scripts-features.2.D7,D8,D9,DA,DE.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "60e70689100e2efabebb4c8de3162e3ca750d8f597ef97afed8bbe8c41cb94ef",
+      "size": 2812,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-6b",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.filter-scripts-features.61,62,63,64,65,66,67,68,69,6A,6B.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "53f227e63135a9be97d2a76278aea9ae66ee2a809663855408a64dc589fac601",
+      "size": 3916,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-63",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.filter-scripts-features.61,62,63.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "360bb2f3e5573b1bf31bf35883449fe954bf081bba7023f05856c4fd75ffafdc",
+      "size": 2468,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "d7-da,de",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.filter-scripts-features.D7,D8,D9,DA,DE.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "b29faee64aad86d60539b1aa2bdab7ee6a69c0837b1290d42e95ccaefe1a12d0",
+      "size": 2812,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,41,62-63,1fc",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.filter-scripts.1FC,21,41,20,62,63.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "775c21dbdeb820938940dd9e60861b46070f62267d8bfa0901bd4f97f619029c",
+      "size": 2952,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-6b",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.filter-scripts.61,62,63,64,65,66,67,68,69,6A,6B.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "08af2e4f9da10c243b07042baff4ee88222f982fcf3e66e3e7d3d2e7b4dc8962",
+      "size": 4124,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-63",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.filter-scripts.61,62,63.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "2e30659043953f05462c0a92a02fe270c4df176472d6ec123f00df32ca0070bc",
+      "size": 2584,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "d7-da,de",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.filter-scripts.D7,D8,D9,DA,DE.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "05387cc93ae979629628b40d3103982160a71537bc637b79c539446c9fabb3ab",
+      "size": 2912,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,41,62-63,1fc",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.no-scripts.1FC,21,41,20,62,63.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "4bb122d76e947c1c641636df367fe844f93c9f09ba558b3e2d7062b49541373e",
+      "size": 2816,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-6b",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.no-scripts.61,62,63,64,65,66,67,68,69,6A,6B.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "e9ce50f917b7517e858ba81ee09c99557183a75d9492d13b92a584fd079f4baa",
+      "size": 3896,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-63",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.no-scripts.61,62,63.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "583bc2f6b96c25b9e7e9cceb2a3fe96ff3f30fc49f7f9139b3584e8e6364fe29",
+      "size": 2448,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "d7-da,de",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/full-font/Roboto-Regular.no-scripts.D7,D8,D9,DA,DE.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "79ea0f5dc1e91f5ef7201fb82583b70da2e9c94ed34e6b67b2a183434980f4af",
+      "size": 2792,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 75,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "0,2,d,20-7e,a0-17f,18f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,259,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2010-2011,2013-2015,2017-201e,2020-2022,2025-2027,2030,2032-2033,2039-203a,203c,2044,2074,207f,20a3-20a4,20a6-20ac,20b1,20b9-20ba,20bc-20bd,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,ee01-ee02,f6c3,fb01-fb04,feff,fffc-fffd",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        }
+      ],
+      "path": "skera/test-data/expected/full_instance/Roboto-Variable.default.all.ttf",
+      "postscript": [
+        "Roboto-Regular",
+        "RobotoRoman-Thin",
+        "RobotoRoman-ExtraLight",
+        "RobotoRoman-Light",
+        "RobotoRoman-Regular",
+        "RobotoRoman-Medium",
+        "RobotoRoman-SemiBold",
+        "RobotoRoman-Bold",
+        "RobotoRoman-ExtraBold",
+        "RobotoRoman-Black",
+        "RobotoRoman-CondensedThin",
+        "RobotoRoman-CondensedExtraLight",
+        "RobotoRoman-CondensedLight",
+        "RobotoRoman-CondensedRegular",
+        "RobotoRoman-CondensedMedium",
+        "RobotoRoman-CondensedSemiBold",
+        "RobotoRoman-CondensedBold",
+        "RobotoRoman-CondensedExtraBold",
+        "RobotoRoman-CondensedBlack"
+      ],
+      "sha256": "20a7f0e24a307fb32c55ef7baf5a40bd3de81b39aa0f6f8b35bdbfb347b6b3aa",
+      "size": 363308,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 75,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "41-43",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        }
+      ],
+      "path": "skera/test-data/expected/glyf_partial_instancing/Roboto-Variable.ABC.default.all.ttf",
+      "postscript": [
+        "Roboto-Regular",
+        "RobotoRoman-Thin",
+        "RobotoRoman-ExtraLight",
+        "RobotoRoman-Light",
+        "RobotoRoman-Regular",
+        "RobotoRoman-Medium",
+        "RobotoRoman-SemiBold",
+        "RobotoRoman-Bold",
+        "RobotoRoman-ExtraBold",
+        "RobotoRoman-Black",
+        "RobotoRoman-CondensedThin",
+        "RobotoRoman-CondensedExtraLight",
+        "RobotoRoman-CondensedLight",
+        "RobotoRoman-CondensedRegular",
+        "RobotoRoman-CondensedMedium",
+        "RobotoRoman-CondensedSemiBold",
+        "RobotoRoman-CondensedBold",
+        "RobotoRoman-CondensedExtraBold",
+        "RobotoRoman-CondensedBlack"
+      ],
+      "sha256": "9f1e4f0ed03c47e19918e97f1205d058f4027a6e070cb0cafcadbd7e638d0704",
+      "size": 10760,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 75,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "1fc",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        }
+      ],
+      "path": "skera/test-data/expected/glyf_partial_instancing/Roboto-Variable.composite.default.all.ttf",
+      "postscript": [
+        "Roboto-Regular",
+        "RobotoRoman-Thin",
+        "RobotoRoman-ExtraLight",
+        "RobotoRoman-Light",
+        "RobotoRoman-Regular",
+        "RobotoRoman-Medium",
+        "RobotoRoman-SemiBold",
+        "RobotoRoman-Bold",
+        "RobotoRoman-ExtraBold",
+        "RobotoRoman-Black",
+        "RobotoRoman-CondensedThin",
+        "RobotoRoman-CondensedExtraLight",
+        "RobotoRoman-CondensedLight",
+        "RobotoRoman-CondensedRegular",
+        "RobotoRoman-CondensedMedium",
+        "RobotoRoman-CondensedSemiBold",
+        "RobotoRoman-CondensedBold",
+        "RobotoRoman-CondensedExtraBold",
+        "RobotoRoman-CondensedBlack"
+      ],
+      "sha256": "0382025fb4963685c57e05766246298b0e5a6eca96912cb684565388012c929e",
+      "size": 9552,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41,43,61,66,69",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/glyph_map/Roboto-Regular.glyph_map_roboto.41,43,61,66,69.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "1062b9195f66c2b66f37cd578eeb882b48745e749c2cb72cc25797b1cb21d3a4",
+      "size": 3980,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 75,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "61-63",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        }
+      ],
+      "path": "skera/test-data/expected/iftb_requirements/Roboto-Variable.default.61,62,63.ttf",
+      "postscript": [
+        "Roboto-Regular",
+        "RobotoRoman-Thin",
+        "RobotoRoman-ExtraLight",
+        "RobotoRoman-Light",
+        "RobotoRoman-Regular",
+        "RobotoRoman-Medium",
+        "RobotoRoman-SemiBold",
+        "RobotoRoman-Bold",
+        "RobotoRoman-ExtraBold",
+        "RobotoRoman-Black",
+        "RobotoRoman-CondensedThin",
+        "RobotoRoman-CondensedExtraLight",
+        "RobotoRoman-CondensedLight",
+        "RobotoRoman-CondensedRegular",
+        "RobotoRoman-CondensedMedium",
+        "RobotoRoman-CondensedSemiBold",
+        "RobotoRoman-CondensedBold",
+        "RobotoRoman-CondensedExtraBold",
+        "RobotoRoman-CondensedBlack"
+      ],
+      "sha256": "0968e7835e917c46d9cf80a94420157573c7f88bd4413e5afc226395e42ac78a",
+      "size": 11380,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 75,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "61-63",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        }
+      ],
+      "path": "skera/test-data/expected/iftb_requirements/Roboto-Variable.iftb_requirements.61,62,63.ttf",
+      "postscript": [
+        "Roboto-Regular",
+        "RobotoRoman-Thin",
+        "RobotoRoman-ExtraLight",
+        "RobotoRoman-Light",
+        "RobotoRoman-Regular",
+        "RobotoRoman-Medium",
+        "RobotoRoman-SemiBold",
+        "RobotoRoman-Bold",
+        "RobotoRoman-ExtraBold",
+        "RobotoRoman-Black",
+        "RobotoRoman-CondensedThin",
+        "RobotoRoman-CondensedExtraLight",
+        "RobotoRoman-CondensedLight",
+        "RobotoRoman-CondensedRegular",
+        "RobotoRoman-CondensedMedium",
+        "RobotoRoman-CondensedSemiBold",
+        "RobotoRoman-CondensedBold",
+        "RobotoRoman-CondensedExtraBold",
+        "RobotoRoman-CondensedBlack"
+      ],
+      "sha256": "23ac35e30955952d2e1e81d0d7d70d332232547f647852cde044f84241edf938",
+      "size": 11392,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 75,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "41-43",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        }
+      ],
+      "path": "skera/test-data/expected/layout.feature_dedup/LayoutFeatureDedup.layout-feature-dedup.all.ttf",
+      "postscript": [
+        "Roboto-Regular",
+        "RobotoRoman-Thin",
+        "RobotoRoman-ExtraLight",
+        "RobotoRoman-Light",
+        "RobotoRoman-Regular",
+        "RobotoRoman-Medium",
+        "RobotoRoman-SemiBold",
+        "RobotoRoman-Bold",
+        "RobotoRoman-ExtraBold",
+        "RobotoRoman-Black",
+        "RobotoRoman-CondensedThin",
+        "RobotoRoman-CondensedExtraLight",
+        "RobotoRoman-CondensedLight",
+        "RobotoRoman-CondensedRegular",
+        "RobotoRoman-CondensedMedium",
+        "RobotoRoman-CondensedSemiBold",
+        "RobotoRoman-CondensedBold",
+        "RobotoRoman-CondensedExtraBold",
+        "RobotoRoman-CondensedBlack"
+      ],
+      "sha256": "df11b496f67b3ddba23545db30868e37f42e23efe19f91621033a7f0a8cd6fa0",
+      "size": 10248,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "303,1e00",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gdef/Roboto-Regular.default.1E00,303.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "209289a02c70c37a8b988593d28a2338732af48b2a3e37c2a87c792448d28f38",
+      "size": 2464,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "303",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gdef/Roboto-Regular.default.303.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "bec16a3f4c9bbbddcea636a23dc0896b34d3af514371881e49f42d39474d2950",
+      "size": 2064,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,309,30f",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gdef/Roboto-Regular.default.309,20,30F.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "22662087a2e8ba440a9bd25d0f1269552c4f6c498451b2a014ee5cc355655a7f",
+      "size": 2140,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "323",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gdef/Roboto-Regular.default.323.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "1a52ba09fdb9a9714053599ec9eeb2b3da55b77870bc9b4de930ad7d23d28754",
+      "size": 1960,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-43",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gdef/Roboto-Regular.default.41,42,43.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "43a70530b89c4804c71e4c0003a3eaa5386045e8a3eaba3768924e195ee35e34",
+      "size": 2516,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "303,1e00",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gdef/Roboto-Regular.drop-hints.1E00,303.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "ed952d57f81ea0ebc74c116fb64d663c09cc7cf145cc0efa268f17af384d23af",
+      "size": 1320,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "303",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gdef/Roboto-Regular.drop-hints.303.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "bab38e806c9002b8a8580502abdedc016700fadd2c57c70a740799d47e329aa4",
+      "size": 1060,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,309,30f",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gdef/Roboto-Regular.drop-hints.309,20,30F.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "4805a21016e956368b36e374a2bf1ac564684f8951a5b855712f1ec19fe8f047",
+      "size": 1100,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "323",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gdef/Roboto-Regular.drop-hints.323.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "c674a2b724b0ada6ad61b66a037af3cb67b11b126cce753913489425c6e6c5fd",
+      "size": 1008,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-43",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.gdef/Roboto-Regular.drop-hints.41,42,43.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "9dc7c116c3ba0e9b78b67b4343b7006d14bb56f4b9038cbf38412f3a936f1cb9",
+      "size": 1332,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-43",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout/Roboto-Regular.smallcaps.default.41,42,43.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "8bec7c83be1c515ede968b8ac2cb7da204ac04b3ffe32cd988798fdbe0706ee1",
+      "size": 2408,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41,43",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout/Roboto-Regular.smallcaps.default.41,43.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "167ad668e50f5c886fd7ceb6ae7fa45fd28a0d185d7924dfbdc48b61d1120e32",
+      "size": 2216,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout/Roboto-Regular.smallcaps.default.41.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "53e2c81d4df4f5359a5e11b6222301595df874d50f4e5c6de2d3abd18dd1ef6d",
+      "size": 2024,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "43",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout/Roboto-Regular.smallcaps.default.43.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "be4ca59e62384c4ae482f1add508f7b2eb9b474d4782d9f287b2ae42c50a074f",
+      "size": 2056,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ca-cb",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout/Roboto-Regular.smallcaps.default.CA,CB.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "da7cbccf5b90a5cafe2730cfc6e0328e6081ff95282e0f2c842c5d7206e1d24f",
+      "size": 2332,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-43",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout/Roboto-Regular.smallcaps.retain-gids.41,42,43.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "df1154d151b8a1214a0e5489c5405e28acf0d20d48489a8433ffaa8a23e3a204",
+      "size": 2660,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41,43",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout/Roboto-Regular.smallcaps.retain-gids.41,43.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "6b34b9265c1caa81ad67ac985db3a757f396be78ff70cfe6b15b1d3236a6a258",
+      "size": 2476,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout/Roboto-Regular.smallcaps.retain-gids.41.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "863043a3371c28ad89533e022ed1a902bbe3613e9eb3600f794a84a61d081586",
+      "size": 2276,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "43",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout/Roboto-Regular.smallcaps.retain-gids.43.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "bad93d83055310ee215d9f88743594b12db2af86321d3b4b0c745f97233bf693",
+      "size": 2324,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ca-cb",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout/Roboto-Regular.smallcaps.retain-gids.CA,CB.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "f91594898497f411ded326667ff60b4f4c5bc999b237dc7b58d84f23b4d54d72",
+      "size": 6420,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "66,69,fb03",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/no_layout_closure/Roboto-Regular.no-layout-closure-gids.no-unicodes.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "c57b8154807d7274b41a54e1365ce4cc9a180cce66b2d99c01ddd91864690000",
+      "size": 2592,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "66,73-74",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/no_layout_closure/Roboto-Regular.no-layout-closure-gids2.no-unicodes.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "40fafba9cf0fd5a1ec48c49c830ba6cb0cb867f38f2f2796a5f8c488a89c1590",
+      "size": 2780,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,2,d,61-63",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/preprocess/Roboto-Regular.gids.61,62,63,30D9.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "78139b9b8f4f5c031707bab11635b6a32fcdbeac49e37c7b05ff84d0fb41a89b",
+      "size": 2664,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61,63",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/retain-num-glyphs/Roboto-Regular.retain-num-glyphs.61,63,5009.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "54a4e22a99b7d06e5dab660d35d34efa43e2d681a4d765ef7b92cc0917dbe317",
+      "size": 9012,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,2,d,20-7e,a0-17f,18f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,259,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2010-2011,2013-2015,2017-201e,2020-2022,2025-2027,2030,2032-2033,2039-203a,203c,2044,2074,207f,20a3-20a4,20a6-20ac,20b1,20b9-20ba,20bc-20bd,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,ee01-ee02,f6c3,fb01-fb04,feff,fffc-fffd",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/retain-num-glyphs/Roboto-Regular.retain-num-glyphs.all.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "f0b30be5197fa63dba70587cc60a922f7974f1f6279c081c61c9c3abae1dd55e",
+      "size": 131172,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 75,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "1fc",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        }
+      ],
+      "path": "skera/test-data/fonts/FeatureParams-variations.ttf",
+      "postscript": [
+        "Roboto-Regular",
+        "RobotoRoman-Thin",
+        "RobotoRoman-ExtraLight",
+        "RobotoRoman-Light",
+        "RobotoRoman-Regular",
+        "RobotoRoman-Medium",
+        "RobotoRoman-SemiBold",
+        "RobotoRoman-Bold",
+        "RobotoRoman-ExtraBold",
+        "RobotoRoman-Black",
+        "RobotoRoman-CondensedThin",
+        "RobotoRoman-CondensedExtraLight",
+        "RobotoRoman-CondensedLight",
+        "RobotoRoman-CondensedRegular",
+        "RobotoRoman-CondensedMedium",
+        "RobotoRoman-CondensedSemiBold",
+        "RobotoRoman-CondensedBold",
+        "RobotoRoman-CondensedExtraBold",
+        "RobotoRoman-CondensedBlack"
+      ],
+      "sha256": "ead6f913ae7bb8e2509bb86f6d2dfb28cb70b9137e6ea65a334ed873478994f7",
+      "size": 10520,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 75,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "41-43",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        }
+      ],
+      "path": "skera/test-data/fonts/LayoutFeatureDedup.ttf",
+      "postscript": [
+        "Roboto-Regular",
+        "RobotoRoman-Thin",
+        "RobotoRoman-ExtraLight",
+        "RobotoRoman-Light",
+        "RobotoRoman-Regular",
+        "RobotoRoman-Medium",
+        "RobotoRoman-SemiBold",
+        "RobotoRoman-Bold",
+        "RobotoRoman-ExtraBold",
+        "RobotoRoman-Black",
+        "RobotoRoman-CondensedThin",
+        "RobotoRoman-CondensedExtraLight",
+        "RobotoRoman-CondensedLight",
+        "RobotoRoman-CondensedRegular",
+        "RobotoRoman-CondensedMedium",
+        "RobotoRoman-CondensedSemiBold",
+        "RobotoRoman-CondensedBold",
+        "RobotoRoman-CondensedExtraBold",
+        "RobotoRoman-CondensedBlack"
+      ],
+      "sha256": "bf2a36da26bb9440d288c6ba03ecc28c898218d18d57f343919191a675399b08",
+      "size": 10612,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "61-63",
+      "fstype": 0,
+      "path": "skera/test-data/fonts/Roboto-Regular.abc.ttf",
+      "postscript": [],
+      "sha256": "cc84c0d2324d207acbf6e0bd3902d41fe1b887a3dd711ebfe9de5520ed0d6782",
+      "size": 2460,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,2,d,20-7e,a0-17f,18f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,259,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2010-2011,2013-2015,2017-201e,2020-2022,2025-2027,2030,2032-2033,2039-203a,203c,2044,2074,207f,20a3-20a4,20a6-20ac,20b1,20b9-20ba,20bc-20bd,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,ee01-ee02,f6c3,fb01-fb04,feff,fffc-fffd",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/fonts/Roboto-Regular.smallcaps.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "c0625959987991e1193168afc0bbe53014ecb6b0edae1b5ccb0e8889a82b9f0e",
+      "size": 131632,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,2,d,20-7e,a0-17f,18f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,259,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2010-2011,2013-2015,2017-201e,2020-2022,2025-2027,2030,2032-2033,2039-203a,203c,2044,2074,207f,20a3-20a4,20a6-20ac,20b1,20b9-20ba,20bc-20bd,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,ee01-ee02,f6c3,fb01-fb04,feff,fffc-fffd",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "skera/test-data/fonts/Roboto-Regular.ttf",
+      "postscript": [
+        "Roboto-Regular"
+      ],
+      "sha256": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95",
+      "size": 171676,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 75,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "41-43",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        }
+      ],
+      "path": "skera/test-data/fonts/Roboto-Variable.ABC.ttf",
+      "postscript": [
+        "Roboto-Regular",
+        "RobotoRoman-Thin",
+        "RobotoRoman-ExtraLight",
+        "RobotoRoman-Light",
+        "RobotoRoman-Regular",
+        "RobotoRoman-Medium",
+        "RobotoRoman-SemiBold",
+        "RobotoRoman-Bold",
+        "RobotoRoman-ExtraBold",
+        "RobotoRoman-Black",
+        "RobotoRoman-CondensedThin",
+        "RobotoRoman-CondensedExtraLight",
+        "RobotoRoman-CondensedLight",
+        "RobotoRoman-CondensedRegular",
+        "RobotoRoman-CondensedMedium",
+        "RobotoRoman-CondensedSemiBold",
+        "RobotoRoman-CondensedBold",
+        "RobotoRoman-CondensedExtraBold",
+        "RobotoRoman-CondensedBlack"
+      ],
+      "sha256": "1e0c12fd08ae980ef2d2bd5687dcd6b1aa733d407a1fe4fa2e5bfeaef6e492fb",
+      "size": 13448,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 75,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "1fc",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        }
+      ],
+      "path": "skera/test-data/fonts/Roboto-Variable.composite.ttf",
+      "postscript": [
+        "Roboto-Regular",
+        "RobotoRoman-Thin",
+        "RobotoRoman-ExtraLight",
+        "RobotoRoman-Light",
+        "RobotoRoman-Regular",
+        "RobotoRoman-Medium",
+        "RobotoRoman-SemiBold",
+        "RobotoRoman-Bold",
+        "RobotoRoman-ExtraBold",
+        "RobotoRoman-Black",
+        "RobotoRoman-CondensedThin",
+        "RobotoRoman-CondensedExtraLight",
+        "RobotoRoman-CondensedLight",
+        "RobotoRoman-CondensedRegular",
+        "RobotoRoman-CondensedMedium",
+        "RobotoRoman-CondensedSemiBold",
+        "RobotoRoman-CondensedBold",
+        "RobotoRoman-CondensedExtraBold",
+        "RobotoRoman-CondensedBlack"
+      ],
+      "sha256": "cc79805d15fbbf044ce49889f3479a1731f7eb871d7ca5a464c4cc58e6f08ddf",
+      "size": 9576,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 75,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "0,2,d,20-7e,a0-17f,18f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,259,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2010-2011,2013-2015,2017-201e,2020-2022,2025-2027,2030,2032-2033,2039-203a,203c,2044,2074,207f,20a3-20a4,20a6-20ac,20b1,20b9-20ba,20bc-20bd,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,ee01-ee02,f6c3,fb01-fb04,feff,fffc-fffd",
+      "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 100
+          },
+          "name": "Condensed Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 200
+          },
+          "name": "Condensed ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 400
+          },
+          "name": "Condensed Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 500
+          },
+          "name": "Condensed Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 600
+          },
+          "name": "Condensed SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 800
+          },
+          "name": "Condensed ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 75,
+            "wght": 900
+          },
+          "name": "Condensed Black"
+        }
+      ],
+      "path": "skera/test-data/fonts/Roboto-Variable.ttf",
+      "postscript": [
+        "Roboto-Regular",
+        "RobotoRoman-Thin",
+        "RobotoRoman-ExtraLight",
+        "RobotoRoman-Light",
+        "RobotoRoman-Regular",
+        "RobotoRoman-Medium",
+        "RobotoRoman-SemiBold",
+        "RobotoRoman-Bold",
+        "RobotoRoman-ExtraBold",
+        "RobotoRoman-Black",
+        "RobotoRoman-CondensedThin",
+        "RobotoRoman-CondensedExtraLight",
+        "RobotoRoman-CondensedLight",
+        "RobotoRoman-CondensedRegular",
+        "RobotoRoman-CondensedMedium",
+        "RobotoRoman-CondensedSemiBold",
+        "RobotoRoman-CondensedBold",
+        "RobotoRoman-CondensedExtraBold",
+        "RobotoRoman-CondensedBlack"
+      ],
+      "sha256": "9c514b40e644ce46192c5ac340b676669ef5a9837201d4aaa24b23592c73b921",
+      "size": 477420,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "roboto--googlefonts-fontations",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": ""
+}

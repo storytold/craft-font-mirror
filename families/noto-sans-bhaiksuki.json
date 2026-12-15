@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,200b,25cc,11c00-11c08,11c0a-11c36,11c38-11c45,11c50-11c6c",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansBhaiksuki/NotoSansBhaiksuki-Regular.otf",
+      "path": "archive/hinted/NotoSansBhaiksuki/NotoSansBhaiksuki-Regular.ttf",
       "postscript": [
         "NotoSansBhaiksuki-Regular"
       ],
-      "sha256": "3662195ecb82f2c4f8b1de77c7f85462d389798a02a589f1896b3788e9d396de",
-      "size": 100344,
+      "sha256": "6fd79846a0e56b6f1d62adbf8fd0c63fbd4a135c9aa52092b5b988ee181f7393",
+      "size": 220044,
       "style": "normal",
       "weight": 400
     },
@@ -23,51 +23,51 @@
       "axes": [],
       "cmap": "0,d,20,a0,200b,25cc,11c00-11c08,11c0a-11c36,11c38-11c45,11c50-11c6c",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansBhaiksuki/NotoSansBhaiksuki-Regular.ttf",
+      "path": "archive/unhinted/NotoSansBhaiksuki/NotoSansBhaiksuki-Regular.ttf",
       "postscript": [
         "NotoSansBhaiksuki-Regular"
       ],
-      "sha256": "7be1db8122501156029ea8cf390aeecfbb0a0ccbec7f4ec1f86b31a8c7b2865c",
-      "size": 190324,
+      "sha256": "ab4dd380c621508d510b80309fd2ecde63818fc4dee9140e36e70d118db18beb",
+      "size": 220044,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
-        }
-      ],
+      "axes": [],
       "cmap": "0,d,20,a0,200b,25cc,11c00-11c08,11c0a-11c36,11c38-11c45,11c50-11c6c",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansBhaiksuki-Regular-VF.ttf",
+      "path": "hinted/ttf/NotoSansBhaiksuki/NotoSansBhaiksuki-Regular.ttf",
       "postscript": [
         "NotoSansBhaiksuki-Regular"
       ],
-      "sha256": "79758c183ea1b7c14e68b68b22ef7d7d92ba428db97c3247e55a304b79003214",
-      "size": 197704,
+      "sha256": "ff2f7293bd43c4d0f2cc4456a7bdfd9e331c085e8b69d148baf25601f4862949",
+      "size": 247792,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b,25cc,11c00-11c08,11c0a-11c36,11c38-11c45,11c50-11c6c",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansBhaiksuki/NotoSansBhaiksuki-Regular.otf",
+      "postscript": [
+        "NotoSansBhaiksuki-Regular"
+      ],
+      "sha256": "94a5036e23aa732a91b8c0374be2eae4472f40d14b871b6f00dd49f9f6d8c064",
+      "size": 126880,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b,25cc,11c00-11c08,11c0a-11c36,11c38-11c45,11c50-11c6c",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansBhaiksuki/NotoSansBhaiksuki-Regular.ttf",
+      "postscript": [
+        "NotoSansBhaiksuki-Regular"
+      ],
+      "sha256": "e4e505af73d99f9f27b8b226f0127b3c7c41cc2e840b14dd0d594691c1f16922",
+      "size": 247768,
       "style": "normal",
       "weight": 400
     }
@@ -76,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-bhaiksuki",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900"
+  "version": "2.000"
 }

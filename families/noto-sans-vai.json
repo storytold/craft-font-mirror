@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,a500-a62b",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansVai-Regular.otf",
+      "path": "archive/hinted/NotoSansVai/NotoSansVai-Regular.ttf",
       "postscript": [
         "NotoSansVai-Regular"
       ],
-      "sha256": "0f9ba50dcc716e460be194ba73f62f164271c1ffb7136e9416ac6c68a0bee007",
-      "size": 26488,
+      "sha256": "42118bd34e644add6826ad1fb27c60e4d253918bdd5e47c567a93fa0de6e93e3",
+      "size": 91568,
       "style": "normal",
       "weight": 400
     },
@@ -23,31 +23,65 @@
       "axes": [],
       "cmap": "0,d,20,a0,a500-a62b",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansVai-Regular.ttf",
+      "path": "archive/unhinted/NotoSansVai/NotoSansVai-Regular.ttf",
       "postscript": [
         "NotoSansVai-Regular"
       ],
-      "sha256": "94d3f53735ecc315f3a07583b140c1b4ad6493f6cba735326da7c25b1c85265f",
-      "size": 55388,
+      "sha256": "7f5f5cbfc5052d82eeafc6d52610bcce767744fbb1e361929f68b4eb71033cd1",
+      "size": 55272,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
+      "cmap": "0,d,20,a0,a500-a62b",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansVai/NotoSansVai-Regular.ttf",
+      "postscript": [
+        "NotoSansVai-Regular"
+      ],
+      "sha256": "66ff3c6ac4050a9565dcc0c79e38422e64442c4d560b9b24d3e5529d4c182f7f",
+      "size": 91592,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,a500-a62b",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansVai/NotoSansVai-Regular.otf",
+      "postscript": [
+        "NotoSansVai-Regular"
+      ],
+      "sha256": "150c028a020d2f34f8c67269086657b0947f213cb9314fda924109da809903b8",
+      "size": 24088,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
       "cmap": "0,d,20,a0,a500-a62b",
       "fstype": 0,
       "instances": [
         {
-          "coordinates": {},
+          "coordinates": {
+            "wght": 400
+          },
           "name": "Regular"
         }
       ],
-      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansVaiGX.ttf",
+      "path": "unhinted/slim-variable-ttf/NotoSansVai-VF.ttf",
       "postscript": [
         "NotoSansVai-Regular"
       ],
-      "sha256": "c6488ed2e7aa0c04541ddc1cc6622d378361dbec4667487676b38b7914319181",
-      "size": 56724,
+      "sha256": "5279eb324aa8fd6c9577cbbca413fd82aa8ac23c558dc731d8226d6c5b19d27e",
+      "size": 55468,
       "style": "normal",
       "weight": 400
     },
@@ -55,25 +89,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,a500-a62b",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansVai/NotoSansVai-Regular.otf",
+      "path": "unhinted/ttf/NotoSansVai/NotoSansVai-Regular.ttf",
       "postscript": [
         "NotoSansVai-Regular"
       ],
-      "sha256": "9ee307a970128b0fcd0c398726b256b564badedab4414fc63f4a574b082b478e",
-      "size": 24884,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,a500-a62b",
-      "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansVai/NotoSansVai-Regular.ttf",
-      "postscript": [
-        "NotoSansVai-Regular"
-      ],
-      "sha256": "c50576568acd62c87a0a54394dfff92895f41311c3a05555187cc0dd9b57aca6",
-      "size": 57692,
+      "sha256": "1a46a11370442244e0995aef4635501ed0bc8ee382d6d6465f31147369f984a2",
+      "size": 55272,
       "style": "normal",
       "weight": 400
     },
@@ -83,16 +104,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,a500-a62b",
@@ -100,19 +111,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansVai-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansVai-VF.ttf",
       "postscript": [
         "NotoSansVai-Regular"
       ],
-      "sha256": "077ee9460da2683773779977dd2ea71a3569ed6e400280063c1d7dc25102f875",
-      "size": 58808,
+      "sha256": "cda45f609b5879f644877de06f3e3f8b846a3a555ebd9b5dad73255d6084cb9c",
+      "size": 56116,
       "style": "normal",
       "weight": 400
     }
@@ -121,8 +130,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -144,11 +153,11 @@
   "schema": 1,
   "slug": "noto-sans-vai",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900"
+  "version": "2.000; ttfautohint (v1.8.2)"
 }

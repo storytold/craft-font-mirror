@@ -1,0 +1,154 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Carian",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansCarian-Regular.otf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "dc031e6b322c5928735ccf377b0f8b797d15bc2651330ecfe51439a2a0121161",
+      "size": 6692,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansCarian-Regular.ttf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "a7674dd69afd4c46c504dd19112a72da324ade09148dcf53545ca1efe681f951",
+      "size": 7716,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {},
+          "name": "Regular"
+        }
+      ],
+      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansCarianGX.ttf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "0136ad2fe5e260bd0fc772e3ff5014cb25f8308fa450bd27895b14456c3f93fd",
+      "size": 8684,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansCarian/NotoSansCarian-Regular.otf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "f31dce6aeba60d184949731f57e4755f2e610ec9f560d5c3fbe9d9a22068fcac",
+      "size": 5684,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansCarian/NotoSansCarian-Regular.ttf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "c09d73b6c2646818185e14df5a0e999eeb59b2e8a065d17b5434613d1a614547",
+      "size": 6620,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansCarian-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "2a80972318e53556d25242aac5acdde123a94c47f3afa1980e366efb8eb23264",
+      "size": 7264,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-carian--notofonts-noto-fonts-alpha",
+  "upstream": {
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
+  },
+  "version": "1.900"
+}

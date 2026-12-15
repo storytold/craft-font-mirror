@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Old Sogdian",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10f00-10f27",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansOldSogdian-Regular.otf",
+      "postscript": [
+        "NotoSansOldSogdian-Regular"
+      ],
+      "sha256": "0b33fb0382a557546a0cd0fe5824d5e8f797511c888f91daa2d0ba77e1fb70c0",
+      "size": 12260,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10f00-10f27",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOldSogdian-Regular.ttf",
+      "postscript": [
+        "NotoSansOldSogdian-Regular"
+      ],
+      "sha256": "0662ee8956accba37fd5cb5e526c05e05127fe3e798862f47dc3736e6976b885",
+      "size": 15516,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,10f00-10f27",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansOldSogdian-VF.ttf",
+      "postscript": [
+        "NotoSansOldSogdian-Regular"
+      ],
+      "sha256": "4da0df98d882139375e26e3d5ff4103c81790d9b20196aa9adf30ba463e54cc6",
+      "size": 15864,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-old-sogdian--notofonts-notosansoldsogdian",
+  "upstream": {
+    "allowlist": "notofonts-notosansoldsogdian",
+    "commit": "d68ca6a20e763f920df210980c234bdf45d0cee5",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansOldSogdian"
+  },
+  "version": "2.000"
+}

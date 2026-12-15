@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Old Permic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,300,306-308,313,483,20db,25cc,10350-1037a",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansOldPermic-Regular.otf",
+      "postscript": [
+        "NotoSansOldPermic-Regular"
+      ],
+      "sha256": "5cb3e671de45402c4c015165547c15be1961f94ade5de77939d51fb7a18cd190",
+      "size": 8544,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,300,306-308,313,483,20db,25cc,10350-1037a",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOldPermic-Regular.ttf",
+      "postscript": [
+        "NotoSansOldPermic-Regular"
+      ],
+      "sha256": "0c72cf38b61e7d104e4cc112d79972390eb7458f1051c9bd96e182401742a34a",
+      "size": 9984,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,300,306-308,313,483,20db,25cc,10350-1037a",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansOldPermic-VF.ttf",
+      "postscript": [
+        "NotoSansOldPermic-Regular"
+      ],
+      "sha256": "5987f2c65219fc0ac848c7397fa09ffeb4219d8f03c6ff3b07bdbafad78e1eea",
+      "size": 10692,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-old-permic--notofonts-notosansoldpermic",
+  "upstream": {
+    "allowlist": "notofonts-notosansoldpermic",
+    "commit": "eee1e4fd13b4d8b976a70e4a86e58a85ded57ac3",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansOldPermic"
+  },
+  "version": "2.000"
+}

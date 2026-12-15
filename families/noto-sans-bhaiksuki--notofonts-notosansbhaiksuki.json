@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Bhaiksuki",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b,25cc,11c00-11c08,11c0a-11c36,11c38-11c45,11c50-11c6c",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansBhaiksuki-Regular.otf",
+      "postscript": [
+        "NotoSansBhaiksuki-Regular"
+      ],
+      "sha256": "e0a512566c0f6f5d02c7168729d77466b1e4f3a04333f0db15a01156d79c77c3",
+      "size": 126880,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b,25cc,11c00-11c08,11c0a-11c36,11c38-11c45,11c50-11c6c",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansBhaiksuki-Regular.ttf",
+      "postscript": [
+        "NotoSansBhaiksuki-Regular"
+      ],
+      "sha256": "9db1ec5f42fca893f20184d19b366f8a8a062845ed4fa9fdc620835ab46cf1e6",
+      "size": 247768,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-bhaiksuki--notofonts-notosansbhaiksuki",
+  "upstream": {
+    "allowlist": "notofonts-notosansbhaiksuki",
+    "commit": "ed3eaefd1cb755193342478f2b6f15e63775f983",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansBhaiksuki"
+  },
+  "version": "2.001"
+}

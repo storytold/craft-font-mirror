@@ -1,0 +1,83 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Old Turkic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10c00-10c48",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansOldTurkic-Regular.otf",
+      "postscript": [
+        "NotoSansOldTurkic-Regular"
+      ],
+      "sha256": "eaaefc5a8a08574c10f696c8df1e9eb92bf127d938c65b9857fa2572225192c5",
+      "size": 6884,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10c00-10c48",
+      "fstype": 0,
+      "path": "fonts/ttf/hinted/instance_ttf/NotoSansOldTurkic-Regular.ttf",
+      "postscript": [
+        "NotoSansOldTurkic-Regular"
+      ],
+      "sha256": "8feb9c0507aae03a93457aafe9617ac40a44c8e073d8a617df4f54f7c0892cea",
+      "size": 15032,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10c00-10c48",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOldTurkic-Regular.ttf",
+      "postscript": [
+        "NotoSansOldTurkic-Regular"
+      ],
+      "sha256": "ef4f55d258f78a9603c512ebd108d20088cc491854a0aa9046f32a28c47f787d",
+      "size": 8280,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-old-turkic--notofonts-notosansoldturkic",
+  "upstream": {
+    "allowlist": "notofonts-notosansoldturkic",
+    "commit": "6d2b5b2cf4ebf69ad8e6c41b1c7e0afa0ff7bffa",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansOldTurkic"
+  },
+  "version": "2.000"
+}

@@ -2,26 +2,16 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design Team",
+  "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team and Neelakash Kshetrimayum",
   "family": "Noto Sans MeeteiMayek",
   "files": [
     {
       "axes": [
         {
-          "max": 400,
+          "max": 700,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,200b-200d,25cc,aae0-aaf6,abc0-abed,abf0-abf9",
@@ -29,20 +19,110 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansMeeteiMayek-Regular-VF.ttf",
+      "path": "unhinted/slim-variable-ttf/NotoSansMeeteiMayek-VF.ttf",
       "postscript": [
-        "NotoSansMeeteiMayek-Regular",
         "NotoSansMeeteiMayek-Regular"
       ],
-      "sha256": "b003cc339a60a8d74c190e206419c9893b8898e5251f408001330212f48680e4",
-      "size": 16720,
+      "sha256": "e4ac52ca0bcb2c01b8c8664e31b8a98d1bfb665faff44002d49867ad69254a08",
+      "size": 28904,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,200b-200d,25cc,aae0-aaf6,abc0-abed,abf0-abf9",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansMeeteiMayek-VF.ttf",
+      "postscript": [
+        "NotoSansMeeteiMayek-Regular"
+      ],
+      "sha256": "dd7351bf90ebeff8484aa3f1088410f3d6708e7b860b1edfb18a1165acb0a547",
+      "size": 38192,
       "style": "normal",
       "weight": 400
     }
@@ -51,8 +131,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -74,11 +154,11 @@
   "schema": 1,
   "slug": "noto-sans-meeteimayek",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "2.000"
+  "version": "2.001"
 }

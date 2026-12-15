@@ -1,87 +1,19 @@
 {
   "categories": [],
-  "copyright": "Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)",
+  "copyright": "Copyright © 2012 Natanael Gama (info@ndiscovered.com), with Reserved Font Name 'Cinzel'",
   "designer": "Natanael Gama",
   "family": "Cinzel",
   "files": [
     {
       "axes": [],
-      "cmap": "20-7e,a0-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-148,14a-14d,150-15b,15e-167,16a-16b,16e-17e,192,218-21b,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,394,3a9,3bc,3c0,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2202,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
+      "cmap": "20-7e,a1-b4,b6-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-148,14a-14d,150-15b,15e-167,16a-16b,16e-17e,192,218-21b,2c6-2c7,2d8-2dd,326,394,3a9,3bc,3c0,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2202,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
       "fstype": 0,
-      "path": "fonts/ttf/Cinzel-Black.ttf",
-      "postscript": [
-        "Cinzel-Black"
-      ],
-      "sha256": "a763aaf53985919a96894263e93b0eb7ad9f0b1a7536a15aec2bddbe8c0acf82",
-      "size": 67776,
-      "style": "normal",
-      "weight": 900
-    },
-    {
-      "axes": [],
-      "cmap": "20-7e,a0-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-148,14a-14d,150-15b,15e-167,16a-16b,16e-17e,192,218-21b,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,394,3a9,3bc,3c0,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2202,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
-      "fstype": 0,
-      "path": "fonts/ttf/Cinzel-Bold.ttf",
-      "postscript": [
-        "Cinzel-Bold"
-      ],
-      "sha256": "0c23ec565db45c5508ee95889c60ad87debd167ca07167a43a5d68572b4e2eac",
-      "size": 68768,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "20-7e,a0-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-148,14a-14d,150-15b,15e-167,16a-16b,16e-17e,192,218-21b,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,394,3a9,3bc,3c0,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2202,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
-      "fstype": 0,
-      "path": "fonts/ttf/Cinzel-Regular.ttf",
+      "path": "samples/SaveLoad/assets/fonts/Cinzel-Regular.ttf",
       "postscript": [
         "Cinzel-Regular"
       ],
-      "sha256": "af0031129f27dc752e8629a80b793d27abea94027faa27cc660c3fc33f607a1f",
-      "size": 66996,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 900,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "20-7e,a0-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-148,14a-14d,150-15b,15e-167,16a-16b,16e-17e,192,218-21b,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,394,3a9,3bc,3c0,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2202,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        },
-        {
-          "coordinates": {
-            "wght": 700
-          },
-          "name": "Bold"
-        },
-        {
-          "coordinates": {
-            "wght": 900
-          },
-          "name": "Black"
-        }
-      ],
-      "path": "fonts/variable/Cinzel[wght].ttf",
-      "postscript": [
-        "Cinzel-Regular",
-        "CinzelRoman-Regular",
-        "CinzelRoman-Bold",
-        "CinzelRoman-Black"
-      ],
-      "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34",
-      "size": 125468,
+      "sha256": "a73369ecaad30447f72e12d4c80f98dee5aa0e029b841d5a04a28ccd131cb0c4",
+      "size": 56228,
       "style": "normal",
       "weight": 400
     }
@@ -90,19 +22,19 @@
     "agree": true,
     "file": {
       "path": "OFL.txt",
-      "sha256": "a46624198eeb4c2e442c38b0ff3bd8f52caeefd76675c36f410e2fb69014a239",
-      "size": 4486
+      "sha256": "e58543fde70164548d6f4b37efe95203b2ce7a2a4821f7cffde194d780fd390a",
+      "size": 4357
     },
     "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-      "id14": "https://scripts.sil.org/OFL"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/ofl"
     },
     "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
   "reserved_names": [
-    "Cinzel Decorative"
+    "Cinzel"
   ],
   "retrieved": "2026-12-15",
   "review": {
@@ -115,11 +47,11 @@
   "schema": 1,
   "slug": "cinzel",
   "upstream": {
-    "allowlist": "ndiscover-cinzel",
-    "commit": "dd598495b0fb2ad84270d5cc75d642d2f1e8eabf",
+    "allowlist": "chaoticbob-cinder-sdftext",
+    "commit": "9933c6d1fa100e8bc3f3ace14b77f3038ce59fa9",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/NDISCOVER/Cinzel"
+    "url": "https://github.com/chaoticbob/Cinder-SdfText"
   },
-  "version": "2.000"
+  "version": "1.001;PS 001.001;hotconv 1.0.56;makeotf.lib2.0.21325"
 }

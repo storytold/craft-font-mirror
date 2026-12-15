@@ -5,174 +5,75 @@
   "family": "Newsreader",
   "files": [
     {
-      "axes": [
-        {
-          "max": 800,
-          "min": 200,
-          "tag": "wght"
-        },
-        {
-          "max": 72,
-          "min": 6,
-          "tag": "opsz"
-        }
-      ],
+      "axes": [],
       "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335,1e80-1e85,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,fb00-fb04",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "opsz": 18,
-            "wght": 200
-          },
-          "name": "ExtraLight Italic"
-        },
-        {
-          "coordinates": {
-            "opsz": 18,
-            "wght": 300
-          },
-          "name": "Light Italic"
-        },
-        {
-          "coordinates": {
-            "opsz": 18,
-            "wght": 400
-          },
-          "name": "Italic"
-        },
-        {
-          "coordinates": {
-            "opsz": 18,
-            "wght": 500
-          },
-          "name": "Medium Italic"
-        },
-        {
-          "coordinates": {
-            "opsz": 18,
-            "wght": 600
-          },
-          "name": "SemiBold Italic"
-        },
-        {
-          "coordinates": {
-            "opsz": 18,
-            "wght": 700
-          },
-          "name": "Bold Italic"
-        },
-        {
-          "coordinates": {
-            "opsz": 18,
-            "wght": 800
-          },
-          "name": "ExtraBold Italic"
-        }
-      ],
-      "path": "fonts/variable/ttf/Newsreader-Italic[opsz,wght].ttf",
+      "path": "documentation/design-doc/fonts/Newsreader-Display.ttf",
       "postscript": [
-        "Newsreader16pt-Italic",
-        "NewsreaderItalic-ExtraLight",
-        "NewsreaderItalic-Light",
-        "NewsreaderItalic-Regular",
-        "NewsreaderItalic-Medium",
-        "NewsreaderItalic-SemiBold",
-        "NewsreaderItalic-Bold",
-        "NewsreaderItalic-ExtraBold"
+        "Newsreader16pt-Regular"
       ],
-      "sha256": "796668611f80b64d5adf182fde3b6f29ed83b4e7cbec7b96937e84ac01364792",
-      "size": 495684,
+      "sha256": "e69971940b136e16617ee670c990ace9e93966a1697d2930a53004514b3de70f",
+      "size": 118236,
+      "style": "normal",
+      "weight": 380
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335,1e80-1e85,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,fb00-fb04",
+      "fstype": 0,
+      "path": "documentation/design-doc/fonts/Newsreader-DisplayItalic.ttf",
+      "postscript": [
+        "Newsreader16pt-Italic"
+      ],
+      "sha256": "777e17d2ee196e864413251069e38acaccd205dd7053083f71953695f9201ca2",
+      "size": 131996,
+      "style": "italic",
+      "weight": 360
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335,1e80-1e85,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,fb00-fb04",
+      "fstype": 0,
+      "path": "documentation/design-doc/fonts/Newsreader-Italic.ttf",
+      "postscript": [
+        "Newsreader16pt-Italic"
+      ],
+      "sha256": "96c963c110234dd3633a965fc9d116fb366b20562b4fe7f2c1989ab3893cbcbd",
+      "size": 129252,
       "style": "italic",
       "weight": 400
     },
     {
-      "axes": [
-        {
-          "max": 800,
-          "min": 200,
-          "tag": "wght"
-        },
-        {
-          "max": 72,
-          "min": 6,
-          "tag": "opsz"
-        }
-      ],
+      "axes": [],
       "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335,1e80-1e85,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,fb00-fb04",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "opsz": 18,
-            "wght": 200
-          },
-          "name": "ExtraLight"
-        },
-        {
-          "coordinates": {
-            "opsz": 18,
-            "wght": 300
-          },
-          "name": "Light"
-        },
-        {
-          "coordinates": {
-            "opsz": 18,
-            "wght": 400
-          },
-          "name": "Regular"
-        },
-        {
-          "coordinates": {
-            "opsz": 18,
-            "wght": 500
-          },
-          "name": "Medium"
-        },
-        {
-          "coordinates": {
-            "opsz": 18,
-            "wght": 600
-          },
-          "name": "SemiBold"
-        },
-        {
-          "coordinates": {
-            "opsz": 18,
-            "wght": 700
-          },
-          "name": "Bold"
-        },
-        {
-          "coordinates": {
-            "opsz": 18,
-            "wght": 800
-          },
-          "name": "ExtraBold"
-        }
-      ],
-      "path": "fonts/variable/ttf/Newsreader[opsz,wght].ttf",
+      "path": "documentation/design-doc/fonts/Newsreader-Text.ttf",
       "postscript": [
-        "Newsreader16pt-Regular",
-        "NewsreaderRoman-ExtraLight",
-        "NewsreaderRoman-Light",
-        "NewsreaderRoman-Regular",
-        "NewsreaderRoman-Medium",
-        "NewsreaderRoman-SemiBold",
-        "NewsreaderRoman-Bold",
-        "NewsreaderRoman-ExtraBold"
+        "Newsreader16pt-Regular"
       ],
-      "sha256": "8a08d13f8a6c0d51be379a60af84f945f65369a67e509ee3c3bdcc421254d7c1",
-      "size": 451664,
+      "sha256": "7911759eb9165cc533a0a6c7c3fed10aa88c0752d2b7e2010947313078e329df",
+      "size": 118364,
       "style": "normal",
       "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335,1e80-1e85,1e9e,1ea0-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,fb00-fb04",
+      "fstype": 0,
+      "path": "documentation/design-doc/fonts/Newsreader-TextMedium.ttf",
+      "postscript": [
+        "Newsreader16pt-Regular"
+      ],
+      "sha256": "d3f529651065aa61b5d0b471ce2209585c99ef206bdb403f42f536ff311e6c04",
+      "size": 118632,
+      "style": "normal",
+      "weight": 520
     }
   ],
   "license": {
     "agree": true,
     "file": {
-      "path": "OFL.txt",
+      "path": "documentation/design-doc/fonts/OFL-Newsreader.txt",
       "sha256": "fdfad38143ec470553cae82a1e45320bdd1b9ec70415d37bd0171051d8a4ded8",
       "size": 4394
     },
@@ -185,9 +86,9 @@
   "notice_files": [
     {
       "kind": "authors",
-      "path": "contributors.txt",
-      "sha256": "ebc9204cc5542a3197414083aab1ae7c73761a8acdd0111aa39796f909485ba6",
-      "size": 88
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "ffb92bbd2fbcf87a38e2c0347cd003bf1071d6d53e1ee76df96c7e6a557fbbf6",
+      "size": 518
     }
   ],
   "primary_script": "Latn",
@@ -203,11 +104,11 @@
   "schema": 1,
   "slug": "newsreader",
   "upstream": {
-    "allowlist": "productiontype-newsreader",
-    "commit": "cfcb4f7af0e52c25e8df2a2431814c8e5fe2e155",
+    "allowlist": "narennaik-sutra-mono",
+    "commit": "d07033356d2f17069d39f5636fdd1b1b449e14f9",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/productiontype/Newsreader"
+    "url": "https://github.com/narennaik/sutra-mono"
   },
   "version": "1.003"
 }

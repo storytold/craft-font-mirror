@@ -1,0 +1,85 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Osmanya",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,feff,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "path": "unhinted/Osmanya/font-v1x-ttf/NotoSansOsmanya-Regular.ttf",
+      "postscript": [
+        "NotoSansOsmanya"
+      ],
+      "sha256": "38e7d786b350a66cc8f58f3e4e49880f8d383086099734e7a04cf756f45c846f",
+      "size": 7472,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Osmanya/otf/NotoSansOsmanya/NotoSansOsmanya-Regular.otf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "20cb45b0d2ac7bccc3dffbf52731245c86cf1a2d3fca41444862450a641be217",
+      "size": 6784,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Osmanya/ttf/NotoSansOsmanya/NotoSansOsmanya-Regular.ttf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "43f5b0f534f021eafc727c32a545358bfbc7ef146492221b506251fb165cc7f1",
+      "size": 8512,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-osmanya--notofonts-get-noto",
+  "upstream": {
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
+  },
+  "version": "1.03 uh"
+}

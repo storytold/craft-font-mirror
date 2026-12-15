@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Miao",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,16f00-16f4a,16f4f-16f87,16f8f-16f9f",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansMiao-Regular.otf",
+      "postscript": [
+        "NotoSansMiao-Regular"
+      ],
+      "sha256": "589130ab509879b365ed4197df3dbfccf7c1c24eea617f11631e55172d2d9380",
+      "size": 26488,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,16f00-16f4a,16f4f-16f87,16f8f-16f9f",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansMiao-Regular.ttf",
+      "postscript": [
+        "NotoSansMiao-Regular"
+      ],
+      "sha256": "09e109a4230c49066ee92c1edc75fc6e2e8cc6f5eaa0ac08dce688a0e1e8a374",
+      "size": 36240,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,25cc,16f00-16f4a,16f4f-16f87,16f8f-16f9f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansMiao-VF.ttf",
+      "postscript": [
+        "NotoSansMiao-Regular"
+      ],
+      "sha256": "bdc867469b842e7e2f8c1dd9c327d4a9d0c777c6fc7bdc5bcc70e747973b297e",
+      "size": 37532,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-miao--notofonts-notosansmiao",
+  "upstream": {
+    "allowlist": "notofonts-notosansmiao",
+    "commit": "6dbd728186fd5873af15698eae1a44287558c079",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansMiao"
+  },
+  "version": "2.001"
+}

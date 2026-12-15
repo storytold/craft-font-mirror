@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Meroitic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,3a,a0,2026,205d,10980-109b7,109bc-109cf,109d2-109ff",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansMeroitic-Regular.otf",
+      "postscript": [
+        "NotoSansMeroitic-Regular"
+      ],
+      "sha256": "efcc53d156b2660a89b4790c228de4273788258358c63f60c060a774601e3ac2",
+      "size": 19960,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,3a,a0,2026,205d,10980-109b7,109bc-109cf,109d2-109ff",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansMeroitic-Regular.ttf",
+      "postscript": [
+        "NotoSansMeroitic-Regular"
+      ],
+      "sha256": "9a5e18b5272652c39a2a5493ed506b5a9c8b5e3e61ab67a39ab96c4e43c26e53",
+      "size": 33644,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,3a,a0,2026,205d,10980-109b7,109bc-109cf,109d2-109ff",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansMeroitic-VF.ttf",
+      "postscript": [
+        "NotoSansMeroitic-Regular"
+      ],
+      "sha256": "b523178ac16518ed0d81f9fec7dcaf3f6ff8c0f95a6b1daf348b13d7489e54e1",
+      "size": 34272,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-meroitic--notofonts-notosansmeroitic",
+  "upstream": {
+    "allowlist": "notofonts-notosansmeroitic",
+    "commit": "490fc8c7136b05c3cab94320235d6468edf15630",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansMeroitic"
+  },
+  "version": "2.000"
+}

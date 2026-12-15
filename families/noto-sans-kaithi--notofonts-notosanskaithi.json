@@ -1,0 +1,137 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Kaithi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,966-96f,200b-200d,2010,25cc,a830-a839,11080-110c1,110cd",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansKaithi-Regular.otf",
+      "postscript": [
+        "NotoSansKaithi-Regular"
+      ],
+      "sha256": "7e2cda0da62ded896a8c84caacb6f742a5dc51a521f69d64e6a000109cd74676",
+      "size": 39756,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,966-96f,200b-200d,2010,25cc,a830-a839,11080-110c1,110cd",
+      "fstype": 0,
+      "path": "fonts/ttf/hinted/instance_ttf/NotoSansKaithi-Regular.ttf",
+      "postscript": [
+        "NotoSansKaithi-Regular"
+      ],
+      "sha256": "b219bae73ea960163603b7076dc14bd267062943e722bc959980d41afad40601",
+      "size": 91148,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,2d,a0,966-96f,200b-200d,2010,25cc,a830-a839,11080-110c1,110cd",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/hinted/variable_ttf/NotoSansKaithi-VF.ttf",
+      "postscript": [
+        "NotoSansKaithi-Regular"
+      ],
+      "sha256": "83b3a84559d537ce031d2ff515b03f7c1e4564548b139f9c351f52ed8d363b40",
+      "size": 94012,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,966-96f,200b-200d,2010,25cc,a830-a839,11080-110c1,110cd",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansKaithi-Regular.ttf",
+      "postscript": [
+        "NotoSansKaithi-Regular"
+      ],
+      "sha256": "173d979cb9603d570adfa4eb0450fb358a1fa3f959bd5f050754f9fdf7b94b92",
+      "size": 64956,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,2d,a0,966-96f,200b-200d,2010,25cc,a830-a839,11080-110c1,110cd",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansKaithi-VF.ttf",
+      "postscript": [
+        "NotoSansKaithi-Regular"
+      ],
+      "sha256": "b54c227b17d824648ab1d190c83814f942309c1a660d8f5a0b4f669ea8b7dd8d",
+      "size": 66584,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Deva",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-kaithi--notofonts-notosanskaithi",
+  "upstream": {
+    "allowlist": "notofonts-notosanskaithi",
+    "commit": "e009dfa7f7d8ce7e60c2aaffcec9dbbe3a9f8f61",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansKaithi"
+  },
+  "version": "2.001"
+}

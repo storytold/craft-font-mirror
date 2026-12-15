@@ -1,0 +1,67 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Myanmar",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,3f,a0,1000-109f,200b-200d,2018-2019,201c-201d,2026,25cc,a92e,a9e0-a9fe,aa60-aa7f,fe00",
+      "fstype": 0,
+      "path": "Tests/data/Noto/NotoSansMyanmar-Regular.ttf",
+      "postscript": [
+        "NotoSansMyanmar-Regular"
+      ],
+      "sha256": "b8dd3feaa029410f92183add855e4c621697fe76f059c47ada6e286bfcbce14f",
+      "size": 145396,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "Tests/data/Noto/LICENSE.txt",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "364b2154f32ab923f871358eb3a8874ebb9107e74bc628c1dcb0712391611116",
+      "size": 250
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects Apache-2.0, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "noto-sans-myanmar--justvanrossum-fontgoggles",
+  "upstream": {
+    "allowlist": "justvanrossum-fontgoggles",
+    "commit": "e5d153489a4aa9d3b1ea7edc67dec0320df0b8a1",
+    "kind": "git",
+    "tag": "v1.9.5",
+    "url": "https://github.com/justvanrossum/fontgoggles"
+  },
+  "version": "2.001;GOOG;noto-source:20171016:bf6466d78425"
+}

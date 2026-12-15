@@ -8,13 +8,52 @@
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20-22,28-29,2d,3f,a0,1800-180e,1810-1819,1820-1878,1880-18aa,200c-200d,2013-2014,201c-201d,202f,2048-2049,2460-2473,25cc,3001-3002,300a-300f,fe3d-fe3e,fe41-fe44,11660-1166c",
+      "cmap": "0,d,20-22,28-29,2d,3f,a0,1800-180e,1810-1819,1820-1877,1880-18aa,200c-200d,2013-2014,201c-201d,202f,2048-2049,2460-2473,25cc,3001-3002,fe3d-fe3e,fe41-fe44,11660-1166c",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansMongolian-Regular.otf",
+      "path": "archive/hinted/NotoSansMongolian/NotoSansMongolian-Regular.ttf",
       "postscript": [
         "NotoSansMongolian-Regular"
       ],
-      "sha256": "dc993db1a3d0a39501eccb39f35d5e04157477598a8834eab58abe6764ec8c70",
+      "sha256": "492d846b0114ff1ffb82a2ccea355269261d26ca711d34653c5ca76570ea4c42",
+      "size": 172360,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-22,28-29,2d,3f,a0,1800-180e,1810-1819,1820-1878,1880-18aa,200c-200d,2013-2014,201c-201d,202f,2048-2049,2460-2473,25cc,3001-3002,300a-300f,fe3d-fe3e,fe41-fe44,11660-1166c",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansMongolian/NotoSansMongolian-Regular.ttf",
+      "postscript": [
+        "NotoSansMongolian-Regular"
+      ],
+      "sha256": "f602f9e2a21d85ea6254954e794cf174bb51fb95b498be529d8236abf1b4f986",
+      "size": 179868,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-22,28-29,2d,3f,a0,1800-180e,1810-1819,1820-1878,1880-18aa,200c-200d,2013-2014,201c-201d,202f,2048-2049,2460-2473,25cc,3001-3002,300a-300f,fe3d-fe3e,fe41-fe44,11660-1166c",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMongolian/NotoSansMongolian-Regular.ttf",
+      "postscript": [
+        "NotoSansMongolian-Regular"
+      ],
+      "sha256": "96dac6891a58e12f4a574d2e8c32aa6da45db4bd40b3c739f62643d94ec107ed",
+      "size": 179892,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-22,28-29,2d,3f,a0,1800-180e,1810-1819,1820-1878,1880-18aa,200c-200d,2013-2014,201c-201d,202f,2048-2049,2460-2473,25cc,3001-3002,300a-300f,fe3d-fe3e,fe41-fe44,11660-1166c",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMongolian/NotoSansMongolian-Regular.otf",
+      "postscript": [
+        "NotoSansMongolian-Regular"
+      ],
+      "sha256": "8dd8700c2205ea4b98b43f5292edb96e822b2a0d170abb730d8f0f96aa06b0e7",
       "size": 107716,
       "style": "normal",
       "weight": 400
@@ -23,79 +62,12 @@
       "axes": [],
       "cmap": "0,d,20-22,28-29,2d,3f,a0,1800-180e,1810-1819,1820-1878,1880-18aa,200c-200d,2013-2014,201c-201d,202f,2048-2049,2460-2473,25cc,3001-3002,300a-300f,fe3d-fe3e,fe41-fe44,11660-1166c",
       "fstype": 0,
-      "path": "fonts/ttf/hinted/instance_ttf/NotoSansMongolian-Regular.ttf",
+      "path": "unhinted/ttf/NotoSansMongolian/NotoSansMongolian-Regular.ttf",
       "postscript": [
         "NotoSansMongolian-Regular"
       ],
-      "sha256": "cb1729df355c232d433a240e1f6d645f55a1d3d14c3557e1abda02c18f0b76bb",
-      "size": 242124,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20-22,28-29,2d,3f,a0,1800-180e,1810-1819,1820-1878,1880-18aa,200c-200d,2013-2014,201c-201d,202f,2048-2049,2460-2473,25cc,3001-3002,300a-300f,fe3d-fe3e,fe41-fe44,11660-1166c",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "fonts/ttf/hinted/variable_ttf/NotoSansMongolian-VF.ttf",
-      "postscript": [
-        "NotoSansMongolian-Regular"
-      ],
-      "sha256": "13e6c5cba2615baf8b144da630b5a802555273530bb2db7b4a9f039d4904e0d1",
-      "size": 245848,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-22,28-29,2d,3f,a0,1800-180e,1810-1819,1820-1878,1880-18aa,200c-200d,2013-2014,201c-201d,202f,2048-2049,2460-2473,25cc,3001-3002,300a-300f,fe3d-fe3e,fe41-fe44,11660-1166c",
-      "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansMongolian-Regular.ttf",
-      "postscript": [
-        "NotoSansMongolian-Regular"
-      ],
-      "sha256": "42e26db3569ba122ce14d3881fb4a4a348dcddae7fcbe27e26378a7bd2a7282b",
+      "sha256": "26bb5dc4d612fff12bd799291afa85e723945cda22064905a9a862af289a1501",
       "size": 179868,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20-22,28-29,2d,3f,a0,1800-180e,1810-1819,1820-1878,1880-18aa,200c-200d,2013-2014,201c-201d,202f,2048-2049,2460-2473,25cc,3001-3002,300a-300f,fe3d-fe3e,fe41-fe44,11660-1166c",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansMongolian-VF.ttf",
-      "postscript": [
-        "NotoSansMongolian-Regular"
-      ],
-      "sha256": "31e80b32bae288e9c3f63c541aa7c77dac284adcd2903f4982bf45612eaf44ad",
-      "size": 183232,
       "style": "normal",
       "weight": 400
     }
@@ -104,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -127,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-mongolian",
   "upstream": {
-    "allowlist": "notofonts-notosansmongolian",
-    "commit": "c9d669ba8eab001b98a5f44b4ea6aaf071a1f61c",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/NotoSansMongolian"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "2.001"
+  "version": "2.000"
 }

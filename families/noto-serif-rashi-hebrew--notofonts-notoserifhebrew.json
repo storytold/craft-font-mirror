@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SERIF"
+  ],
+  "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Serif Rashi Hebrew",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,a0,591-5c7,5d0-5ea,5f0-5f4",
+      "fstype": 0,
+      "path": "sources/updated sources/Testing file Folder/Document fonts/NotoSerifRashiHebrew-Black.otf",
+      "postscript": [
+        "NotoSerifRashiHebrew-Black"
+      ],
+      "sha256": "6c1cf2a3c010c8a531f9b058d46b1d4e410206077208bccfba085ae12cc3d7ea",
+      "size": 12200,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "20,a0,591-5c7,5d0-5ea,5f0-5f4",
+      "fstype": 0,
+      "path": "sources/updated sources/Testing file Folder/Document fonts/NotoSerifRashiHebrew-Regular.otf",
+      "postscript": [
+        "NotoSerifRashiHebrew-Regular"
+      ],
+      "sha256": "e8c7b7d65378856985a2f09360653b78d82143e8b0424cdd901c0553e4110bc3",
+      "size": 13068,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Hebr",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-serif-rashi-hebrew--notofonts-notoserifhebrew",
+  "upstream": {
+    "allowlist": "notofonts-notoserifhebrew",
+    "commit": "999a2579465af3c9da08e492c28053cac9821754",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSerifHebrew"
+  },
+  "version": "2.000"
+}

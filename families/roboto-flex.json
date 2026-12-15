@@ -7,19 +7,14 @@
     {
       "axes": [
         {
-          "max": 1000,
-          "min": 100,
-          "tag": "wght"
-        },
-        {
-          "max": 151,
-          "min": 25,
-          "tag": "wdth"
-        },
-        {
           "max": 144,
           "min": 8,
           "tag": "opsz"
+        },
+        {
+          "max": 1000,
+          "min": 100,
+          "tag": "wght"
         },
         {
           "max": 150,
@@ -27,14 +22,14 @@
           "tag": "GRAD"
         },
         {
+          "max": 151,
+          "min": 25,
+          "tag": "wdth"
+        },
+        {
           "max": 0,
           "min": -10,
           "tag": "slnt"
-        },
-        {
-          "max": 603,
-          "min": 323,
-          "tag": "XTRA"
         },
         {
           "max": 175,
@@ -47,14 +42,19 @@
           "tag": "YOPQ"
         },
         {
-          "max": 570,
-          "min": 416,
-          "tag": "YTLC"
+          "max": 603,
+          "min": 323,
+          "tag": "XTRA"
         },
         {
           "max": 760,
           "min": 528,
           "tag": "YTUC"
+        },
+        {
+          "max": 570,
+          "min": 416,
+          "tag": "YTLC"
         },
         {
           "max": 854,
@@ -436,32 +436,12 @@
           "name": "ExtraBlack Italic"
         }
       ],
-      "path": "public/fonts/RobotoFlex-VariableFont_GRAD,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght.ttf",
+      "path": "CharacterMap/CharacterMap/Assets/RobotoFlex.ttf",
       "postscript": [
-        "RobotoFlex-Regular",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Thin",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ExtraLight",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Light",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Regular",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Medium",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-SemiBold",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Bold",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ExtraBold",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Black",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ExtraBlack",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ThinItalic",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ExtraLightItalic",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-LightItalic",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Italic",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-MediumItalic",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-SemiBoldItalic",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-BoldItalic",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ExtraBoldItalic",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-BlackItalic",
-        "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ExtraBlackItalic"
+        "RobotoFlex-Regular"
       ],
-      "sha256": "314ab0c9930f187e664e54b6af388f01c43bf330a52675f4eee69a5fd1137687",
-      "size": 1654412,
+      "sha256": "6adcfe619c4ff33c186700c035e275e0b983c0f83a84b2f15288a810207586c4",
+      "size": 1684624,
       "style": "normal",
       "weight": 400
     }
@@ -469,9 +449,9 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "LICENSE.OpenType.js.txt",
-      "sha256": "6c7ab80224c7d6a8b7306ca48e3f2e5b84ffefa589e8e71ed0293645ddac7997",
-      "size": 1084
+      "path": "LICENSE",
+      "sha256": "aff184fc2274bdda893a0e99aac6d9a34040a2373c136be75dc835bb889f851d",
+      "size": 1065
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
@@ -486,7 +466,7 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "public/fonts/RobotoFlex-VariableFont_GRAD,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+    "note": "CharacterMap/CharacterMap/Assets/RobotoFlex.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
     "reasons": [
       "license-mismatch"
     ],
@@ -496,11 +476,11 @@
   "schema": 1,
   "slug": "roboto-flex",
   "upstream": {
-    "allowlist": "hyvyys-bulletproof",
-    "commit": "12e62a149d3092282727a4a6a2dc64f74f7ea00a",
+    "allowlist": "character-map-uwp-character-map-uwp",
+    "commit": "7ada6ef5ffedb98b3bb34c805c60c80ddbab2b32",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/hyvyys/Bulletproof"
+    "tag": "v2025.1.1",
+    "url": "https://github.com/character-map-uwp/Character-Map-UWP"
   },
-  "version": "3.100"
+  "version": "3.200;gftools[0.9.32]"
 }

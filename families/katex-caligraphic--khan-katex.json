@@ -1,0 +1,71 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2009-2010 Design Science, Inc.\nCopyright (c) 2014-2018 Khan Academy",
+  "designer": "",
+  "family": "KaTeX_Caligraphic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,41-5a,a0",
+      "fstype": 0,
+      "path": "fonts/KaTeX_Caligraphic-Bold.ttf",
+      "postscript": [
+        "KaTeX_Caligraphic-Bold"
+      ],
+      "sha256": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268",
+      "size": 12368,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20,41-5a,a0",
+      "fstype": 0,
+      "path": "fonts/KaTeX_Caligraphic-Regular.ttf",
+      "postscript": [
+        "KaTeX_Caligraphic-Regular"
+      ],
+      "sha256": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7",
+      "size": 12344,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3",
+      "size": 1107
+    },
+    "name_table": {
+      "id13": "Copyright (c) 2009-2010, Design Science, Inc. (<www.mathjax.org>)\nCopyright (c) 2014-2018 Khan Academy (<www.khanacademy.org>),\nwith Reserved Font Name KaTeX_Caligraphic.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license available with a FAQ at:\nhttp://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/KaTeX_Caligraphic-Bold.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; fonts/KaTeX_Caligraphic-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; allowlist expects Apache-2.0 AND MIT AND OFL-1.1, found MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "katex-caligraphic--khan-katex",
+  "upstream": {
+    "allowlist": "khan-katex",
+    "commit": "8000fbd4e29cca2c0cb1e88b745af3ed2f436b66",
+    "kind": "git",
+    "tag": "v0.19.1",
+    "url": "https://github.com/KaTeX/KaTeX"
+  },
+  "version": "1.1; ttfautohint (v1.8.3)"
+}

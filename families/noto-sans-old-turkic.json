@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10c00-10c48",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansOldTurkic-Regular.otf",
+      "path": "archive/hinted/NotoSansOldTurkic/NotoSansOldTurkic-Regular.ttf",
       "postscript": [
         "NotoSansOldTurkic-Regular"
       ],
-      "sha256": "b88e95d4213f7c63ed7651b68c858e9b20b581dbc89045d2791d0c4fb3573aaa",
-      "size": 7992,
+      "sha256": "b0265a13839be34b682116da71c157fb8386be823a520ca211ba1593d20e0b8d",
+      "size": 15044,
       "style": "normal",
       "weight": 400
     },
@@ -23,12 +23,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10c00-10c48",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansOldTurkic-Regular.ttf",
+      "path": "archive/unhinted/NotoSansOldTurkic/NotoSansOldTurkic-Regular.ttf",
       "postscript": [
         "NotoSansOldTurkic-Regular"
       ],
-      "sha256": "cda2d49090177fd597bfdbfcec16d3401d9d9e7aa6be9e7e815d7af4ff5cb812",
-      "size": 9400,
+      "sha256": "2c7b52e6972c0facb3d396995696f4caec5ba30e5aed2af70e9f7fab6d94fbcb",
+      "size": 8280,
       "style": "normal",
       "weight": 400
     },
@@ -36,18 +36,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10c00-10c48",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {},
-          "name": "Regular"
-        }
-      ],
-      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansOldTurkicGX.ttf",
+      "path": "hinted/ttf/NotoSansOldTurkic/NotoSansOldTurkic-Regular.ttf",
       "postscript": [
         "NotoSansOldTurkic-Regular"
       ],
-      "sha256": "8332347d35f4eb248f34f2612367efbe1810264130e7e5fdb3e4d8d4181f0b18",
-      "size": 10440,
+      "sha256": "4d6e106f575ef52db075ee5f9d14002fceb7b346486ff7ff802297084877de90",
+      "size": 15068,
       "style": "normal",
       "weight": 400
     },
@@ -55,12 +49,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10c00-10c48",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansOldTurkic/NotoSansOldTurkic-Regular.otf",
+      "path": "unhinted/otf/NotoSansOldTurkic/NotoSansOldTurkic-Regular.otf",
       "postscript": [
         "NotoSansOldTurkic-Regular"
       ],
-      "sha256": "36df49074dd52824834d25b3436488a82963756317a352f72f7d0deedfb30cbf",
-      "size": 6992,
+      "sha256": "39697fb9dde138d26a813f1e88d3436bf6cfaa06b69453ce24924271a7c82669",
+      "size": 6884,
       "style": "normal",
       "weight": 400
     },
@@ -68,12 +62,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10c00-10c48",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansOldTurkic/NotoSansOldTurkic-Regular.ttf",
+      "path": "unhinted/ttf/NotoSansOldTurkic/NotoSansOldTurkic-Regular.ttf",
       "postscript": [
         "NotoSansOldTurkic-Regular"
       ],
-      "sha256": "725c13ce12ef19d41ee1ee0bf3797b9b72fe2086f913712fbb5a220d157acb58",
-      "size": 8304,
+      "sha256": "3c3353396fffdbcd90a687392abdc6782431d99d6591008926c6666a5201647f",
+      "size": 8280,
       "style": "normal",
       "weight": 400
     },
@@ -83,16 +77,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,10c00-10c48",
@@ -100,19 +84,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansOldTurkic-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansOldTurkic-VF.ttf",
       "postscript": [
         "NotoSansOldTurkic-Regular"
       ],
-      "sha256": "4e2d44566e8f4b534bb91377c6c6b3b0785b359b6de94228e934bfbd58165aea",
-      "size": 9012,
+      "sha256": "d05479e48453234624ffb93a0fe77127b3a04a440b07fb60f2bcfad913775c73",
+      "size": 8716,
       "style": "normal",
       "weight": 400
     }
@@ -121,8 +103,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -144,11 +126,11 @@
   "schema": 1,
   "slug": "noto-sans-old-turkic",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900"
+  "version": "2.000; ttfautohint (v1.8.2)"
 }

@@ -1,0 +1,60 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Digitized data copyright © 2007, Google Corporation.",
+  "designer": "",
+  "family": "Droid Sans",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb04,feff,fffc-fffd",
+      "fstype": 8,
+      "path": "font-builder/src/DroidSans.ttf",
+      "postscript": [
+        "DroidSans"
+      ],
+      "sha256": "f51b88945f4c1b236f44b8d55a2d304316869127e95248c435c23f1e4142a7db",
+      "size": 190776,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e287fda363acb242c9523fcabff8ded59911391b86680e23562366c0e9852100",
+      "size": 1108
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "font-builder/src/DroidSans.ttf: name table says Apache-2.0 (ID 13/14), licence file says MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "droid-sans--nowar-fonts-warcraft-font-merger",
+  "upstream": {
+    "allowlist": "nowar-fonts-warcraft-font-merger",
+    "commit": "9f0376aae0e2b68bd38bc1a16ec1981e05a1c6c3",
+    "kind": "git",
+    "tag": "v1.1.0",
+    "url": "https://github.com/nowar-fonts/Warcraft-Font-Merger"
+  },
+  "version": "1.00 build 114"
+}

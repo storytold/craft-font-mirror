@@ -1,0 +1,56 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Created with FontForge 2.0 (http://fontforge.sf.net)",
+  "designer": "",
+  "family": "PowerlineSymbols",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "2588,e0a0-e0a2,e0b0-e0b3",
+      "fstype": 0,
+      "path": "FontPatcher/src/glyphs/powerline-symbols/PowerlineSymbols.otf",
+      "postscript": [
+        "PowerlineSymbols"
+      ],
+      "sha256": "829f6e226f492eeebf8dda994aa9c8671e7cb6af61a4fd96d43b2894b9563c60",
+      "size": 2224,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "FontPatcher/src/glyphs/powerline-symbols/LICENSE.txt",
+      "sha256": "46d5355e4734468135d8e4a30d0916292cc4df2b3ec30aa68c866f82497933be",
+      "size": 1132
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "powerlinesymbols--iolo-8x4x4-fonts",
+  "upstream": {
+    "allowlist": "iolo-8x4x4-fonts",
+    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
+    "kind": "git",
+    "tag": "v0.0.7",
+    "url": "https://github.com/iolo/8x4x4-fonts"
+  },
+  "version": "001.000"
+}

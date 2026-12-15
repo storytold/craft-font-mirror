@@ -1,0 +1,65 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+  "designer": "Google",
+  "family": "Roboto",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,2,d,20-7e,a0-17f,18f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,259,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2010-2011,2013-2015,2017-201e,2020-2022,2025-2027,2030,2032-2033,2039-203a,203c,2044,2074,207f,20a3-20a4,20a6-20ac,20b1,20b9-20ba,20bc-20bd,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,ee01-ee02,f6c3,fb01-fb04,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "app/lib/bower_components/opentype.js/fonts/Roboto-Black.ttf",
+      "postscript": [
+        "Roboto-Black"
+      ],
+      "sha256": "3872e9b39760a1b59ac1e192633dbb3b58e595b4d423930ac7ded525e9ae25e0",
+      "size": 171480,
+      "style": "normal",
+      "weight": 900
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "app/lib/bower_components/opentype.js/LICENSE",
+      "sha256": "2db633a29122e6297185afaa2fb8e120b02fe63a5c4fb747c442a3625729ab4c",
+      "size": 1085
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "app/lib/bower_components/opentype.js/AUTHORS.md",
+      "sha256": "064eaeb01dd240df09a6e2b2d6b56e1d8e3e58be9f67b7acc796add5fbfa159c",
+      "size": 672
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "app/lib/bower_components/opentype.js/fonts/Roboto-Black.ttf: name table says Apache-2.0 (ID 13/14), licence file says MIT; allowlist expects OFL-1.1, found MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "roboto--graphicore-librebarcode",
+  "upstream": {
+    "allowlist": "graphicore-librebarcode",
+    "commit": "f9864c42b2c467f255659c8851c124e4cd56c67a",
+    "kind": "git",
+    "tag": "v1.008",
+    "url": "https://github.com/graphicore/librebarcode"
+  },
+  "version": "2.137; 2017"
+}

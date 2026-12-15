@@ -6,66 +6,65 @@
   "files": [
     {
       "axes": [],
-      "cmap": "20-22,26-3b,3d,3f,41-5b,5d-5e,61-7a,a0,2018-2019,e301-e305,e308-e309",
+      "cmap": "20-22,26-3b,3d,3f,41-5b,5d-5e,61-7a,a0,2018-2019,e301-e305,e308-e309,effd-efff",
       "fstype": 0,
-      "path": "fonts/KaTeX_Fraktur-Bold.ttf",
+      "path": "website/__site/libs/katex/fonts/KaTeX_Fraktur-Bold.ttf",
       "postscript": [
         "KaTeX_Fraktur-Bold"
       ],
-      "sha256": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1",
-      "size": 19584,
+      "sha256": "9968ac3c9756403afc0c0f168509edd39e6b7ddca3a3e78e890da3718a5dafd7",
+      "size": 35660,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "20-22,26-3b,3d,3f,41-5b,5d-5e,61-7a,a0,2018-2019,e300-e307",
+      "cmap": "20-22,26-3b,3d,3f,41-5b,5d-5e,61-7a,a0,2018-2019,e300-e307,effd-efff",
       "fstype": 0,
-      "path": "fonts/KaTeX_Fraktur-Regular.ttf",
+      "path": "website/__site/libs/katex/fonts/KaTeX_Fraktur-Regular.ttf",
       "postscript": [
         "KaTeX_Fraktur-Regular"
       ],
-      "sha256": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3",
-      "size": 19572,
+      "sha256": "8dfd4f60ba0a35f62c7503f019e96d54ba5f509cd20453d66ea0bb89b898234b",
+      "size": 34352,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3",
-      "size": 1107
+      "sha256": "2285d0410866e50ceda90c104763b9dc6e8f0bae9f6e47425c4af4a9ed2a7f92",
+      "size": 4467
     },
     "name_table": {
       "id13": "Copyright (c) 2009-2010, Design Science, Inc. (<www.mathjax.org>)\nCopyright (c) 2014-2018 Khan Academy (<www.khanacademy.org>),\nwith Reserved Font Name KaTeX_Fraktur.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license available with a FAQ at:\nhttp://scripts.sil.org/OFL",
       "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "MIT"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
-  "reserved_names": [],
+  "reserved_names": [
+    "JuliaMono"
+  ],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "fonts/KaTeX_Fraktur-Bold.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; fonts/KaTeX_Fraktur-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; allowlist expects Apache-2.0 AND MIT AND OFL-1.1, found MIT",
-    "reasons": [
-      "license-mismatch"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "katex-fraktur",
   "upstream": {
-    "allowlist": "khan-katex",
-    "commit": "8000fbd4e29cca2c0cb1e88b745af3ed2f436b66",
+    "allowlist": "cormullion-juliamonomaster",
+    "commit": "adbdde4319b8f9af216e53909c9f3ad9456fed94",
     "kind": "git",
-    "tag": "v0.19.1",
-    "url": "https://github.com/KaTeX/KaTeX"
+    "tag": null,
+    "url": "https://github.com/cormullion/juliamonomaster"
   },
-  "version": "1.1; ttfautohint (v1.8.3)"
+  "version": "0.0.4"
 }

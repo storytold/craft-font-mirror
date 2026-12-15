@@ -1,7 +1,9 @@
 {
-  "categories": [],
-  "copyright": "",
-  "designer": "",
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2022 The Hasubi Mono Project Authors (https://github.com/eliheuer/hasubi-mono)",
+  "designer": "Eli Heuer",
   "family": "Hasubi Mono",
   "files": [
     {
@@ -12,7 +14,7 @@
           "tag": "wght"
         }
       ],
-      "cmap": "20-7e,a0-a3,a5-ac,ae-b1,b5-b6,60c,61b,61f,621,623-628,62a-62b,62d-631,633-635,639,640-641,643,646-656,660-670,6a1,6a4,6ba,2212,fd3e-fd3f,fed3,fedb-fedc,fef4",
+      "cmap": "20-7e,a0-a3,a5-ac,ae-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-13e,141-148,14a-14d,150-15b,15e-161,164-165,16a-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,5d0-5ea,60c,61b,61f,621-63a,640-656,660-671,67e,686,698,6a1,6a4,6a9,6af,6ba,6cc,6f0-6f9,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,2074,20ac,2122,2212,fd3e-fd3f,fdf2,fed3,fedb-fedc,fef4",
       "fstype": 0,
       "instances": [
         {
@@ -49,119 +51,38 @@
           "coordinates": {
             "wght": 900
           },
-          "name": "Heavy"
+          "name": "Black"
         }
       ],
-      "path": "documentation/specimen_fonts/Hasubi-Mono[wght].ttf",
-      "postscript": [
-        "HasubiMono-Regular",
-        "HasubiMono-Regular",
-        "HasubiMono-Medium",
-        "HasubiMono-SemiBold",
-        "HasubiMono-Bold",
-        "HasubiMono-ExtraBold",
-        "HasubiMono-Heavy"
-      ],
-      "sha256": "34974e7afa10f37b5d3c95f249685c663784f0a144e28096a0eef22061e0708e",
-      "size": 27740,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "20,2c-2e,30-39,41-5a,61-7a,a0,60c,61b,61f,621-63a,640-656,660-671,6a1,6a4,6ba,fd3e-fd3f",
-      "fstype": 8,
-      "path": "documentation/specimen_fonts/HasubiMono-Bold.ttf",
-      "postscript": [
-        "HasubiMono-Bold"
-      ],
-      "sha256": "2cd48d5068d59890104fbd85084093db97e78b150f5873042d1c14bf37f9bb85",
-      "size": 6792,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "20,2c-2e,30-39,41-5a,61-7a,a0,60c,61b,61f,621-63a,640-656,660-671,6a1,6a4,6ba,fd3e-fd3f",
-      "fstype": 8,
-      "path": "documentation/specimen_fonts/HasubiMono-ExtraBold.ttf",
-      "postscript": [
-        "HasubiMono-ExtraBold"
-      ],
-      "sha256": "05dd5dd7db6ea1151ad2a6ed5cf0e421f8f7ecfe83d6d60f764509db92bf082c",
-      "size": 6832,
-      "style": "normal",
-      "weight": 800
-    },
-    {
-      "axes": [],
-      "cmap": "20,2c-2e,30-39,41-5a,61-7a,a0,60c,61b,61f,621-63a,640-656,660-671,6a1,6a4,6ba,fd3e-fd3f",
-      "fstype": 8,
-      "path": "documentation/specimen_fonts/HasubiMono-Heavy.ttf",
-      "postscript": [
-        "HasubiMono-Heavy"
-      ],
-      "sha256": "ec73dcaee65eb8d918f053ee76c77eacd81006980690ea71de0566bed6f6a7b0",
-      "size": 7140,
-      "style": "normal",
-      "weight": 900
-    },
-    {
-      "axes": [],
-      "cmap": "20,2c-2e,30-39,41-5a,61-7a,a0,60c,61b,61f,621-63a,640-656,660-671,6a1,6a4,6ba,fd3e-fd3f",
-      "fstype": 8,
-      "path": "documentation/specimen_fonts/HasubiMono-Medium.ttf",
-      "postscript": [
-        "HasubiMono-Medium"
-      ],
-      "sha256": "fc12e707c2ea6e8c2ece839c76d2f22012111c0e2e63ad9c6024c980a93e2b00",
-      "size": 6812,
-      "style": "normal",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "20,2c-2e,30-39,41-5a,61-7a,a0,60c,61b,61f,621-63a,640-656,660-671,6a1,6a4,6ba,fd3e-fd3f",
-      "fstype": 8,
-      "path": "documentation/specimen_fonts/HasubiMono-Regular.ttf",
+      "path": "documentation/auxiliary-fonts/Hasubi-Mono[wght].ttf",
       "postscript": [
         "HasubiMono-Regular"
       ],
-      "sha256": "6245f6fcc8cc8b157ff412694475ecc32e58706c0a1162c24ec9a2d8dceb84ce",
-      "size": 14008,
+      "sha256": "081a0c4a3847a2e444c817537a357097d5dda9d08fc7cab3920fb5d824c03d55",
+      "size": 58008,
       "style": "normal",
       "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "20,2c-2e,30-39,41-5a,61-7a,a0,60c,61b,61f,621-63a,640-656,660-671,6a1,6a4,6ba,fd3e-fd3f",
-      "fstype": 8,
-      "path": "documentation/specimen_fonts/HasubiMono-SemiBold.ttf",
-      "postscript": [
-        "HasubiMono-SemiBold"
-      ],
-      "sha256": "5a7d00b33679fcc863ef66dea0a18a5f727e6eae55280aad64cd89d053f3e795",
-      "size": 6832,
-      "style": "normal",
-      "weight": 600
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
       "path": "OFL.txt",
-      "sha256": "12e03689e0799e6171092c4e391f40b057eaa16807b9d89a66e4d3a2cd553050",
-      "size": 4383
+      "sha256": "63ca62a9ac81bb373fe70dd6730789d997a8d106004df6d54408a018299ade4b",
+      "size": 4391
     },
-    "name_table": {},
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
     "spdx": "OFL-1.1"
   },
   "notice_files": [
     {
       "kind": "authors",
       "path": "CONTRIBUTORS.txt",
-      "sha256": "30fae4014e249126a40bc01aaaa8aad443d200472de9e897affe7c9a4cefc764",
-      "size": 471
+      "sha256": "733f6bc3be58e5e84117a730e41ad9fb8f934e8cfdf170b444a52813dfc0a09e",
+      "size": 482
     }
   ],
   "primary_script": "Latn",
@@ -170,23 +91,18 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "fsType differs across the family: {0, 8}; empty copyright (name ID 0)",
-    "reasons": [
-      "fstype",
-      "other",
-      "name-table-license-absent"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "hasubi-mono",
   "upstream": {
-    "allowlist": "eliheuer-gtl001",
-    "commit": "1fa82b2408767683ca922a4edcf6d9606dcba45a",
+    "allowlist": "eliheuer-blocksync",
+    "commit": "ac576ce2a8edb80180de4571060793ec6fe9e424",
     "kind": "git",
-    "tag": "Alpha",
-    "url": "https://github.com/eliheuer/GTL001"
+    "tag": null,
+    "url": "https://github.com/eliheuer/blocksync"
   },
-  "version": "0.100"
+  "version": "1.000"
 }

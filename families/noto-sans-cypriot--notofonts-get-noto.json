@@ -1,0 +1,85 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Cypriot",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,feff,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
+      "fstype": 0,
+      "path": "unhinted/Cypriot/font-v1x-ttf/NotoSansCypriot-Regular.ttf",
+      "postscript": [
+        "NotoSansCypriot"
+      ],
+      "sha256": "99c7369fd729dede1dbffe28a57a94f282efe8e96567ecbc39dba50b99ac5fef",
+      "size": 7980,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Cypriot/otf/NotoSansCypriot/NotoSansCypriot-Regular.otf",
+      "postscript": [
+        "NotoSansCypriot-Regular"
+      ],
+      "sha256": "1e2b38b4f56f64dc84e871aae94a4aa0e5367d61f9914d89c8977d81cc51f56a",
+      "size": 7024,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Cypriot/ttf/NotoSansCypriot/NotoSansCypriot-Regular.ttf",
+      "postscript": [
+        "NotoSansCypriot-Regular"
+      ],
+      "sha256": "785a2b99012b36d014cf37a4cee0b858b017d7635ffcd55ef55f73516ec2d405",
+      "size": 8240,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-cypriot--notofonts-get-noto",
+  "upstream": {
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
+  },
+  "version": "1.03 uh"
+}

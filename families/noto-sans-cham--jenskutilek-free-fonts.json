@@ -1,0 +1,68 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "designer": "Danh Hong",
+  "family": "Noto Sans Cham",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-40,a0,ad,37e,aa00-aa36,aa40-aa4d,aa50-aa59,aa5c-aa5f",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Cham/TTF/NotoSansCham-Bold.ttf",
+      "postscript": [
+        "NotoSansCham-Bold"
+      ],
+      "sha256": "5c6742f2f15c22b44af951c55a59dd863461edd4a9b87bc5dd867e25761bfcea",
+      "size": 28012,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-40,a0,ad,37e,aa00-aa36,aa40-aa4d,aa50-aa59,aa5c-aa5f",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Cham/TTF/NotoSansCham-Regular.ttf",
+      "postscript": [
+        "NotoSansCham"
+      ],
+      "sha256": "1e0405a064c229ad205cc317d7ad0045706a517d416a0f14ad613d819c6e04b6",
+      "size": 27968,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-cham--jenskutilek-free-fonts",
+  "upstream": {
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
+  },
+  "version": "1.00 December 21, 2012, initial release"
+}

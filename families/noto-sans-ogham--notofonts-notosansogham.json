@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Ogham",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1680-169c",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansOgham-Regular.otf",
+      "postscript": [
+        "NotoSansOgham-Regular"
+      ],
+      "sha256": "2517a6b3f2f393c0403ebb4182e8b092a957596cf5ed7ec776df62c38fa0bea7",
+      "size": 3720,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1680-169c",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOgham-Regular.ttf",
+      "postscript": [
+        "NotoSansOgham-Regular"
+      ],
+      "sha256": "ebdacfac2b24e3d35bc99afe017918bda289049afe895b428beeb8163e7daff2",
+      "size": 4660,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-ogham--notofonts-notosansogham",
+  "upstream": {
+    "allowlist": "notofonts-notosansogham",
+    "commit": "6aadcbc95e80280fd30d4266c1e8c997ba6828cb",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansOgham"
+  },
+  "version": "2.000"
+}

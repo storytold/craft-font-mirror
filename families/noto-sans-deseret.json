@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10400-1044f",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansDeseret-Regular.otf",
+      "path": "archive/hinted/NotoSansDeseret/NotoSansDeseret-Regular.ttf",
       "postscript": [
         "NotoSansDeseret-Regular"
       ],
-      "sha256": "445f0fdc6462f0f71e462f3b2c73c7d696c10a7ae36f4d0466c4b6bc0e35613b",
-      "size": 10100,
+      "sha256": "db0ff6989f4eb5f232f6b75821b9ba83d2783a10e1e750c1e9fd65455e578ed4",
+      "size": 19812,
       "style": "normal",
       "weight": 400
     },
@@ -23,31 +23,65 @@
       "axes": [],
       "cmap": "0,d,20,a0,10400-1044f",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansDeseret-Regular.ttf",
+      "path": "archive/unhinted/NotoSansDeseret/NotoSansDeseret-Regular.ttf",
       "postscript": [
         "NotoSansDeseret-Regular"
       ],
-      "sha256": "bef1d3804bd3e7b4224e0d0c251a170b9be1b2233ddcd2340ea892fc6969ae35",
-      "size": 12304,
+      "sha256": "5a3916a134093df6c49291bebc346395a099ba296b036e3abe4dea5be5b81e83",
+      "size": 11000,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
+      "cmap": "0,d,20,a0,10400-1044f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansDeseret/NotoSansDeseret-Regular.ttf",
+      "postscript": [
+        "NotoSansDeseret-Regular"
+      ],
+      "sha256": "ace7a1ff13dfe32d080ae603fc2fa60b51a0270896cad1dc067ae4d9fc8c9d2c",
+      "size": 19836,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10400-1044f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansDeseret/NotoSansDeseret-Regular.otf",
+      "postscript": [
+        "NotoSansDeseret-Regular"
+      ],
+      "sha256": "de467aa50872539b19d6e327e112f0f1fd01ecb7ea5fddae8f1b73a5f50c88b8",
+      "size": 9016,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
       "cmap": "0,d,20,a0,10400-1044f",
       "fstype": 0,
       "instances": [
         {
-          "coordinates": {},
+          "coordinates": {
+            "wght": 400
+          },
           "name": "Regular"
         }
       ],
-      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansDeseretGX.ttf",
+      "path": "unhinted/slim-variable-ttf/NotoSansDeseret-VF.ttf",
       "postscript": [
         "NotoSansDeseret-Regular"
       ],
-      "sha256": "52dcaa34c12e244475e1b64070ac78c5546bc2c29d599a7197a288ffe3d8c33a",
-      "size": 13288,
+      "sha256": "533c6ca8f0106cb9d45b4eeebb93b09c143ed3bd2af8513f4e929fb5c3a4eef4",
+      "size": 11240,
       "style": "normal",
       "weight": 400
     },
@@ -55,25 +89,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10400-1044f",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansDeseret/NotoSansDeseret-Regular.otf",
+      "path": "unhinted/ttf/NotoSansDeseret/NotoSansDeseret-Regular.ttf",
       "postscript": [
         "NotoSansDeseret-Regular"
       ],
-      "sha256": "957c6bf76a7f9c05117f8c07ebde249c55c64925ce9c284fc7daa4a43b7a3f0e",
-      "size": 8972,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10400-1044f",
-      "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansDeseret/NotoSansDeseret-Regular.ttf",
-      "postscript": [
-        "NotoSansDeseret-Regular"
-      ],
-      "sha256": "17c688319cc79bccd234b4f155c898b56619b6575cf55c7a4b07c6611a907090",
-      "size": 11584,
+      "sha256": "f1460948932c94d62c0afed006858cdbbc76eb784981ab505d881a19479df10d",
+      "size": 11000,
       "style": "normal",
       "weight": 400
     },
@@ -83,16 +104,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,10400-1044f",
@@ -100,19 +111,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansDeseret-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansDeseret-VF.ttf",
       "postscript": [
         "NotoSansDeseret-Regular"
       ],
-      "sha256": "88e180b226287b08d314fa54d692857f0680576507a3847a77ad900c28b4e704",
-      "size": 12304,
+      "sha256": "1ea010779485e934e49dbb2590aa09a28c98b22dce2e763220a0b375e338c086",
+      "size": 11448,
       "style": "normal",
       "weight": 400
     }
@@ -121,8 +130,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -144,11 +153,11 @@
   "schema": 1,
   "slug": "noto-sans-deseret",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900"
+  "version": "2.000; ttfautohint (v1.8.2)"
 }

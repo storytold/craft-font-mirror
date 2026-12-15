@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Mende Kikakui",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,1e800-1e8c4,1e8c7-1e8d6",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.otf",
+      "postscript": [
+        "NotoSansMendeKikakui-Regular"
+      ],
+      "sha256": "63608f9e6e03d5968ba94b1cf187988c0db61794fa9fe63f29c802cee9f30bfd",
+      "size": 19800,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,1e800-1e8c4,1e8c7-1e8d6",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansMendeKikakui/NotoSansMendeKikakui-Regular.ttf",
+      "postscript": [
+        "NotoSansMendeKikakui-Regular"
+      ],
+      "sha256": "bd261eea1fec3372fb11cc334cba6fc1ad6630f12f85bcefaf7d0dd3326b5388",
+      "size": 30720,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,25cc,1e800-1e8c4,1e8c7-1e8d6",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansMendeKikakui-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansMendeKikakui-Regular"
+      ],
+      "sha256": "0c740b24a38109611e18dbee79584ae08e5f1c7999278d51c13bf2a19039a5a4",
+      "size": 31720,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-mende-kikakui--notofonts-noto-fonts-alpha",
+  "upstream": {
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
+  },
+  "version": "1.900"
+}

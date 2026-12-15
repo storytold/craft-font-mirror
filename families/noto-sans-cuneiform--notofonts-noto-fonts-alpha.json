@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Cuneiform",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,12000-12399,12400-1246e,12470-12474,12480-12543",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansCuneiform/NotoSansCuneiform-Regular.otf",
+      "postscript": [
+        "NotoSansCuneiform-Regular"
+      ],
+      "sha256": "1b7e2b99e98e31e686c5b346cd82e3c56244f3caa5b359e5d20dc0e885b22481",
+      "size": 416856,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,12000-12399,12400-1246e,12470-12474,12480-12543",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansCuneiform/NotoSansCuneiform-Regular.ttf",
+      "postscript": [
+        "NotoSansCuneiform-Regular"
+      ],
+      "sha256": "c2b2109d71a4ee4588c5a24ad908254ce4a48fbf27b944f2eca9a7c1d5b32357",
+      "size": 820160,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,12000-12399,12400-1246e,12470-12474,12480-12543",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansCuneiform-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansCuneiform-Regular"
+      ],
+      "sha256": "3111c7ed8ee32eca168ab8f876af55b90a1e0cde1c7ac83fad37c499039ca039",
+      "size": 822928,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-cuneiform--notofonts-noto-fonts-alpha",
+  "upstream": {
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
+  },
+  "version": "2.000"
+}

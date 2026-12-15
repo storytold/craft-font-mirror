@@ -1,0 +1,64 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2012, Pablo Impallari (www.impallari.com|impallari@gmail.com), Copyright (c) 2012, Rodrigo Fuenzalida (www.rfuenzalida.com|hello@rfuenzalida.com), with Reserved Font Name Libre Baskerville.",
+  "designer": "Pablo Impallari, Rodrigo Fuenzalida",
+  "family": "Libre Baskerville",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17e,18f,192,1c4-1cc,1ea-1eb,1f1-1f3,1fa-1ff,218-21b,237,259,2bc,2c6-2c7,2d8-2dd,3bc,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1eb8-1eb9,1ebc-1ebd,1eca-1ecd,1ee4-1ee5,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2120,2122,2153-2154,215b-215e,2212,2215,2219,f6c3,fb00-fb04,fb06",
+      "fstype": 0,
+      "path": "sources/refs/LibreBaskerville-Regular.ttf",
+      "postscript": [
+        "LibreBaskerville-Regular"
+      ],
+      "sha256": "243bcf9e0e2ae68c2e2fcd430e9a40d0dc03979918dd85233cdcd2a4b19dd2e2",
+      "size": 154676,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "48bda7cef30a554c5bd506e78c237447e38eaab54bff175c9666e96b195660c5",
+      "size": 4402
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "e195124c62eac725a100f5ef646feb505f3c474a38b7859af7364de810f35c53",
+      "size": 46
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Libre Baskerville"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "libre-baskerville--mitradranirban-blockbone",
+  "upstream": {
+    "allowlist": "mitradranirban-blockbone",
+    "commit": "f13722dcdf7c6803f7c3ac36577e4f45b0e0d34e",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/mitradranirban/blockbone"
+  },
+  "version": "1.000; ttfautohint (v0.93) -l 8 -r 50 -G 200 -x 14 -w \"G\""
+}

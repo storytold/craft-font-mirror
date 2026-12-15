@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "2588,e0a0-e0a2,e0b0-e0b3",
       "fstype": 0,
-      "path": "font/PowerlineSymbols.otf",
+      "path": "patcher/src/glyphs/powerline-symbols/PowerlineSymbols.otf",
       "postscript": [
         "PowerlineSymbols"
       ],
-      "sha256": "4a2496a009b1649878ce067a7ec2aed9f79656c90136971e1dba00766515f7a1",
-      "size": 2264,
+      "sha256": "829f6e226f492eeebf8dda994aa9c8671e7cb6af61a4fd96d43b2894b9563c60",
+      "size": 2224,
       "style": "normal",
       "weight": 500
     }
@@ -23,7 +23,7 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "LICENSE",
+      "path": "patcher/src/glyphs/powerline-symbols/LICENSE.txt",
       "sha256": "46d5355e4734468135d8e4a30d0916292cc4df2b3ec30aa68c866f82497933be",
       "size": 1132
     },
@@ -37,20 +37,22 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
+    "note": "allowlist expects OFL-1.1, found MIT",
     "reasons": [
-      "name-table-license-absent"
+      "license-mismatch",
+      "name-table-license-missing"
     ],
     "rules": 2,
-    "state": "accepted"
+    "state": "review"
   },
   "schema": 1,
   "slug": "powerlinesymbols",
   "upstream": {
-    "allowlist": "powerline-powerline",
-    "commit": "51570938d4a558578fa3512a4b546584530e23c1",
+    "allowlist": "dithernaut-quanta-strike",
+    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
     "kind": "git",
-    "tag": "2.8.4",
-    "url": "https://github.com/powerline/powerline"
+    "tag": "v0.6.4",
+    "url": "https://github.com/dithernaut/quanta-strike"
   },
   "version": "001.000"
 }

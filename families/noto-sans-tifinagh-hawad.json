@@ -8,11 +8,24 @@
       "axes": [],
       "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansTifinaghHawad-Regular.otf",
+      "path": "hinted/ttf/NotoSansTifinagh/NotoSansTifinaghHawad-Regular.ttf",
       "postscript": [
         "NotoSansTifinaghHawad-Regular"
       ],
-      "sha256": "0b579f7ca8d8b6b78ccb66dcae629ee9094dfc1f8dddd07b7f9beabfb0cd71e8",
+      "sha256": "1a13a8a9ea373504a3b270c1e363e938052b27652de155ffe5295795d1f9cc2b",
+      "size": 39672,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansTifinagh/NotoSansTifinaghHawad-Regular.otf",
+      "postscript": [
+        "NotoSansTifinaghHawad-Regular"
+      ],
+      "sha256": "7c363bc72a79498ade5bcaa4d8cb5a17ee0279f251add1f1a9f9cb084d3f73f1",
       "size": 24496,
       "style": "normal",
       "weight": 400
@@ -21,24 +34,11 @@
       "axes": [],
       "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
       "fstype": 0,
-      "path": "fonts/ttf/hinted/instance_ttf/NotoSansTifinaghHawad-Regular.ttf",
+      "path": "unhinted/ttf/NotoSansTifinagh/NotoSansTifinaghHawad-Regular.ttf",
       "postscript": [
         "NotoSansTifinaghHawad-Regular"
       ],
-      "sha256": "fc6f533a382e4cb0a6648319cc91357cb9c669a9ee62509d11f82539def7f7db",
-      "size": 39636,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
-      "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansTifinaghHawad-Regular.ttf",
-      "postscript": [
-        "NotoSansTifinaghHawad-Regular"
-      ],
-      "sha256": "3f62d8b77fc0bad97627b1e0fc82585bd063136401ec9edaa2242a15d88a03db",
+      "sha256": "3726f01dd14c10f3b9abe96ac8c962e448c1eccbedfc609908e01e6e2cc67f09",
       "size": 27912,
       "style": "normal",
       "weight": 400
@@ -48,8 +48,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -71,11 +71,11 @@
   "schema": 1,
   "slug": "noto-sans-tifinagh-hawad",
   "upstream": {
-    "allowlist": "notofonts-notosanstifinagh",
-    "commit": "a61422a2d9b9811d72bc6028dfec82157649fad3",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/NotoSansTifinagh"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "2.002"
+  "version": "2.002; ttfautohint (v1.8.2)"
 }

@@ -1,0 +1,71 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
+  "family": "Noto Sans",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-36f,374-375,37a-37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-527,1d00-1dca,1dfe-1e9b,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-200f,2012-2022,2026,202a-2030,2032-2034,2039-203a,203c,203e,2044,205e,206a-2070,2074-2079,207f,2090-2094,20a0-20a9,20ab-20b5,20b9-20ba,20f0,2105,2113,2116-2117,2122,2126,212e,214d-214e,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,2c60-2c6d,2c71-2c77,2e17,a717-a721,a788-a78c,fb01-fb04,fe20-fe23,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "build_time/test/test_data/NotoSans-Regular.ttf",
+      "postscript": [
+        "NotoSans"
+      ],
+      "sha256": "08eaefc7ada5c579cccd0342ea54244f7aef914a3dd803dac57609b6b8b105df",
+      "size": 306788,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "43,61-63,c7,e7",
+      "copyright": "",
+      "fstype": 0,
+      "path": "build_time/test/test_data/NotoSans-Regular_subset.ttf",
+      "postscript": [],
+      "sha256": "80611f2aadb63f253c34403cc5aadddfd7187b3642abc9e52624c13dd463232d",
+      "size": 1408,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "size": 11357
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans--googlefonts-tachyfont",
+  "upstream": {
+    "allowlist": "googlefonts-tachyfont",
+    "commit": "44d4728cf27e92f4f8d555ab3b874062431ced42",
+    "kind": "git",
+    "tag": "v1.0.28",
+    "url": "https://github.com/googlefonts/TachyFont"
+  },
+  "version": "1.04"
+}

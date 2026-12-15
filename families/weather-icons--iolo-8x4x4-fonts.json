@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "Weather Icons licensed under SIL OFL 1.1 — Code licensed under MIT License — Documentation licensed under CC BY 3.0",
+  "designer": "Erik Flowers, Lukas Bischoff (v1 Art)",
+  "family": "Weather Icons",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,a0,2000-200a,202f,205f,25fc,f000-f00e,f010-f01e,f021-f03e,f040-f04e,f050-f05e,f060-f06e,f070-f07e,f080-f0eb",
+      "fstype": 4,
+      "path": "FontPatcher/src/glyphs/weather-icons/weathericons-regular-webfont.ttf",
+      "postscript": [
+        "WeatherIcons-Regular"
+      ],
+      "sha256": "176bda6661f213dde47c2114d76e476ec8ca9aae07dd54f9550d2d28fe02b4fd",
+      "size": 99564,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "FontPatcher/src/glyphs/weather-icons/OFL.txt",
+      "sha256": "69cdedc8a4f57a30d68e4f045af8b9cce0ec3b1a6e7eec1ad41737c894f26790",
+      "size": 4692
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "<Reserved Font Name>",
+    "<additional Reserved Font Name>"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "FontPatcher/src/glyphs/weather-icons/weathericons-regular-webfont.ttf: fsType 4; allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "fstype",
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "weather-icons--iolo-8x4x4-fonts",
+  "upstream": {
+    "allowlist": "iolo-8x4x4-fonts",
+    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
+    "kind": "git",
+    "tag": "v0.0.7",
+    "url": "https://github.com/iolo/8x4x4-fonts"
+  },
+  "version": "1.100;PS 001.100;hotconv 1.0.70;makeotf.lib2.5.58329"
+}

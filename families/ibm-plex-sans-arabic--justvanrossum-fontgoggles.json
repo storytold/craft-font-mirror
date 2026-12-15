@@ -1,0 +1,69 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2019 IBM Corp. All rights reserved.",
+  "designer": "Mike Abbink, Paul van der Laan, Pieter van Rosmalen, Wael Morcos, Khajak Apelian",
+  "family": "IBM Plex Sans Arabic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-ff,110,131-133,135,140-142,152-153,160-161,178,17d-17e,192,237,2bb-2bc,2c6-2c7,2d8-2dd,300-304,307-308,30a-30c,315,327-328,3c0,600-604,606-61b,61e-6a1,6a3-6ff,750-77f,8a0,8a2-8ac,8b3,8e4-8fe,e3f,1e9e,2010,2013-2015,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a4,20a6,20a8-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bd,20bf,2113,2116,2122,2126,212e,2150-2151,2153-215e,2190-2199,21a9-21aa,21b0-21b3,21b6-21b7,21ba-21bb,21c4,21c6,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,25cc,2713,274c,2b0e-2b11,ece0,efcc,fb01-fb02,fb51,fb53-fb55,fb57-fb59,fb5b-fb5d,fb5f-fb61,fb63-fb65,fb67-fb69,fb6b-fb6d,fb6f-fb71,fb73-fb75,fb77-fb79,fb7b-fb7d,fb7f-fb81,fb83,fb85,fb87,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb97-fb99,fb9b-fb9d,fb9f,fba1,fba5,fba7-fba9,fbab-fbad,fbaf,fbb1-fbc1,fbd4-fbd6,fbd8,fbda,fbdc,fbdf,fbe1,fbe3,fbe5-fbe9,fbfd-fbff,fc03-fc04,fc09-fc0a,fc0f-fc10,fc13-fc14,fc31-fc32,fc35-fc36,fc3d-fc3e,fc42-fc44,fc4f-fc50,fc59-fc5d,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc83-fc84,fc8a-fc8b,fc8d-fc92,fc94-fc96,fccc,fcd9,fcf2-fcf4,fcfb-fcfe,fd05-fd08,fd0d-fd10,fd17-fd1a,fd21-fd24,fd29-fd2c,fd3c-fd3f,fdf1-fdf2,fdf4,fdfa-fdfd,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "Tests/data/IBM-Plex/IBMPlexSansArabic-Regular.ttf",
+      "postscript": [
+        "IBMPlexSansArabic"
+      ],
+      "sha256": "c6ef71b1535f1617651c190456eaea7c4616c28478378144c2346d0ddb096dbd",
+      "size": 235792,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "Tests/data/IBM-Plex/LICENSE.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "size": 4456
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "364b2154f32ab923f871358eb3a8874ebb9107e74bc628c1dcb0712391611116",
+      "size": 250
+    }
+  ],
+  "primary_script": "Arab",
+  "reserved_names": [
+    "Plex"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects Apache-2.0, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ibm-plex-sans-arabic--justvanrossum-fontgoggles",
+  "upstream": {
+    "allowlist": "justvanrossum-fontgoggles",
+    "commit": "e5d153489a4aa9d3b1ea7edc67dec0320df0b8a1",
+    "kind": "git",
+    "tag": "v1.9.5",
+    "url": "https://github.com/justvanrossum/fontgoggles"
+  },
+  "version": "1.1"
+}

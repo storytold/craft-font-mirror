@@ -1,0 +1,71 @@
+{
+  "categories": [],
+  "copyright": "Copyright Dave Gandy 2015. All rights reserved.",
+  "designer": "Dave Gandy",
+  "family": "FontAwesome",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,a8-a9,ae,b4,c6,d8,2122,221e,2260,f000-f00e,f010-f01e,f021-f03e,f040-f04e,f050-f05e,f060-f06e,f070-f07e,f080-f08e,f090-f09e,f0a0-f0ae,f0b0-f0b2,f0c0-f0ce,f0d0-f0de,f0e0-f0ee,f0f0-f0fe,f100-f10e,f110-f11e,f120-f12e,f130-f13e,f140-f14e,f150-f15e,f160-f16e,f170-f17e,f180-f18e,f190-f19e,f1a0-f1ae,f1b0-f1be,f1c0-f1ce,f1d0-f1de,f1e0-f1ee,f1f0-f1fe,f200-f20e,f210-f21e,f221-f23e,f500",
+      "fstype": 0,
+      "path": "08逐浪字体大师C#源码-PC版/FontZ01/Markdown/fonts/FontAwesome.otf",
+      "postscript": [
+        "FontAwesome"
+      ],
+      "sha256": "bdc5d0b9f397be83e886c74b0141d1954aa4384b359dce49829994c4a2e1f7bf",
+      "size": 93888,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,a0,a8-a9,ae,b4,c6,d8,2000-200a,202f,205f,2122,221e,2260,25fc,f000-f00e,f010-f01e,f021-f03e,f040-f04e,f050-f05e,f060-f06e,f070-f07e,f080-f08e,f090-f09e,f0a0-f0ae,f0b0-f0b2,f0c0-f0ce,f0d0-f0de,f0e0-f0ee,f0f0-f0fe,f100-f10e,f110-f11e,f120-f12e,f130-f13e,f140-f14e,f150-f15e,f160-f16e,f170-f17e,f180-f18e,f190-f19e,f1a0-f1ae,f1b0-f1be,f1c0-f1ce,f1d0-f1de,f1e0-f1ee,f1f0-f1fe,f200-f20e,f210-f21e,f221-f23e,f500",
+      "fstype": 4,
+      "path": "08逐浪字体大师C#源码-PC版/FontZ01/Markdown/fonts/fontawesome-webfont.ttf",
+      "postscript": [
+        "FontAwesome"
+      ],
+      "sha256": "9e540a087924a6e64790149d735cac022640e4fa6bff6bd65f5e9f41529bf0b3",
+      "size": 122092,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "name_table": {
+      "id14": "http://fontawesome.io/license/"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fsType differs across the family: {0, 4}; 08逐浪字体大师C#源码-PC版/FontZ01/Markdown/fonts/fontawesome-webfont.ttf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "fontawesome--zoomla-zoomlafont",
+  "upstream": {
+    "allowlist": "zoomla-zoomlafont",
+    "commit": "4e8ea2ae57a3e2c38b0cf3a2f8205574576df75c",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/zoomla/ZoomlaFont"
+  },
+  "version": "4.3.0 2015"
+}

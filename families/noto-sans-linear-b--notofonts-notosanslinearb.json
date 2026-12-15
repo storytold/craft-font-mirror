@@ -1,0 +1,68 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Linear B",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10000-1000b,1000d-10026,10028-1003a,1003c-1003d,1003f-1004d,10050-1005d,10080-100fa,10100-10102,10107-10133,10137-1013f",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansLinearB-Regular.otf",
+      "postscript": [
+        "NotoSansLinearB-Regular"
+      ],
+      "sha256": "23b3c2c10ff7ccfafddcfb7f9b7a1c5895879afd94c9bf056474004c3d86695d",
+      "size": 37128,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10000-1000b,1000d-10026,10028-1003a,1003c-1003d,1003f-1004d,10050-1005d,10080-100fa,10100-10102,10107-10133,10137-1013f",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansLinearB-Regular.ttf",
+      "postscript": [
+        "NotoSansLinearB-Regular"
+      ],
+      "sha256": "859f0a57c6d55fcbff98650f2865caed689a55456129d74d44f23bfbd7adc4f8",
+      "size": 62856,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-linear-b--notofonts-notosanslinearb",
+  "upstream": {
+    "allowlist": "notofonts-notosanslinearb",
+    "commit": "bf88f88241ff37c260ccd45432fd0b722cae1c64",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansLinearB"
+  },
+  "version": "2.001"
+}

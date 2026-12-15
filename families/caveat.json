@@ -1,57 +1,110 @@
 {
   "categories": [],
   "copyright": "Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)",
-  "designer": "",
+  "designer": "Pablo Impallari",
   "family": "Caveat",
   "files": [
     {
       "axes": [],
-      "cmap": "20,64-66,68-69,6c,6f,72,74,77",
+      "cmap": "0,d,20-7e,a0-17e,18f,192,1c4-1cc,1d4,1e5,1e7,1e9-1eb,1ef,1f1-1f5,1fa-21b,21f,237,259,292,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-308,30a-30c,30f,311,323,326-328,335,3bc,400-45f,462-463,46a-46b,472-475,48a-4a5,4a8-4ff,510-513,51a-51d,524-529,52e-52f,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1eb8-1eb9,1ebc-1ebd,1eca-1ecd,1ee4-1ee5,1ef2-1ef3,1ef8-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ac,20ae,20b4,20b8-20ba,20bd,2116,2120,2122,2153-2154,215b-215e,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,f6c3,fb00-fb04",
       "fstype": 0,
-      "path": "resources/testdata/caveat.ttf",
+      "path": "fonts/ttf/Caveat-Bold.ttf",
+      "postscript": [
+        "Caveat-Bold"
+      ],
+      "sha256": "29e5cf4177d79af56c256c24f687fd6a74c3d04c3c4660ccca87b0a6d1fa3452",
+      "size": 303088,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-17e,18f,192,1c4-1cc,1d4,1e5,1e7,1e9-1eb,1ef,1f1-1f5,1fa-21b,21f,237,259,292,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-308,30a-30c,30f,311,323,326-328,335,3bc,400-45f,462-463,46a-46b,472-475,48a-4a5,4a8-4ff,510-513,51a-51d,524-529,52e-52f,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1eb8-1eb9,1ebc-1ebd,1eca-1ecd,1ee4-1ee5,1ef2-1ef3,1ef8-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ac,20ae,20b4,20b8-20ba,20bd,2116,2120,2122,2153-2154,215b-215e,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,f6c3,fb00-fb04",
+      "fstype": 0,
+      "path": "fonts/ttf/Caveat-Regular.ttf",
       "postscript": [
         "Caveat-Regular"
       ],
-      "sha256": "581e06e7513ccfc69575927a92ff33d0d1ed0b38105d90bfeb606a340e74ea91",
-      "size": 13548,
+      "sha256": "7af58d70e539c9195cc328617a68c9961ed804a4404b0b818989ba7c013e8776",
+      "size": 297900,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20-7e,a0-17e,18f,192,1c4-1cc,1d4,1e5,1e7,1e9-1eb,1ef,1f1-1f5,1fa-21b,21f,237,259,292,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-308,30a-30c,30f,311,323,326-328,335,3bc,400-45f,462-463,46a-46b,472-475,48a-4a5,4a8-4ff,510-513,51a-51d,524-529,52e-52f,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1eb8-1eb9,1ebc-1ebd,1eca-1ecd,1ee4-1ee5,1ef2-1ef3,1ef8-1ef9,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6,20a9,20ac,20ae,20b4,20b8-20ba,20bd,2116,2120,2122,2153-2154,215b-215e,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,f6c3,fb00-fb04",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "fonts/variable/Caveat[wght].ttf",
+      "postscript": [
+        "Caveat-Regular",
+        "CaveatRoman-Regular",
+        "CaveatRoman-Bold"
+      ],
+      "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+      "size": 403648,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
-      "path": "LICENSE-APACHE",
-      "sha256": "a14f7d685a79c0f4fb64aee305527a6d5fa55f2401f4e6d688d7b1301868e6c0",
-      "size": 9695
+      "path": "OFL.txt",
+      "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b",
+      "size": 4385
     },
     "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
       "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
-  "notice_files": [],
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "fd498a559934872de99f6b668c836fac38a6844a7f9ffccf7838df386f28dcbf",
+      "size": 651
+    }
+  ],
   "primary_script": "Latn",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; resources/testdata/caveat.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
-    "reasons": [
-      "license-mismatch"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "caveat",
   "upstream": {
-    "allowlist": "googlefonts-sleipnir",
-    "commit": "6b27bc50accec5e8ef6b440df7e24f87f89f9c9c",
+    "allowlist": "googlefonts-caveat",
+    "commit": "fc2a58c4d2ec864d8a2ab7e434f427b01dbe89e5",
     "kind": "git",
-    "tag": "v0.2.12",
-    "url": "https://github.com/googlefonts/sleipnir"
+    "tag": null,
+    "url": "https://github.com/googlefonts/caveat"
   },
-  "version": "2.000"
+  "version": "2.000; ttfautohint (v1.8.3)"
 }

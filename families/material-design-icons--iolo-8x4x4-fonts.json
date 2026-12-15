@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Material Design Icons",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "f001-f847",
+      "fstype": 8,
+      "path": "FontPatcher/src/glyphs/materialdesign/materialdesignicons-webfont.ttf",
+      "postscript": [
+        "Material Design Icons"
+      ],
+      "sha256": "abd76cf76efabc4ac6d300d08c01edbcf41a769c61ac90df3d0f141890e27768",
+      "size": 302940,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "FontPatcher/src/glyphs/materialdesign/LICENSE",
+      "sha256": "3bae6305bcaa6d10219b999f65c342034c2d40b1c0e8567fa08605e73ccba829",
+      "size": 992
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0); allowlist expects MIT, found Apache-2.0",
+    "reasons": [
+      "other",
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "material-design-icons--iolo-8x4x4-fonts",
+  "upstream": {
+    "allowlist": "iolo-8x4x4-fonts",
+    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
+    "kind": "git",
+    "tag": "v0.0.7",
+    "url": "https://github.com/iolo/8x4x4-fonts"
+  },
+  "version": "1.0"
+}

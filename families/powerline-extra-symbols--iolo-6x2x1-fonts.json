@@ -1,0 +1,57 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "MIT © Ryan L McIntyre",
+  "designer": "",
+  "family": "Powerline Extra Symbols",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "25ca,2630,e0a0-e0a3,e0b0-e0c8,e0ca,e0cc-e0d2,e0d4,e0d6-e0d7,fb01-fb04,feff,fffc-fffd",
+      "fstype": 8,
+      "path": "FontPatcher/src/glyphs/powerline-extra/PowerlineExtraSymbols.otf",
+      "postscript": [
+        "PowerlineExtraSymbols"
+      ],
+      "sha256": "f9c74aa14a079c21d1399868ef6bafb8237883fe146be05d79a596ecb683d420",
+      "size": 51028,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "FontPatcher/src/glyphs/powerline-extra/LICENSE",
+      "sha256": "544307a58e6826c24145b2af1c3578b53e2e21ae0e6c67ab4c6abd544304d26a",
+      "size": 1072
+    },
+    "name_table": {
+      "id13": "MIT",
+      "id14": "https://opensource.org/licenses/MIT"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "powerline-extra-symbols--iolo-6x2x1-fonts",
+  "upstream": {
+    "allowlist": "iolo-6x2x1-fonts",
+    "commit": "507377f60acd148dd70a9ac4b346aa150f3efa22",
+    "kind": "git",
+    "tag": "v0.0.3",
+    "url": "https://github.com/iolo/6x2x1-fonts"
+  },
+  "version": "001.200"
+}

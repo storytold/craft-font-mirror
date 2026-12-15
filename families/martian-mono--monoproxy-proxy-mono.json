@@ -1,0 +1,134 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
+  "designer": "Roman Shamin",
+  "family": "Martian Mono",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 800,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 112.5,
+          "min": 75,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "20-7e,a0-107,10a-113,116-11b,11e-123,126-12b,12e-133,136-148,14a-14d,150-15b,15e-17e,18f,192,19d,1cd-1ce,1e6-1e7,1fa-1ff,218-21b,232-233,237,259,272,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,323,326-328,401,404,406-407,40e,410-44f,451,454,456-457,45e,490-491,4aa-4ab,4d0-4d1,4d6-4d7,4f2-4f3,1e0c-1e0d,1e24-1e25,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ebc-1ebd,1eca-1ecd,1ee4-1ee5,1ef2-1ef3,1ef8-1ef9,2002-2003,2011,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,20b4,20bd,2116,2122,2190-2193,2212,2248,2260,a78b-a78c",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        }
+      ],
+      "path": "sources/upstream/MartianMono[wdth,wght].ttf",
+      "postscript": [
+        "MartianMono-SemiExpandedRegular"
+      ],
+      "sha256": "c3467843ec1c2574b05fbcfd7147c7bfbcf63ddca8fc2bcb9d117f1bfb1b22e7",
+      "size": 148460,
+      "style": "normal",
+      "weight": 400,
+      "width": 112.5
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "a8f93e0b51aa5887f6483eabe2d27171210522cfeba5de5e2f930805f79a3d92",
+      "size": 4702
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "9fab712f043fde23d95f32a82f1c6e49d29a9b8b00b9f8785ff3d7767854e5bf",
+      "size": 295
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "martian-mono--monoproxy-proxy-mono",
+  "upstream": {
+    "allowlist": "monoproxy-proxy-mono",
+    "commit": "6524861986efe8b18007ddf5e45fe8c661741d77",
+    "kind": "git",
+    "tag": "v1.000",
+    "url": "https://github.com/monoproxy/proxy-mono"
+  },
+  "version": "1.000"
+}

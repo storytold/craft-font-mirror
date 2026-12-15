@@ -1,18 +1,103 @@
 {
-  "categories": [],
-  "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
-  "designer": "Monotype Design Team and DaltonMaag",
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Hanifi Rohingya",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "cmap": "0,d,20,a0,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansHanifiRohingya-Bold.otf",
+      "path": "archive/hinted/NotoSansHanifiRohingya/NotoSansHanifiRohingya-Regular.ttf",
+      "postscript": [
+        "NotoSansHanifiRohingya-Regular"
+      ],
+      "sha256": "ad72ab9eee144588f2bf11d3866a14ebdb74595cd39a6d68e13c8f380b13d8cd",
+      "size": 30480,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansHanifiRohingya/NotoSansHanifiRohingya-Regular.ttf",
+      "postscript": [
+        "NotoSansHanifiRohingya-Regular"
+      ],
+      "sha256": "2c3b37dbaf80f240b432a5805160add5a4307a9d3adb4a632a1ce52a3e53f894",
+      "size": 19400,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansHanifiRohingya/NotoSansHanifiRohingya-Bold.ttf",
       "postscript": [
         "NotoSansHanifiRohingya-Bold"
       ],
-      "sha256": "6ad11978e9ca78abc704852b5bff151d966b99eada29e7f2fece43ce1d0de217",
+      "sha256": "a1827fd09917b9493aa05fe8bb3867cc6295c236f976eeaaf30f76868afe156b",
+      "size": 27832,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansHanifiRohingya/NotoSansHanifiRohingya-Medium.ttf",
+      "postscript": [
+        "NotoSansHanifiRohingya-Medium"
+      ],
+      "sha256": "ba83de1260cab9884bfd6214e90e5fd64ee647444d4746ae3d7444ed45a7be3e",
+      "size": 27740,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansHanifiRohingya/NotoSansHanifiRohingya-Regular.ttf",
+      "postscript": [
+        "NotoSansHanifiRohingya-Regular"
+      ],
+      "sha256": "cd43d9a2a62033dbf8351d1937c3e832443283cd5eefc92848b24c80d37b59fd",
+      "size": 27100,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansHanifiRohingya/NotoSansHanifiRohingya-SemiBold.ttf",
+      "postscript": [
+        "NotoSansHanifiRohingya-SemiBold"
+      ],
+      "sha256": "483cd57aa2ebce65b92288463d28c86b135b2518ed5cd0221b40b56e313ef744",
+      "size": 28160,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansHanifiRohingya/NotoSansHanifiRohingya-Bold.otf",
+      "postscript": [
+        "NotoSansHanifiRohingya-Bold"
+      ],
+      "sha256": "9777d07f8e918eba6c6bb62f82ffc9ac692f7c097a8dc3be5fb4a416751c4802",
       "size": 16768,
       "style": "normal",
       "weight": 700
@@ -20,12 +105,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansHanifiRohingya-Medium.otf",
+      "path": "unhinted/otf/NotoSansHanifiRohingya/NotoSansHanifiRohingya-Medium.otf",
       "postscript": [
         "NotoSansHanifiRohingya-Medium"
       ],
-      "sha256": "064efe0c1065cbd093fc836c5775450f0a03c6d2acd9be60d3a4e40e21a0fe3a",
+      "sha256": "4ad5f30e6528844d3149dd176d2d07cb8e411bc57de76b45beaa947e8655feb7",
       "size": 16872,
       "style": "normal",
       "weight": 500
@@ -33,12 +119,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansHanifiRohingya-Regular.otf",
+      "path": "unhinted/otf/NotoSansHanifiRohingya/NotoSansHanifiRohingya-Regular.otf",
       "postscript": [
         "NotoSansHanifiRohingya-Regular"
       ],
-      "sha256": "372c3960421101d9f5375ca772c6c92e361ade79ef268057e408c3269e6ec786",
+      "sha256": "5673edf92ff72db12224456c8cdb53faaf749a71dab257be146d376c2e1f4bda",
       "size": 16576,
       "style": "normal",
       "weight": 400
@@ -46,65 +133,14 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansHanifiRohingya-SemiBold.otf",
+      "path": "unhinted/otf/NotoSansHanifiRohingya/NotoSansHanifiRohingya-SemiBold.otf",
       "postscript": [
         "NotoSansHanifiRohingya-SemiBold"
       ],
-      "sha256": "9b6e151eb3019cb874b1392eb37da099d094a832286f6bedcfff08d8917f4c4b",
+      "sha256": "bbbd535f3da46913b131d40272510ac0bf4f275d5107fa3a4cc8b12a86d53ee5",
       "size": 16920,
-      "style": "normal",
-      "weight": 600
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
-      "fstype": 0,
-      "path": "fonts/ttf/hinted/instance_ttf/NotoSansHanifiRohingya-Bold.ttf",
-      "postscript": [
-        "NotoSansHanifiRohingya-Bold"
-      ],
-      "sha256": "5fa7bd2625014b6a1808d2054d1dd76884c7f69b684a61a9c8cda30d0fe84213",
-      "size": 27796,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
-      "fstype": 0,
-      "path": "fonts/ttf/hinted/instance_ttf/NotoSansHanifiRohingya-Medium.ttf",
-      "postscript": [
-        "NotoSansHanifiRohingya-Medium"
-      ],
-      "sha256": "27586fbc2dfbf83c6a88fef9e5bb0e95e3d7344c9bb08d5c3a8545bb2779f6cd",
-      "size": 27704,
-      "style": "normal",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
-      "fstype": 0,
-      "path": "fonts/ttf/hinted/instance_ttf/NotoSansHanifiRohingya-Regular.ttf",
-      "postscript": [
-        "NotoSansHanifiRohingya-Regular"
-      ],
-      "sha256": "efd9276ef80b897e982d745b5f4e647258fc7b63c362243e787738acc37c6bdb",
-      "size": 27064,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
-      "fstype": 0,
-      "path": "fonts/ttf/hinted/instance_ttf/NotoSansHanifiRohingya-SemiBold.ttf",
-      "postscript": [
-        "NotoSansHanifiRohingya-SemiBold"
-      ],
-      "sha256": "a46aa144e7bdf85244cfda88cd93d15f81e35d375d6061430c548ac65eb93a1e",
-      "size": 28124,
       "style": "normal",
       "weight": 600
     },
@@ -117,6 +153,7 @@
         }
       ],
       "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
       "fstype": 0,
       "instances": [
         {
@@ -144,24 +181,25 @@
           "name": "Bold"
         }
       ],
-      "path": "fonts/ttf/hinted/variable_ttf/NotoSansHanifiRohingya-VF.ttf",
+      "path": "unhinted/slim-variable-ttf/NotoSansHanifiRohingya-VF.ttf",
       "postscript": [
         "NotoSansHanifiRohingya-Regular"
       ],
-      "sha256": "e7058f669bd9ab13a1dbd7eaaf36dc7b8c12639db9e7e8a59aad7af6f286afc1",
-      "size": 51248,
+      "sha256": "685fb23ad7beca4bf0c60e92b487e0e4e3339ec6ef91eb1a843f6ed7c8b2df78",
+      "size": 43180,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansHanifiRohingya-Bold.ttf",
+      "path": "unhinted/ttf/NotoSansHanifiRohingya/NotoSansHanifiRohingya-Bold.ttf",
       "postscript": [
         "NotoSansHanifiRohingya-Bold"
       ],
-      "sha256": "b792383c3298435b5fb5780c8ac32e9eecb10bf11cdc8a86aa72188d3f810d69",
+      "sha256": "b17dcb4417de3b1e341b2c21dcd2dd68000b3b5640e2ac3e7074db142e47216b",
       "size": 19104,
       "style": "normal",
       "weight": 700
@@ -169,12 +207,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansHanifiRohingya-Medium.ttf",
+      "path": "unhinted/ttf/NotoSansHanifiRohingya/NotoSansHanifiRohingya-Medium.ttf",
       "postscript": [
         "NotoSansHanifiRohingya-Medium"
       ],
-      "sha256": "fbfb5afe0618f4094786f012b8f38e85068a83a2c41e22166f730bc006cbd048",
+      "sha256": "a97b5d4a170ffb4604a6d3e9e90d68afb18d17a97437b7af08405312e128f2a9",
       "size": 19184,
       "style": "normal",
       "weight": 500
@@ -182,12 +221,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansHanifiRohingya-Regular.ttf",
+      "path": "unhinted/ttf/NotoSansHanifiRohingya/NotoSansHanifiRohingya-Regular.ttf",
       "postscript": [
         "NotoSansHanifiRohingya-Regular"
       ],
-      "sha256": "eb3478242bf0d76f4971c585b7fffb592bee0bcd33d98efda5283ae44d79c404",
+      "sha256": "f023c805274274b1ebe44e4dcdb870e6c94ba1894bc82f1b8dff739ae6c7d608",
       "size": 19140,
       "style": "normal",
       "weight": 400
@@ -195,12 +235,13 @@
     {
       "axes": [],
       "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansHanifiRohingya-SemiBold.ttf",
+      "path": "unhinted/ttf/NotoSansHanifiRohingya/NotoSansHanifiRohingya-SemiBold.ttf",
       "postscript": [
         "NotoSansHanifiRohingya-SemiBold"
       ],
-      "sha256": "0819d3366d60f570474546b3af9a141617e81cd22674e29a6742f0ff34b82a12",
+      "sha256": "16ce88ee75fb9e51739b3967e32cdb0907c70606e42860376a6c0fad4f13f34e",
       "size": 19192,
       "style": "normal",
       "weight": 600
@@ -214,6 +255,7 @@
         }
       ],
       "cmap": "0,d,20,a0,ab,bb,60c,61b,61f,640,660,6d4,200c-200d,25cc,10d00-10d27,10d30-10d39",
+      "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
       "fstype": 0,
       "instances": [
         {
@@ -241,11 +283,11 @@
           "name": "Bold"
         }
       ],
-      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansHanifiRohingya-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansHanifiRohingya-VF.ttf",
       "postscript": [
         "NotoSansHanifiRohingya-Regular"
       ],
-      "sha256": "fc6e05b92734abd96e95363dd68bfe809193c5312cec6e02568a6c5b259123d0",
+      "sha256": "11295c1cb5d0144bec38c240614fffdcf9fce4f8eaa17e119bbae3fb87a00767",
       "size": 42972,
       "style": "normal",
       "weight": 400
@@ -255,8 +297,8 @@
     "agree": false,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {},
     "spdx": "OFL-1.1"
@@ -277,11 +319,11 @@
   "schema": 1,
   "slug": "noto-sans-hanifi-rohingya",
   "upstream": {
-    "allowlist": "notofonts-notosanshanifirohingya",
-    "commit": "6bc8e0175b79b59b840edab3672f5efd0e2102b4",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/NotoSansHanifiRohingya"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "2.100"
+  "version": "2.002; ttfautohint (v1.8.2)"
 }

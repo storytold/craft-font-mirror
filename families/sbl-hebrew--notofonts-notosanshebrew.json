@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) John Hudson, Tiro Typeworks, 2003 & 2007. All rights reserved. This font software may not be reproduced, modified, disclosed or transferred, other than in accordance with the accompanying license agreement, without the express written approval of the copyright holder.\r\n\r\nHebrew OpenType Layout logic copyright (c) 2003 & 2007, Ralph Hancock & John Hudson. This layout logic for Biblical Hebrew is open source software under the MIT License; see accompanying license agreement for details or contact copyright holders at <license@tiro.com>.",
+  "designer": "John Hudson",
+  "family": "SBL Hebrew",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-ff,152-153,160-161,178,17d-17e,192,2c6,2c9,2dc,307-308,30a,323,336,34f,591-5c7,5d0-5ea,5f0-5f4,2002-2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,202a-202e,2030,2038-203a,20aa,20ac,2122,2212,2219,25a1,25cb-25cc,25e6,2e31,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,feff",
+      "fstype": 8,
+      "path": "sources/updated_sources/Testing file Folder/Document fonts/SBL_Hbrw.ttf",
+      "postscript": [
+        "SBLHebrew"
+      ],
+      "sha256": "98eca8ecc97af984e205c282d6a0e994af41612029e49a223e85677b71cf9e99",
+      "size": 315092,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "1. The digitally encoded machine readable font software for producing the typefaces licensed to you is the property of Tiro Typeworks. It is licensed to you for use under the terms of this end user license agreement. If you have any questions about this license agreement, or have a need to use the font software in a way not covered by this agreement, please write to license@tiro.com.\r\n\r\n2. You may use this font software free of charge for all non-commercial purposes. If you wish to obtain a license for commercial use of this font software, please contact the Society of Biblical Literature at sblfonts@sbl-site.org, or write to license@tiro.com. Fees for commercial licenses are at the individual discretion of the Society of Biblical Literature and Tiro Typeworks.\r\n\r\n3. You may redistribute this font software free of charge as long as the software is unmodified, all copyright and trademark notices are intact, and the font contains or is accompanied by a copy of this license agreement. You may not charge any fee for the distribution of this font software or alter the terms of this license agreement.\r\n\r\n4. You may decompile and modify this font software for non-commercial and personal use by you as an individual or internal use within your organisation. Tiro Typeworks maintains copyright to all derivative fonts in any format. You may not delete, edit or add to copyright, trademark or license information in the font. You may not change the embedding bit. You may not redistribute any modified version of the font software, either free of charge or for a fee. Copies of modified fonts should be submitted to Tiro Typeworks (license@tiro.com) and to the Society of Biblical Literature (sblfonts@sbl-site.org), along with any relevant documentation. Tiro Typeworks reserves the right to incorporate any such changes into its own fonts.\r\n\r\n5. You may embed the font software in non-commercial electronic documents, including but not limited to web pages and e-books. Font embedding must respect the embedding bit in the font, which must not be changed. The embedding bit for this font software is set to ëEditable Embeddingí, meaning that documents containing this font software may be viewed, printed and edited, but the embedded font may not be installed on the recipient userís system.\r\n\r\n6. All other rights are reserved by Tiro Typeworks, except as otherwise designated in contract between Tiro Typeworks and the Society of Biblical Literature.\r\n\r\n7. Neither Tiro Typeworks not the Society of Biblical Literature warrant the performance or results you may obtain by using this font software. Excepting any warranty, condition, representation or term that cannot or may not be excluded or limited by law applicable to you in your jurisdiction, Tiro Typeworks and the Society of Biblical Literature make no warranties, conditions, representations, or terms (express or implied whether by statute, common law, custom, usage or otherwise) as to any matter including, without limitation, noninfringement of third party rights, merchantability, integration, satisfactory quality, or fitness for any particular purpose.\r\n\r\n8. Neither Tiro Typeworks nor the Society of Biblical Literature accept any liability for injury, death, financial loss or damage to person or property (including computer hardware, software or data) resulting from the use of this font software.\r\n\r\n9. The act of installing this font software on any computer system constitutes acceptance of the terms of this license agreement, without exception.\r\n\r\n_____\r\n\r\nThe following license applies to the OpenType Layout logic for Biblical Hebrew as jointly developed by Ralph Hancock and John Hudson. It does not apply to any other aspects of the font software, including outlines, hint instructions or other protectable intellectual property:\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "sources/updated_sources/Testing file Folder/Document fonts/SBL_Hbrw.ttf: name table says LicenseRef-Personal-Use AND MIT (ID 13/14), licence file says OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "sbl-hebrew--notofonts-notosanshebrew",
+  "upstream": {
+    "allowlist": "notofonts-notosanshebrew",
+    "commit": "112e486d1e9d926b00517e64de532b58a0219543",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansHebrew"
+  },
+  "version": "1.56a Build 016"
+}

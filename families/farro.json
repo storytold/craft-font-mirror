@@ -1,126 +1,35 @@
 {
   "categories": [],
-  "copyright": "Copyright 2018 by Grayscale. All rights reserved.",
+  "copyright": "Copyright 2018 The Farro Project Authors (https://github.com/grayscaleltd/farro)",
   "designer": "Aceler Chua",
   "family": "Farro",
   "files": [
     {
       "axes": [],
-      "cmap": "d,20-7e,a0-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-14d,150-15b,15e-167,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2190-2199,2202,2205,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,e0ff,e132-e133,effd,f000,fb01",
+      "cmap": "0,d,20-7e,a0-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-14d,150-15b,15e-167,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2190-2199,2202,2205,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,e0ff,e132-e133,effd,f000,fb01",
       "fstype": 0,
-      "path": "fonts/otf/Farro-Bold.otf",
-      "postscript": [
-        "Farro-Bold"
-      ],
-      "sha256": "0770285c872164949345ae7de7f0dbe7333c3914514df8242673434577e5696a",
-      "size": 61212,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "d,20-7e,a0-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-14d,150-15b,15e-167,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2190-2199,2202,2205,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,e0ff,e132-e133,effd,f000,fb01",
-      "fstype": 0,
-      "path": "fonts/otf/Farro-Light.otf",
-      "postscript": [
-        "Farro-Light"
-      ],
-      "sha256": "55e3fbf35a468c908035b676aef3e88db828db105c7f9ddc0617923c8d03d959",
-      "size": 59856,
-      "style": "normal",
-      "weight": 300
-    },
-    {
-      "axes": [],
-      "cmap": "d,20-7e,a0-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-14d,150-15b,15e-167,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2190-2199,2202,2205,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,e0ff,e132-e133,effd,f000,fb01",
-      "fstype": 0,
-      "path": "fonts/otf/Farro-Medium.otf",
-      "postscript": [
-        "Farro-Medium"
-      ],
-      "sha256": "65edd1737c39083f5e46eeb606227c1c1d1bec5850261f9e1225c59edabc3f33",
-      "size": 61360,
-      "style": "normal",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "d,20-7e,a0-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-14d,150-15b,15e-167,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2190-2199,2202,2205,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,e0ff,e132-e133,effd,f000,fb01",
-      "fstype": 0,
-      "path": "fonts/otf/Farro-Regular.otf",
+      "path": "tests/fonts/Farro-Regular.ttf",
       "postscript": [
         "Farro-Regular"
       ],
-      "sha256": "ddfb6bb045e4c096610621595803d1de3ba3927f6838fe023b51c9149356251e",
-      "size": 60024,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "d,20-7e,a0-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-14d,150-15b,15e-167,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2190-2199,2202,2205,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,e0ff,e132-e133,effd,f000,fb01",
-      "fstype": 0,
-      "path": "fonts/ttf/Farro-Bold.ttf",
-      "postscript": [
-        "Farro-Bold"
-      ],
-      "sha256": "a37985ac0728ac69d07205bbbcd65a8299ade91a8af11d8129183303e5fa0cd8",
-      "size": 67812,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "d,20-7e,a0-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-14d,150-15b,15e-167,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2190-2199,2202,2205,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,e0ff,e132-e133,effd,f000,fb01",
-      "fstype": 0,
-      "path": "fonts/ttf/Farro-Light.ttf",
-      "postscript": [
-        "Farro-Light"
-      ],
-      "sha256": "8dd6c04483135115c7e37caa1ceac7ff1b63f0d261f2c2efb54e46eaca8e678b",
-      "size": 68052,
-      "style": "normal",
-      "weight": 300
-    },
-    {
-      "axes": [],
-      "cmap": "d,20-7e,a0-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-14d,150-15b,15e-167,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2190-2199,2202,2205,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,e0ff,e132-e133,effd,f000,fb01",
-      "fstype": 0,
-      "path": "fonts/ttf/Farro-Medium.ttf",
-      "postscript": [
-        "Farro-Medium"
-      ],
-      "sha256": "ffdce9cd67fb8731bc70a4e8545d78425ff4f1b35422ea361501f21796c1383a",
-      "size": 68664,
-      "style": "normal",
-      "weight": 500
-    },
-    {
-      "axes": [],
-      "cmap": "d,20-7e,a0-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-133,136-137,139-14d,150-15b,15e-167,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2074,20ac,2122,2190-2199,2202,2205,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,e0ff,e132-e133,effd,f000,fb01",
-      "fstype": 0,
-      "path": "fonts/ttf/Farro-Regular.ttf",
-      "postscript": [
-        "Farro-Regular"
-      ],
-      "sha256": "320217d5570d99412a2743b8887ecb36c4af5e9c004c9591f137d04247f19fe3",
-      "size": 68312,
+      "sha256": "99663ebf302fd1cb2b167595921f25110b1fa0aebc297b67495d6ae5ff07a34a",
+      "size": 65468,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
-    "agree": true,
+    "agree": false,
     "file": {
-      "path": "OFL.txt",
-      "sha256": "f65e9cb161691c8604dd950d1ced1c213f0496e36d33ccebb66cc5a2fe5ff516",
-      "size": 4471
+      "path": "LICENSE",
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "size": 11324
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
       "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "OFL-1.1"
+    "spdx": "Apache-2.0"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -129,18 +38,21 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "reasons": [],
+    "note": "tests/fonts/Farro-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
     "rules": 2,
-    "state": "accepted"
+    "state": "review"
   },
   "schema": 1,
   "slug": "farro",
   "upstream": {
-    "allowlist": "grayscaleltd-farro",
-    "commit": "d013e9bf64d5c2f13e88bb2586a4ec30f6fd93f3",
+    "allowlist": "googlefonts-fontquant",
+    "commit": "f1c9e8fc86a463e91d0affbfb016a45143b154fc",
     "kind": "git",
-    "tag": "v1.100",
-    "url": "https://github.com/grayscaleltd/farro"
+    "tag": "v0.1.5",
+    "url": "https://github.com/googlefonts/fontquant"
   },
-  "version": "1.100;PS 001.100;hotconv 1.0.88;makeotf.lib2.5.64775"
+  "version": "1.101"
 }

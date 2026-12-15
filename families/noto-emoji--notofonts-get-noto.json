@@ -1,0 +1,57 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Emoji",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,23,30-39,a0,a9,ae,203c,2049,20e3,2122,2139,2194-2199,21a9-21aa,231a-231b,23e9-23ec,23f0,23f3,24c2,25aa-25ab,25b6,25c0,25ca,25fb-25fe,2600-2601,260e,2611,2614-2615,261d,263a,2648-2653,2660,2663,2665-2666,2668,267b,267f,2693,26a0-26a1,26aa-26ab,26bd-26be,26c4-26c5,26ce,26d4,26ea,26f2-26f3,26f5,26fa,26fd,2702,2705,2708-270c,270f,2712,2714,2716,2728,2733-2734,2744,2747,274c,274e,2753-2755,2757,2764,2795-2797,27a1,27b0,27bf,2934-2935,2b05-2b07,2b1b-2b1c,2b50,2b55,3030,303d,3297,3299,feff,1f004,1f0cf,1f170-1f171,1f17e-1f17f,1f18e,1f191-1f19a,1f1e6-1f1ff,1f201-1f202,1f21a,1f22f,1f232-1f23a,1f250-1f251,1f300-1f320,1f330-1f335,1f337-1f37c,1f380-1f393,1f3a0-1f3c4,1f3c6-1f3ca,1f3e0-1f3f0,1f400-1f429,1f42b-1f43e,1f440,1f442-1f4f7,1f4f9-1f4fc,1f500-1f53d,1f550-1f567,1f5fb-1f640,1f645-1f64f,1f680-1f697,1f699-1f6c5,fe4e5-fe4ee,fe82c,fe82e-fe837",
+      "fstype": 0,
+      "path": "unhinted/Emoji/font-v1x-ttf/NotoEmoji-Regular.ttf",
+      "postscript": [
+        "NotoEmoji"
+      ],
+      "sha256": "415dc6290378574135b64c808dc640c1df7531973290c4970c51fdeb849cb0c5",
+      "size": 418804,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-emoji--notofonts-get-noto",
+  "upstream": {
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
+  },
+  "version": "1.05 uh"
+}

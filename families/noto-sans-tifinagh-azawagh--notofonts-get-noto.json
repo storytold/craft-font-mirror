@@ -1,0 +1,68 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+  "designer": "JamraPatel",
+  "family": "Noto Sans Tifinagh Azawagh",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
+      "fstype": 0,
+      "path": "unhinted/Tifinagh/otf/NotoSansTifinagh/NotoSansTifinaghAzawagh-Regular.otf",
+      "postscript": [
+        "NotoSansTifinaghAzawagh-Regular"
+      ],
+      "sha256": "d50c97bd7cb8870396a00bd91896a441bc139e15490560f4ecfe6114682ba565",
+      "size": 25020,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
+      "fstype": 0,
+      "path": "unhinted/Tifinagh/ttf/NotoSansTifinagh/NotoSansTifinaghAzawagh-Regular.ttf",
+      "postscript": [
+        "NotoSansTifinaghAzawagh-Regular"
+      ],
+      "sha256": "d44b25628a3c0ea866ecbee9073295b0f77cc2a83f48c29bd31ae652ca69edce",
+      "size": 28116,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-tifinagh-azawagh--notofonts-get-noto",
+  "upstream": {
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
+  },
+  "version": "2.002"
+}

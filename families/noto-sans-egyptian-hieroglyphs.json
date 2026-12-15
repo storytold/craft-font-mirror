@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,200c-200d,25cc,13000-1342e",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansEgyptianHieroglyphs-Regular.otf",
+      "path": "archive/hinted/NotoSansEgyptianHieroglyphs/NotoSansEgyptianHieroglyphs-Regular.ttf",
       "postscript": [
         "NotoSansEgyptianHieroglyphs-Regular"
       ],
-      "sha256": "c14258f5f6e0c4e75689501802459809c049ac72ebc13c484c0a23a0512d018f",
-      "size": 366652,
+      "sha256": "0cac85b1d314b62eb93fa2d335f8d8d561bbf1fbf32442efa87452e6a327bce2",
+      "size": 585364,
       "style": "normal",
       "weight": 400
     },
@@ -23,31 +23,65 @@
       "axes": [],
       "cmap": "0,d,20,a0,200c-200d,25cc,13000-1342e",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansEgyptianHieroglyphs-Regular.ttf",
+      "path": "archive/unhinted/NotoSansEgyptianHieroglyphs/NotoSansEgyptianHieroglyphs-Regular.ttf",
       "postscript": [
         "NotoSansEgyptianHieroglyphs-Regular"
       ],
-      "sha256": "5d59c6161eb2c7e04c4d28942dd5bc9be4b189eee7db3e60e4c7986c7ace91d5",
-      "size": 526468,
+      "sha256": "6bda240c594700e79ba3378dcc37d42716bb9eff9e893b086ba5421d496664a5",
+      "size": 585312,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
+      "cmap": "0,d,20,a0,200c-200d,25cc,13000-1342e",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansEgyptianHieroglyphs/NotoSansEgyptianHieroglyphs-Regular.ttf",
+      "postscript": [
+        "NotoSansEgyptianHieroglyphs-Regular"
+      ],
+      "sha256": "55f30b10ab3a3d1604ae7d3493c248c8d02341af4df40e5ce66daac73b6ab134",
+      "size": 585460,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200c-200d,25cc,13000-1342e",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansEgyptianHieroglyphs/NotoSansEgyptianHieroglyphs-Regular.otf",
+      "postscript": [
+        "NotoSansEgyptianHieroglyphs-Regular"
+      ],
+      "sha256": "bafca4995c44eea74a28bc75ab449f684ca97f217dbdd730f07d2618baa2ad1f",
+      "size": 364224,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
       "cmap": "0,d,20,a0,200c-200d,25cc,13000-1342e",
       "fstype": 0,
       "instances": [
         {
-          "coordinates": {},
+          "coordinates": {
+            "wght": 400
+          },
           "name": "Regular"
         }
       ],
-      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansEgyptianHieroglyphsGX.ttf",
+      "path": "unhinted/slim-variable-ttf/NotoSansEgyptianHieroglyphs-VF.ttf",
       "postscript": [
         "NotoSansEgyptianHieroglyphs-Regular"
       ],
-      "sha256": "75e8cb82d950f1e24efde342cb83ea605f29d51f2e772608750e84c4d4c1bf77",
-      "size": 520380,
+      "sha256": "ef7e359338d36cab27902bfacefb4ef2a1bfc301b1586dc4e6ecb1b26cac1a7c",
+      "size": 586556,
       "style": "normal",
       "weight": 400
     },
@@ -55,25 +89,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,200c-200d,25cc,13000-1342e",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansEgyptianHieroglyphs/NotoSansEgyptianHieroglyphs-Regular.otf",
+      "path": "unhinted/ttf/NotoSansEgyptianHieroglyphs/NotoSansEgyptianHieroglyphs-Regular.ttf",
       "postscript": [
         "NotoSansEgyptianHieroglyphs-Regular"
       ],
-      "sha256": "522d82879a21f2329c57006b4b804f40953666edc1e6a5387a55c9f299a30d61",
-      "size": 364888,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,200c-200d,25cc,13000-1342e",
-      "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansEgyptianHieroglyphs/NotoSansEgyptianHieroglyphs-Regular.ttf",
-      "postscript": [
-        "NotoSansEgyptianHieroglyphs-Regular"
-      ],
-      "sha256": "69f5c566ede3f0d010d33a0a97566fed07d2df8ef7a3196a1ef058c5b2475699",
-      "size": 585360,
+      "sha256": "d8811f3ea29c7e3f3807553daefadf4af7a04ddc68b7495ecc02a406976e0bf1",
+      "size": 585436,
       "style": "normal",
       "weight": 400
     },
@@ -83,16 +104,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,200c-200d,25cc,13000-1342e",
@@ -100,19 +111,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansEgyptianHieroglyphs-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansEgyptianHieroglyphs-VF.ttf",
       "postscript": [
         "NotoSansEgyptianHieroglyphs-Regular"
       ],
-      "sha256": "40f91347260c40b3cb30b54f221367efb51d47efe5783743a0498869967364e8",
-      "size": 588920,
+      "sha256": "222348bacef52bfffa461bc1abee6f9daa28423319ce86fe5733e3103176a183",
+      "size": 588752,
       "style": "normal",
       "weight": 400
     }
@@ -121,8 +130,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -144,11 +153,11 @@
   "schema": 1,
   "slug": "noto-sans-egyptian-hieroglyphs",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900"
+  "version": "2.000"
 }

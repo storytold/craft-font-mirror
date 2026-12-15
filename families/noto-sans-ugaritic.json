@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10380-1039d,1039f",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansUgaritic-Regular.otf",
+      "path": "archive/hinted/NotoSansUgaritic/NotoSansUgaritic-Regular.ttf",
       "postscript": [
         "NotoSansUgaritic-Regular"
       ],
-      "sha256": "6dd6c7c9e15ced08eecec79d921bdeb7c984d74cf4937907097920cf6193116c",
-      "size": 6520,
+      "sha256": "7e96e5c0cd7c7ad17c6f2cb4cda7d80116179ded874813db95a6e000d4a22e61",
+      "size": 7564,
       "style": "normal",
       "weight": 400
     },
@@ -23,31 +23,65 @@
       "axes": [],
       "cmap": "0,d,20,a0,10380-1039d,1039f",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansUgaritic-Regular.ttf",
+      "path": "archive/unhinted/NotoSansUgaritic/NotoSansUgaritic-Regular.ttf",
       "postscript": [
         "NotoSansUgaritic-Regular"
       ],
-      "sha256": "66e6a0c88e094e7935654217087a8786646081f48f7081591512f1c580e76a78",
-      "size": 8300,
+      "sha256": "c66002323615333244568501a226ca3e6f9d590a6642691fd892aa765a45f7a2",
+      "size": 7564,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
+      "cmap": "0,d,20,a0,10380-1039d,1039f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansUgaritic/NotoSansUgaritic-Regular.ttf",
+      "postscript": [
+        "NotoSansUgaritic-Regular"
+      ],
+      "sha256": "6be71f292be25b3a100fc9d7ce53029b5c87d7e00fb27674d3abe861d95d7af5",
+      "size": 7300,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10380-1039d,1039f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansUgaritic/NotoSansUgaritic-Regular.otf",
+      "postscript": [
+        "NotoSansUgaritic-Regular"
+      ],
+      "sha256": "7eb5f322b29d2be83f0ec8f5c8dc5e55c003a4d25e8a408507b0c7c1c2b53926",
+      "size": 5048,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
       "cmap": "0,d,20,a0,10380-1039d,1039f",
       "fstype": 0,
       "instances": [
         {
-          "coordinates": {},
+          "coordinates": {
+            "wght": 400
+          },
           "name": "Regular"
         }
       ],
-      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansUgariticGX.ttf",
+      "path": "unhinted/slim-variable-ttf/NotoSansUgaritic-VF.ttf",
       "postscript": [
         "NotoSansUgaritic-Regular"
       ],
-      "sha256": "c4ba6fb390e3dd0fb4ac00cfeadcae65a882d861044edea3bcb10aa285d710e3",
-      "size": 9168,
+      "sha256": "3703628c8300409e344c346beae526dca9d2fef4d31a8159864f3e59a7ef0085",
+      "size": 7592,
       "style": "normal",
       "weight": 400
     },
@@ -55,25 +89,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10380-1039d,1039f",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansUgaritic/NotoSansUgaritic-Regular.otf",
+      "path": "unhinted/ttf/NotoSansUgaritic/NotoSansUgaritic-Regular.ttf",
       "postscript": [
         "NotoSansUgaritic-Regular"
       ],
-      "sha256": "6190baa8f06ca63034a1aa773acedcaeb791911194cd06f4044123a4ab6f4d24",
-      "size": 5412,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10380-1039d,1039f",
-      "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansUgaritic/NotoSansUgaritic-Regular.ttf",
-      "postscript": [
-        "NotoSansUgaritic-Regular"
-      ],
-      "sha256": "17b8e0685ef3ae51537a8028af851dad65219026cdf58765c55bfe887f1f6efe",
-      "size": 7588,
+      "sha256": "9c5e68c27c6ae4456f202f952c5d31904dd13c81bbbc5ec771eb8f6679bc464a",
+      "size": 7276,
       "style": "normal",
       "weight": 400
     },
@@ -83,16 +104,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,10380-1039d,1039f",
@@ -100,19 +111,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansUgaritic-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansUgaritic-VF.ttf",
       "postscript": [
         "NotoSansUgaritic-Regular"
       ],
-      "sha256": "d06c193a34119e080730bb44941b136e6480e243a1d8e032a35c114f884f884f",
-      "size": 8288,
+      "sha256": "04d6a540bc9691cc92c9e44e1df1db7747966a7ff2183ef7a0c9492783404c8e",
+      "size": 7704,
       "style": "normal",
       "weight": 400
     }
@@ -121,8 +130,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -144,11 +153,11 @@
   "schema": 1,
   "slug": "noto-sans-ugaritic",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900"
+  "version": "2.000"
 }

@@ -2,74 +2,123 @@
   "categories": [
     "SERIF"
   ],
-  "copyright": "Copyright 2010 Google Inc. All Rights Reserved.",
-  "designer": "Steve Matteson",
+  "copyright": "Digitized data copyright (c) 2010-2012 Google Corporation.",
+  "designer": "",
   "family": "Tinos",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,591-5c7,5d0-5ea,5f0-5f4,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,ab30-ab65,f001-f002,f004-f005,f00a-f00e,fb01-fb04,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,fe20-fe2f,feff,fffc-fffd",
+      "cmap": "20,22,41-42,61-62,a0",
       "fstype": 0,
-      "path": "Tinos/TTF/Tinos-Bold.ttf",
+      "path": "font-test-data/test_data/ttf/tinos_subset.ttf",
       "postscript": [
-        "Tinos-Bold"
+        "Tinos-Regular"
       ],
-      "sha256": "f7d4b61910eb5090616c58f0dbd7667c1572f693063d338c3a70388127e79879",
-      "size": 616936,
+      "sha256": "f443f99843977ab03549bfc31cb6f2413416f04a06a0eacae8815b537ec5cca0",
+      "size": 11196,
       "style": "normal",
-      "weight": 700
+      "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,591-5c7,5d0-5ea,5f0-5f4,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,ab30-ab65,f001-f002,f004-f005,f00a-f00e,fb01-fb04,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,fe20-fe2f,feff,fffc-fffd",
+      "cmap": "5bf,5f0-5f2,fb21-fb28",
       "fstype": 0,
-      "path": "Tinos/TTF/Tinos-BoldItalic.ttf",
-      "postscript": [
-        "Tinos-BoldItalic"
-      ],
-      "sha256": "12881103fe402de3ed19ab13d6b74d1affd3d1f2a973429307e3f174d21ee7ea",
-      "size": 614256,
-      "style": "italic",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,591-5c7,5d0-5ea,5f0-5f4,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,ab30-ab65,f001-f002,f004-f005,f00a-f00e,fb01-fb04,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,fe20-fe2f,feff,fffc-fffd",
-      "fstype": 0,
-      "path": "Tinos/TTF/Tinos-Italic.ttf",
+      "path": "skera/test-data/expected/layout.tinos/Tinos-Italic.default.5bf,5f0,5f1,5f2,fb21,fb22,fb23,fb24,fb25,fb26,fb27,fb28.ttf",
       "postscript": [
         "Tinos-Italic"
       ],
-      "sha256": "50d614765db9b1bf1a7050690c9eea9e9dcc48cbd36fd6eb987d3888d02c69ba",
-      "size": 628344,
+      "sha256": "a1399d657e1eb37294ed9c9341bbe3a4446326825f68f0b41b71f16cc56583a0",
+      "size": 12424,
       "style": "italic",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-52f,591-5c7,5d0-5ea,5f0-5f4,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2064,2066-2071,2074-208e,2090-209c,20a0-20be,20f0,2100-214f,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,2c60-2c7f,2de0-2e42,a640-a69f,a717-a7ae,a7b0-a7b7,a7f7-a7ff,ab30-ab65,f001-f002,f004-f005,f00a-f00e,fb01-fb04,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,fe20-fe2f,feff,fffc-fffd",
+      "cmap": "20-7e,a0-36f,374-375,37a-37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-513,51a-51d,591-5c7,5d0-5ea,5f0-5f4,1d00-1dca,1dfe-1e9b,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-200f,2012-2022,2026,202a-2030,2032-2034,2039-203a,203c,203e,2044,205e,206a-206f,2074-2075,2077-2078,207f,2090-2094,20a0-20b5,20f0,2105,2113,2116-2117,2122,2126,212e,214d-214e,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,2c60-2c6d,2c71-2c77,2e17,a717-a721,a788-a78c,f001-f002,f004-f005,f00a-f00e,fb01-fb02,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,fe20-fe23,fffc",
       "fstype": 0,
-      "path": "Tinos/TTF/Tinos-Regular.ttf",
+      "path": "skera/test-data/expected/layout.tinos/Tinos-Italic.default.all.ttf",
       "postscript": [
-        "Tinos"
+        "Tinos-Italic"
       ],
-      "sha256": "2677fba29887c23564f4f7362e15697125dbc4301906ffacbe85ec02c2dee884",
-      "size": 657212,
-      "style": "normal",
+      "sha256": "ebce86b120e70d08efdd7b70d20b909abf46c97b96b7195938ed09582789b4c0",
+      "size": 409744,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "5bf,5f0-5f2,fb21-fb28",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.tinos/Tinos-Italic.glyph-names.5bf,5f0,5f1,5f2,fb21,fb22,fb23,fb24,fb25,fb26,fb27,fb28.ttf",
+      "postscript": [
+        "Tinos-Italic"
+      ],
+      "sha256": "189f43c4f9074131c810b4a137e583b340c976c2fcc63de14c892f99159568e5",
+      "size": 12624,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-36f,374-375,37a-37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-513,51a-51d,591-5c7,5d0-5ea,5f0-5f4,1d00-1dca,1dfe-1e9b,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-200f,2012-2022,2026,202a-2030,2032-2034,2039-203a,203c,203e,2044,205e,206a-206f,2074-2075,2077-2078,207f,2090-2094,20a0-20b5,20f0,2105,2113,2116-2117,2122,2126,212e,214d-214e,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,2c60-2c6d,2c71-2c77,2e17,a717-a721,a788-a78c,f001-f002,f004-f005,f00a-f00e,fb01-fb02,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,fe20-fe23,fffc",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.tinos/Tinos-Italic.glyph-names.all.ttf",
+      "postscript": [
+        "Tinos-Italic"
+      ],
+      "sha256": "39ec761f1ce17ee9e091c1e6ebf8a8083a277a31c875761a6f8ebb4d42cbc435",
+      "size": 434572,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "5bf,5f0-5f2,fb21-fb28",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.tinos/Tinos-Italic.retain-gids.5bf,5f0,5f1,5f2,fb21,fb22,fb23,fb24,fb25,fb26,fb27,fb28.ttf",
+      "postscript": [
+        "Tinos-Italic"
+      ],
+      "sha256": "1985312b107c09c9b3686e28746beb36a3b9d3d77444fc8ba7ff106849eea745",
+      "size": 87564,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-36f,374-375,37a-37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-513,51a-51d,591-5c7,5d0-5ea,5f0-5f4,1d00-1dca,1dfe-1e9b,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-200f,2012-2022,2026,202a-2030,2032-2034,2039-203a,203c,203e,2044,205e,206a-206f,2074-2075,2077-2078,207f,2090-2094,20a0-20b5,20f0,2105,2113,2116-2117,2122,2126,212e,214d-214e,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,2c60-2c6d,2c71-2c77,2e17,a717-a721,a788-a78c,f001-f002,f004-f005,f00a-f00e,fb01-fb02,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,fe20-fe23,fffc",
+      "fstype": 0,
+      "path": "skera/test-data/expected/layout.tinos/Tinos-Italic.retain-gids.all.ttf",
+      "postscript": [
+        "Tinos-Italic"
+      ],
+      "sha256": "6c259332885c6e34183b4fb6b1f781db71c316a7cba648d0aad115beb441eae4",
+      "size": 412120,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-36f,374-375,37a-37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-513,51a-51d,591-5c7,5d0-5ea,5f0-5f4,1d00-1dca,1dfe-1e9b,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-200f,2012-2022,2026,202a-2030,2032-2034,2039-203a,203c,203e,2044,205e,206a-206f,2074-2075,2077-2078,207f,2090-2094,20a0-20b5,20f0,2105,2113,2116-2117,2122,2126,212e,214d-214e,2153-2154,215b-215e,2184,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cc,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,266f,2c60-2c6d,2c71-2c77,2e17,a717-a721,a788-a78c,f001-f002,f004-f005,f00a-f00e,fb01-fb02,fb1d-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4f,fe20-fe23,fffc",
+      "fstype": 0,
+      "path": "skera/test-data/fonts/Tinos-Italic.ttf",
+      "postscript": [
+        "Tinos-Italic"
+      ],
+      "sha256": "751c979043c9641dad389ab9c680c2c9ffb0a0c7352153f48b9ebd958e8963d8",
+      "size": 455400,
+      "style": "italic",
       "weight": 400
     }
   ],
   "license": {
-    "agree": true,
+    "agree": false,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
     },
-    "name_table": {
-      "id13": "Licensed under the Apache License, Version 2.0",
-      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
-    },
+    "name_table": {},
     "spdx": "Apache-2.0"
   },
   "notice_files": [],
@@ -79,18 +128,22 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "reasons": [],
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
     "rules": 2,
-    "state": "accepted"
+    "state": "review"
   },
   "schema": 1,
   "slug": "tinos",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
   },
-  "version": "1.30"
+  "version": "1.23"
 }

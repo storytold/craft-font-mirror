@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Brahmi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,11000-1104d,11052-1106f,1107f",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansBrahmi-Regular.otf",
+      "postscript": [
+        "NotoSansBrahmi-Regular"
+      ],
+      "sha256": "b3d38cd619a65cd3f34215059c3bbf2a35b0a49d60b2546b39726a83dc0bf705",
+      "size": 29544,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,11000-1104d,11052-1106f,1107f",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansBrahmi-Regular.ttf",
+      "postscript": [
+        "NotoSansBrahmi-Regular"
+      ],
+      "sha256": "dc82959689c890d04d3db02cdee4f57a08fa84db518a2e312414c104bbd2447a",
+      "size": 41892,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,200b-200d,25cc,11000-1104d,11052-1106f,1107f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansBrahmi-VF.ttf",
+      "postscript": [
+        "NotoSansBrahmi-Regular"
+      ],
+      "sha256": "4ab17d8952f3998448a81aa2d31a5a5e7f342230cfdf23e86d986f8dea7cc966",
+      "size": 42908,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-brahmi--notofonts-notosansbrahmi",
+  "upstream": {
+    "allowlist": "notofonts-notosansbrahmi",
+    "commit": "916511710bb3c0b876ef79b01c2844e343f95911",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansBrahmi"
+  },
+  "version": "2.001"
+}

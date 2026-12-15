@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,11ac0-11af8",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansPauCinHau/NotoSansPauCinHau-Regular.otf",
+      "path": "archive/hinted/NotoSansPauCinHau/NotoSansPauCinHau-Regular.ttf",
       "postscript": [
         "NotoSansPauCinHau-Regular"
       ],
-      "sha256": "7799b776086b10a64de9b42db372181736c68d1870460d7d4658866247e47f8b",
-      "size": 8204,
+      "sha256": "b95d38f268021de446aa804d48fcfa16e4f040015083c357b6b69a0b4d8d0dd7",
+      "size": 9816,
       "style": "normal",
       "weight": 400
     },
@@ -23,12 +23,51 @@
       "axes": [],
       "cmap": "0,d,20,a0,11ac0-11af8",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansPauCinHau/NotoSansPauCinHau-Regular.ttf",
+      "path": "archive/unhinted/NotoSansPauCinHau/NotoSansPauCinHau-Regular.ttf",
       "postscript": [
         "NotoSansPauCinHau-Regular"
       ],
-      "sha256": "fc5797b154bc1b5fc6f5feec809dcc295743954bfde732af018019fbc19c7067",
-      "size": 9812,
+      "sha256": "e0850630f6affd48b4d077b55ed7160e80616bf8ff69c62c6d873245cfffac2b",
+      "size": 9816,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,11ac0-11af8",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansPauCinHau/NotoSansPauCinHau-Regular.ttf",
+      "postscript": [
+        "NotoSansPauCinHau-Regular"
+      ],
+      "sha256": "7634157c2bd7f5da3e576f304c8a9f262fc9f63431da7f35888f29188b27fc49",
+      "size": 9840,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,11ac0-11af8",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansPauCinHau/NotoSansPauCinHau-Regular.otf",
+      "postscript": [
+        "NotoSansPauCinHau-Regular"
+      ],
+      "sha256": "1a4b57be44c6f2912944e77127ca3d3ebab3a6d39c9fc87bc44e6e337a69c3dd",
+      "size": 8124,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,11ac0-11af8",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansPauCinHau/NotoSansPauCinHau-Regular.ttf",
+      "postscript": [
+        "NotoSansPauCinHau-Regular"
+      ],
+      "sha256": "57fc7faca619ea80a7fef2fb9afc1ed76c157519a1a67f77e37ae9f49fd82d60",
+      "size": 9816,
       "style": "normal",
       "weight": 400
     }
@@ -37,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -60,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-pau-cin-hau",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.000"
 }

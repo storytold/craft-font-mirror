@@ -1,0 +1,144 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2018 The Handjet Project Authors (https://github.com/rosettatype/Handjet/)",
+  "designer": "",
+  "family": "Handjet",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 2,
+          "min": 1,
+          "tag": "ELGR"
+        },
+        {
+          "max": 16,
+          "min": 0,
+          "tag": "ELSH"
+        }
+      ],
+      "cmap": "20,48,4f,55,6e",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "tests/fonts/Handjet-subset.ttf",
+      "postscript": [
+        "Handjet-Regular"
+      ],
+      "sha256": "94a574241886de6464eced4c8306450c2493cda0b4bd5254be7412301cae41be",
+      "size": 58676,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "size": 11324
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "handjet--googlefonts-fontquant",
+  "upstream": {
+    "allowlist": "googlefonts-fontquant",
+    "commit": "f1c9e8fc86a463e91d0affbfb016a45143b154fc",
+    "kind": "git",
+    "tag": "v0.1.5",
+    "url": "https://github.com/googlefonts/fontquant"
+  },
+  "version": "2.003"
+}

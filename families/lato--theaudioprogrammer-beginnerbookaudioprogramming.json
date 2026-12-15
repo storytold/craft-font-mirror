@@ -1,0 +1,62 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright (c) 2010-2014 by tyPoland Lukasz Dziedzic with Reserved Font Name \"Lato\". Licensed under the SIL Open Font License, Version 1.1.",
+  "designer": "Lukasz Dziedzic",
+  "family": "Lato",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-36f,374-375,37a-37e,384-38a,38c,38e-3a1,3a3-3ce,3d0-486,488-513,e3f,1d00-1dca,1dfe-1e9b,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2010,2012-2022,2026,202f-2030,2032-2034,2039-203a,203c-203e,2044,205e-205f,2070-2071,2074-2094,20a0-20b5,20b8-20ba,20dd,2105,2113,2116-2117,2120,2122,2126,212e,2132,214d-214e,2153-215f,2183-2184,2190-2199,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2460-2473,24ea-24f4,24ff-2500,2502,250c,2510,2514,2518,25a1,25aa-25ab,25ca-25cc,25cf,25e6,2600,263c,2669,2776-277f,2c60-2c6c,2c74-2c77,2e17,a717-a71a,a720-a721,f8ff,fb00-fb04,fe20-fe23,feff",
+      "fstype": 0,
+      "path": "Resources/Lato-Medium.ttf",
+      "postscript": [
+        "Lato-Medium"
+      ],
+      "sha256": "1208d8861f3f727c5692090e8662511c3679dcb360ebb5a034ccfbe5ca14fdc6",
+      "size": 663564,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "ee69ca329c20100291906b64ea650b10327f8f155bc98bc1832cb430b9ebeeaf",
+      "size": 4494
+    },
+    "name_table": {
+      "id13": "Copyright (c) 2011-2014 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name \"Lato\". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL).",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Lato"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "OFL.txt names OFL-1.1 but LICENSE.txt names MIT; allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "lato--theaudioprogrammer-beginnerbookaudioprogramming",
+  "upstream": {
+    "allowlist": "theaudioprogrammer-beginnerbookaudioprogramming",
+    "commit": "8d85b9db393dc6823a4b05718c41c144a1a48ea4",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/TheAudioProgrammer/BeginnerBookAudioProgramming"
+  },
+  "version": "2.006; 2014-01-15"
+}

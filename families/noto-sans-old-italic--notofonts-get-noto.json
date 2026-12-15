@@ -1,0 +1,85 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Old Italic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,feff,10300-1031e,10320-10323",
+      "fstype": 0,
+      "path": "unhinted/OldItalic/font-v1x-ttf/NotoSansOldItalic-Regular.ttf",
+      "postscript": [
+        "NotoSansOldItalic"
+      ],
+      "sha256": "4190146b7af92173710eb2d3b8d79ff4bda585f6899818e8c921941dffa80ab9",
+      "size": 5000,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10300-10323,1032d-1032f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/OldItalic/otf/NotoSansOldItalic/NotoSansOldItalic-Regular.otf",
+      "postscript": [
+        "NotoSansOldItalic-Regular"
+      ],
+      "sha256": "e10147b4a9218e1f0ee44420293a5b8345a7f9d3ddfe725c03a1206fc1ee7594",
+      "size": 6408,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10300-10323,1032d-1032f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/OldItalic/ttf/NotoSansOldItalic/NotoSansOldItalic-Regular.ttf",
+      "postscript": [
+        "NotoSansOldItalic-Regular"
+      ],
+      "sha256": "2db19bdf6832b7d03dcb741c3d4f39ca5eed1d42d3182089eb89b80bc52f1ab6",
+      "size": 7572,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-old-italic--notofonts-get-noto",
+  "upstream": {
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
+  },
+  "version": "1.02 uh"
+}

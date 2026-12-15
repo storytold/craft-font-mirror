@@ -1,0 +1,101 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
+  "family": "Noto Sans Armenian",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,531-556,559-55f,561-587,589-58a,58f,fb13-fb17,feff",
+      "copyright": "Copyright 2014 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Armenian 2/TTF/NotoSansArmenian-Bold.ttf",
+      "postscript": [
+        "NotoSansArmenian-Bold"
+      ],
+      "sha256": "cfdbc8100eaa88e03fc62be239e7e41a8a42ce29c3988e31e4fad61816941554",
+      "size": 25396,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,531-556,559-55f,561-587,589-58a,58f,fb13-fb17,feff",
+      "copyright": "Copyright 2014 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Armenian 2/TTF/NotoSansArmenian-Regular.ttf",
+      "postscript": [
+        "NotoSansArmenian"
+      ],
+      "sha256": "23c329e94bcbd7ba3d31cb680568f15327bf4f1ae3ab36eea0d4f9ddf692bf63",
+      "size": 24724,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,531-556,559-55f,561-587,589-58a,58f,fb13-fb17,feff",
+      "fstype": 8,
+      "path": "Noto/Noto Sans Armenian/TTF/NotoSansArmenian-Bold.ttf",
+      "postscript": [
+        "NotoSansArmenian-Bold"
+      ],
+      "sha256": "476c360d850d662a6f501fbfa4382785f067ae157a9458159d19d9a3d4edf35d",
+      "size": 22708,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,531-556,559-55f,561-587,589-58a,58f,fb13-fb17,feff",
+      "fstype": 8,
+      "path": "Noto/Noto Sans Armenian/TTF/NotoSansArmenian-Regular.ttf",
+      "postscript": [
+        "NotoSansArmenian"
+      ],
+      "sha256": "2af4a762ab5f2ffe8a932050b848c8e0e058db20bf241d6b4070cfe9f7fb9a50",
+      "size": 22972,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Armn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fsType differs across the family: {0, 8}",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "noto-sans-armenian--jenskutilek-free-fonts",
+  "upstream": {
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
+  },
+  "version": "1.01"
+}

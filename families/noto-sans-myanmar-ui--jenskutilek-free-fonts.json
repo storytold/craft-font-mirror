@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
+  "family": "Noto Sans Myanmar UI",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1000-109f,200b-200d,25cc,a92e,aa60-aa7b,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Myanmar UI/TTF/NotoSansMyanmarUI-Bold.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI-Bold"
+      ],
+      "sha256": "7deb81a9b52eebde1e93d7224f0b24aa6e22ba5b0fcb7b5729290c90546c5e20",
+      "size": 178312,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1000-109f,200b-200d,25cc,a92e,aa60-aa7b,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Myanmar UI/TTF/NotoSansMyanmarUI-Regular.ttf",
+      "postscript": [
+        "NotoSansMyanmarUI"
+      ],
+      "sha256": "512198513866b3d6c8d3f48f1d260c172ada459752936b280442daf125da9f62",
+      "size": 161676,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-myanmar-ui--jenskutilek-free-fonts",
+  "upstream": {
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
+  },
+  "version": "1.09"
+}

@@ -6,27 +6,23 @@
   "files": [
     {
       "axes": [],
-      "cmap": "0-1,20,e1987",
-      "fstype": 0,
-      "path": "08逐浪字体大师C#源码-PC版/FontZ01/Markdown/fonts/editormd-logo.ttf",
+      "cmap": "e000-e007,e00a-e00c,f000",
+      "fstype": 8,
+      "path": "assets/fonts/icomoon.ttf",
       "postscript": [
         "icomoon"
       ],
-      "sha256": "776729874d15343d3571fc9b4542311237da6701d86864ff3f0204ac6e3e3a83",
-      "size": 1156,
+      "sha256": "90e0dc52b7684302b3bb94258289f169a89439580260f31514b72f8bbb611d1a",
+      "size": 3332,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
     "agree": false,
-    "file": {
-      "path": "LICENSE",
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "size": 11357
-    },
+    "file": null,
     "name_table": {},
-    "spdx": "Apache-2.0"
+    "spdx": null
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -37,20 +33,21 @@
     "date": "2026-12-15",
     "note": "empty copyright (name ID 0)",
     "reasons": [
+      "no-license-file",
       "other",
-      "name-table-license-absent"
+      "name-table-license-missing"
     ],
     "rules": 2,
-    "state": "review"
+    "state": "rejected"
   },
   "schema": 1,
   "slug": "icomoon",
   "upstream": {
-    "allowlist": "zoomla-zoomlafont",
-    "commit": "4e8ea2ae57a3e2c38b0cf3a2f8205574576df75c",
+    "allowlist": "aoifemooney-makingbiorhyme",
+    "commit": "632a1930a7902e89675114ec123aae97cbe55a7b",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/zoomla/ZoomlaFont"
+    "tag": "v1.600",
+    "url": "https://github.com/aoifemooney/makingbiorhyme"
   },
   "version": "1.0"
 }

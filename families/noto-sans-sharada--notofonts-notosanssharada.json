@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Sharada",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,951,1cd7,1cd9,1cdc-1cdd,1ce0,200c-200d,25cc,11180-111cd,111d0-111df",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansSharada-Regular.otf",
+      "postscript": [
+        "NotoSansSharada-Regular"
+      ],
+      "sha256": "e4570837c2a77b9652933eb361e0c2ce3804b260aeffb5dbda96d87468796024",
+      "size": 30300,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,951,1cd7,1cd9,1cdc-1cdd,1ce0,200c-200d,25cc,11180-111cd,111d0-111df",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansSharada-Regular.ttf",
+      "postscript": [
+        "NotoSansSharada-Regular"
+      ],
+      "sha256": "3fffce1d911c5e9cb36ad4cf9f35d42cc38717320de2da13d6f2b5725baef475",
+      "size": 44108,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,951,1cd7,1cd9,1cdc-1cdd,1ce0,200c-200d,25cc,11180-111cd,111d0-111df",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansSharada-VF.ttf",
+      "postscript": [
+        "NotoSansSharada-Regular"
+      ],
+      "sha256": "ce97357a25943f44e5dab9b44e163f5bf0584e1d7cbb6d2f5f168dc9841b609f",
+      "size": 45016,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-sharada--notofonts-notosanssharada",
+  "upstream": {
+    "allowlist": "notofonts-notosanssharada",
+    "commit": "5dbee1d0a4d2c2677402b3dcc7af60078187380e",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansSharada"
+  },
+  "version": "2.001"
+}

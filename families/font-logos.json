@@ -8,7 +8,7 @@
       "axes": [],
       "cmap": "20,f300-f381",
       "fstype": 0,
-      "path": "FontPatcher/src/glyphs/font-logos.ttf",
+      "path": "patcher/src/glyphs/font-logos.ttf",
       "postscript": [
         "font-logos"
       ],
@@ -21,12 +21,12 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "LICENSE-MIT.txt",
-      "sha256": "ce572f0aa0aa80e072df6f2792fc67ab8289c8a6c2da579d2a3fd2be2001f537",
-      "size": 1078
+      "path": "OFL.txt",
+      "sha256": "4e76c39c7bbda93abb57c5ec3fea9326acf77115342521b42631b8371a76cea0",
+      "size": 4377
     },
     "name_table": {},
-    "spdx": "MIT"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -35,22 +35,20 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "LICENSE-MIT.txt names MIT but LICENSE-OFL.txt names OFL-1.1",
     "reasons": [
-      "license-mismatch",
       "name-table-license-absent"
     ],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "font-logos",
   "upstream": {
-    "allowlist": "iolo-8x4x4-fonts",
-    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
+    "allowlist": "dithernaut-quanta-strike",
+    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
     "kind": "git",
-    "tag": "v0.0.7",
-    "url": "https://github.com/iolo/8x4x4-fonts"
+    "tag": "v0.6.4",
+    "url": "https://github.com/dithernaut/quanta-strike"
   },
   "version": "1.3.0"
 }

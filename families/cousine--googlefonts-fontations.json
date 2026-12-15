@@ -1,0 +1,58 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2010 Google Inc. All Rights Reserved.",
+  "designer": "",
+  "family": "Cousine",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "72",
+      "fstype": 0,
+      "path": "font-test-data/test_data/ttf/cousine_hint_subset.ttf",
+      "postscript": [
+        "Cousine"
+      ],
+      "sha256": "38e0a9957437763609ba58f5dc27cad1865b77a13c6cc1190237e372b3b517e2",
+      "size": 5256,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "cousine--googlefonts-fontations",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "1.23; ttfautohint (v1.8.2)"
+}

@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,1680-169c",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansOgham-Regular.otf",
+      "path": "archive/hinted/NotoSansOgham/NotoSansOgham-Regular.ttf",
       "postscript": [
         "NotoSansOgham-Regular"
       ],
-      "sha256": "d61887a78756ec54cabae02c9b723e24d83bb7ceec7b21c0a211cd6688639dc4",
-      "size": 4832,
+      "sha256": "6946001a122ee8d5322ae8785660eb32b0bbc568592da1b6f90ce73538234c22",
+      "size": 4660,
       "style": "normal",
       "weight": 400
     },
@@ -23,31 +23,65 @@
       "axes": [],
       "cmap": "0,d,20,a0,1680-169c",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansOgham-Regular.ttf",
+      "path": "archive/unhinted/NotoSansOgham/NotoSansOgham-Regular.ttf",
       "postscript": [
         "NotoSansOgham-Regular"
       ],
-      "sha256": "0d44ea816b521a37e05756f0e5b0ce0ccdd3bf292e21c34cea3bd1b31c0ee02b",
-      "size": 5952,
+      "sha256": "a72f8a0598342bc8212343bcf07b5d83240abe0ad16da4cc8a11c2f7d88d14fd",
+      "size": 4660,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
+      "cmap": "0,d,20,a0,1680-169c",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOgham/NotoSansOgham-Regular.ttf",
+      "postscript": [
+        "NotoSansOgham-Regular"
+      ],
+      "sha256": "590cc57780e9cd17ab7ee14cd335939d15839be25124c4854b37c93accb36b39",
+      "size": 4684,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1680-169c",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansOgham/NotoSansOgham-Regular.otf",
+      "postscript": [
+        "NotoSansOgham-Regular"
+      ],
+      "sha256": "f779f513a9b811b732c4dcf427fe39c9ea6b70d5a0233dc3be8ad2ad8f89294e",
+      "size": 3720,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
       "cmap": "0,d,20,a0,1680-169c",
       "fstype": 0,
       "instances": [
         {
-          "coordinates": {},
+          "coordinates": {
+            "wght": 400
+          },
           "name": "Regular"
         }
       ],
-      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansOghamGX.ttf",
+      "path": "unhinted/slim-variable-ttf/NotoSansOgham-VF.ttf",
       "postscript": [
         "NotoSansOgham-Regular"
       ],
-      "sha256": "b4c0e4e5b3c0e1b602d101a9aabb560417b6ac3aaef2fac7054f1c866bf44b9a",
-      "size": 6880,
+      "sha256": "457130bbe4c18370e81776c4d6a70e326284670f3d9b6606de31034a59beb425",
+      "size": 4888,
       "style": "normal",
       "weight": 400
     },
@@ -55,25 +89,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,1680-169c",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansOgham/NotoSansOgham-Regular.otf",
+      "path": "unhinted/ttf/NotoSansOgham/NotoSansOgham-Regular.ttf",
       "postscript": [
         "NotoSansOgham-Regular"
       ],
-      "sha256": "085e14647bde83c21adfd110720f8b3447170b1f6eca61595bf9cc21f7e72309",
-      "size": 3796,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1680-169c",
-      "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansOgham/NotoSansOgham-Regular.ttf",
-      "postscript": [
-        "NotoSansOgham-Regular"
-      ],
-      "sha256": "44ac87bb4bf31f22e0a9d13e17dc1205802f034eb507a2f9ffcad20b387897e3",
-      "size": 4684,
+      "sha256": "c8b81bd0fcaf3a3005bca5fb8f2d1aad7bc214c87af786e00f6a5497241c49b7",
+      "size": 4660,
       "style": "normal",
       "weight": 400
     },
@@ -83,16 +104,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,1680-169c",
@@ -100,19 +111,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansOgham-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansOgham-VF.ttf",
       "postscript": [
         "NotoSansOgham-Regular"
       ],
-      "sha256": "399e17419b3c9cd8fa4c7841823fc97be59da2e0bac865c7d01c29da67465a4b",
-      "size": 5292,
+      "sha256": "069ce607a945a08cedeac33f5af2b40f217f09a2fdd65607c4f28dcba3c52024",
+      "size": 4996,
       "style": "normal",
       "weight": 400
     }
@@ -121,8 +130,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -144,11 +153,11 @@
   "schema": 1,
   "slug": "noto-sans-ogham",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900"
+  "version": "2.000"
 }

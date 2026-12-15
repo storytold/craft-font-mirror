@@ -1,18 +1,75 @@
 {
-  "categories": [],
-  "copyright": "Copyright 2017-2019 Google LLC. All Rights Reserved.",
-  "designer": "Mark Jamra, Neil Patel",
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Adlam",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20-2f,3a-40,5b-5f,7b-7d,a0,ab,bb,61f,640,2013-2015,2018-201e,2020-2022,2026,2030,2039-203a,2044,204f,25cc,2e28-2e29,2e41,1e900-1e94b,1e950-1e959,1e95e-1e95f",
+      "cmap": "0,d,20-21,a0,61f,640,204f,2e41,1e900-1e94a,1e950-1e959,1e95e-1e95f",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansAdlam-Bold.otf",
+      "path": "archive/hinted/NotoSansAdlam/NotoSansAdlam-Regular.ttf",
+      "postscript": [
+        "NotoSansAdlam-Regular"
+      ],
+      "sha256": "be699cfd95d09c94335bc213c6da2ce47dec302ae0d2cbec9a4556bed6169a4e",
+      "size": 116264,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,a0,61f,640,204f,2e41,1e900-1e94a,1e950-1e959,1e95e-1e95f",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansAdlam/NotoSansAdlam-Regular.ttf",
+      "postscript": [
+        "NotoSansAdlam-Regular"
+      ],
+      "sha256": "f4b1add038b77e114c3088c38e7423ecc19794c13da60ae0d23b2c1d5bc9dd1b",
+      "size": 73528,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-2f,3a-40,5b-5f,7b-7d,a0,ab,bb,61f,640,2013-2015,2018-201e,2020-2022,2026,2030,2039-203a,2044,204f,25cc,2e28-2e29,2e41,1e900-1e94b,1e950-1e959,1e95e-1e95f",
+      "copyright": "Copyright 2017-2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansAdlam/NotoSansAdlam-Bold.ttf",
       "postscript": [
         "NotoSansAdlam-Bold"
       ],
-      "sha256": "361a6c812058806f586530e742a9de4463dde7d4fbfc1b7adb0a3ecb38e2d27a",
+      "sha256": "4ece12c3a220caa73f983b7d194d5793bd9a63b50dce5966c231fed0679a4680",
+      "size": 60996,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-2f,3a-40,5b-5f,7b-7d,a0,ab,bb,61f,640,2013-2015,2018-201e,2020-2022,2026,2030,2039-203a,2044,204f,25cc,2e28-2e29,2e41,1e900-1e94b,1e950-1e959,1e95e-1e95f",
+      "copyright": "Copyright 2017-2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansAdlam/NotoSansAdlam-Regular.ttf",
+      "postscript": [
+        "NotoSansAdlam-Regular"
+      ],
+      "sha256": "5e26f16aa18a917e295003d191e0098a57aa4e5e47e7403e2a3663edd5465f3b",
+      "size": 61260,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-2f,3a-40,5b-5f,7b-7d,a0,ab,bb,61f,640,2013-2015,2018-201e,2020-2022,2026,2030,2039-203a,2044,204f,25cc,2e28-2e29,2e41,1e900-1e94b,1e950-1e959,1e95e-1e95f",
+      "copyright": "Copyright 2017-2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansAdlam/NotoSansAdlam-Bold.otf",
+      "postscript": [
+        "NotoSansAdlam-Bold"
+      ],
+      "sha256": "066c7843f0e36d9fd0936974f3a0a02be455e37df5f6bdaef4800093854e23d2",
       "size": 33312,
       "style": "normal",
       "weight": 700
@@ -20,39 +77,14 @@
     {
       "axes": [],
       "cmap": "0,d,20-2f,3a-40,5b-5f,7b-7d,a0,ab,bb,61f,640,2013-2015,2018-201e,2020-2022,2026,2030,2039-203a,2044,204f,25cc,2e28-2e29,2e41,1e900-1e94b,1e950-1e959,1e95e-1e95f",
+      "copyright": "Copyright 2017-2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansAdlam-Regular.otf",
+      "path": "unhinted/otf/NotoSansAdlam/NotoSansAdlam-Regular.otf",
       "postscript": [
         "NotoSansAdlam-Regular"
       ],
-      "sha256": "21edcd763c450dc2878c3eb50392bcb36b2718f100e310f4373ca27b7b49c5b7",
+      "sha256": "9907b52c76e9129989823117b2281811e90448c813c1ce2076bcafa6c02b0da2",
       "size": 33448,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-2f,3a-40,5b-5f,7b-7d,a0,ab,bb,61f,640,2013-2015,2018-201e,2020-2022,2026,2030,2039-203a,2044,204f,25cc,2e28-2e29,2e41,1e900-1e94b,1e950-1e959,1e95e-1e95f",
-      "fstype": 0,
-      "path": "fonts/ttf/hinted/instance_ttf/NotoSansAdlam-Bold.ttf",
-      "postscript": [
-        "NotoSansAdlam-Bold"
-      ],
-      "sha256": "11d008b1a226df071ed00dd441407b1df96107d94f67671e999c347219595087",
-      "size": 94244,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20-2f,3a-40,5b-5f,7b-7d,a0,ab,bb,61f,640,2013-2015,2018-201e,2020-2022,2026,2030,2039-203a,2044,204f,25cc,2e28-2e29,2e41,1e900-1e94b,1e950-1e959,1e95e-1e95f",
-      "fstype": 0,
-      "path": "fonts/ttf/hinted/instance_ttf/NotoSansAdlam-Regular.ttf",
-      "postscript": [
-        "NotoSansAdlam-Regular"
-      ],
-      "sha256": "2a58b03cfdb8cc8c91d40b0a5f6579ef11e5ecae8854d05f985e24b6566a8b20",
-      "size": 94336,
       "style": "normal",
       "weight": 400
     },
@@ -65,6 +97,7 @@
         }
       ],
       "cmap": "0,d,20-2f,3a-40,5b-5f,7b-7d,a0,ab,bb,61f,640,2013-2015,2018-201e,2020-2022,2026,2030,2039-203a,2044,204f,25cc,2e28-2e29,2e41,1e900-1e94b,1e950-1e959,1e95e-1e95f",
+      "copyright": "Copyright 2017-2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
       "instances": [
         {
@@ -80,24 +113,25 @@
           "name": "Bold"
         }
       ],
-      "path": "fonts/ttf/hinted/variable_ttf/NotoSansAdlam-VF.ttf",
+      "path": "unhinted/slim-variable-ttf/NotoSansAdlam-VF.ttf",
       "postscript": [
         "NotoSansAdlam-Regular"
       ],
-      "sha256": "d8bc54e15716bf263ba4ad80e9bd60084450111f93370c3eafd438afa5763f19",
-      "size": 132448,
+      "sha256": "f4d9a13896917474bc2eef9e914003c1c5a0a38031ecc3905c8a060756e5928b",
+      "size": 99876,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20-2f,3a-40,5b-5f,7b-7d,a0,ab,bb,61f,640,2013-2015,2018-201e,2020-2022,2026,2030,2039-203a,2044,204f,25cc,2e28-2e29,2e41,1e900-1e94b,1e950-1e959,1e95e-1e95f",
+      "copyright": "Copyright 2017-2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansAdlam-Bold.ttf",
+      "path": "unhinted/ttf/NotoSansAdlam/NotoSansAdlam-Bold.ttf",
       "postscript": [
         "NotoSansAdlam-Bold"
       ],
-      "sha256": "9f672cab340c429adae64aafcd988195f79487c0bd068a36c1f02e9909497b3f",
+      "sha256": "169ff03a4930caf5bf0ca680602d48e24eea95d97fa165e5cfd03f7e787f6e29",
       "size": 60972,
       "style": "normal",
       "weight": 700
@@ -105,12 +139,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-2f,3a-40,5b-5f,7b-7d,a0,ab,bb,61f,640,2013-2015,2018-201e,2020-2022,2026,2030,2039-203a,2044,204f,25cc,2e28-2e29,2e41,1e900-1e94b,1e950-1e959,1e95e-1e95f",
+      "copyright": "Copyright 2017-2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansAdlam-Regular.ttf",
+      "path": "unhinted/ttf/NotoSansAdlam/NotoSansAdlam-Regular.ttf",
       "postscript": [
         "NotoSansAdlam-Regular"
       ],
-      "sha256": "07567d380ccdb9f30e9a63327dc1b364b557a88090d75ce678108d5faf4a94ed",
+      "sha256": "09d731b410b1bef75e27b96da3afd8d27659fcf84861715454750ebe634afedd",
       "size": 61236,
       "style": "normal",
       "weight": 400
@@ -124,6 +159,7 @@
         }
       ],
       "cmap": "0,d,20-2f,3a-40,5b-5f,7b-7d,a0,ab,bb,61f,640,2013-2015,2018-201e,2020-2022,2026,2030,2039-203a,2044,204f,25cc,2e28-2e29,2e41,1e900-1e94b,1e950-1e959,1e95e-1e95f",
+      "copyright": "Copyright 2017-2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
       "instances": [
         {
@@ -139,12 +175,12 @@
           "name": "Bold"
         }
       ],
-      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansAdlam-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansAdlam-VF.ttf",
       "postscript": [
         "NotoSansAdlam-Regular"
       ],
-      "sha256": "1af8746795cfb96cecc0e8e691a08ccdbced7338de608be79f898b05dea917e3",
-      "size": 99448,
+      "sha256": "078496d52544f6e5c8e6d8fd8b858938428b7ce228115b1c91aa8be3ff366ef9",
+      "size": 99672,
       "style": "normal",
       "weight": 400
     }
@@ -153,8 +189,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -163,7 +199,7 @@
     "spdx": "OFL-1.1"
   },
   "notice_files": [],
-  "primary_script": "Latn",
+  "primary_script": "Arab",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
@@ -176,11 +212,11 @@
   "schema": 1,
   "slug": "noto-sans-adlam",
   "upstream": {
-    "allowlist": "notofonts-notosansadlam",
-    "commit": "9bd7f2bd1822bf867adf0996e1e5cc201ab131cf",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/NotoSansAdlam"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "3.000"
+  "version": "2.000; ttfautohint (v1.8.2)"
 }

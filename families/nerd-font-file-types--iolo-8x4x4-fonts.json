@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "Nerd Fonts",
+  "designer": "",
+  "family": "Nerd Font File Types",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,e4fa-e5b8",
+      "fstype": 0,
+      "path": "FontPatcher/src/glyphs/original-source.otf",
+      "postscript": [
+        "NerdFontFileTypes-Regular"
+      ],
+      "sha256": "3fed9b17232a907588d8abf27ba44a00f443c1d48786c4e61d6e12e52270cba2",
+      "size": 167512,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-MIT.txt",
+      "sha256": "ce572f0aa0aa80e072df6f2792fc67ab8289c8a6c2da579d2a3fd2be2001f537",
+      "size": 1078
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-MIT.txt names MIT but LICENSE-OFL.txt names OFL-1.1; patched by Nerd Fonts",
+    "reasons": [
+      "license-mismatch",
+      "provenance",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "nerd-font-file-types--iolo-8x4x4-fonts",
+  "upstream": {
+    "allowlist": "iolo-8x4x4-fonts",
+    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
+    "kind": "git",
+    "tag": "v0.0.7",
+    "url": "https://github.com/iolo/8x4x4-fonts"
+  },
+  "version": "3.3.0"
+}

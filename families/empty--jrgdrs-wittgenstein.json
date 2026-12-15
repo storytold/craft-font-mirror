@@ -1,0 +1,63 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Empty",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-113,116-12b,12e-137,139-13e,141-148,14a-14d,150-17e,181,186-18a,18e-194,196-199,19d,1a0-1a1,1a4-1a5,1a9,1ac-1b4,1b7,1c0-1c3,1cd-1df,1e4-1e9,1ee-1ef,1fe-1ff,218-21b,228-22b,237,242-245,24b-24c,250-276,278-27b,27d-27e,280-284,288-292,294-295,298-299,29b-2ad,2b0,2b2,2b7,2b9,2bb-2bc,2c1,2c6-2c8,2cc,2d0-2d1,2d8-2de,2e0-2e1,2e5-2e9,2ec-2ed,2f3,300-30c,30f,312,318-320,323-32a,32c,330-332,334-335,339-33d,346-34e,35c,361-362,370-377,37a,37e,384-38a,38c,38e-3a1,3a3-3cf,3d7-3ef,3f7-3f8,3fa-3fb,e3f,1d6c-1d76,1dc4-1dc9,1e04-1e05,1e0c-1e0f,1e12-1e13,1e20-1e21,1e24-1e25,1e2e-1e2f,1e36-1e37,1e3c-1e3f,1e44-1e47,1e4a-1e4d,1e50-1e53,1e62-1e63,1e6c-1e71,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,1f00-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-200f,2013-2014,2016,2018-201a,201c-201e,2020-2022,2026,202f-2030,2039-203a,203f,2044,205f,2070,2074-2079,207f-2089,208d-208e,20a9-20aa,20ac,20b4,20b9,20bd,2122,215b-215e,2190-2199,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,25cc,2c64,2c6d,2c72-2c73,2c80-2cc1,2cc3-2cea,2cf9-2cff,3000-3003,3008-3011,3014-3017,301c,a71b-a71c,a78b-a78d,a7aa,ab53,fb01-fb02,ff01-ff03,ff05-ff0a,ff0c-ff0f,ff1a-ff1b,ff1f-ff20,ff3b-ff3d,ff3f,ff5b,ff5d",
+      "fstype": 8,
+      "path": "custom/images/assets/Empty-Regular.ttf",
+      "postscript": [
+        "Empty-Regular"
+      ],
+      "sha256": "9521ad0de928a33c481f4a7b6af5a817e291b5c6b547a201313d240a4eb9f030",
+      "size": 39900,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "custom/OFL.txt",
+      "sha256": "bcfca9236a7f9891abb4895768a4c414b4b29ee1f6341f0198460a72c1fedfb4",
+      "size": 4391
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "custom/CONTRIBUTORS.txt",
+      "sha256": "4a1bda40830e88621ef77549edb02873d0c857e3b4c28c7a585af7fc396ad225",
+      "size": 496
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "empty--jrgdrs-wittgenstein",
+  "upstream": {
+    "allowlist": "jrgdrs-wittgenstein",
+    "commit": "0766a21878cc7b6184398c98d30d61ab29a2f81d",
+    "kind": "git",
+    "tag": "v1.521",
+    "url": "https://github.com/jrgdrs/Wittgenstein"
+  },
+  "version": "1.000"
+}

@@ -1,0 +1,122 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans New Tai Lue",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1980-19ab,19b0-19c9,19d0-19da,19de-19df,200c-200d,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansNewTaiLue/NotoSansNewTaiLue-Regular.otf",
+      "postscript": [
+        "NotoSansNewTaiLue-Regular"
+      ],
+      "sha256": "f814c7a2e002659068933738561ffda487e66b781efb9c106ae071543f2963ab",
+      "size": 11240,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1980-19ab,19b0-19c9,19d0-19da,19de-19df,200c-200d,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansNewTaiLue/NotoSansNewTaiLue-Regular.ttf",
+      "postscript": [
+        "NotoSansNewTaiLue-Regular"
+      ],
+      "sha256": "27494da37bba015835c38d00ec21d92d222e2ee6a1b199da59340353c99d20da",
+      "size": 17312,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,1980-19ab,19b0-19c9,19d0-19da,19de-19df,200c-200d,25cc",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansNewTaiLue-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansNewTaiLue-Regular"
+      ],
+      "sha256": "9d52d2a6b8d62fa74951ed0c68253bcac5f6e7d4c5a116c305a06e8dc7957522",
+      "size": 18040,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1980-19ab,19b0-19c9,19d0-19da,19de-19df,200c-200d,25cc",
+      "fstype": 0,
+      "path": "from-thirdparty/unhinted/otf/sans/NotoSansNewTaiLue-Regular.otf",
+      "postscript": [
+        "NotoSansNewTaiLue-Regular"
+      ],
+      "sha256": "2cec75fa3233f175c182f14a15ec7ba7924a88a0081a6836be446d9f9f61e94a",
+      "size": 14180,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-new-tai-lue--notofonts-noto-fonts-alpha",
+  "upstream": {
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
+  },
+  "version": "2.000"
+}

@@ -1,0 +1,137 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Tai Le",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansTaiLe-Regular.otf",
+      "postscript": [
+        "NotoSansTaiLe-Regular"
+      ],
+      "sha256": "0aaad23a085219760c7058edf38eb35db4ced2a503c0379f60ce4f83ee9b4ba9",
+      "size": 8616,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
+      "fstype": 0,
+      "path": "fonts/ttf/hinted/instance_ttf/NotoSansTaiLe-Regular.ttf",
+      "postscript": [
+        "NotoSansTaiLe-Regular"
+      ],
+      "sha256": "034962bf4f0a26935f5846f530da8455cf30a42cfb7a73db77b71b7dfb92c450",
+      "size": 19668,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/hinted/variable_ttf/NotoSansTaiLe-VF.ttf",
+      "postscript": [
+        "NotoSansTaiLe-Regular"
+      ],
+      "sha256": "3d8e474ede7c8da53ff3dd44028ae5dd19e6d4aa6d1b7c3f4ff05a140a4c247d",
+      "size": 20112,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansTaiLe-Regular.ttf",
+      "postscript": [
+        "NotoSansTaiLe-Regular"
+      ],
+      "sha256": "6b759cf92b9dca6ff3f1b42f4e6bea4fdb8c03c7a1866dc336bf25ad2fed795c",
+      "size": 12004,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,300-301,307-308,30c,1040-1049,1950-196d,1970-1974,200b-200d,25cc,3001-3002,3008-300b",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansTaiLe-VF.ttf",
+      "postscript": [
+        "NotoSansTaiLe-Regular"
+      ],
+      "sha256": "4f33f0130a57cc824c5cc99b1d7ade65cd9deed1655c4c270538c99a323c6742",
+      "size": 12440,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-tai-le--notofonts-notosanstaile",
+  "upstream": {
+    "allowlist": "notofonts-notosanstaile",
+    "commit": "0ccb65f77efb3fee536dd397d3fc6b451d0aa9eb",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansTaiLe"
+  },
+  "version": "2.000"
+}

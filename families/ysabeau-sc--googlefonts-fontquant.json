@@ -1,0 +1,120 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2023 The Ysabeau Project Authors (https://github.com/CatharsisFonts/Ysabeau)",
+  "designer": "Christian Thalmann (Catharsis Fonts)",
+  "family": "Ysabeau SC",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 1000,
+          "min": 1,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,a0-ac,ae-17f,18f,192,1a0-1a1,1af-1b0,1b7,1cd-1dc,1e2-1eb,1ee-1ef,1fa-1ff,218-21b,232-233,237,251,259,261,292,2bb-2bc,2be-2bf,2c6-2c8,2ca-2cc,2d8-2dd,300-304,306-30c,312,31b,323-324,326-328,32d-32e,331,335,337-338,374-375,37e,384-38a,38c,38e-3a1,3a3-3cf,3d7,400-45f,462-463,46a-46b,472-475,48a-4ff,510-513,51a-51d,524-529,52e-52f,e3f,1e0c-1e0f,1e20-1e21,1e24-1e25,1e2a-1e2b,1e30-1e31,1e36-1e3b,1e40-1e4b,1e5a-1e63,1e6c-1e6f,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1e9e,1ea0-1ef9,2000-200d,2012-2015,2018-201a,201c-201e,2020-2022,2026,202f-2030,2032-2033,2039-203a,2042,2044,205f,2070,2074-2079,207d-2089,208d-208e,20a1,20a4,20a6-20a7,20aa-20ac,20b1-20b2,20b4-20b5,20b9-20ba,20bd,2113,2116-2117,2120,2122,212e,215b-215e,2190-2199,2202,2205,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25a0-25a1,25b2-25b3,25b6-25b7,25bc-25bd,25c0-25c1,25c6-25c7,25ca-25cb,25cf,25e6,25fb-25fc,261c,261e,263a,2665,2766,27e8-27e9,2b1b-2b1c,3008-3009,a729,a78b-a78c,fb01-fb02",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "tests/fonts/YsabeauSC[wght].ttf",
+      "postscript": [
+        "YsabeauSC-Bold"
+      ],
+      "sha256": "be5128bbae3feaf10b2766724c42b2cb21ccb968ae943688e61ed048d59762b8",
+      "size": 223356,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "size": 11324
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tests/fonts/YsabeauSC[wght].ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ysabeau-sc--googlefonts-fontquant",
+  "upstream": {
+    "allowlist": "googlefonts-fontquant",
+    "commit": "f1c9e8fc86a463e91d0affbfb016a45143b154fc",
+    "kind": "git",
+    "tag": "v0.1.5",
+    "url": "https://github.com/googlefonts/fontquant"
+  },
+  "version": "2.002; featfreeze: smcp"
+}

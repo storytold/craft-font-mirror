@@ -8,25 +8,25 @@
       "axes": [],
       "cmap": "f0100-f0103,f0200-f0247,f0300-f0305,f0500-f0508,f0600-f0603,f0700-f0705,f0800-f0803,f0900-f0906,f0a00-f0a1b,f0b00-f0b07,f0c00-f0c0a,f0d00,f0e00-f0e01,f0f00-f0f06,f1000,f1100-f1101,f1200,f1300-f1317,f1400-f140f,fe001-fe007",
       "fstype": 0,
-      "path": "font-test-data/test_data/ttf/test_glyphs-glyf_colr_1.ttf",
+      "path": "fonts/test_glyphs-glyf_colr_1.ttf",
       "postscript": [
         "COLRv1StaticTestGlyphs-Regular"
       ],
-      "sha256": "7a69dec6d8191cf7e3b9b59de362b1d76007c322be83b09b23e7c4b3940a5669",
+      "sha256": "8aa611b1ca97044ac6f13dc982fde29256612f0a5acc6ef47ca541a7a5b99b28",
       "size": 21568,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "f0100",
+      "cmap": "f0100-f0103,f0200-f0247,f0300-f0305,f0500-f0508,f0600-f0603,f0700-f0705,f0800-f0803,f0900-f0906,f0a00-f0a1b,f0b00-f0b07,f0c00-f0c0a,f0d00,f0e00-f0e01,f0f00-f0f06,f1000,f1100-f1101,f1200,f1300-f1317,f1400-f140f,fe001-fe007",
       "fstype": 0,
-      "path": "font-test-data/test_data/ttf/test_glyphs-glyf_colr_1_no_cliplist.subset.ttf",
+      "path": "fonts/test_glyphs-glyf_colr_1_no_cliplist.ttf",
       "postscript": [
         "COLRv1StaticTestGlyphs-Regular"
       ],
-      "sha256": "e2f1703ea7168b47f25694931075d8bb4429f7c7f021653214a1490a011492c9",
-      "size": 1116,
+      "sha256": "27a99ab512b0057c10f8e40d13130b3cf45fd581fa17721e312c09204b842a64",
+      "size": 21388,
       "style": "normal",
       "weight": 400
     }
@@ -34,9 +34,9 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "LICENSE-APACHE",
-      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
-      "size": 9701
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
     },
     "name_table": {},
     "spdx": "Apache-2.0"
@@ -48,9 +48,8 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; empty copyright (name ID 0)",
+    "note": "empty copyright (name ID 0)",
     "reasons": [
-      "license-mismatch",
       "other",
       "name-table-license-absent"
     ],
@@ -60,11 +59,11 @@
   "schema": 1,
   "slug": "colrv1-static-test-glyphs",
   "upstream": {
-    "allowlist": "googlefonts-fontations",
-    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "allowlist": "googlefonts-color-fonts",
+    "commit": "e830e042b0e93fd5b0197a7fe9f0398f6d87f467",
     "kind": "git",
-    "tag": "incremental-font-transfer-v0.11.1",
-    "url": "https://github.com/googlefonts/fontations"
+    "tag": null,
+    "url": "https://github.com/googlefonts/color-fonts"
   },
-  "version": "2024-01-18T17:57:46.814989"
+  "version": "2024-05-27T11:29:29.707270"
 }

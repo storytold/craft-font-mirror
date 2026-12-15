@@ -1,0 +1,96 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+  "designer": "Ek Type",
+  "family": "Noto Serif Dogra",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,964-965,200c-200d,25cc,11800-1183b",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSerifDogra-Regular.otf",
+      "postscript": [
+        "NotoSerifDogra-Regular"
+      ],
+      "sha256": "55d9646b8df9dbe48feef8481582fef8574e7079ee4f6e77915c947febc4ceab",
+      "size": 19908,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,964-965,200c-200d,25cc,11800-1183b",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSerifDogra-Regular.ttf",
+      "postscript": [
+        "NotoSerifDogra-Regular"
+      ],
+      "sha256": "c9368b48ecab05b3989b3ee7957f497f31c47016a4e2ac96a1c4ed9434e6a095",
+      "size": 28000,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,964-965,200c-200d,25cc,11800-1183b",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSerifDogra-VF.ttf",
+      "postscript": [
+        "NotoSerifDogra-Regular",
+        "NotoSerifDogra-Regular"
+      ],
+      "sha256": "c4b5f02f6a831d8cce11b9ccf5e0b37d89cb4175346e606d7deffefb939fcbdd",
+      "size": 28604,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Deva",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-serif-dogra--notofonts-notoserifdogra",
+  "upstream": {
+    "allowlist": "notofonts-notoserifdogra",
+    "commit": "62ee3faca9f3285f2fa9d9d801322e17d718df0c",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSerifDogra"
+  },
+  "version": "1.002"
+}

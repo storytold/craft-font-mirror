@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Mayan Numerals",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1d2e0-1d2f3",
+      "fstype": 0,
+      "path": "unhinted/MayanNumerals/otf/NotoSansMayanNumerals/NotoSansMayanNumerals-Regular.otf",
+      "postscript": [
+        "NotoSansMayanNumerals-Regular"
+      ],
+      "sha256": "679e1e67ff020b0322cc5940c43a6e1e9da7114d156420284c4eee9b9063a168",
+      "size": 3352,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1d2e0-1d2f3",
+      "fstype": 0,
+      "path": "unhinted/MayanNumerals/ttf/NotoSansMayanNumerals/NotoSansMayanNumerals-Regular.ttf",
+      "postscript": [
+        "NotoSansMayanNumerals-Regular"
+      ],
+      "sha256": "7b2e486a96e287b5335b13d1dd482c8ca7ea83530efe4ed029307dee357c851a",
+      "size": 4692,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-mayan-numerals--notofonts-get-noto",
+  "upstream": {
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
+  },
+  "version": "2.000"
+}

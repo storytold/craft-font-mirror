@@ -1,0 +1,106 @@
+{
+  "categories": [],
+  "copyright": "License same as MutatorMath. BSD 3-clause. [test-token: C]",
+  "designer": "",
+  "family": "MutatorMathTest",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "wdth"
+        },
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20,2c,2e,3a-3b,41-5a,201a,201c-201e",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 0,
+            "wght": 0
+          },
+          "name": "LightCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 0,
+            "wght": 1000
+          },
+          "name": "BoldCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 1000,
+            "wght": 0
+          },
+          "name": "LightWide"
+        },
+        {
+          "coordinates": {
+            "wdth": 1000,
+            "wght": 1000
+          },
+          "name": "BoldWide"
+        }
+      ],
+      "path": "src/fonts/MutatorSans.ttf",
+      "postscript": [
+        "MutatorMathTest-LightCondensed"
+      ],
+      "sha256": "e3886c4a422361abcd09a49fa77c8756a90a2e480705167852ddcecd968414d7",
+      "size": 13236,
+      "style": "normal",
+      "weight": 0
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "size": 11357
+    },
+    "name_table": {
+      "id13": "License same as MutatorMath. BSD 3-clause. [test-token: C]"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "b81cf70e2cea68fc73da06d8ca78cedc35995fb3f10fa2a1cbea388967845538",
+      "size": 504
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "src/fonts/MutatorSans.ttf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "mutatormathtest--lorp-samsa",
+  "upstream": {
+    "allowlist": "lorp-samsa",
+    "commit": "3a8a228a931e123a8c8385e1da6a2e698e8c3682",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Lorp/samsa"
+  },
+  "version": "1.002;PS 1.2;hotconv 16.6.51;makeotf.lib2.5.65220 DEVELOPMENT"
+}

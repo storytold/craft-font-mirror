@@ -1,0 +1,67 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2021 The Urbanist Project Authors (https://github.com/coreyhu/Urbanist)",
+  "designer": "Corey Hu",
+  "family": "Urbanist",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-10f,112-113,116-122,124-125,128-12b,12e-137,139-13e,143-148,14c-14d,150-165,168-17e,1cd-1dc,1de-1df,1e2-1e3,1e6-1e9,218-21b,22a-22b,232-233,237,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,323,326-328,3bc,1e04-1e05,1e0c-1e0d,1e20-1e21,1e24-1e25,1e2e-1e2f,1e36-1e37,1e3e-1e47,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ea1,1eac-1ead,1eb6-1eb9,1ebc-1ebd,1ec6-1ec7,1eca-1ecd,1ed8-1ed9,1ee4-1ee5,1ef2-1ef5,1ef8-1ef9,2002,2009,200b,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2035,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2122,215b-215e,2190-2199,2202,2205,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,feff,fffd",
+      "fstype": 0,
+      "path": "example-output/Urbanist-RegularFlow.ttf",
+      "postscript": [
+        "Urbanist-RegularFlow"
+      ],
+      "sha256": "00302771608a60416ab6ae2042253b3b6be2c8d3a28756b1ea6d52e2d5696293",
+      "size": 160084,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "example-output/OFL.txt",
+      "sha256": "ee1221b1c2d08920e5f9ca764eb228dafa5c8090df9cf665373c2287b9cb8f49",
+      "size": 4385
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "0a55b3a3018d6ea860fdaf7e7de1eca47d6256f7c44b8bb23669c77cd72b262a",
+      "size": 1058
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects Apache-2.0, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "urbanist--googlefonts-flowify",
+  "upstream": {
+    "allowlist": "googlefonts-flowify",
+    "commit": "f94ca65c642c385e3d63dc0ee5f6b8e499b1d24e",
+    "kind": "git",
+    "tag": "v0.1.0",
+    "url": "https://github.com/googlefonts/flowify"
+  },
+  "version": "1.303"
+}

@@ -1,32 +1,32 @@
 {
   "categories": [],
-  "copyright": "Copyright © 2025 Monotype Imaging Inc., with Reserved Font Name Allkin.",
+  "copyright": "Copyright 2025 The Allkin Project Authors (https://github.com/googlefonts/allkin), with Reserved Font Name \"Allkin\".",
   "designer": "Monotype Design Studio",
   "family": "Allkin",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,e000-e00b,e00d-e0c4",
+      "cmap": "0,d,20,e000-e00b,e00d-e0c4",
       "fstype": 0,
       "path": "fonts/otf/Allkin-Regular.otf",
       "postscript": [
         "Allkin-Regular"
       ],
-      "sha256": "d313b717d2a8d80d06c0b19190c73c42e334398ab42e03249e6a619328252008",
-      "size": 49244,
+      "sha256": "9e1ce5da314920ac6a4893e7662279dc2be83bcb5c01c6822aff277554c1cfde",
+      "size": 49792,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20,a0,e000-e00b,e00d-e0c4",
+      "cmap": "0,d,20,e000-e00b,e00d-e0c4",
       "fstype": 0,
       "path": "fonts/ttf/Allkin-Regular.ttf",
       "postscript": [
         "Allkin-Regular"
       ],
-      "sha256": "a42528bc602dde380c3ea3799adf81306fc34883dc336d3b8661576ab44555cf",
-      "size": 73664,
+      "sha256": "5699f97288b8d583082ba190312fff7e48c096bd54cfff6344b15c3dbec9a75d",
+      "size": 64860,
       "style": "normal",
       "weight": 400
     }
@@ -35,12 +35,12 @@
     "agree": true,
     "file": {
       "path": "OFL.txt",
-      "sha256": "1dddf4632c0f7c4eef0ed7a88621aae99d48efe5e4204a961ed2679a5d6505f2",
-      "size": 4409
+      "sha256": "80a1ac99055e7922021cb353e9e8b9763c9ecd4769c1e75432e316e48ad2fa8d",
+      "size": 4421
     },
     "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
-      "id14": "http://scripts.sil.org/OFL"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
     },
     "spdx": "OFL-1.1"
   },
@@ -67,11 +67,11 @@
   "schema": 1,
   "slug": "allkin",
   "upstream": {
-    "allowlist": "monotype-allkin",
-    "commit": "2561f7810f44ae3a53147abb2f067e3e306a9254",
+    "allowlist": "googlefonts-allkin",
+    "commit": "fffaa4201dfbd887a78e3d0c79654a7ad0d155f3",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/Monotype/Allkin"
+    "url": "https://github.com/googlefonts/allkin"
   },
-  "version": "1.01"
+  "version": "1.010"
 }

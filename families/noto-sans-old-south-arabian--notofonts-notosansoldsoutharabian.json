@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Old South Arabian",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10a60-10a7f",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansOldSouthArabian-Regular.otf",
+      "postscript": [
+        "NotoSansOldSouthArabian-Regular"
+      ],
+      "sha256": "409cdf276e264a59bb6a381270ce99238f36ee5adda62978ba6a30f80c0de6ca",
+      "size": 4572,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10a60-10a7f",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOldSouthArabian-Regular.ttf",
+      "postscript": [
+        "NotoSansOldSouthArabian-Regular"
+      ],
+      "sha256": "89487e76e7d94aabfec8c7c5b5abbba22208fa51cb77e5037b78ea84749b758c",
+      "size": 5200,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-old-south-arabian--notofonts-notosansoldsoutharabian",
+  "upstream": {
+    "allowlist": "notofonts-notosansoldsoutharabian",
+    "commit": "35f162ed9435d4d2c478a7ed3647eca6fec006d3",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansOldSouthArabian"
+  },
+  "version": "2.000"
+}

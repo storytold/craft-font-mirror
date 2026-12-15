@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,200b-200d,25cc,a78b-a78c,aa80-aac2,aadb-aadf",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansTaiViet/NotoSansTaiViet-Regular.otf",
+      "path": "archive/hinted/NotoSansTaiViet/NotoSansTaiViet-Regular.ttf",
       "postscript": [
         "NotoSansTaiViet-Regular"
       ],
-      "sha256": "1904237ba0d8353db362fcdf245757f0cc26d7100f10aebe882b4ecca94e7485",
-      "size": 12420,
+      "sha256": "4fd3989ee11ae83d2ff3a77ae0d840f7b7cee73876fdfe4da891617caafd39d7",
+      "size": 30864,
       "style": "normal",
       "weight": 400
     },
@@ -23,51 +23,51 @@
       "axes": [],
       "cmap": "0,d,20,a0,200b-200d,25cc,a78b-a78c,aa80-aac2,aadb-aadf",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansTaiViet/NotoSansTaiViet-Regular.ttf",
+      "path": "archive/unhinted/NotoSansTaiViet/NotoSansTaiViet-Regular.ttf",
       "postscript": [
         "NotoSansTaiViet-Regular"
       ],
-      "sha256": "26f13298860f950f0b949d1a361d5a8387669a7c77007f4643564fa92aea15d2",
+      "sha256": "a4f61941860ee2c2d4b31f552e840122564be48bcab32c9426dcaa30065d3214",
       "size": 18152,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
-        }
-      ],
+      "axes": [],
       "cmap": "0,d,20,a0,200b-200d,25cc,a78b-a78c,aa80-aac2,aadb-aadf",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansTaiViet-Regular-VF.ttf",
+      "path": "hinted/ttf/NotoSansTaiViet/NotoSansTaiViet-Regular.ttf",
       "postscript": [
         "NotoSansTaiViet-Regular"
       ],
-      "sha256": "02463e6efb3cf14de0b8a8a7eefea3dd814838ae92aa4b9fd461b95756263b6e",
-      "size": 18856,
+      "sha256": "e78971a0d569effd1b438562a7885f8f198161211ea37431383f209b46b8e8db",
+      "size": 30888,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a78b-a78c,aa80-aac2,aadb-aadf",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansTaiViet/NotoSansTaiViet-Regular.otf",
+      "postscript": [
+        "NotoSansTaiViet-Regular"
+      ],
+      "sha256": "5d4ad360d1301e5621e12f8a0c455e8bddcf659e1b28247039c8d67d0fb91915",
+      "size": 12328,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a78b-a78c,aa80-aac2,aadb-aadf",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansTaiViet/NotoSansTaiViet-Regular.ttf",
+      "postscript": [
+        "NotoSansTaiViet-Regular"
+      ],
+      "sha256": "92a4d375215ded894491178e7c0e0cc41ccfbcc17b5a849cf65ac632eb1ac230",
+      "size": 18152,
       "style": "normal",
       "weight": 400
     }
@@ -76,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-tai-viet",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900"
+  "version": "2.000; ttfautohint (v1.8.2)"
 }

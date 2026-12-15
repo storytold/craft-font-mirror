@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10880-1089e,108a7-108af",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansNabataean/NotoSansNabataean-Regular.otf",
+      "path": "archive/hinted/NotoSansNabataean/NotoSansNabataean-Regular.ttf",
       "postscript": [
         "NotoSansNabataean-Regular"
       ],
-      "sha256": "869c85215e873298b95fae8df59efd871d97fdc535310f9b954d20fb21c157b4",
-      "size": 6624,
+      "sha256": "d8ead661f0f591c9103af404df0d7b63d5482d2e2c1888d0386cecae2d753dda",
+      "size": 8400,
       "style": "normal",
       "weight": 400
     },
@@ -23,12 +23,82 @@
       "axes": [],
       "cmap": "0,d,20,a0,10880-1089e,108a7-108af",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansNabataean/NotoSansNabataean-Regular.ttf",
+      "path": "archive/unhinted/NotoSansNabataean/NotoSansNabataean-Regular.ttf",
       "postscript": [
         "NotoSansNabataean-Regular"
       ],
-      "sha256": "54526e566d83f44cabc8f586cce2d8a85ea8c7aaad2c4991f53ff7610771ae37",
-      "size": 8424,
+      "sha256": "f4c55f60942c3b21d7e449b96ac240e19a1e5510618ef310b20ea97a079c8d5a",
+      "size": 8400,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10880-1089e,108a7-108af",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansNabataean/NotoSansNabataean-Regular.ttf",
+      "postscript": [
+        "NotoSansNabataean-Regular"
+      ],
+      "sha256": "3c6a5e13840bc6a798f7211f1e995a0ed789e2d556e5bcd0f5952aa3d3dcebcb",
+      "size": 8328,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10880-1089e,108a7-108af",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansNabataean/NotoSansNabataean-Regular.otf",
+      "postscript": [
+        "NotoSansNabataean-Regular"
+      ],
+      "sha256": "5558c352aa5972ae7c0ecf8b8be038a77a2685aad7a18d7a262b496ab79a3426",
+      "size": 6448,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,10880-1089e,108a7-108af",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansNabataean-VF.ttf",
+      "postscript": [
+        "NotoSansNabataean-Regular"
+      ],
+      "sha256": "65b7a473dc0257a3ef005ecc5b3c593f6ef9f32f922178510fddd669a2392039",
+      "size": 8572,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10880-1089e,108a7-108af",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansNabataean/NotoSansNabataean-Regular.ttf",
+      "postscript": [
+        "NotoSansNabataean-Regular"
+      ],
+      "sha256": "09b3229457d52d4b05f02af075c0c4470a2b8db60bccd5809c62fc95905a4079",
+      "size": 8304,
       "style": "normal",
       "weight": 400
     },
@@ -38,36 +108,25 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,10880-1089e,108a7-108af",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
       "fstype": 0,
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansNabataean-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansNabataean-VF.ttf",
       "postscript": [
         "NotoSansNabataean-Regular"
       ],
-      "sha256": "2d5f1348608f722d43b08e69f80ad4ff6cd713fd678bb9ba20fc8ee8dfbff75d",
-      "size": 9092,
+      "sha256": "93a6f0e70df77a291a59f5076275212ec4e49a7fac2876db0fd039aad1869a5d",
+      "size": 8700,
       "style": "normal",
       "weight": 400
     }
@@ -76,8 +135,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +158,11 @@
   "schema": 1,
   "slug": "noto-sans-nabataean",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.000"
 }

@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Phoenician",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10900-1091b,1091f",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansPhoenician-Regular.otf",
+      "postscript": [
+        "NotoSansPhoenician-Regular"
+      ],
+      "sha256": "878bd138e0d66d9d89ac968edd6b304dd7486c4354dff56ac5b9cae7ed285bd0",
+      "size": 5288,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10900-1091b,1091f",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansPhoenician-Regular.ttf",
+      "postscript": [
+        "NotoSansPhoenician-Regular"
+      ],
+      "sha256": "173dc9ab5a61b22aa5d12ad59b2b404ca40bf0ed122283854c88d0c614238645",
+      "size": 6168,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-phoenician--notofonts-notosansphoenician",
+  "upstream": {
+    "allowlist": "notofonts-notosansphoenician",
+    "commit": "e7c8c6248227e0932bf41eaf042b33671aeeccc8",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansPhoenician"
+  },
+  "version": "2.000"
+}

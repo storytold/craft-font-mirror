@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Buginese",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1a00-1a1b,1a1e-1a1f,200b-200d,25cc,a9cf",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansBuginese-Regular.otf",
+      "postscript": [
+        "NotoSansBuginese-Regular"
+      ],
+      "sha256": "a04ca3018ca0310d9575e21d8df7001a01695095553fe79c3f39c5c05ea4443d",
+      "size": 6256,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1a00-1a1b,1a1e-1a1f,200b-200d,25cc,a9cf",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansBuginese-Regular.ttf",
+      "postscript": [
+        "NotoSansBuginese-Regular"
+      ],
+      "sha256": "8c720bbb457600e2e50f673c51bea44dc48cf831adddf09b52cab4a632ee9ed5",
+      "size": 7176,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-buginese--notofonts-notosansbuginese",
+  "upstream": {
+    "allowlist": "notofonts-notosansbuginese",
+    "commit": "97a05865a95b9f88260c0b4742da1d6ca173e0b6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansBuginese"
+  },
+  "version": "2.000"
+}

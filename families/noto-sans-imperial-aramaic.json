@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10840-10855,10857-1085f",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansImperialAramaic-Regular.otf",
+      "path": "archive/hinted/NotoSansImperialAramaic/NotoSansImperialAramaic-Regular.ttf",
       "postscript": [
         "NotoSansImperialAramaic-Regular"
       ],
-      "sha256": "989a80c499a495efdc07cd6c287099418355fc241da835571f643e076c90d535",
-      "size": 6548,
+      "sha256": "a3b4a98fb26b99fd08fc6a02ea96fa18d71e1f6a08d1dfe0499d7eae2ce265b9",
+      "size": 6408,
       "style": "normal",
       "weight": 400
     },
@@ -23,31 +23,65 @@
       "axes": [],
       "cmap": "0,d,20,a0,10840-10855,10857-1085f",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansImperialAramaic-Regular.ttf",
+      "path": "archive/unhinted/NotoSansImperialAramaic/NotoSansImperialAramaic-Regular.ttf",
       "postscript": [
         "NotoSansImperialAramaic-Regular"
       ],
-      "sha256": "a3dd52f187c8697b2fbf297d5573ff3550bb0262538d3f75ad3df11b47d69b6e",
-      "size": 7116,
+      "sha256": "163fb092ec081a8185237ae1d7b4cc11a77e1d7854cf0f069734048639bf3f6b",
+      "size": 6408,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
+      "cmap": "0,d,20,a0,10840-10855,10857-1085f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansImperialAramaic/NotoSansImperialAramaic-Regular.ttf",
+      "postscript": [
+        "NotoSansImperialAramaic-Regular"
+      ],
+      "sha256": "27379416bb3cc8917cb1a9ec48c761e573d94fbd658befd4f2a0e11776737a50",
+      "size": 6432,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10840-10855,10857-1085f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansImperialAramaic/NotoSansImperialAramaic-Regular.otf",
+      "postscript": [
+        "NotoSansImperialAramaic-Regular"
+      ],
+      "sha256": "91f48764e5386dc821b44f08ee8448322db1b6826428d954e57dcae02b231a4e",
+      "size": 5436,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
       "cmap": "0,d,20,a0,10840-10855,10857-1085f",
       "fstype": 0,
       "instances": [
         {
-          "coordinates": {},
+          "coordinates": {
+            "wght": 400
+          },
           "name": "Regular"
         }
       ],
-      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansImperialAramaicGX.ttf",
+      "path": "unhinted/slim-variable-ttf/NotoSansImperialAramaic-VF.ttf",
       "postscript": [
         "NotoSansImperialAramaic-Regular"
       ],
-      "sha256": "6ed9dba2de6877a7ba4ea3e08fd2622b5ccf0d74a628692903119e4bb163158d",
-      "size": 8104,
+      "sha256": "21da78ce914210a6c708e3c1cc15b91b9e801b38cf8f904f90d4efbe858a6ffe",
+      "size": 6592,
       "style": "normal",
       "weight": 400
     },
@@ -55,25 +89,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10840-10855,10857-1085f",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansImperialAramaic/NotoSansImperialAramaic-Regular.otf",
+      "path": "unhinted/ttf/NotoSansImperialAramaic/NotoSansImperialAramaic-Regular.ttf",
       "postscript": [
         "NotoSansImperialAramaic-Regular"
       ],
-      "sha256": "75f80cddbad3e11cca050e953ef522ea0f3365c7aab534d8d671f163e368eb07",
-      "size": 5516,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10840-10855,10857-1085f",
-      "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansImperialAramaic/NotoSansImperialAramaic-Regular.ttf",
-      "postscript": [
-        "NotoSansImperialAramaic-Regular"
-      ],
-      "sha256": "5b8d83ade90020e63a0135d81c64b369a5d7d6d6f096a531cb0b558196cbdb34",
-      "size": 6432,
+      "sha256": "448548d63f08d1d309cf1f49b3c031c4742bdf0a34dbe28d93bb2db0574c2651",
+      "size": 6408,
       "style": "normal",
       "weight": 400
     },
@@ -83,16 +104,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,10840-10855,10857-1085f",
@@ -100,19 +111,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansImperialAramaic-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansImperialAramaic-VF.ttf",
       "postscript": [
         "NotoSansImperialAramaic-Regular"
       ],
-      "sha256": "5d9c159807a72991bfa938907e2c39f721750f294ae0db85ad90fcd3a451837f",
-      "size": 7000,
+      "sha256": "2795d031cbcb46f233580ad006cf385092b3b09aea96f1a57443f66334fc8406",
+      "size": 6704,
       "style": "normal",
       "weight": 400
     }
@@ -121,8 +130,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -144,11 +153,11 @@
   "schema": 1,
   "slug": "noto-sans-imperial-aramaic",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900"
+  "version": "2.000"
 }

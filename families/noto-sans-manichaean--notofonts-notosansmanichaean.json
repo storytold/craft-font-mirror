@@ -1,0 +1,137 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Manichaean",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,200c-200d,25cc,fe00,10ac0-10ae6,10aeb-10af6",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansManichaean-Regular.otf",
+      "postscript": [
+        "NotoSansManichaean-Regular"
+      ],
+      "sha256": "0944ffc49863de13c0ed009e28f4722d13b0d904b129c83b3aa863763d3f071c",
+      "size": 16500,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,200c-200d,25cc,fe00,10ac0-10ae6,10aeb-10af6",
+      "fstype": 0,
+      "path": "fonts/ttf/hinted/instance_ttf/NotoSansManichaean-Regular.ttf",
+      "postscript": [
+        "NotoSansManichaean-Regular"
+      ],
+      "sha256": "f864b637639d2bf0b1cb3049c9c1e7a0f4f3225d56635d89fcc4012bc395f2a0",
+      "size": 50132,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,640,200c-200d,25cc,fe00,10ac0-10ae6,10aeb-10af6",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/hinted/variable_ttf/NotoSansManichaean-VF.ttf",
+      "postscript": [
+        "NotoSansManichaean-Regular"
+      ],
+      "sha256": "ce46479d7cad95e2651ef891578a72a9a7357e4cd0235816cfb21ce8361af074",
+      "size": 51744,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,200c-200d,25cc,fe00,10ac0-10ae6,10aeb-10af6",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansManichaean-Regular.ttf",
+      "postscript": [
+        "NotoSansManichaean-Regular"
+      ],
+      "sha256": "cde8d28842858bb498aabdde941c1e1d7878391a2265cea7c0b16fee380004ee",
+      "size": 31444,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,640,200c-200d,25cc,fe00,10ac0-10ae6,10aeb-10af6",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansManichaean-VF.ttf",
+      "postscript": [
+        "NotoSansManichaean-Regular"
+      ],
+      "sha256": "102b5f284d0798420a69175e89a4d3bb54bea2d0c0f27efbddfd7292a7e65eea",
+      "size": 32600,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-manichaean--notofonts-notosansmanichaean",
+  "upstream": {
+    "allowlist": "notofonts-notosansmanichaean",
+    "commit": "e1cd9c8227886acb026c21a7e343fa021b1c8ed5",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansManichaean"
+  },
+  "version": "2.000"
+}

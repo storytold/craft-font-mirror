@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
+  "family": "Noto Sans Devanagari UI",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,af,d7,f7,2bc,900-97f,1cd0-1cf6,200b-200d,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a839,a8e0-a8fb,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Devanagari UI/TTF/NotoSansDevanagariUI-Bold.ttf",
+      "postscript": [
+        "NotoSansDevanagariUI-Bold"
+      ],
+      "sha256": "a7644ab6703037049c2ab5d248aced7697e955f37339cd33958b8e39f797a756",
+      "size": 192552,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,af,d7,f7,2bc,900-97f,1cd0-1cf6,200b-200d,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,a830-a839,a8e0-a8fb,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Devanagari UI/TTF/NotoSansDevanagariUI-Regular.ttf",
+      "postscript": [
+        "NotoSansDevanagariUI"
+      ],
+      "sha256": "ccbbfe92a5bd95ba01ecd1e7a1bcbfd145c4e79f5ab55a3c3a8423683fc8dde7",
+      "size": 195620,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Deva",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-devanagari-ui--jenskutilek-free-fonts",
+  "upstream": {
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
+  },
+  "version": "1.05"
+}

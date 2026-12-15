@@ -10,11 +10,50 @@
       "axes": [],
       "cmap": "0,d,20,a0,10f00-10f27",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansOldSogdian-Regular.otf",
+      "path": "archive/hinted/NotoSansOldSogdian/NotoSansOldSogdian-Regular.ttf",
       "postscript": [
         "NotoSansOldSogdian-Regular"
       ],
-      "sha256": "0b33fb0382a557546a0cd0fe5824d5e8f797511c888f91daa2d0ba77e1fb70c0",
+      "sha256": "b58f4e46ae28c28d2a4a60beee6174240a058665f14adc3818efd0be13f1d91f",
+      "size": 15516,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10f00-10f27",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSansOldSogdian/NotoSansOldSogdian-Regular.ttf",
+      "postscript": [
+        "NotoSansOldSogdian-Regular"
+      ],
+      "sha256": "a776693f34d3bf6fea699536c568abed3afebeaba3541cfb42df99b3d9770c7f",
+      "size": 15516,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10f00-10f27",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOldSogdian/NotoSansOldSogdian-Regular.ttf",
+      "postscript": [
+        "NotoSansOldSogdian-Regular"
+      ],
+      "sha256": "8f6bcf9863732c6f874193bfa0817c30e57ff798713020b140ecd0306f07d41c",
+      "size": 15540,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10f00-10f27",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansOldSogdian/NotoSansOldSogdian-Regular.otf",
+      "postscript": [
+        "NotoSansOldSogdian-Regular"
+      ],
+      "sha256": "a6533e13c0aa565631b89d3fac3b1277a7c7295cad58329285c7fc414e488992",
       "size": 12260,
       "style": "normal",
       "weight": 400
@@ -23,39 +62,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10f00-10f27",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOldSogdian-Regular.ttf",
+      "path": "unhinted/ttf/NotoSansOldSogdian/NotoSansOldSogdian-Regular.ttf",
       "postscript": [
         "NotoSansOldSogdian-Regular"
       ],
-      "sha256": "0662ee8956accba37fd5cb5e526c05e05127fe3e798862f47dc3736e6976b885",
+      "sha256": "2a0b544d178a5747b32ebe5b8268d76b944cdb7bc6d84518e40553b3a210fb6a",
       "size": 15516,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,10f00-10f27",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansOldSogdian-VF.ttf",
-      "postscript": [
-        "NotoSansOldSogdian-Regular"
-      ],
-      "sha256": "4da0df98d882139375e26e3d5ff4103c81790d9b20196aa9adf30ba463e54cc6",
-      "size": 15864,
       "style": "normal",
       "weight": 400
     }
@@ -64,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -87,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-old-sogdian",
   "upstream": {
-    "allowlist": "notofonts-notosansoldsogdian",
-    "commit": "d68ca6a20e763f920df210980c234bdf45d0cee5",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/NotoSansOldSogdian"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.000"
 }

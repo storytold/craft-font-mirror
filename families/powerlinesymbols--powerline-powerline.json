@@ -1,0 +1,56 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Created with FontForge 2.0 (http://fontforge.sf.net)",
+  "designer": "",
+  "family": "PowerlineSymbols",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "2588,e0a0-e0a2,e0b0-e0b3",
+      "fstype": 0,
+      "path": "font/PowerlineSymbols.otf",
+      "postscript": [
+        "PowerlineSymbols"
+      ],
+      "sha256": "4a2496a009b1649878ce067a7ec2aed9f79656c90136971e1dba00766515f7a1",
+      "size": 2264,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "46d5355e4734468135d8e4a30d0916292cc4df2b3ec30aa68c866f82497933be",
+      "size": 1132
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "powerlinesymbols--powerline-powerline",
+  "upstream": {
+    "allowlist": "powerline-powerline",
+    "commit": "51570938d4a558578fa3512a4b546584530e23c1",
+    "kind": "git",
+    "tag": "2.8.4",
+    "url": "https://github.com/powerline/powerline"
+  },
+  "version": "001.000"
+}

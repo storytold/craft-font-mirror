@@ -1,0 +1,154 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Osmanya",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansOsmanya-Regular.otf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "fd8bc9ee8a5600acceea2d12b327bb712b294a86e5c39e31d4cfc968e0823ccc",
+      "size": 7864,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansOsmanya-Regular.ttf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "e44f20bc605cfb3bdf50cb4c82b485e291ed062c3eb84e9ca1d467f68280b7c7",
+      "size": 9176,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {},
+          "name": "Regular"
+        }
+      ],
+      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansOsmanyaGX.ttf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "3ad5ee9097c726deee0c5c487e36e35b621688df93813e9d3c6102001a29c1c4",
+      "size": 10044,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansOsmanya/NotoSansOsmanya-Regular.otf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "7755944c4a6c983bcd3dc395888dbeec698f7dcdad1fe81ab079954cf6aabceb",
+      "size": 6864,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansOsmanya/NotoSansOsmanya-Regular.ttf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "1b550e23659b381d00abb2e7f90e8d93ac9bac8f7d81ce3029ce4792fde1bbed",
+      "size": 8536,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansOsmanya-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "a4a13dceff50b889135cfb88e9bfcf8a49274b92fc62ac4165ffbe38de09c211",
+      "size": 9168,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-osmanya--notofonts-noto-fonts-alpha",
+  "upstream": {
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
+  },
+  "version": "1.900"
+}

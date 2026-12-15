@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2011 TypeSETit, LLC (typesetit@att.net),\rwith Reserved Font Name \"Alex Brush\"",
+  "designer": "Robert E. Leuschke",
+  "family": "Alex Brush",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ff,127,131-133,136-137,141-142,152-157,160-161,178,17d-17e,192,2c6-2c7,2d8-2dd,3c0,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2126,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb01-fb02",
+      "fstype": 0,
+      "path": "examples/LirygoEPD47/data/AlexBrush.ttf",
+      "postscript": [
+        "AlexBrush-Regular"
+      ],
+      "sha256": "88172fefeaea85c523d1d8c3ec8202efa8ee978cc9bcd76749aa186fa642d91e",
+      "size": 49020,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "1eea34b88ea1f8db86e91e81e5e878be8e400076bd2444f0e95063cd333a9bf6",
+      "size": 1064
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Alex Brush"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "examples/LirygoEPD47/data/AlexBrush.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "alex-brush--k-omura-truetype-arduino",
+  "upstream": {
+    "allowlist": "k-omura-truetype-arduino",
+    "commit": "9ac16e7cd3dc20401236cea58cc120bacb875749",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/k-omura/truetype_Arduino"
+  },
+  "version": "1.003"
+}

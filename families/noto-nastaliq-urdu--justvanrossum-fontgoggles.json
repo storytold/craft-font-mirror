@@ -1,0 +1,67 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Nastaliq Urdu",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,28-29,2b-3a,3d,5b-5d,7b-7d,a0,ab,b7,bb,d7,f7,600-604,609-614,61b-61c,61e-659,65d-673,679-681,683-68f,691,693,696,698-69a,69e,6a1,6a4,6a6,6a9,6ab,6af-6b1,6b3,6b7,6ba-6bc,6be,6c0-6c4,6c6-6c7,6ca,6cc-6cd,6d0,6d2-6d5,6dd-6de,6e0-6e1,6e9,6ee-6f9,6ff,759,75c,763,767-77d,8ff,200b-2011,2013-2014,2018-2019,201c-201d,2039-203a,2212,25cc,fbb2-fbc1,fd3e-fd3f,fdf2,fdf4,fdfa-fdfd",
+      "fstype": 0,
+      "path": "Tests/data/Noto/NotoNastaliqUrdu-Regular.ttf",
+      "postscript": [
+        "NotoNastaliqUrdu-Regular"
+      ],
+      "sha256": "acb310c3741a0e73eea917d7eae1def4097ac3ad8137bd536b0316b6acb0ff0a",
+      "size": 457312,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "Tests/data/Noto/LICENSE.txt",
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "364b2154f32ab923f871358eb3a8874ebb9107e74bc628c1dcb0712391611116",
+      "size": 250
+    }
+  ],
+  "primary_script": "Arab",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects Apache-2.0, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "noto-nastaliq-urdu--justvanrossum-fontgoggles",
+  "upstream": {
+    "allowlist": "justvanrossum-fontgoggles",
+    "commit": "e5d153489a4aa9d3b1ea7edc67dec0320df0b8a1",
+    "kind": "git",
+    "tag": "v1.9.5",
+    "url": "https://github.com/justvanrossum/fontgoggles"
+  },
+  "version": "2.000"
+}

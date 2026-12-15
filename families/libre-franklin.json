@@ -1,220 +1,55 @@
 {
   "categories": [],
-  "copyright": "Copyright 2020 The LibreFranklin Project Authors (https://github.com/impallari/Libre-Franklin)",
-  "designer": "Pablo Impallari, Rodrigo Fuenzalida, Nhung Nguyen",
+  "copyright": "Copyright (c) 2015, Impallari Type (www.impallari.com)",
+  "designer": "Pablo Impallari, Rodrigo Fuenzalida",
   "family": "Libre Franklin",
   "files": [
     {
-      "axes": [
-        {
-          "max": 900,
-          "min": 100,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20-7e,a0-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1ea-1eb,1f1-1f5,1fa-21b,237,259,2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,212e,2153-2154,215b-215e,2202,2205-2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-b4,b6-17e,18f,192,1c4-1cc,1ea-1eb,1f1-1f5,1fa-21b,237,259,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,30f,311,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1eb8-1eb9,1ebc-1ebd,1eca-1ecd,1ee4-1ee5,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,212e,2153-2154,215b-215e,2202,2205,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 100
-          },
-          "name": "Thin Italic"
-        },
-        {
-          "coordinates": {
-            "wght": 200
-          },
-          "name": "ExtraLight Italic"
-        },
-        {
-          "coordinates": {
-            "wght": 300
-          },
-          "name": "Light Italic"
-        },
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Italic"
-        },
-        {
-          "coordinates": {
-            "wght": 500
-          },
-          "name": "Medium Italic"
-        },
-        {
-          "coordinates": {
-            "wght": 600
-          },
-          "name": "SemiBold Italic"
-        },
-        {
-          "coordinates": {
-            "wght": 700
-          },
-          "name": "Bold Italic"
-        },
-        {
-          "coordinates": {
-            "wght": 800
-          },
-          "name": "ExtraBold Italic"
-        },
-        {
-          "coordinates": {
-            "wght": 900
-          },
-          "name": "Black Italic"
-        }
-      ],
-      "path": "src/fonts/LibreFranklin-Italic-VariableFont_wght.ttf",
+      "path": "samples/StarWars/assets/LibreFranklin-ExtraBold.ttf",
       "postscript": [
-        "LibreFranklin-ThinItalic",
-        "LibreFranklinItalic-Thin",
-        "LibreFranklinItalic-ExtraLight",
-        "LibreFranklinItalic-Light",
-        "LibreFranklinItalic-Regular",
-        "LibreFranklinItalic-Medium",
-        "LibreFranklinItalic-SemiBold",
-        "LibreFranklinItalic-Bold",
-        "LibreFranklinItalic-ExtraBold",
-        "LibreFranklinItalic-Black"
+        "LibreFranklin-ExtraBold"
       ],
-      "sha256": "f08275f4661aa3121c79ef2db75f1ff2c8067fb8acd2509e253de95ac0e6fe39",
-      "size": 111492,
-      "style": "italic",
-      "weight": 100
-    },
-    {
-      "axes": [
-        {
-          "max": 900,
-          "min": 100,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20-7e,a0-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1ea-1eb,1f1-1f5,1fa-21b,237,259,2bc,2c6-2c7,2d8-2dd,300-304,306-30c,30f,311,31b,323,326-328,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,20a1,20a3-20a4,20a6,20a9,20ab-20ac,20b9-20ba,2113,2116-2117,2120,2122,2126,212e,2153-2154,215b-215e,2202,2205-2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 100
-          },
-          "name": "Thin"
-        },
-        {
-          "coordinates": {
-            "wght": 200
-          },
-          "name": "ExtraLight"
-        },
-        {
-          "coordinates": {
-            "wght": 300
-          },
-          "name": "Light"
-        },
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        },
-        {
-          "coordinates": {
-            "wght": 500
-          },
-          "name": "Medium"
-        },
-        {
-          "coordinates": {
-            "wght": 600
-          },
-          "name": "SemiBold"
-        },
-        {
-          "coordinates": {
-            "wght": 700
-          },
-          "name": "Bold"
-        },
-        {
-          "coordinates": {
-            "wght": 800
-          },
-          "name": "ExtraBold"
-        },
-        {
-          "coordinates": {
-            "wght": 900
-          },
-          "name": "Black"
-        }
-      ],
-      "path": "src/fonts/LibreFranklin-VariableFont_wght.ttf",
-      "postscript": [
-        "LibreFranklin-Thin",
-        "LibreFranklinRoman-Thin",
-        "LibreFranklinRoman-ExtraLight",
-        "LibreFranklinRoman-Light",
-        "LibreFranklinRoman-Regular",
-        "LibreFranklinRoman-Medium",
-        "LibreFranklinRoman-SemiBold",
-        "LibreFranklinRoman-Bold",
-        "LibreFranklinRoman-ExtraBold",
-        "LibreFranklinRoman-Black"
-      ],
-      "sha256": "583144e16aa9faf9752e4686f52396ba4b7242249ff7f416b2fbc6848d4bf87b",
-      "size": 103512,
+      "sha256": "b97d6df985b901e75d3462e41f081e44a1c80392139db59260786da54c6353e4",
+      "size": 82652,
       "style": "normal",
-      "weight": 100
+      "weight": 800
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
-      "size": 11357
+      "path": "OFL.txt",
+      "sha256": "e58543fde70164548d6f4b37efe95203b2ce7a2a4821f7cffde194d780fd390a",
+      "size": 4357
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
       "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "OFL-1.1"
   },
-  "notice_files": [
-    {
-      "kind": "authors",
-      "path": "CONTRIBUTORS.txt",
-      "sha256": "b81cf70e2cea68fc73da06d8ca78cedc35995fb3f10fa2a1cbea388967845538",
-      "size": 504
-    }
-  ],
+  "notice_files": [],
   "primary_script": "Latn",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "src/fonts/LibreFranklin-Italic-VariableFont_wght.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0; src/fonts/LibreFranklin-VariableFont_wght.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
-    "reasons": [
-      "license-mismatch"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "libre-franklin",
   "upstream": {
-    "allowlist": "lorp-samsa",
-    "commit": "3a8a228a931e123a8c8385e1da6a2e698e8c3682",
+    "allowlist": "chaoticbob-cinder-sdftext",
+    "commit": "9933c6d1fa100e8bc3f3ace14b77f3038ce59fa9",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/Lorp/samsa"
+    "url": "https://github.com/chaoticbob/Cinder-SdfText"
   },
-  "version": "2.000"
+  "version": "1.002; ttfautohint (v1.5)"
 }

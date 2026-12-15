@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2014 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
+  "family": "Noto Sans Thaana",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,28-29,2c,2e,3a-3b,a0,60c,61b-61c,61f,660-66c,780-7b1,200b-200f,2018-2019,201c-201d,25cc,fdf2,fdfd,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Thaana/TTF/NotoSansThaana-Bold.ttf",
+      "postscript": [
+        "NotoSansThaana-Bold"
+      ],
+      "sha256": "01af6a2a61ae9080d8804d27e2b7a12c743413cc82a3489ce7203e755034075e",
+      "size": 22936,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,28-29,2c,2e,3a-3b,a0,60c,61b-61c,61f,660-66c,780-7b1,200b-200f,2018-2019,201c-201d,25cc,fdf2,fdfd,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Thaana/TTF/NotoSansThaana-Regular.ttf",
+      "postscript": [
+        "NotoSansThaana"
+      ],
+      "sha256": "25d4802a433efc241d42a914671b18e633149ce365b2f9ca77136d0e4b863296",
+      "size": 21928,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Arab",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-thaana--jenskutilek-free-fonts",
+  "upstream": {
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
+  },
+  "version": "1.00"
+}

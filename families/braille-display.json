@@ -1,0 +1,71 @@
+{
+  "categories": [],
+  "copyright": "Copyright GGBotNet 2025",
+  "designer": "GGBotNet",
+  "family": "Braille Display",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,23,26-2a,2c-3b,3f,41-5a,5c,61-7a,7c,ad,2012-2013,201c-201d,2020-2021,2212,2621,2800-28ff",
+      "fstype": 4,
+      "path": "Braille Display/OpenType (.otf)/Braille-Display.otf",
+      "postscript": [
+        "BrailleDisplay"
+      ],
+      "sha256": "6348c61d1de6903bff961c3881cf9059b86b55bed88356dcf07fb17088b5f303",
+      "size": 95688,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,23,26-2a,2c-3b,3f,41-5a,5c,61-7a,7c,ad,2012-2013,201c-201d,2020-2021,2212,2621,2800-28ff",
+      "fstype": 4,
+      "path": "Braille Display/TrueType (.ttf)/Braille-Display.ttf",
+      "postscript": [
+        "BrailleDisplay"
+      ],
+      "sha256": "d0db07efcea2c095c295d53d046300a31b4730395eb5116a615bf023c5e61dbf",
+      "size": 222316,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "size": 7048
+    },
+    "name_table": {
+      "id13": "Creative Commons CC0 Public Domain Dedication",
+      "id14": "http://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "spdx": "CC0-1.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "Braille Display/OpenType (.otf)/Braille-Display.otf: fsType 4; Braille Display/TrueType (.ttf)/Braille-Display.ttf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "braille-display",
+  "upstream": {
+    "allowlist": "ggbotnet-fonts-cc0",
+    "commit": "670059749032c2310422b2287c24307b23656080",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ggbotnet/fonts-cc0"
+  },
+  "version": "1.0"
+}

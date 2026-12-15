@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "Copyright Dave Gandy 2016. All rights reserved.",
+  "designer": "Dave Gandy",
+  "family": "FontAwesome",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,a8-a9,ae,b4,c6,d8,2122,221e,2260,f000-f00e,f010-f01e,f021-f03e,f040-f04e,f050-f05e,f060-f06e,f070-f07e,f080-f08e,f090-f09e,f0a0-f0ae,f0b0-f0b2,f0c0-f0ce,f0d0-f0de,f0e0-f0ee,f0f0-f0fe,f100-f10e,f110-f11e,f120-f12e,f130-f13e,f140-f14e,f150-f15e,f160-f16e,f170-f17e,f180-f18e,f190-f19e,f1a0-f1ae,f1b0-f1be,f1c0-f1ce,f1d0-f1de,f1e0-f1ee,f1f0-f1fe,f200-f20e,f210-f21e,f221-f23e,f240-f24e,f250-f25e,f260-f26e,f270-f27e,f280-f28e,f290-f29e,f2a0-f2ae,f2b0-f2be,f2c0-f2ce,f2d0-f2de,f2e0-f2ee,f500",
+      "fstype": 0,
+      "path": "docs/css/fontawesome-webfont.ttf",
+      "postscript": [
+        "FontAwesome"
+      ],
+      "sha256": "9dd5529a98d18eb9a59044692f574fcf2e8a978b7705e1bdeb1cb670153553a7",
+      "size": 165528,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "252d34bc93c528f147e4a233d46f008340a20c1ddb4457f30ac43bd2f09cbcf5",
+      "size": 4374
+    },
+    "name_table": {
+      "id14": "http://fontawesome.io/license/"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fontawesome--font-store-behdadfont",
+  "upstream": {
+    "allowlist": "font-store-behdadfont",
+    "commit": "7c302bb454eef288edbaf67792d3f4e5abb91f24",
+    "kind": "git",
+    "tag": "1.0.0",
+    "url": "https://github.com/font-store/BehdadFont"
+  },
+  "version": "4.7.0 2016"
+}

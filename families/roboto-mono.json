@@ -14,7 +14,7 @@
           "tag": "wght"
         }
       ],
-      "cmap": "2c,30-33,41-43,61-63,100,15e",
+      "cmap": "a0",
       "fstype": 0,
       "instances": [
         {
@@ -48,7 +48,7 @@
           "name": "Bold"
         }
       ],
-      "path": "tests/testfiles/fonts/RobotoMono-subset1.ttf",
+      "path": "skera/test-data/expected/instance_comp_glyph_empty_child/RobotoMono.default.all.ttf",
       "postscript": [
         "RobotoMono-Regular",
         "RobotoMono-Thin",
@@ -57,8 +57,64 @@
         "RobotoMono-Medium",
         "RobotoMono-Bold"
       ],
-      "sha256": "0aade9aff593f8ccdca02324ea50db9910c3e2a1c8ff45dbb9ac4d540a27f8ad",
-      "size": 6868,
+      "sha256": "a1a78aed0575b6fcafd1fd5bf58c9b246413a3712c84c44b8937d4528cb99d3a",
+      "size": 1928,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "a0",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "skera/test-data/fonts/RobotoMono.ttf",
+      "postscript": [
+        "RobotoMono-Regular",
+        "RobotoMono-Thin",
+        "RobotoMono-Light",
+        "RobotoMono-Regular",
+        "RobotoMono-Medium",
+        "RobotoMono-Bold"
+      ],
+      "sha256": "be9bc0bdb9456a4740d5baf54c7cede3c40ba6bcda2e83bf06df488fd7d7fa2f",
+      "size": 1932,
       "style": "normal",
       "weight": 400
     }
@@ -66,9 +122,9 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "LICENSE",
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "size": 11357
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
     },
     "name_table": {},
     "spdx": "Apache-2.0"
@@ -80,20 +136,22 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
     "reasons": [
+      "license-mismatch",
       "name-table-license-absent"
     ],
     "rules": 2,
-    "state": "accepted"
+    "state": "review"
   },
   "schema": 1,
   "slug": "roboto-mono",
   "upstream": {
-    "allowlist": "source-foundry-path-inspector",
-    "commit": "52e563509590fc6adad62f8d22984562b6600998",
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
     "kind": "git",
-    "tag": "v0.5.4",
-    "url": "https://github.com/source-foundry/path-inspector"
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
   },
   "version": "3.000"
 }

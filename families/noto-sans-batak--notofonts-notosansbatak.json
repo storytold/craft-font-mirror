@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Batak",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansBatak-Regular.otf",
+      "postscript": [
+        "NotoSansBatak-Regular"
+      ],
+      "sha256": "0f46385f4c3b7a34786c65467b53155384252cce5209ec141577c1955150b78f",
+      "size": 11108,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansBatak-Regular.ttf",
+      "postscript": [
+        "NotoSansBatak-Regular"
+      ],
+      "sha256": "4303ff4647e0d3f2daba76ced5ac065b0e97712c9922e4329bc8f167fc07474f",
+      "size": 15080,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,1bc0-1bf3,1bfc-1bff,200b-200d,25cc",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansBatak-VF.ttf",
+      "postscript": [
+        "NotoSansBatak-Regular"
+      ],
+      "sha256": "b4c2942153a2a947159b5cf686fc61ac1464511baf9e9343f3db7e945b6dbf6e",
+      "size": 15516,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-batak--notofonts-notosansbatak",
+  "upstream": {
+    "allowlist": "notofonts-notosansbatak",
+    "commit": "e18a0a41bf0470d7e3bb1601fb89aadf264e40aa",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansBatak"
+  },
+  "version": "2.000"
+}

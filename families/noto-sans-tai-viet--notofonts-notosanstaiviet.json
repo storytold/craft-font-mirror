@@ -1,0 +1,137 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Tai Viet",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a78b-a78c,aa80-aac2,aadb-aadf",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansTaiViet-Regular.otf",
+      "postscript": [
+        "NotoSansTaiViet-Regular"
+      ],
+      "sha256": "77134d716b1a6e54c60f286af694b613a3377093e80cc702197e61df35dc23d8",
+      "size": 12328,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a78b-a78c,aa80-aac2,aadb-aadf",
+      "fstype": 0,
+      "path": "fonts/ttf/hinted/instance_ttf/NotoSansTaiViet-Regular.ttf",
+      "postscript": [
+        "NotoSansTaiViet-Regular"
+      ],
+      "sha256": "cce80cb1c2b6ba13421b3eaf30f81a99089829a0dce30a25f517a104d4553c09",
+      "size": 30852,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a78b-a78c,aa80-aac2,aadb-aadf",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/hinted/variable_ttf/NotoSansTaiViet-VF.ttf",
+      "postscript": [
+        "NotoSansTaiViet-Regular"
+      ],
+      "sha256": "660ac111b8c58bc62abe76626eb67dfa7fc0aa02ec1a3e1677336dafc9f83bf0",
+      "size": 31316,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a78b-a78c,aa80-aac2,aadb-aadf",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansTaiViet-Regular.ttf",
+      "postscript": [
+        "NotoSansTaiViet-Regular"
+      ],
+      "sha256": "ea309df46e9c1141ec5f079783e61623950a6c80d0b1b4eb134e272f2da2dddc",
+      "size": 18152,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a78b-a78c,aa80-aac2,aadb-aadf",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansTaiViet-VF.ttf",
+      "postscript": [
+        "NotoSansTaiViet-Regular"
+      ],
+      "sha256": "322f297eae1c2759a88c9819db0fe6f5a32b7af547c55b390050829177d20dd3",
+      "size": 18588,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-tai-viet--notofonts-notosanstaiviet",
+  "upstream": {
+    "allowlist": "notofonts-notosanstaiviet",
+    "commit": "da316670c2a3052a7d067a67366480927b4af44d",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansTaiViet"
+  },
+  "version": "2.000"
+}

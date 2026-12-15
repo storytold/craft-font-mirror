@@ -1,0 +1,59 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "font-awesome-extension",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "e000-e0a9",
+      "fstype": 8,
+      "path": "FontPatcher/src/glyphs/font-awesome-extension.ttf",
+      "postscript": [
+        "font-awesome-extension"
+      ],
+      "sha256": "b3c40985a8f23bbe450926e87b55fb3937b0aee742805ea4a6443242e224ea33",
+      "size": 49316,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-MIT.txt",
+      "sha256": "ce572f0aa0aa80e072df6f2792fc67ab8289c8a6c2da579d2a3fd2be2001f537",
+      "size": 1078
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-MIT.txt names MIT but LICENSE-OFL.txt names OFL-1.1; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "font-awesome-extension--iolo-6x2x1-fonts",
+  "upstream": {
+    "allowlist": "iolo-6x2x1-fonts",
+    "commit": "507377f60acd148dd70a9ac4b346aa150f3efa22",
+    "kind": "git",
+    "tag": "v0.0.3",
+    "url": "https://github.com/iolo/6x2x1-fonts"
+  },
+  "version": "1.0"
+}

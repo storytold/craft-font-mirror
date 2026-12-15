@@ -1,7 +1,7 @@
 {
   "categories": [],
-  "copyright": "Copyright © 2018 by David Brezina. All rights reserved.",
-  "designer": "David Brezina",
+  "copyright": "Copyright 2018 The Handjet Project Authors (https://github.com/rosettatype/Handjet/)",
+  "designer": "",
   "family": "Handjet",
   "files": [
     {
@@ -12,1729 +12,17 @@
           "tag": "wght"
         },
         {
-          "max": 1900,
-          "min": 100,
-          "tag": "SHAP"
-        },
-        {
-          "max": 100,
-          "min": 10,
-          "tag": "opsz"
-        }
-      ],
-      "cmap": "0,d,20-7e,a0-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1f1-1f3,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2c9-2cb,2d8-2dd,300-304,306-30c,30f,311-313,31b,323-324,326-328,32e,331,335,344,374-375,37e,384-38a,38c,38e-3a1,3a3-3cf,3d7,400-45f,462-463,46a-46b,472-475,490-49d,4a0-4a5,4aa-4ab,4ae-4b3,4b6-4bb,4c0-4c2,4cb-4cc,4cf-4d9,4dc-4df,4e2-4e9,4ee-4f9,51a-51d,531-556,559-55f,561-587,589-58a,58d-58f,5b0-5bc,5be-5c3,5c7,5d0-5ea,5f0-5f4,60c,610,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c0-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1e9e,1ea0-1ef9,2002-2003,2009,200c-2011,2013-2014,2018-201a,201c-201e,2020-2022,2026,202a-2030,2032-2033,2039-203a,2044,204f,2052,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9-20ac,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bd,2113,2116,2122,2126,212e,2150-2151,2153-215e,2190-2193,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,22c5,25ca,25cc,2603,2660,2663,2665-2666,2744,2764,2e41,3008-3009,fb13-fb15,fb17,fb1d,fb1f,fb2a-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4e,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba5,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb6,fbb9,fbc0,fbfd-fbff,fc5e-fc63,fd3e-fd3f,fdf2,fdfc,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-feec,feee,fef0,fef2-fefc,1f407-1f408,1f415,1f989,1f98c,f0100-f0109,fc000-fc001",
-      "fstype": 4,
-      "instances": [
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 10,
-            "wght": 200
-          },
-          "name": "Handjet Triangle Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 10,
-            "wght": 350
-          },
-          "name": "Handjet Triangle Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 10,
-            "wght": 400
-          },
-          "name": "Handjet Triangle Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 10,
-            "wght": 500
-          },
-          "name": "Handjet Triangle Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 10,
-            "wght": 600
-          },
-          "name": "Handjet Triangle Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 10,
-            "wght": 700
-          },
-          "name": "Handjet Triangle Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 10,
-            "wght": 800
-          },
-          "name": "Handjet Triangle Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 10,
-            "wght": 200
-          },
-          "name": "Handjet Square Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 10,
-            "wght": 350
-          },
-          "name": "Handjet Square Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 10,
-            "wght": 400
-          },
-          "name": "Handjet Square Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 10,
-            "wght": 500
-          },
-          "name": "Handjet Square Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 10,
-            "wght": 600
-          },
-          "name": "Handjet Square Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 10,
-            "wght": 700
-          },
-          "name": "Handjet Square Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 10,
-            "wght": 800
-          },
-          "name": "Handjet Square Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 10,
-            "wght": 200
-          },
-          "name": "Handjet Lozenge Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 10,
-            "wght": 350
-          },
-          "name": "Handjet Lozenge Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 10,
-            "wght": 400
-          },
-          "name": "Handjet Lozenge Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 10,
-            "wght": 500
-          },
-          "name": "Handjet Lozenge Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 10,
-            "wght": 600
-          },
-          "name": "Handjet Lozenge Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 10,
-            "wght": 700
-          },
-          "name": "Handjet Lozenge Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 10,
-            "wght": 800
-          },
-          "name": "Handjet Lozenge Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 10,
-            "wght": 200
-          },
-          "name": "Handjet Rectangle Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 10,
-            "wght": 350
-          },
-          "name": "Handjet Rectangle Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 10,
-            "wght": 400
-          },
-          "name": "Handjet Rectangle Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 10,
-            "wght": 500
-          },
-          "name": "Handjet Rectangle Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 10,
-            "wght": 600
-          },
-          "name": "Handjet Rectangle Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 10,
-            "wght": 700
-          },
-          "name": "Handjet Rectangle Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 10,
-            "wght": 800
-          },
-          "name": "Handjet Rectangle Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 10,
-            "wght": 200
-          },
-          "name": "Handjet Rounded Square Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 10,
-            "wght": 350
-          },
-          "name": "Handjet Rounded Square Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 10,
-            "wght": 400
-          },
-          "name": "Handjet Rounded Square Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 10,
-            "wght": 500
-          },
-          "name": "Handjet Rounded Square Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 10,
-            "wght": 600
-          },
-          "name": "Handjet Rounded Square Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 10,
-            "wght": 700
-          },
-          "name": "Handjet Rounded Square Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 10,
-            "wght": 800
-          },
-          "name": "Handjet Rounded Square Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 10,
-            "wght": 200
-          },
-          "name": "Handjet Circle Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 10,
-            "wght": 350
-          },
-          "name": "Handjet Circle Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 10,
-            "wght": 400
-          },
-          "name": "Handjet Circle Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 10,
-            "wght": 500
-          },
-          "name": "Handjet Circle Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 10,
-            "wght": 600
-          },
-          "name": "Handjet Circle Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 10,
-            "wght": 700
-          },
-          "name": "Handjet Circle Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 10,
-            "wght": 800
-          },
-          "name": "Handjet Circle Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 10,
-            "wght": 200
-          },
-          "name": "Handjet Flower Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 10,
-            "wght": 350
-          },
-          "name": "Handjet Flower Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 10,
-            "wght": 400
-          },
-          "name": "Handjet Flower Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 10,
-            "wght": 500
-          },
-          "name": "Handjet Flower Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 10,
-            "wght": 600
-          },
-          "name": "Handjet Flower Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 10,
-            "wght": 700
-          },
-          "name": "Handjet Flower Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 10,
-            "wght": 800
-          },
-          "name": "Handjet Flower Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 10,
-            "wght": 200
-          },
-          "name": "Handjet Star Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 10,
-            "wght": 350
-          },
-          "name": "Handjet Star Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 10,
-            "wght": 400
-          },
-          "name": "Handjet Star Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 10,
-            "wght": 500
-          },
-          "name": "Handjet Star Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 10,
-            "wght": 600
-          },
-          "name": "Handjet Star Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 10,
-            "wght": 700
-          },
-          "name": "Handjet Star Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 10,
-            "wght": 800
-          },
-          "name": "Handjet Star Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 10,
-            "wght": 200
-          },
-          "name": "Handjet Spindle Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 10,
-            "wght": 350
-          },
-          "name": "Handjet Spindle Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 10,
-            "wght": 400
-          },
-          "name": "Handjet Spindle Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 10,
-            "wght": 500
-          },
-          "name": "Handjet Spindle Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 10,
-            "wght": 600
-          },
-          "name": "Handjet Spindle Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 10,
-            "wght": 700
-          },
-          "name": "Handjet Spindle Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 10,
-            "wght": 800
-          },
-          "name": "Handjet Spindle Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 10,
-            "wght": 200
-          },
-          "name": "Handjet Heart Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 10,
-            "wght": 350
-          },
-          "name": "Handjet Heart Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 10,
-            "wght": 400
-          },
-          "name": "Handjet Heart Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 10,
-            "wght": 500
-          },
-          "name": "Handjet Heart Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 10,
-            "wght": 600
-          },
-          "name": "Handjet Heart Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 10,
-            "wght": 700
-          },
-          "name": "Handjet Heart Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 10,
-            "wght": 800
-          },
-          "name": "Handjet Heart Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 50,
-            "wght": 200
-          },
-          "name": "Handjet Double Triangle Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 50,
-            "wght": 350
-          },
-          "name": "Handjet Double Triangle Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 50,
-            "wght": 400
-          },
-          "name": "Handjet Double Triangle Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 50,
-            "wght": 500
-          },
-          "name": "Handjet Double Triangle Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 50,
-            "wght": 600
-          },
-          "name": "Handjet Double Triangle Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 50,
-            "wght": 700
-          },
-          "name": "Handjet Double Triangle Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 50,
-            "wght": 800
-          },
-          "name": "Handjet Double Triangle Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 50,
-            "wght": 200
-          },
-          "name": "Handjet Double Square Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 50,
-            "wght": 350
-          },
-          "name": "Handjet Double Square Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 50,
-            "wght": 400
-          },
-          "name": "Handjet Double Square Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 50,
-            "wght": 500
-          },
-          "name": "Handjet Double Square Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 50,
-            "wght": 600
-          },
-          "name": "Handjet Double Square Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 50,
-            "wght": 700
-          },
-          "name": "Handjet Double Square Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 50,
-            "wght": 800
-          },
-          "name": "Handjet Double Square Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 50,
-            "wght": 200
-          },
-          "name": "Handjet Double Lozenge Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 50,
-            "wght": 350
-          },
-          "name": "Handjet Double Lozenge Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 50,
-            "wght": 400
-          },
-          "name": "Handjet Double Lozenge Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 50,
-            "wght": 500
-          },
-          "name": "Handjet Double Lozenge Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 50,
-            "wght": 600
-          },
-          "name": "Handjet Double Lozenge Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 50,
-            "wght": 700
-          },
-          "name": "Handjet Double Lozenge Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 50,
-            "wght": 800
-          },
-          "name": "Handjet Double Lozenge Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 50,
-            "wght": 200
-          },
-          "name": "Handjet Double Rectangle Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 50,
-            "wght": 350
-          },
-          "name": "Handjet Double Rectangle Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 50,
-            "wght": 400
-          },
-          "name": "Handjet Double Rectangle Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 50,
-            "wght": 500
-          },
-          "name": "Handjet Double Rectangle Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 50,
-            "wght": 600
-          },
-          "name": "Handjet Double Rectangle Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 50,
-            "wght": 700
-          },
-          "name": "Handjet Double Rectangle Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 50,
-            "wght": 800
-          },
-          "name": "Handjet Double Rectangle Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 50,
-            "wght": 200
-          },
-          "name": "Handjet Double Rounded Square Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 50,
-            "wght": 350
-          },
-          "name": "Handjet Double Rounded Square Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 50,
-            "wght": 400
-          },
-          "name": "Handjet Double Rounded Square Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 50,
-            "wght": 500
-          },
-          "name": "Handjet Double Rounded Square Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 50,
-            "wght": 600
-          },
-          "name": "Handjet Double Rounded Square Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 50,
-            "wght": 700
-          },
-          "name": "Handjet Double Rounded Square Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 50,
-            "wght": 800
-          },
-          "name": "Handjet Double Rounded Square Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 50,
-            "wght": 200
-          },
-          "name": "Handjet Double Circle Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 50,
-            "wght": 350
-          },
-          "name": "Handjet Double Circle Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 50,
-            "wght": 400
-          },
-          "name": "Handjet Double Circle Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 50,
-            "wght": 500
-          },
-          "name": "Handjet Double Circle Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 50,
-            "wght": 600
-          },
-          "name": "Handjet Double Circle Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 50,
-            "wght": 700
-          },
-          "name": "Handjet Double Circle Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 50,
-            "wght": 800
-          },
-          "name": "Handjet Double Circle Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 50,
-            "wght": 200
-          },
-          "name": "Handjet Double Flower Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 50,
-            "wght": 350
-          },
-          "name": "Handjet Double Flower Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 50,
-            "wght": 400
-          },
-          "name": "Handjet Double Flower Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 50,
-            "wght": 500
-          },
-          "name": "Handjet Double Flower Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 50,
-            "wght": 600
-          },
-          "name": "Handjet Double Flower Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 50,
-            "wght": 700
-          },
-          "name": "Handjet Double Flower Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 50,
-            "wght": 800
-          },
-          "name": "Handjet Double Flower Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 50,
-            "wght": 200
-          },
-          "name": "Handjet Double Star Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 50,
-            "wght": 350
-          },
-          "name": "Handjet Double Star Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 50,
-            "wght": 400
-          },
-          "name": "Handjet Double Star Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 50,
-            "wght": 500
-          },
-          "name": "Handjet Double Star Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 50,
-            "wght": 600
-          },
-          "name": "Handjet Double Star Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 50,
-            "wght": 700
-          },
-          "name": "Handjet Double Star Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 50,
-            "wght": 800
-          },
-          "name": "Handjet Double Star Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 50,
-            "wght": 200
-          },
-          "name": "Handjet Double Spindle Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 50,
-            "wght": 350
-          },
-          "name": "Handjet Double Spindle Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 50,
-            "wght": 400
-          },
-          "name": "Handjet Double Spindle Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 50,
-            "wght": 500
-          },
-          "name": "Handjet Double Spindle Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 50,
-            "wght": 600
-          },
-          "name": "Handjet Double Spindle Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 50,
-            "wght": 700
-          },
-          "name": "Handjet Double Spindle Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 50,
-            "wght": 800
-          },
-          "name": "Handjet Double Spindle Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 50,
-            "wght": 200
-          },
-          "name": "Handjet Double Heart Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 50,
-            "wght": 350
-          },
-          "name": "Handjet Double Heart Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 50,
-            "wght": 400
-          },
-          "name": "Handjet Double Heart Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 50,
-            "wght": 500
-          },
-          "name": "Handjet Double Heart Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 50,
-            "wght": 600
-          },
-          "name": "Handjet Double Heart Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 50,
-            "wght": 700
-          },
-          "name": "Handjet Double Heart Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 50,
-            "wght": 800
-          },
-          "name": "Handjet Double Heart Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 100,
-            "wght": 200
-          },
-          "name": "Handjet Triple Triangle Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 100,
-            "wght": 350
-          },
-          "name": "Handjet Triple Triangle Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 100,
-            "wght": 400
-          },
-          "name": "Handjet Triple Triangle Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 100,
-            "wght": 500
-          },
-          "name": "Handjet Triple Triangle Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 100,
-            "wght": 600
-          },
-          "name": "Handjet Triple Triangle Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 100,
-            "wght": 700
-          },
-          "name": "Handjet Triple Triangle Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 200,
-            "opsz": 100,
-            "wght": 800
-          },
-          "name": "Handjet Triple Triangle Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 100,
-            "wght": 200
-          },
-          "name": "Handjet Triple Square Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 100,
-            "wght": 350
-          },
-          "name": "Handjet Triple Square Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 100,
-            "wght": 400
-          },
-          "name": "Handjet Triple Square Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 100,
-            "wght": 500
-          },
-          "name": "Handjet Triple Square Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 100,
-            "wght": 600
-          },
-          "name": "Handjet Triple Square Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 100,
-            "wght": 700
-          },
-          "name": "Handjet Triple Square Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 300,
-            "opsz": 100,
-            "wght": 800
-          },
-          "name": "Handjet Triple Square Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 100,
-            "wght": 200
-          },
-          "name": "Handjet Triple Lozenge Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 100,
-            "wght": 350
-          },
-          "name": "Handjet Triple Lozenge Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 100,
-            "wght": 400
-          },
-          "name": "Handjet Triple Lozenge Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 100,
-            "wght": 500
-          },
-          "name": "Handjet Triple Lozenge Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 100,
-            "wght": 600
-          },
-          "name": "Handjet Triple Lozenge Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 100,
-            "wght": 700
-          },
-          "name": "Handjet Triple Lozenge Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 349.5,
-            "opsz": 100,
-            "wght": 800
-          },
-          "name": "Handjet Triple Lozenge Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 100,
-            "wght": 200
-          },
-          "name": "Handjet Triple Rectangle Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 100,
-            "wght": 350
-          },
-          "name": "Handjet Triple Rectangle Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 100,
-            "wght": 400
-          },
-          "name": "Handjet Triple Rectangle Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 100,
-            "wght": 500
-          },
-          "name": "Handjet Triple Rectangle Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 100,
-            "wght": 600
-          },
-          "name": "Handjet Triple Rectangle Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 100,
-            "wght": 700
-          },
-          "name": "Handjet Triple Rectangle Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 700,
-            "opsz": 100,
-            "wght": 800
-          },
-          "name": "Handjet Triple Rectangle Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 100,
-            "wght": 200
-          },
-          "name": "Handjet Triple Rounded Square Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 100,
-            "wght": 350
-          },
-          "name": "Handjet Triple Rounded Square Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 100,
-            "wght": 400
-          },
-          "name": "Handjet Triple Rounded Square Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 100,
-            "wght": 500
-          },
-          "name": "Handjet Triple Rounded Square Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 100,
-            "wght": 600
-          },
-          "name": "Handjet Triple Rounded Square Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 100,
-            "wght": 700
-          },
-          "name": "Handjet Triple Rounded Square Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 920,
-            "opsz": 100,
-            "wght": 800
-          },
-          "name": "Handjet Triple Rounded Square Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 100,
-            "wght": 200
-          },
-          "name": "Handjet Triple Circle Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 100,
-            "wght": 350
-          },
-          "name": "Handjet Triple Circle Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 100,
-            "wght": 400
-          },
-          "name": "Handjet Triple Circle Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 100,
-            "wght": 500
-          },
-          "name": "Handjet Triple Circle Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 100,
-            "wght": 600
-          },
-          "name": "Handjet Triple Circle Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 100,
-            "wght": 700
-          },
-          "name": "Handjet Triple Circle Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1000,
-            "opsz": 100,
-            "wght": 800
-          },
-          "name": "Handjet Triple Circle Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 100,
-            "wght": 200
-          },
-          "name": "Handjet Triple Flower Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 100,
-            "wght": 350
-          },
-          "name": "Handjet Triple Flower Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 100,
-            "wght": 400
-          },
-          "name": "Handjet Triple Flower Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 100,
-            "wght": 500
-          },
-          "name": "Handjet Triple Flower Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 100,
-            "wght": 600
-          },
-          "name": "Handjet Triple Flower Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 100,
-            "wght": 700
-          },
-          "name": "Handjet Triple Flower Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1500,
-            "opsz": 100,
-            "wght": 800
-          },
-          "name": "Handjet Triple Flower Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 100,
-            "wght": 200
-          },
-          "name": "Handjet Triple Star Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 100,
-            "wght": 350
-          },
-          "name": "Handjet Triple Star Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 100,
-            "wght": 400
-          },
-          "name": "Handjet Triple Star Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 100,
-            "wght": 500
-          },
-          "name": "Handjet Triple Star Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 100,
-            "wght": 600
-          },
-          "name": "Handjet Triple Star Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 100,
-            "wght": 700
-          },
-          "name": "Handjet Triple Star Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1600,
-            "opsz": 100,
-            "wght": 800
-          },
-          "name": "Handjet Triple Star Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 100,
-            "wght": 200
-          },
-          "name": "Handjet Triple Spindle Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 100,
-            "wght": 350
-          },
-          "name": "Handjet Triple Spindle Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 100,
-            "wght": 400
-          },
-          "name": "Handjet Triple Spindle Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 100,
-            "wght": 500
-          },
-          "name": "Handjet Triple Spindle Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 100,
-            "wght": 600
-          },
-          "name": "Handjet Triple Spindle Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 100,
-            "wght": 700
-          },
-          "name": "Handjet Triple Spindle Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1800,
-            "opsz": 100,
-            "wght": 800
-          },
-          "name": "Handjet Triple Spindle Extrabold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 100,
-            "wght": 200
-          },
-          "name": "Handjet Triple Heart Extralight"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 100,
-            "wght": 350
-          },
-          "name": "Handjet Triple Heart Light"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 100,
-            "wght": 400
-          },
-          "name": "Handjet Triple Heart Regular"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 100,
-            "wght": 500
-          },
-          "name": "Handjet Triple Heart Medium"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 100,
-            "wght": 600
-          },
-          "name": "Handjet Triple Heart Semibold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 100,
-            "wght": 700
-          },
-          "name": "Handjet Triple Heart Bold"
-        },
-        {
-          "coordinates": {
-            "SHAP": 1900,
-            "opsz": 100,
-            "wght": 800
-          },
-          "name": "Handjet Triple Heart Extrabold"
-        }
-      ],
-      "path": "docs/HandjetGX-GlyphsApp-export.ttf",
-      "postscript": [
-        "Handjet"
-      ],
-      "sha256": "8c3cdf28cef502c213bd421c01ecb292f3d18a283a6276dea0857df5d6559a68",
-      "size": 285364,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 900,
-          "min": 100,
-          "tag": "wght"
+          "max": 2,
+          "min": 1,
+          "tag": "ELGR"
         },
         {
           "max": 16,
           "min": 0,
           "tag": "ELSH"
-        },
-        {
-          "max": 2,
-          "min": 1,
-          "tag": "ELGR"
         }
       ],
-      "cmap": "0,d,20-7e,a0-17e,18f,192,1a0-1a1,1af-1b0,1c4-1ce,1e6-1e7,1ea-1eb,1f1-1f3,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2c9-2cb,2d8-2dd,300-304,306-30c,30f,311-313,31b,323-324,326-328,32e,331,335,344,374-375,37e,384-38a,38c,38e-3a1,3a3-3cf,3d7,400-45f,462-463,46a-46b,472-475,490-49d,4a0-4a5,4aa-4ab,4ae-4b3,4b6-4bb,4c0-4c2,4cb-4cc,4cf-4d9,4dc-4df,4e2-4e9,4ee-4f9,51a-51d,531-556,559-55f,561-587,589-58a,58d-58f,5b0-5bc,5be-5c3,5c7,5d0-5ea,5f0-5f4,60c,610,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c0-6c3,6cc,6d2-6d4,6f0-6f9,760,1e80-1e85,1e9e,1ea0-1ef9,2002-2003,2009,200c-2011,2013-2014,2018-201a,201c-201e,2020-2022,2026,202a-2030,2032-2033,2039-203a,2044,204f,2052,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9-20ad,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bd,2113,2116,2122,2126,212e,2150-2151,2153-215e,2190-2193,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,22c5,25ca,25cc,2603,2660,2663,2665-2666,2744,2e41,3008-3009,3131-3163,ac00-d7a3,fb13-fb15,fb17,fb1d,fb1f,fb2a-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4e,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba5,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb6,fbb9,fbc0,fbfd-fbff,fd3e-fd3f,fdf2,fdfc,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-feec,feee,fef0,fef2-fefc,1f407-1f408,1f415,1f989,1f98c,f0100-f0109,fc000-fc001",
-      "copyright": "Copyright 2018 The Handjet Project Authors (https://github.com/rosettatype/Handjet/)",
+      "cmap": "41-43",
       "fstype": 0,
       "instances": [
         {
@@ -1810,12 +98,218 @@
           "name": "Black"
         }
       ],
-      "path": "fonts/Handjet[ELGR,ELSH,wght].ttf",
+      "path": "skera/test-data/expected/instance_no_double_free/Handjet.default.all.ttf",
       "postscript": [
         "Handjet-Regular"
       ],
-      "sha256": "746fbad35b1ee354ef756484298cdf406d7faf3e217684d1bfd945e603d5c3f8",
-      "size": 936712,
+      "sha256": "20963b8d4cce142a254a90d1ce7795bfd9a0b3c6ed4f37293f53d65f5cd7fe7c",
+      "size": 58476,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 2,
+          "min": 1,
+          "tag": "ELGR"
+        },
+        {
+          "max": 16,
+          "min": 0,
+          "tag": "ELSH"
+        }
+      ],
+      "cmap": "41-43",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "skera/test-data/expected/instance_no_double_free/Handjet.notdef-outline.all.ttf",
+      "postscript": [
+        "Handjet-Regular"
+      ],
+      "sha256": "7b151f39b9bffeba780368e2216334451a254194d2ff8b4a4f5e0129ddc5a3ff",
+      "size": 58924,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 2,
+          "min": 1,
+          "tag": "ELGR"
+        },
+        {
+          "max": 16,
+          "min": 0,
+          "tag": "ELSH"
+        }
+      ],
+      "cmap": "41-43",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "ELGR": 1,
+            "ELSH": 2,
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "skera/test-data/fonts/Handjet.ttf",
+      "postscript": [
+        "Handjet-Regular"
+      ],
+      "sha256": "9c3aa976a89965ecd5fb98b1770bd39906eada4451823b9e1694462929133bd1",
+      "size": 58944,
       "style": "normal",
       "weight": 400
     }
@@ -1823,33 +317,23 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "OFL.txt",
-      "sha256": "934a45d3b43276e1f857301e9cb07e00b829cca3d0c13e8e6f8c6790dd6c8a2c",
-      "size": 4389
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
     },
-    "name_table": {
-      "id13": "IMPORTANT, please read our license agreement at https://rosettatype.com/licence",
-      "id14": "https://rosettatype.com/license"
-    },
-    "spdx": "OFL-1.1"
+    "name_table": {},
+    "spdx": "Apache-2.0"
   },
-  "notice_files": [
-    {
-      "kind": "authors",
-      "path": "CONTRIBUTORS.txt",
-      "sha256": "5b2589737f33faebf9afa4f6bc120277361f716b6929920246074b3204e105da",
-      "size": 910
-    }
-  ],
+  "notice_files": [],
   "primary_script": "Latn",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "fsType differs across the family: {0, 4}; docs/HandjetGX-GlyphsApp-export.ttf: fsType 4",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
     "reasons": [
-      "fstype",
+      "license-mismatch",
       "name-table-license-absent"
     ],
     "rules": 2,
@@ -1858,11 +342,11 @@
   "schema": 1,
   "slug": "handjet",
   "upstream": {
-    "allowlist": "rosettatype-handjet",
-    "commit": "eda609374e1c27ae98ee389f306cdce49ca5a919",
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
     "kind": "git",
-    "tag": "2.004",
-    "url": "https://github.com/rosettatype/handjet"
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
   },
-  "version": "2.000"
+  "version": "2.003"
 }

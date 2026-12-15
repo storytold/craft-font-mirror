@@ -1,0 +1,70 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Material Design Icons Desktop",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "30-39,5f,61-7a,f0001-f1af0",
+      "fstype": 0,
+      "path": "FontPatcher/src/glyphs/materialdesign/MaterialDesignIconsDesktop.ttf",
+      "postscript": [
+        "MaterialDesignIconsDesktop"
+      ],
+      "sha256": "a10085e807b1df0e311402659b04a8468be37f382dbf4edfe7cb18a4ed3233f3",
+      "size": 1109996,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "30-39,5f,61-7a,f0001-f1af0",
+      "fstype": 0,
+      "path": "FontPatcher/src/glyphs/materialdesign/MaterialDesignIconsDesktop_orig.ttf",
+      "postscript": [
+        "MaterialDesignIconsDesktop"
+      ],
+      "sha256": "c5c8a4a157f53a70a22716d80b7f4d2df5a2a0ee92773e405f7ca6f2572c7ad3",
+      "size": 1440704,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "FontPatcher/src/glyphs/materialdesign/LICENSE",
+      "sha256": "3bae6305bcaa6d10219b999f65c342034c2d40b1c0e8567fa08605e73ccba829",
+      "size": 992
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0); allowlist expects MIT, found Apache-2.0",
+    "reasons": [
+      "other",
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "material-design-icons-desktop--iolo-8x4x4-fonts",
+  "upstream": {
+    "allowlist": "iolo-8x4x4-fonts",
+    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
+    "kind": "git",
+    "tag": "v0.0.7",
+    "url": "https://github.com/iolo/8x4x4-fonts"
+  },
+  "version": "1.0"
+}

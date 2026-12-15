@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,12000-12399,12400-1246e,12470-12474,12480-12543",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansCuneiform/NotoSansCuneiform-Regular.otf",
+      "path": "archive/hinted/NotoSansCuneiform/NotoSansCuneiform-Regular.ttf",
       "postscript": [
         "NotoSansCuneiform-Regular"
       ],
-      "sha256": "1b7e2b99e98e31e686c5b346cd82e3c56244f3caa5b359e5d20dc0e885b22481",
-      "size": 416856,
+      "sha256": "38011fefaab44a2bf927fa960c2d9b6764cf08eebc83381d7d56882f3ea201f2",
+      "size": 820236,
       "style": "normal",
       "weight": 400
     },
@@ -23,12 +23,78 @@
       "axes": [],
       "cmap": "0,d,20,a0,12000-12399,12400-1246e,12470-12474,12480-12543",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansCuneiform/NotoSansCuneiform-Regular.ttf",
+      "path": "archive/unhinted/NotoSansCuneiform/NotoSansCuneiform-Regular.ttf",
       "postscript": [
         "NotoSansCuneiform-Regular"
       ],
-      "sha256": "c2b2109d71a4ee4588c5a24ad908254ce4a48fbf27b944f2eca9a7c1d5b32357",
-      "size": 820160,
+      "sha256": "aa7a5dfc9d1966adbc79b18c747fc9f999b0e7574dd98780b53545a2f7e14db1",
+      "size": 820224,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,12000-12399,12400-1246e,12470-12474,12480-12543",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansCuneiform/NotoSansCuneiform-Regular.ttf",
+      "postscript": [
+        "NotoSansCuneiform-Regular"
+      ],
+      "sha256": "f451632bdf91e0a49c68492f3624f5b8f81ec36b85e6f3ec04af8741c9c0cb1b",
+      "size": 820260,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,12000-12399,12400-1246e,12470-12474,12480-12543",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansCuneiform/NotoSansCuneiform-Regular.otf",
+      "postscript": [
+        "NotoSansCuneiform-Regular"
+      ],
+      "sha256": "9ddd288c4e8f65dfa2b91dbb5d8989c61f8b428d04205d11353c6f6b39ec0dfe",
+      "size": 416284,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,12000-12399,12400-1246e,12470-12474,12480-12543",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansCuneiform-VF.ttf",
+      "postscript": [
+        "NotoSansCuneiform-Regular"
+      ],
+      "sha256": "2fd295546cd727dcc20fe726186bb16c6ad9cda63d70c657e4e59b23a3845fb1",
+      "size": 820220,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,12000-12399,12400-1246e,12470-12474,12480-12543",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansCuneiform/NotoSansCuneiform-Regular.ttf",
+      "postscript": [
+        "NotoSansCuneiform-Regular"
+      ],
+      "sha256": "51900803e3a666d0e1003d4452c5037e6228e5038f9321e3c199428d176dd1cf",
+      "size": 820236,
       "style": "normal",
       "weight": 400
     },
@@ -38,16 +104,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,12000-12399,12400-1246e,12470-12474,12480-12543",
@@ -55,19 +111,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansCuneiform-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansCuneiform-VF.ttf",
       "postscript": [
         "NotoSansCuneiform-Regular"
       ],
-      "sha256": "3111c7ed8ee32eca168ab8f876af55b90a1e0cde1c7ac83fad37c499039ca039",
-      "size": 822928,
+      "sha256": "7633896ce4e6f27668ea9193ac42115209d14a8f27876cbeb08c1d1ecdabda58",
+      "size": 822736,
       "style": "normal",
       "weight": 400
     }
@@ -76,8 +130,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +153,11 @@
   "schema": 1,
   "slug": "noto-sans-cuneiform",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.000"
 }

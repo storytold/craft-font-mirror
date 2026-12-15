@@ -1,0 +1,60 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2006 The Inconsolata Project Authors",
+  "designer": "Raph Levien, Cyreal",
+  "family": "Inconsolata",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-131,134-148,14a-17e,18f,192,198,1a0-1a1,1af-1b0,1b8-1b9,1c7-1c9,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,24d,259,27b,298,29a,2b9-2bc,2be-2bf,2c6-2cc,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-336,375,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e69,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1e9e,1ea0-1ef9,2007-200b,2010,2012-2015,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2070,2074-2079,207b,207f-2089,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2113,2116,2122,2124,2126,212e,2190-2199,21e6-21ea,2202,2205-2206,2208,220f,2211-2212,2215,2217,2219-221a,221e,222b,2248,2260,2264-2265,2295,2302,2318,2325-2327,232b,238b,23ce,2423,25c6-25c7,25ca-25cb,25cf,2639-263b,2660,2663,2665-2666,2713-2715,2717-2718,2b05-2b07,2b95,2e12,fb01-fb02,fffd",
+      "fstype": 0,
+      "path": "font_data/Inconsolata-Regular.ttf",
+      "postscript": [
+        "Inconsolata-Regular"
+      ],
+      "sha256": "e28c150b4390e5fd59aedc2c150b150086fbcba0b4dbde08ac260d6db65018d6",
+      "size": 96964,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "b1db5fe20d21f924a8edcf8c6b7e1370c8a73329eafac9e58c6fcdbab8d6e41d",
+      "size": 1069
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "font_data/Inconsolata-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "inconsolata--hngskj-font-vae",
+  "upstream": {
+    "allowlist": "hngskj-font-vae",
+    "commit": "4eeb3f49c44de79c4bb920a502f327e603faaf92",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/hngskj/Font-VAE"
+  },
+  "version": "2.000"
+}

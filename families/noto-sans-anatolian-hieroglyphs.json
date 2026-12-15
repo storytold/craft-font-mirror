@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,200b,14400-14646",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansAnatolianHieroglyphs/NotoSansAnatolianHieroglyphs-Regular.otf",
+      "path": "archive/hinted/NotoSansAnatolianHieroglyphs/NotoSansAnatolianHieroglyphs-Regular.ttf",
       "postscript": [
         "NotoSansAnatolianHieroglyphs-Regular"
       ],
-      "sha256": "bd7a25d474482c34d53223969c89a63241e877c5782cb623e6f8ad0afdf0fbe3",
-      "size": 134908,
+      "sha256": "537cc828a95a56dfa0bd7abebb08b82bcae33aa3ee5af29252435950de7bce89",
+      "size": 228404,
       "style": "normal",
       "weight": 400
     },
@@ -23,12 +23,78 @@
       "axes": [],
       "cmap": "0,d,20,a0,200b,14400-14646",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansAnatolianHieroglyphs/NotoSansAnatolianHieroglyphs-Regular.ttf",
+      "path": "archive/unhinted/NotoSansAnatolianHieroglyphs/NotoSansAnatolianHieroglyphs-Regular.ttf",
       "postscript": [
         "NotoSansAnatolianHieroglyphs-Regular"
       ],
-      "sha256": "a88c4a552ad7614e133ed17a89f0dba24a0b8188015da5120c128cb6ce52c6be",
-      "size": 228436,
+      "sha256": "412e0f8543512de91b2b1dd1b237acb45647e9c3b4daa22f10cb98b344e1be6d",
+      "size": 228404,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b,14400-14646",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansAnatolianHieroglyphs/NotoSansAnatolianHieroglyphs-Regular.ttf",
+      "postscript": [
+        "NotoSansAnatolianHieroglyphs-Regular"
+      ],
+      "sha256": "cfe10cb454b22748053c3ccd0c8736893da0e7ecd43b48d8f5c99a7c8ac7529b",
+      "size": 228428,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b,14400-14646",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansAnatolianHieroglyphs/NotoSansAnatolianHieroglyphs-Regular.otf",
+      "postscript": [
+        "NotoSansAnatolianHieroglyphs-Regular"
+      ],
+      "sha256": "08da49c2094ad158de590aeed1c58794e890055317144b0f41027e0e084b8ac3",
+      "size": 134568,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,200b,14400-14646",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansAnatolianHieroglyphs-VF.ttf",
+      "postscript": [
+        "NotoSansAnatolianHieroglyphs-Regular"
+      ],
+      "sha256": "0fc9157166a143482cee5369a538bfa6fb7b26a73fe120c6bd27c1643429dccb",
+      "size": 228516,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b,14400-14646",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansAnatolianHieroglyphs/NotoSansAnatolianHieroglyphs-Regular.ttf",
+      "postscript": [
+        "NotoSansAnatolianHieroglyphs-Regular"
+      ],
+      "sha256": "52db30c48bb92f4a8559724b345bc83b6af2acee0d3d38fc2dfd55a5b1d5408c",
+      "size": 228404,
       "style": "normal",
       "weight": 400
     },
@@ -38,16 +104,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,200b,14400-14646",
@@ -55,19 +111,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansAnatolianHieroglyphs-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansAnatolianHieroglyphs-VF.ttf",
       "postscript": [
         "NotoSansAnatolianHieroglyphs-Regular"
       ],
-      "sha256": "07d2da395c102bc70c0317926bf0e355995822322c3ba69e597f84a3fce3563d",
-      "size": 230036,
+      "sha256": "9a77e2d070fac3fbc08540d7e4195b2be25f7def3a5efc7d42434c24a2ac4b2c",
+      "size": 229732,
       "style": "normal",
       "weight": 400
     }
@@ -76,8 +130,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +153,11 @@
   "schema": 1,
   "slug": "noto-sans-anatolian-hieroglyphs",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.000"
 }

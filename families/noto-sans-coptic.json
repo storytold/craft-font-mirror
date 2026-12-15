@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,2d,a0,300-302,304-305,307-308,323,33f,361,374-375,3e2-3ef,1dcd,2010,25cc,2c80-2cf3,2cf9-2cff,fe24-fe26,102e0-102fb",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansCoptic/NotoSansCoptic-Regular.otf",
+      "path": "archive/hinted/NotoSansCoptic/NotoSansCoptic-Regular.ttf",
       "postscript": [
         "NotoSansCoptic-Regular"
       ],
-      "sha256": "0e4fa20d9d46f91643308f0a0db174d7610ab2ee346f3277752d5d46a2927bde",
-      "size": 21620,
+      "sha256": "94171f28b6a77c8a7ebb3dc3b0806b8fddc3aaef79c9013075e3a2c7f2090ce9",
+      "size": 44932,
       "style": "normal",
       "weight": 400
     },
@@ -23,51 +23,51 @@
       "axes": [],
       "cmap": "0,d,20,2d,a0,300-302,304-305,307-308,323,33f,361,374-375,3e2-3ef,1dcd,2010,25cc,2c80-2cf3,2cf9-2cff,fe24-fe26,102e0-102fb",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansCoptic/NotoSansCoptic-Regular.ttf",
+      "path": "archive/unhinted/NotoSansCoptic/NotoSansCoptic-Regular.ttf",
       "postscript": [
         "NotoSansCoptic-Regular"
       ],
-      "sha256": "21201954ff3d16f2cddff835079755d612bb3489b251ab29e353552bf257948b",
+      "sha256": "5823482e67788c6bf2f3ecfccab13542d3b5dc652d1ea84f52d04dbe70b9bd3d",
       "size": 28016,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
-        }
-      ],
+      "axes": [],
       "cmap": "0,d,20,2d,a0,300-302,304-305,307-308,323,33f,361,374-375,3e2-3ef,1dcd,2010,25cc,2c80-2cf3,2cf9-2cff,fe24-fe26,102e0-102fb",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansCoptic-Regular-VF.ttf",
+      "path": "hinted/ttf/NotoSansCoptic/NotoSansCoptic-Regular.ttf",
       "postscript": [
         "NotoSansCoptic-Regular"
       ],
-      "sha256": "15ce4c12e65cb1f23f191ad124f48b19a0c788608787cfb065b955613385e9ca",
-      "size": 29004,
+      "sha256": "b59b415f67849af121bd9c86b4de37dcc0cb29496aed2057724ef55663d79eb4",
+      "size": 44956,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,300-302,304-305,307-308,323,33f,361,374-375,3e2-3ef,1dcd,2010,25cc,2c80-2cf3,2cf9-2cff,fe24-fe26,102e0-102fb",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansCoptic/NotoSansCoptic-Regular.otf",
+      "postscript": [
+        "NotoSansCoptic-Regular"
+      ],
+      "sha256": "1867f7ad24bc13f17a27f28a2093353c39c0c6479c83670c5ca9a78b42f4b71a",
+      "size": 21428,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,300-302,304-305,307-308,323,33f,361,374-375,3e2-3ef,1dcd,2010,25cc,2c80-2cf3,2cf9-2cff,fe24-fe26,102e0-102fb",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansCoptic/NotoSansCoptic-Regular.ttf",
+      "postscript": [
+        "NotoSansCoptic-Regular"
+      ],
+      "sha256": "3681b1f42b267cbb870001eff741bac30c3a470505b24b5f4f2e4fab18750414",
+      "size": 28016,
       "style": "normal",
       "weight": 400
     }
@@ -76,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-coptic",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900"
+  "version": "2.000; ttfautohint (v1.8.2)"
 }

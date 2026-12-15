@@ -10,64 +10,64 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,16f00-16f44,16f50-16f7e,16f8f-16f9f",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansMiao/NotoSansMiao-Regular.otf",
+      "path": "archive/hinted/NotoSansMiao/NotoSansMiao-Regular.ttf",
       "postscript": [
         "NotoSansMiao-Regular"
       ],
-      "sha256": "33aaa57976a968a51083035444b6c926d58dc820cf03fd42cb67137c2e34b250",
-      "size": 22908,
+      "sha256": "a0bde0bd357ae744b96fed36550428935ea72acb71321858239a3c6dc497c3de",
+      "size": 30552,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20,a0,25cc,16f00-16f44,16f50-16f7e,16f8f-16f9f",
+      "cmap": "0,d,20,a0,25cc,16f00-16f4a,16f4f-16f87,16f8f-16f9f",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansMiao/NotoSansMiao-Regular.ttf",
+      "path": "archive/unhinted/NotoSansMiao/NotoSansMiao-Regular.ttf",
       "postscript": [
         "NotoSansMiao-Regular"
       ],
-      "sha256": "b66a9d857dd32de9ae073978b8a41d5c4c98132e8c842614e4a264cb861179ec",
-      "size": 28924,
+      "sha256": "e66141c65237edecb22a32e4051516e33ea32548d5aa83a5c70edde9ff5f6be6",
+      "size": 36236,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
-        }
-      ],
-      "cmap": "0,d,20,a0,25cc,16f00-16f44,16f50-16f7e,16f8f-16f9f",
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,16f00-16f4a,16f4f-16f87,16f8f-16f9f",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansMiao-Regular-VF.ttf",
+      "path": "hinted/ttf/NotoSansMiao/NotoSansMiao-Regular.ttf",
       "postscript": [
         "NotoSansMiao-Regular"
       ],
-      "sha256": "557376ab084712ccc4c58b4a27cb861024f9a4ce04c4ff661c5727d0bb831033",
-      "size": 30148,
+      "sha256": "200b0bfa5b313a7a0ad81a58a1b3bdcaafe30704931494d06d39a3f4916a6aaa",
+      "size": 36264,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,16f00-16f4a,16f4f-16f87,16f8f-16f9f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMiao/NotoSansMiao-Regular.otf",
+      "postscript": [
+        "NotoSansMiao-Regular"
+      ],
+      "sha256": "6fbd6ffe3299b402823058f8e186d5dd3ef858cb3b5ac1fb857de986d72a8314",
+      "size": 26488,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,16f00-16f4a,16f4f-16f87,16f8f-16f9f",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMiao/NotoSansMiao-Regular.ttf",
+      "postscript": [
+        "NotoSansMiao-Regular"
+      ],
+      "sha256": "0ac9b30c15af9b914c9e3b7edf140c55b7de3156c19a689f2e3644d627673649",
+      "size": 36240,
       "style": "normal",
       "weight": 400
     }
@@ -76,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-miao",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.000"
 }

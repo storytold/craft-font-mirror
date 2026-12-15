@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)",
+  "designer": "",
+  "family": "Caveat",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,64-66,68-69,6c,6f,72,74,77",
+      "fstype": 0,
+      "path": "resources/testdata/caveat.ttf",
+      "postscript": [
+        "Caveat-Regular"
+      ],
+      "sha256": "581e06e7513ccfc69575927a92ff33d0d1ed0b38105d90bfeb606a340e74ea91",
+      "size": 13548,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "a14f7d685a79c0f4fb64aee305527a6d5fa55f2401f4e6d688d7b1301868e6c0",
+      "size": 9695
+    },
+    "name_table": {
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; resources/testdata/caveat.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "caveat--googlefonts-sleipnir",
+  "upstream": {
+    "allowlist": "googlefonts-sleipnir",
+    "commit": "6b27bc50accec5e8ef6b440df7e24f87f89f9c9c",
+    "kind": "git",
+    "tag": "v0.2.12",
+    "url": "https://github.com/googlefonts/sleipnir"
+  },
+  "version": "2.000"
+}

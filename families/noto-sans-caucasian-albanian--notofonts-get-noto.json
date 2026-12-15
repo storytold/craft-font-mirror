@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Caucasian Albanian",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,304,331,25cc,fe20-fe2f,10530-10563,1056f",
+      "fstype": 0,
+      "path": "unhinted/CaucasianAlbanian/otf/NotoSansCaucasianAlbanian/NotoSansCaucasianAlbanian-Regular.otf",
+      "postscript": [
+        "NotoSansCaucasianAlbanian-Regular"
+      ],
+      "sha256": "7024aed4cf3c05ed53aebcc9b8134e32c92be3bc028d5f3baf2f17253de9c8b5",
+      "size": 17388,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,304,331,25cc,fe20-fe2f,10530-10563,1056f",
+      "fstype": 0,
+      "path": "unhinted/CaucasianAlbanian/ttf/NotoSansCaucasianAlbanian/NotoSansCaucasianAlbanian-Regular.ttf",
+      "postscript": [
+        "NotoSansCaucasianAlbanian-Regular"
+      ],
+      "sha256": "8766bd84fe4f7fa25173d506743cf93f556748a63a285e7cbefc0b8605ff9d3d",
+      "size": 26828,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-caucasian-albanian--notofonts-get-noto",
+  "upstream": {
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
+  },
+  "version": "2.001"
+}

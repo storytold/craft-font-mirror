@@ -8,7 +8,7 @@
       "axes": [],
       "cmap": "20,a0,2000-200a,202f,205f,25fc,f000-f00e,f010-f01e,f021-f03e,f040-f04e,f050-f05e,f060-f06e,f070-f07e,f080-f0eb",
       "fstype": 4,
-      "path": "FontPatcher/src/glyphs/weather-icons/weathericons-regular-webfont.ttf",
+      "path": "patcher/src/glyphs/weather-icons/weathericons-regular-webfont.ttf",
       "postscript": [
         "WeatherIcons-Regular"
       ],
@@ -21,7 +21,7 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "FontPatcher/src/glyphs/weather-icons/OFL.txt",
+      "path": "patcher/src/glyphs/weather-icons/OFL.txt",
       "sha256": "69cdedc8a4f57a30d68e4f045af8b9cce0ec3b1a6e7eec1ad41737c894f26790",
       "size": 4692
     },
@@ -38,11 +38,10 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "FontPatcher/src/glyphs/weather-icons/weathericons-regular-webfont.ttf: fsType 4; allowlist expects MIT, found OFL-1.1",
+    "note": "patcher/src/glyphs/weather-icons/weathericons-regular-webfont.ttf: fsType 4",
     "reasons": [
       "fstype",
-      "license-mismatch",
-      "name-table-license-missing"
+      "name-table-license-absent"
     ],
     "rules": 2,
     "state": "review"
@@ -50,11 +49,11 @@
   "schema": 1,
   "slug": "weather-icons",
   "upstream": {
-    "allowlist": "iolo-8x4x4-fonts",
-    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
+    "allowlist": "dithernaut-quanta-strike",
+    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
     "kind": "git",
-    "tag": "v0.0.7",
-    "url": "https://github.com/iolo/8x4x4-fonts"
+    "tag": "v0.6.4",
+    "url": "https://github.com/dithernaut/quanta-strike"
   },
   "version": "1.100;PS 001.100;hotconv 1.0.70;makeotf.lib2.5.58329"
 }

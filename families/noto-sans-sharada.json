@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,951,1cd7,1cd9,1cdc-1cdd,1ce0,200c-200d,25cc,11180-111cd,111d0-111df",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansSharada/NotoSansSharada-Regular.otf",
+      "path": "archive/hinted/NotoSansSharada/NotoSansSharada-Regular.ttf",
       "postscript": [
         "NotoSansSharada-Regular"
       ],
-      "sha256": "8d6d20f2ae7f99b7c8cbe63de390555ddeff7cbef4a45d9299adb47fa8717bcf",
-      "size": 27752,
+      "sha256": "128887fa0b8b78056a8c2de61f807f184fd6a042d3c4e728ea123285e5ed87f4",
+      "size": 44108,
       "style": "normal",
       "weight": 400
     },
@@ -23,51 +23,51 @@
       "axes": [],
       "cmap": "0,d,20,a0,951,1cd7,1cd9,1cdc-1cdd,1ce0,200c-200d,25cc,11180-111cd,111d0-111df",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansSharada/NotoSansSharada-Regular.ttf",
+      "path": "archive/unhinted/NotoSansSharada/NotoSansSharada-Regular.ttf",
       "postscript": [
         "NotoSansSharada-Regular"
       ],
-      "sha256": "b1a948a95e9fa6655c5a1ec963f44da3f24bbc235df762d9b42e3b333f35e208",
-      "size": 40816,
+      "sha256": "0ad26fc89ef2be580c1e6ae10450878f2fddbe2c3b3c9e6bb3dd11ff1c9cbeb2",
+      "size": 44108,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
-        }
-      ],
+      "axes": [],
       "cmap": "0,d,20,a0,951,1cd7,1cd9,1cdc-1cdd,1ce0,200c-200d,25cc,11180-111cd,111d0-111df",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansSharada-Regular-VF.ttf",
+      "path": "hinted/ttf/NotoSansSharada/NotoSansSharada-Regular.ttf",
       "postscript": [
         "NotoSansSharada-Regular"
       ],
-      "sha256": "478fa0aaca845e3b6075ffe058679461a728b4305c87f67f99be50be255bb753",
-      "size": 41964,
+      "sha256": "96ada7fd37939cac2f55072fca9d30b16821e2265b93e1cb6318354493be305b",
+      "size": 44132,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,951,1cd7,1cd9,1cdc-1cdd,1ce0,200c-200d,25cc,11180-111cd,111d0-111df",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansSharada/NotoSansSharada-Regular.otf",
+      "postscript": [
+        "NotoSansSharada-Regular"
+      ],
+      "sha256": "bd7e97fd655fbf9829c13f20fcaaa8b035ab689ed692002f5b57c41d735e4b7a",
+      "size": 30300,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,951,1cd7,1cd9,1cdc-1cdd,1ce0,200c-200d,25cc,11180-111cd,111d0-111df",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansSharada/NotoSansSharada-Regular.ttf",
+      "postscript": [
+        "NotoSansSharada-Regular"
+      ],
+      "sha256": "c3a021227a85118c431635815bf4cc38d32ca7de96fa7488ef1a546efd3c698d",
+      "size": 44108,
       "style": "normal",
       "weight": 400
     }
@@ -76,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-sharada",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "2.000"
+  "version": "2.001"
 }

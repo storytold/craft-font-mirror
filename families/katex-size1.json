@@ -6,53 +6,52 @@
   "files": [
     {
       "axes": [],
-      "cmap": "20,28-29,2f,5b-5d,7b,7d,a0,2c6,2dc,302-303,2016,2191,2193,21d1,21d3,220f-2211,221a,2223,2225,222b-222e,22c0-22c3,2308-230b,23d0,27e8-27e9,2a00-2a02,2a04,2a06",
+      "cmap": "20,28-29,2f,5b-5d,7b,7d,a0,2c6,2dc,302-303,2016,2191,2193,21d1,21d3,220f-2211,221a,2223,2225,222b-222e,22c0-22c3,2308-230b,23d0,27e8-27e9,2a00-2a02,2a04,2a06,effd-efff",
       "fstype": 0,
-      "path": "fonts/KaTeX_Size1-Regular.ttf",
+      "path": "website/__site/libs/katex/fonts/KaTeX_Size1-Regular.ttf",
       "postscript": [
         "KaTeX_Size1-Regular"
       ],
-      "sha256": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b",
-      "size": 12228,
+      "sha256": "6ff83fa3bb76941759777a3d7cf5e19155635191b960728f585c593d6f3f193c",
+      "size": 12916,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3",
-      "size": 1107
+      "sha256": "2285d0410866e50ceda90c104763b9dc6e8f0bae9f6e47425c4af4a9ed2a7f92",
+      "size": 4467
     },
     "name_table": {
       "id13": "Copyright (c) 2009-2010, Design Science, Inc. (<www.mathjax.org>)\nCopyright (c) 2014-2018 Khan Academy (<www.khanacademy.org>),\nwith Reserved Font Name KaTeX_Size1.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license available with a FAQ at:\nhttp://scripts.sil.org/OFL",
       "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "MIT"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
-  "reserved_names": [],
+  "reserved_names": [
+    "JuliaMono"
+  ],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "fonts/KaTeX_Size1-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; allowlist expects Apache-2.0 AND MIT AND OFL-1.1, found MIT",
-    "reasons": [
-      "license-mismatch"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "katex-size1",
   "upstream": {
-    "allowlist": "khan-katex",
-    "commit": "8000fbd4e29cca2c0cb1e88b745af3ed2f436b66",
+    "allowlist": "cormullion-juliamonomaster",
+    "commit": "adbdde4319b8f9af216e53909c9f3ad9456fed94",
     "kind": "git",
-    "tag": "v0.19.1",
-    "url": "https://github.com/KaTeX/KaTeX"
+    "tag": null,
+    "url": "https://github.com/cormullion/juliamonomaster"
   },
-  "version": "1.1; ttfautohint (v1.8.3)"
+  "version": "0.0.4"
 }

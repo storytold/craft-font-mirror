@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Hatran",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200c,108e0-108f2,108f4-108f5,108fb-108ff",
+      "fstype": 0,
+      "path": "unhinted/Hatran/otf/NotoSansHatran/NotoSansHatran-Regular.otf",
+      "postscript": [
+        "NotoSansHatran-Regular"
+      ],
+      "sha256": "3a429e6a9467fe8d20b7b19f50a6b2c642f9a92d15a9a3a9bbea56c39ea15230",
+      "size": 4324,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200c,108e0-108f2,108f4-108f5,108fb-108ff",
+      "fstype": 0,
+      "path": "unhinted/Hatran/ttf/NotoSansHatran/NotoSansHatran-Regular.ttf",
+      "postscript": [
+        "NotoSansHatran-Regular"
+      ],
+      "sha256": "5dd0dac3726c1c9c1c8000dfbaf7b9638db5ca9e4b28c04c5ce9db1c490fce4b",
+      "size": 5020,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-hatran--notofonts-get-noto",
+  "upstream": {
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
+  },
+  "version": "2.000"
+}

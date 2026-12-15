@@ -10,11 +10,50 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,11700-1171a,1171d-1172b,11730-1173f",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSerifAhom-Regular.otf",
+      "path": "archive/hinted/NotoSerifAhom/NotoSerifAhom-Regular.ttf",
       "postscript": [
         "NotoSerifAhom-Regular"
       ],
-      "sha256": "b7e08f0930e450f83d4449d09e262fc654ed35a8f882339c5fe2f4f339e2ddf2",
+      "sha256": "18c024a09b1116ebb52fa44107b9ecd8ee2fa4776855003a6df66dda863fd2eb",
+      "size": 19364,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11700-1171a,1171d-1172b,11730-1173f",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSerifAhom/NotoSerifAhom-Regular.ttf",
+      "postscript": [
+        "NotoSerifAhom-Regular"
+      ],
+      "sha256": "635cd17bfcbd37457c98f0f9e70c7a0aa520f7f202a2b267b09f18fe5e80223d",
+      "size": 19512,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11700-1171a,1171d-1172b,11730-1173f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSerifAhom/NotoSerifAhom-Regular.ttf",
+      "postscript": [
+        "NotoSerifAhom-Regular"
+      ],
+      "sha256": "e7e109f1044f118e39b63d2410f7eacc986d0755e9eb484bcffd3ddea3f98db7",
+      "size": 19536,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11700-1171a,1171d-1172b,11730-1173f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSerifAhom/NotoSerifAhom-Regular.otf",
+      "postscript": [
+        "NotoSerifAhom-Regular"
+      ],
+      "sha256": "7f9e0134d87f547f271a2290a438791c9e7c8cea36af6f628eeb38d9a3a72ee6",
       "size": 14516,
       "style": "normal",
       "weight": 400
@@ -23,39 +62,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,11700-1171a,1171d-1172b,11730-1173f",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSerifAhom-Regular.ttf",
+      "path": "unhinted/ttf/NotoSerifAhom/NotoSerifAhom-Regular.ttf",
       "postscript": [
         "NotoSerifAhom-Regular"
       ],
-      "sha256": "c3083fec2a64a9c048aab94cc7e834cbc2ee428e484a7c537c7ceafbd25d4325",
+      "sha256": "c3b4c678b167cb8e35ea839487a6d20175d2921964384ec8700fdd2e260383a6",
       "size": 19512,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,25cc,11700-1171a,1171d-1172b,11730-1173f",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "fonts/ttf/unhinted/variable_ttf/NotoSerifAhom-VF.ttf",
-      "postscript": [
-        "NotoSerifAhom-Regular"
-      ],
-      "sha256": "c023eaea578ccebefc1907beb6bbba3b902566305f24b4dc4d325ab371ff3b3f",
-      "size": 20028,
       "style": "normal",
       "weight": 400
     }
@@ -64,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -87,11 +99,11 @@
   "schema": 1,
   "slug": "noto-serif-ahom",
   "upstream": {
-    "allowlist": "notofonts-notoserifahom",
-    "commit": "d3bef895bf20bdec4b5679f6449889e78ee36777",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/NotoSerifAhom"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "2.003"
+  "version": "2.002"
 }

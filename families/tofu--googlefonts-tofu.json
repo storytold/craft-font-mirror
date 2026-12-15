@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Tofu",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "2-fe0e,fe10-10ffff",
+      "fstype": 4,
+      "path": "tofu.ttf",
+      "postscript": [
+        "Tofu-Regular"
+      ],
+      "sha256": "b5d2d65a620ab6b2af64603fdd566e973a8473f1656ec4c975817bc74ac70721",
+      "size": 1252,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Hani",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "tofu.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "tofu--googlefonts-tofu",
+  "upstream": {
+    "allowlist": "googlefonts-tofu",
+    "commit": "ee763685d7b0c4a84bd0ff113b2000b1b50865a9",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/googlefonts/tofu"
+  },
+  "version": "1.000"
+}

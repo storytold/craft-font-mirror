@@ -2,7 +2,7 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Duployan",
   "files": [
@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,200c-200d,25cc,1bc00-1bc6a,1bc70-1bc7c,1bc80-1bc88,1bc90-1bc99,1bc9c-1bca3",
       "fstype": 0,
-      "path": "unhinted/Duployan/otf/NotoSansDuployan/NotoSansDuployan-Regular.otf",
+      "path": "archive/hinted/NotoSansDuployan/NotoSansDuployan-Regular.ttf",
       "postscript": [
         "NotoSansDuployan-Regular"
       ],
-      "sha256": "bb0d7a5027752a57389fe62edb0d211ef8480e6178443463a7ff8a241c3bf9ff",
-      "size": 10392,
+      "sha256": "eead55f860b9e3e968f487a424efe4bfe34434a9029ed6a0d86b1cecbb9e5e95",
+      "size": 18724,
       "style": "normal",
       "weight": 400
     },
@@ -23,11 +23,53 @@
       "axes": [],
       "cmap": "0,d,20,a0,200c-200d,25cc,1bc00-1bc6a,1bc70-1bc7c,1bc80-1bc88,1bc90-1bc99,1bc9c-1bca3",
       "fstype": 0,
-      "path": "unhinted/Duployan/ttf/NotoSansDuployan/NotoSansDuployan-Regular.ttf",
+      "path": "archive/unhinted/NotoSansDuployan/NotoSansDuployan-Regular.ttf",
       "postscript": [
         "NotoSansDuployan-Regular"
       ],
-      "sha256": "1644881b62cf9113eeb7dc897aadcb2d8d8daf98d86a573e57bb2d1f3cf120a1",
+      "sha256": "081cfdc3be05bf0280aebf360723d0606ae4b571fa3f1fde12058cc63f3eb24c",
+      "size": 18724,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200c-200d,25cc,1bc00-1bc6a,1bc70-1bc7c,1bc80-1bc88,1bc90-1bc99,1bc9c-1bca3",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansDuployan/NotoSansDuployan-Regular.ttf",
+      "postscript": [
+        "NotoSansDuployan-Regular"
+      ],
+      "sha256": "e859ab17a43ddb91f6cd1dc1939b848d936ac6ece61fc42eeb522ad8bdf1a0d0",
+      "size": 18748,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200c-200d,25cc,1bc00-1bc6a,1bc70-1bc7c,1bc80-1bc88,1bc90-1bc99,1bc9c-1bca3",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansDuployan/NotoSansDuployan-Regular.otf",
+      "postscript": [
+        "NotoSansDuployan-Regular"
+      ],
+      "sha256": "f41a05b0eedeb6a18c2a15d45069f011db87a4c247ab79f13be10846095890ab",
+      "size": 10392,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200c-200d,25cc,1bc00-1bc6a,1bc70-1bc7c,1bc80-1bc88,1bc90-1bc99,1bc9c-1bca3",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansDuployan/NotoSansDuployan-Regular.ttf",
+      "postscript": [
+        "NotoSansDuployan-Regular"
+      ],
+      "sha256": "3343f3f2199c2de801d2e7afc57bb4ee6128bd604ce669796bf5d4d72d75d71a",
       "size": 18724,
       "style": "normal",
       "weight": 400
@@ -37,8 +79,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
-      "size": 4376
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -60,11 +102,11 @@
   "schema": 1,
   "slug": "noto-sans-duployan",
   "upstream": {
-    "allowlist": "notofonts-get-noto",
-    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/get-noto"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.000"
 }

@@ -6,27 +6,121 @@
   "files": [
     {
       "axes": [],
+      "cmap": "20,a0,10fe0-10ff6",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansElymaic/NotoSansElymaic-Regular.ttf",
+      "postscript": [
+        "NotoSansElymaic-Regular"
+      ],
+      "sha256": "f0bd4ef28679e67652e3b959bb79b111612a51c2e15f12a08e39bc712ad4123c",
+      "size": 9024,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,a0,10fe0-10ff6",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansElymaic/NotoSansElymaic-Regular.otf",
+      "postscript": [
+        "NotoSansElymaic-Regular"
+      ],
+      "sha256": "120464bf26861a884c1aad743870a53a9ad2992e173b54ba7aad0e1c070b3413",
+      "size": 7620,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
       "cmap": "20,10fe0-10ff6",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansElymaic-Italic.otf",
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansElymaic-VF.ttf",
       "postscript": [
         "NotoSansElymaic-Italic"
       ],
-      "sha256": "eb34b1903efb9a3d1ac341ada8df972cd3c7b38a0b8b41d74a7b970a400436b1",
-      "size": 7528,
+      "sha256": "da0ac8914ef495a0f3caf4836f21d2c97c815c26b2654be9a1cfa6fb98befe8b",
+      "size": 9412,
       "style": "italic",
       "weight": 400
     },
     {
       "axes": [],
+      "cmap": "20,a0,10fe0-10ff6",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansElymaic/NotoSansElymaic-Regular.ttf",
+      "postscript": [
+        "NotoSansElymaic-Regular"
+      ],
+      "sha256": "a49c04ffda2cf1b663bb851a75b9f93028e7a94886b9d178ba7bfacc488811df",
+      "size": 9000,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
       "cmap": "20,10fe0-10ff6",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansElymaic-Italic.ttf",
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansElymaic-Italic-VF.ttf",
       "postscript": [
         "NotoSansElymaic-Italic"
       ],
-      "sha256": "dad5cf8cf2071bc1ba510d50054d072955f98b6aca1979554ed639a68c274a0e",
-      "size": 8888,
+      "sha256": "6de1999f2e1565f7130f4ef8c640a4564029514fcf4c51f951c9ea298f5725b6",
+      "size": 9340,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20,10fe0-10ff6",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansElymaic-VF.ttf",
+      "postscript": [
+        "NotoSansElymaic-Italic"
+      ],
+      "sha256": "f73ef87c1bbfdd0f9d3f6b516ab7a64775d10622d0368d5d8b7439256c8d2477",
+      "size": 9536,
       "style": "italic",
       "weight": 400
     }
@@ -35,8 +129,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -58,11 +152,11 @@
   "schema": 1,
   "slug": "noto-sans-elymaic",
   "upstream": {
-    "allowlist": "notofonts-notosanselymaic",
-    "commit": "859d12cfc4b9ee53658a0247a3f878cf69def5ec",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/NotoSansElymaic"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "1.000"
 }

@@ -6,79 +6,78 @@
   "files": [
     {
       "axes": [],
-      "cmap": "20-3b,3d,3f-5b,5d-5f,61-7a,7e,a0,a8,b0,b4,b8,131,237,2c6-2c7,2c9,2d8-2da,2dc-2dd,393-394,398,39b,39e,3a0,3a3,3a5-3a6,3a8-3a9,2013-2014,2018-2019,201c-201d",
+      "cmap": "20-3b,3d,3f-5b,5d-5f,61-7a,7e,a0,a8,b0,b4,b8,131,237,2c6-2c7,2c9,2d8-2da,2dc-2dd,393-394,398,39b,39e,3a0,3a3,3a5-3a6,3a8-3a9,2013-2014,2018-2019,201c-201d,effd-efff",
       "fstype": 0,
-      "path": "fonts/KaTeX_SansSerif-Bold.ttf",
+      "path": "website/__site/libs/katex/fonts/KaTeX_SansSerif-Bold.ttf",
       "postscript": [
         "KaTeX_SansSerif-Bold"
       ],
-      "sha256": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0",
-      "size": 24504,
+      "sha256": "f6391f206311d28dc70c76f868a295fda56b1f7c66c2331f5ed53d4945152506",
+      "size": 33688,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "20-3b,3d,3f-5b,5d-5f,61-7a,7e,a0,a8,b0,b8,131,237,2c6-2c7,2c9-2cb,2d8-2da,2dc-2dd,393-394,398,39b,39e,3a0,3a3,3a5-3a6,3a8-3a9,2013-2014,2018-2019,201c-201d",
+      "cmap": "20-3b,3d,3f-5b,5d-5f,61-7a,7e,a0,a8,b0,b8,131,237,2c6-2c7,2c9-2cb,2d8-2da,2dc-2dd,393-394,398,39b,39e,3a0,3a3,3a5-3a6,3a8-3a9,2013-2014,2018-2019,201c-201d,effd-efff",
       "fstype": 0,
-      "path": "fonts/KaTeX_SansSerif-Italic.ttf",
+      "path": "website/__site/libs/katex/fonts/KaTeX_SansSerif-Italic.ttf",
       "postscript": [
         "KaTeX_SansSerif-Italic"
       ],
-      "sha256": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083",
-      "size": 22364,
-      "style": "normal",
+      "sha256": "6f8182b8fd0b31a430239c0674b0a56ae70a2c90b5f499e9661a675fcf24378d",
+      "size": 30960,
+      "style": "italic",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "20-3b,3d,3f-5b,5d-5f,61-7a,7e,a0,a8,b0,b8,131,237,2c6-2c7,2c9-2cb,2d8-2da,2dc-2dd,393-394,398,39b,39e,3a0,3a3,3a5-3a6,3a8-3a9,2013-2014,2018-2019,201c-201d",
+      "cmap": "20-3b,3d,3f-5b,5d-5f,61-7a,7e,a0,a8,b0,b8,131,237,2c6-2c7,2c9-2cb,2d8-2da,2dc-2dd,393-394,398,39b,39e,3a0,3a3,3a5-3a6,3a8-3a9,2013-2014,2018-2019,201c-201d,effd-efff",
       "fstype": 0,
-      "path": "fonts/KaTeX_SansSerif-Regular.ttf",
+      "path": "website/__site/libs/katex/fonts/KaTeX_SansSerif-Regular.ttf",
       "postscript": [
         "KaTeX_SansSerif-Regular"
       ],
-      "sha256": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad",
-      "size": 19436,
+      "sha256": "5fabdc722cd155c489a8a522014e4a4019d8798e7092d13cd6850453ffa78f7f",
+      "size": 29812,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3",
-      "size": 1107
+      "sha256": "2285d0410866e50ceda90c104763b9dc6e8f0bae9f6e47425c4af4a9ed2a7f92",
+      "size": 4467
     },
     "name_table": {
       "id13": "Copyright (c) 2009-2010, Design Science, Inc. (<www.mathjax.org>)\nCopyright (c) 2014-2018 Khan Academy (<www.khanacademy.org>),\nwith Reserved Font Name KaTeX_SansSerif.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license available with a FAQ at:\nhttp://scripts.sil.org/OFL",
       "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "MIT"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
-  "reserved_names": [],
+  "reserved_names": [
+    "JuliaMono"
+  ],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "fonts/KaTeX_SansSerif-Bold.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; fonts/KaTeX_SansSerif-Italic.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; fonts/KaTeX_SansSerif-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; allowlist expects Apache-2.0 AND MIT AND OFL-1.1, found MIT",
-    "reasons": [
-      "license-mismatch"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "katex-sansserif",
   "upstream": {
-    "allowlist": "khan-katex",
-    "commit": "8000fbd4e29cca2c0cb1e88b745af3ed2f436b66",
+    "allowlist": "cormullion-juliamonomaster",
+    "commit": "adbdde4319b8f9af216e53909c9f3ad9456fed94",
     "kind": "git",
-    "tag": "v0.19.1",
-    "url": "https://github.com/KaTeX/KaTeX"
+    "tag": null,
+    "url": "https://github.com/cormullion/juliamonomaster"
   },
-  "version": "1.1; ttfautohint (v1.8.3)"
+  "version": "0.0.4"
 }

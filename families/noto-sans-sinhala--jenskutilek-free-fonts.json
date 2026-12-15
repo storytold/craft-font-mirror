@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2014 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
+  "family": "Noto Sans Sinhala",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,d82-d83,d85-d96,d9a-db1,db3-dbb,dbd,dc0-dc6,dca,dcf-dd4,dd6,dd8-ddf,df2-df4,200b-200d,2013-2014,2018-2019,201c-201d,2026,2212,25cc,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Sinhala/TTF/NotoSansSinhala-Bold.ttf",
+      "postscript": [
+        "NotoSansSinhala-Bold"
+      ],
+      "sha256": "d6a37d256ddf86642ba36d25e403f9a9d0768fc5a9a3d81fbb23f916d3aac09c",
+      "size": 259156,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,d82-d83,d85-d96,d9a-db1,db3-dbb,dbd,dc0-dc6,dca,dcf-dd4,dd6,dd8-ddf,df2-df4,200b-200d,2013-2014,2018-2019,201c-201d,2026,2212,25cc,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Sinhala/TTF/NotoSansSinhala-Regular.ttf",
+      "postscript": [
+        "NotoSansSinhala"
+      ],
+      "sha256": "70118b6e2e66f6a0eae5ef7f36c54563129e56d706b775e9d252a3244ad12f12",
+      "size": 264212,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-sinhala--jenskutilek-free-fonts",
+  "upstream": {
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
+  },
+  "version": "1.02"
+}

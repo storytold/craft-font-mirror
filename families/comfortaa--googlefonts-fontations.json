@@ -1,0 +1,111 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2011 The Comfortaa Project Authors (https://github.com/alexeiva/comfortaa), with Reserved Font Name \"Comfortaa\".",
+  "designer": "",
+  "family": "Comfortaa",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 300,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20-7e,a0-148,14a-17f,18f,192,1a0-1a1,1af-1b0,1ce,1d4,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bb-2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-336,344,374-375,37e,384-38a,38c,38e-3a1,3a3-3cf,3d7,400-45f,462-463,46a-46b,472-475,490-49d,4a0-4a5,4aa-4ab,4ae-4b1,4b6-4bb,4c0-4c2,4cb-4cc,4cf-4d9,4dc-4df,4e2-4e9,4ee-4f9,51a-51d,1e80-1e85,1e9e,1ea0-1ef9,2010,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,203e,2044,2052,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bd,2105,2113,2116,2122,2126,212e,215b-215e,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,27e8-27e9,fb01-fb02",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "skera/test-data/expected/apply_cvar_delta/Comfortaa-Regular-new.default.all.ttf",
+      "postscript": [
+        "Comfortaa-Regular"
+      ],
+      "sha256": "92225007ff9690cc14535eff5b139bbcb6782e12db2c0df167da6341279b9962",
+      "size": 220928,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 300,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20-7e,a0-148,14a-17f,18f,192,1a0-1a1,1af-1b0,1ce,1d4,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bb-2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-336,344,374-375,37e,384-38a,38c,38e-3a1,3a3-3cf,3d7,400-45f,462-463,46a-46b,472-475,490-49d,4a0-4a5,4aa-4ab,4ae-4b1,4b6-4bb,4c0-4c2,4cb-4cc,4cf-4d9,4dc-4df,4e2-4e9,4ee-4f9,51a-51d,1e80-1e85,1e9e,1ea0-1ef9,2010,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,203e,2044,2052,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bd,2105,2113,2116,2122,2126,212e,215b-215e,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,27e8-27e9,fb01-fb02",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "skera/test-data/fonts/Comfortaa-Regular-new.ttf",
+      "postscript": [
+        "Comfortaa-Regular"
+      ],
+      "sha256": "ea8eaa2358cf1cf7c3042e291af4c891340f74da316b314f20577d8ddfea31d0",
+      "size": 230316,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Comfortaa"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/fonts/Comfortaa-Regular-new.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "comfortaa--googlefonts-fontations",
+  "upstream": {
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "kind": "git",
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
+  },
+  "version": "3.104; ttfautohint (v1.8.1.43-b0c9)"
+}

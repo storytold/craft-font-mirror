@@ -8,22 +8,22 @@
   "files": [
     {
       "axes": [],
-      "cmap": "d,20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-219,237,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,1fde,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,25fc,fb01-fb04,feff,fffc-fffd",
-      "fstype": 4,
-      "path": "resources/droid-sans-mono.ttf",
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-219,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb04,feff,fffc-fffd",
+      "fstype": 8,
+      "path": "Droid/Droid Sans Mono/TTF/DroidSansMono.ttf",
       "postscript": [
         "DroidSansMono"
       ],
-      "sha256": "6cbe7c077a7bd17cbbe10f0a4c3f04f2468fbae2ad20987e23c7520bf217f5fe",
-      "size": 118600,
+      "sha256": "089bdaac95caeed25a8392a6f0606328d009473119f1c7465b642d5cebe5320c",
+      "size": 117072,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
-      "path": "LICENSE.Apache.txt",
+      "path": "LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "size": 11358
     },
@@ -40,22 +40,18 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "LICENSE.Apache.txt names Apache-2.0 but LICENSE.OFL.txt names OFL-1.1; LICENSE.Apache.txt names Apache-2.0 but LICENSE.txt names MIT; resources/droid-sans-mono.ttf: fsType 4; allowlist expects MIT, found Apache-2.0",
-    "reasons": [
-      "license-mismatch",
-      "fstype"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "droid-sans-mono",
   "upstream": {
-    "allowlist": "nevesnunes-z80-sans",
-    "commit": "66b66672718d24a90bd3dddf11a3cdf2b4d14849",
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/nevesnunes/z80-sans"
+    "url": "https://github.com/jenskutilek/free-fonts"
   },
   "version": "1.00 build 112"
 }

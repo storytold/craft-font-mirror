@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,60c,61b,61f,66a,7c0-7fa,200c-200f,25cc,2e1c-2e1d,fd3e-fd3f",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansNKo/NotoSansNKo-Regular.otf",
+      "path": "archive/hinted/NotoSansNKo/NotoSansNKo-Regular.ttf",
       "postscript": [
         "NotoSansNKo-Regular"
       ],
-      "sha256": "4be626197c3eabf4069292b999ec0f53f39fd250bfa701900a90f45d39bd856d",
-      "size": 13492,
+      "sha256": "564448a900cf132fa1d1a4bbf3b534e63018431d591a7f317f7a907f7b822237",
+      "size": 35928,
       "style": "normal",
       "weight": 400
     },
@@ -23,51 +23,38 @@
       "axes": [],
       "cmap": "0,d,20,a0,60c,61b,61f,66a,7c0-7fa,200c-200f,25cc,2e1c-2e1d,fd3e-fd3f",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansNKo/NotoSansNKo-Regular.ttf",
+      "path": "archive/unhinted/NotoSansNKo/NotoSansNKo-Regular.ttf",
       "postscript": [
         "NotoSansNKo-Regular"
       ],
-      "sha256": "c83f348b4b952ecb5d6b12902d82997a8b89a0053e88b835d4d3141dfc012f89",
-      "size": 21380,
+      "sha256": "6368d928cbb31f9911adc99d374c89e70f0c01f4a78539879ae0e8ee3549a7bb",
+      "size": 21316,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
-        }
-      ],
+      "axes": [],
       "cmap": "0,d,20,a0,60c,61b,61f,66a,7c0-7fa,200c-200f,25cc,2e1c-2e1d,fd3e-fd3f",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansNKo-Regular-VF.ttf",
+      "path": "hinted/ttf/NotoSansNKo/NotoSansNKo-Regular.ttf",
       "postscript": [
         "NotoSansNKo-Regular"
       ],
-      "sha256": "0fa6d1ecdaae0c9f1248afcf4d861b8503e7a777012f78c58c5088869bdb4d64",
-      "size": 24476,
+      "sha256": "914e2facb47855384dbff743d3ce3da12e619add3658662a2f317bcf16d7458a",
+      "size": 35952,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,60c,61b,61f,66a,7c0-7fa,200c-200f,25cc,2e1c-2e1d,fd3e-fd3f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansNKo/NotoSansNKo-Regular.otf",
+      "postscript": [
+        "NotoSansNKo-Regular"
+      ],
+      "sha256": "7da3cd95cfd907d519581022d9afa844862f0939e37a7c67b0bec864e4124f2c",
+      "size": 13280,
       "style": "normal",
       "weight": 400
     }
@@ -76,8 +63,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +86,11 @@
   "schema": 1,
   "slug": "noto-sans-nko",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "2.000"
+  "version": "2.000; ttfautohint (v1.8.2)"
 }

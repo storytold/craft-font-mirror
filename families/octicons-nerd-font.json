@@ -8,7 +8,7 @@
       "axes": [],
       "cmap": "20,2665,26a1,f000-f002,f005-f00e,f010-f019,f01f-f020,f023-f024,f026-f028,f02a-f04a,f04c-f04f,f051-f053,f056-f064,f068,f06a-f06e,f070-f071,f075-f078,f07b-f081,f084-f085,f087-f088,f08c-f08d,f08f,f091-f092,f094,f096-f097,f099-f09a,f09c-f09d,f09f-f0a4,f0aa,f0ac-f0ad,f0b0-f0b2,f0b6,f0ba,f0be,f0c4-f0c5,f0c8-f0ca,f0cc,f0cf-f0d4,f0d6-f0d8,f0da-f0de,f0e0-f0e8,f101-f105,f27c-f306",
       "fstype": 0,
-      "path": "FontPatcher/src/glyphs/octicons/octicons.otf",
+      "path": "patcher/src/glyphs/octicons/octicons.otf",
       "postscript": [
         "OcticonsNerdFont-Regular"
       ],
@@ -21,7 +21,7 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "FontPatcher/src/glyphs/octicons/LICENSE",
+      "path": "patcher/src/glyphs/octicons/LICENSE",
       "sha256": "4f886642f9e8d99eeadd484acdac011c3fde8a338faf52f5ca1408c13b9a9b63",
       "size": 1068
     },
@@ -35,10 +35,11 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "patched by Nerd Fonts",
+    "note": "patched by Nerd Fonts; allowlist expects OFL-1.1, found MIT",
     "reasons": [
       "provenance",
-      "name-table-license-absent"
+      "license-mismatch",
+      "name-table-license-missing"
     ],
     "rules": 2,
     "state": "rejected"
@@ -46,11 +47,11 @@
   "schema": 1,
   "slug": "octicons-nerd-font",
   "upstream": {
-    "allowlist": "iolo-8x4x4-fonts",
-    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
+    "allowlist": "dithernaut-quanta-strike",
+    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
     "kind": "git",
-    "tag": "v0.0.7",
-    "url": "https://github.com/iolo/8x4x4-fonts"
+    "tag": "v0.6.4",
+    "url": "https://github.com/dithernaut/quanta-strike"
   },
   "version": "v18.3.0.tar.gz; 3.4.0"
 }

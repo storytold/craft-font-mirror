@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "This font has been released into the public domain by its author, Barry Schwartz. This applies worldwide.\n\nIn some countries this may not be legally possible; if so:\n\nBarry Schwartz grants anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.",
+  "designer": "",
+  "family": "Goudy Bookletter 1911",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a1,a8-a9,ab-ac,ae,b0-b1,b4,b6-b8,bb,bf-cf,d1-dd,df-ef,f1-fd,ff,102-103,106-10f,114-117,11a-122,124-125,128-129,12c-12d,130-137,139-13e,143-148,14e-14f,152-165,168-169,16c-16f,174-17f,237,2c6-2c7,2d8-2da,2dc,2013-2014,2018-201a,201c-201e,2022,2032-2033,2039-203a,2044,20ac,2122,2212,22c5",
+      "fstype": 0,
+      "path": "test/fixtures/GoudyBookletter1911.otf",
+      "postscript": [
+        "GoudyBookletter1911"
+      ],
+      "sha256": "708fbb95a1bb143748c2894081478402b71bcb58d4fea8c131bfaeb3a3aa8edb",
+      "size": 39988,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6166efa28d1b52114c0107eb33bdd600c8c6e3c5870d6c9b1358b9dfdc1cefb6",
+      "size": 1097
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "goudy-bookletter-1911",
+  "upstream": {
+    "allowlist": "forwardemail-custom-fonts-in-emails",
+    "commit": "10679027abad720f330c04ef08cd4e527aa84442",
+    "kind": "git",
+    "tag": "v5.0.3",
+    "url": "https://github.com/forwardemail/custom-fonts-in-emails"
+  },
+  "version": "2008.02.06"
+}

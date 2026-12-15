@@ -1,0 +1,83 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Mandaic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansMandaic-Regular.otf",
+      "postscript": [
+        "NotoSansMandaic-Regular"
+      ],
+      "sha256": "369b621f1ea68083600d51e20f8ce013c2b2e7e48de8692a95aa4cdef98ca34d",
+      "size": 13160,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
+      "fstype": 0,
+      "path": "fonts/ttf/hinted/instance_ttf/NotoSansMandaic-Regular.ttf",
+      "postscript": [
+        "NotoSansMandaic-Regular"
+      ],
+      "sha256": "a4c16a0d3d573f0b209927cb803a2eb92d0eaad82557131267d452bf8b932e54",
+      "size": 28940,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansMandaic-Regular.ttf",
+      "postscript": [
+        "NotoSansMandaic-Regular"
+      ],
+      "sha256": "a6782d289ee64af0894f105548d1f8784a2457d932846f1b9a1c59cd2541fbc2",
+      "size": 18884,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-mandaic--notofonts-notosansmandaic",
+  "upstream": {
+    "allowlist": "notofonts-notosansmandaic",
+    "commit": "c97bfd6c0f425323cec8d95e3c860d5fd0b3d4e8",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansMandaic"
+  },
+  "version": "2.001"
+}

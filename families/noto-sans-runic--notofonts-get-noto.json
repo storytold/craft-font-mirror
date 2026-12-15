@@ -1,0 +1,85 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Runic",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,16a0-16f0,feff",
+      "fstype": 0,
+      "path": "unhinted/Runic/font-v1x-ttf/NotoSansRunic-Regular.ttf",
+      "postscript": [
+        "NotoSansRunic"
+      ],
+      "sha256": "fa02cddbf2d6f90e69160b171e78732cf082394f91fc90b13ccb6a9420ff9b41",
+      "size": 8528,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,16a0-16f8",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Runic/otf/NotoSansRunic/NotoSansRunic-Regular.otf",
+      "postscript": [
+        "NotoSansRunic-Regular"
+      ],
+      "sha256": "24e0b72678c3a47a2933a0f56276963dde14b076da83c2e3dd02736f9224c677",
+      "size": 7200,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,16a0-16f8",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Runic/ttf/NotoSansRunic/NotoSansRunic-Regular.ttf",
+      "postscript": [
+        "NotoSansRunic-Regular"
+      ],
+      "sha256": "073d8c93b2395ea02a5e4b799b9537f372fea4716627b315900d2f752c0cbf62",
+      "size": 9020,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-runic--notofonts-get-noto",
+  "upstream": {
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
+  },
+  "version": "1.02 uh"
+}

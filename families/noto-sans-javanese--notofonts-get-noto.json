@@ -1,0 +1,113 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Javanese",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a980-a9cd,a9cf-a9d9,a9de-a9df,feff",
+      "fstype": 0,
+      "path": "unhinted/Javanese/font-v1x-ttf/NotoSansJavanese-Regular.ttf",
+      "postscript": [
+        "NotoSansJavanese"
+      ],
+      "sha256": "4dd440b8f640cfd9f85b36eed5f982f84e264bf000726687a0a29dc90340809c",
+      "size": 40468,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a980-a9cd,a9cf-a9d9,a9de-a9df",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Javanese/otf/NotoSansJavanese/NotoSansJavanese-Bold.otf",
+      "postscript": [
+        "NotoSansJavanese-Bold"
+      ],
+      "sha256": "93227ab1e2fa2342f239dad890e1a62aa79a3881c823241524bc05d4ee4535d2",
+      "size": 84572,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a980-a9cd,a9cf-a9d9,a9de-a9df",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Javanese/otf/NotoSansJavanese/NotoSansJavanese-Regular.otf",
+      "postscript": [
+        "NotoSansJavanese-Regular"
+      ],
+      "sha256": "7726ee134bf91bb06a4636cf5220ea40284f2aab988a0eef77ca44306a838b65",
+      "size": 86944,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a980-a9cd,a9cf-a9d9,a9de-a9df",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Javanese/ttf/NotoSansJavanese/NotoSansJavanese-Bold.ttf",
+      "postscript": [
+        "NotoSansJavanese-Bold"
+      ],
+      "sha256": "819eddbe31237498e68dd4b1b8e12b843c43085ea71a30a4922d3cd46f4e87d0",
+      "size": 120132,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,200b-200d,25cc,a980-a9cd,a9cf-a9d9,a9de-a9df",
+      "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Javanese/ttf/NotoSansJavanese/NotoSansJavanese-Regular.ttf",
+      "postscript": [
+        "NotoSansJavanese-Regular"
+      ],
+      "sha256": "63ffcc8bb6b7f48aae201b30003c5366ca888200b5258ac8e5a80d433ec12a34",
+      "size": 127016,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-javanese--notofonts-get-noto",
+  "upstream": {
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
+  },
+  "version": "1.06 uh"
+}

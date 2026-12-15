@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10280-1029c",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansLycian-Regular.otf",
+      "path": "archive/hinted/NotoSansLycian/NotoSansLycian-Regular.ttf",
       "postscript": [
         "NotoSansLycian-Regular"
       ],
-      "sha256": "153d7e1e8bfa467e409db2781263f0ca49bf45b619ae6421db3b061a536725fc",
-      "size": 5240,
+      "sha256": "bcc43c6ef52442c30e138b7db994d5fc49228ee8f1aa3406f0ab1d9667ff9f85",
+      "size": 4464,
       "style": "normal",
       "weight": 400
     },
@@ -23,31 +23,65 @@
       "axes": [],
       "cmap": "0,d,20,a0,10280-1029c",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansLycian-Regular.ttf",
+      "path": "archive/unhinted/NotoSansLycian/NotoSansLycian-Regular.ttf",
       "postscript": [
         "NotoSansLycian-Regular"
       ],
-      "sha256": "faf3a058a74c831c0e079d66a0c508172373022fbcbbf54bc68cd91391231c22",
-      "size": 5696,
+      "sha256": "4a6e30bdaef312f561fc325335770864ef538776538716409729c3cf4044a74c",
+      "size": 4464,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
+      "cmap": "0,d,20,a0,10280-1029c",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansLycian/NotoSansLycian-Regular.ttf",
+      "postscript": [
+        "NotoSansLycian-Regular"
+      ],
+      "sha256": "1364fd821b4c58eae42b20b98e535c9520025914460a1034042c3ac7fcf311a0",
+      "size": 4488,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10280-1029c",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansLycian/NotoSansLycian-Regular.otf",
+      "postscript": [
+        "NotoSansLycian-Regular"
+      ],
+      "sha256": "504d866d7137373bc2b1687ff0ff3d4ddadfa5cd385f01d5486cb79662b70a35",
+      "size": 4108,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
       "cmap": "0,d,20,a0,10280-1029c",
       "fstype": 0,
       "instances": [
         {
-          "coordinates": {},
+          "coordinates": {
+            "wght": 400
+          },
           "name": "Regular"
         }
       ],
-      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansLycianGX.ttf",
+      "path": "unhinted/slim-variable-ttf/NotoSansLycian-VF.ttf",
       "postscript": [
         "NotoSansLycian-Regular"
       ],
-      "sha256": "9ebbdeedeba57b5b4fb643b0c2a44186698330135317a0a206a6f8368c437e85",
-      "size": 6616,
+      "sha256": "27c6874796b055040bd9cb858ad3216e030c65f61869e79cee825c9fc9a45994",
+      "size": 4700,
       "style": "normal",
       "weight": 400
     },
@@ -55,25 +89,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10280-1029c",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansLycian/NotoSansLycian-Regular.otf",
+      "path": "unhinted/ttf/NotoSansLycian/NotoSansLycian-Regular.ttf",
       "postscript": [
         "NotoSansLycian-Regular"
       ],
-      "sha256": "3aaefcd9318b528517bc98be31b40681d62ffef5acc525b5a7c4ef4c0fe8487f",
-      "size": 4180,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10280-1029c",
-      "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansLycian/NotoSansLycian-Regular.ttf",
-      "postscript": [
-        "NotoSansLycian-Regular"
-      ],
-      "sha256": "0b2ff26eab7e9668b91205746b29b712413c9e2d6a682c0fbb8d464fc2ee8c14",
-      "size": 4488,
+      "sha256": "f69f59633d476e3204f6cdef78724e3aeb45721a1b30643bd19f7a094c169dee",
+      "size": 4464,
       "style": "normal",
       "weight": 400
     },
@@ -83,16 +104,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,10280-1029c",
@@ -100,19 +111,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansLycian-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansLycian-VF.ttf",
       "postscript": [
         "NotoSansLycian-Regular"
       ],
-      "sha256": "78d154fc9ebdad8c0af75c2f77b47038e311dbf054baff027fa30cb311e00b58",
-      "size": 5104,
+      "sha256": "14bbe6f5be1d307035ae5baaf8edfda5f9ebaf24821f3a692c8022a90c908521",
+      "size": 4808,
       "style": "normal",
       "weight": 400
     }
@@ -121,8 +130,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -144,11 +153,11 @@
   "schema": 1,
   "slug": "noto-sans-lycian",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900"
+  "version": "2.000"
 }

@@ -1,18 +1,223 @@
 {
-  "categories": [],
-  "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-  "designer": "Amélie Bonet and Sol Matas",
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
   "family": "Noto Sans Oriya UI",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,feff",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansOriyaUI-Black.otf",
+      "path": "archive/hinted/NotoSansOriyaUI/NotoSansOriyaUI-Bold.ttf",
+      "postscript": [
+        "NotoSansOriyaUI-Bold"
+      ],
+      "sha256": "8b179114096179450ac1eb2ea0e5abfb822c43a8d9af5eb3d661e73bd158888c",
+      "size": 96424,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc,feff",
+      "fstype": 0,
+      "path": "archive/hinted/NotoSansOriyaUI/NotoSansOriyaUI-Regular.ttf",
+      "postscript": [
+        "NotoSansOriyaUI"
+      ],
+      "sha256": "af02894c026454655a99ef4cd02e023a1bc26d9db7e5abc702fa6681bb4b3188",
+      "size": 96996,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-Black.ttf",
       "postscript": [
         "NotoSansOriyaUI-Black"
       ],
-      "sha256": "eca62e9e796021ab9f1562c8fbeebd8023ecabf9345024c938216a6e0ae02841",
+      "sha256": "8edfad97135329746ee09f6bd7deed5049a1c3131ed9505f39f69de3b29a25ce",
+      "size": 91456,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-Bold.ttf",
+      "postscript": [
+        "NotoSansOriyaUI-Bold"
+      ],
+      "sha256": "a863406d1daebf6213b1c26e492bc9de6d14a933b13e562237fa2a2a0826b3f1",
+      "size": 93020,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-Condensed.ttf",
+      "postscript": [
+        "NotoSansOriyaUI-Condensed"
+      ],
+      "sha256": "86f75dc86d82494beb9243c128f18ba275418f8593fe4e631a3d085337d34e27",
+      "size": 93668,
+      "style": "normal",
+      "weight": 400,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-CondensedBlack.ttf",
+      "postscript": [
+        "NotoSansOriyaUI-CondensedBlack"
+      ],
+      "sha256": "990cb04310475cc4894e90dbfa931ebebd7f86c151ecc85d9f60646be8532c1d",
+      "size": 90452,
+      "style": "normal",
+      "weight": 900,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-CondensedBold.ttf",
+      "postscript": [
+        "NotoSansOriyaUI-CondensedBold"
+      ],
+      "sha256": "c63492cdb3a390a267c5a02a9576bd3a86c97a823544da7903ec8c063843569c",
+      "size": 91468,
+      "style": "normal",
+      "weight": 700,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-CondensedThin.ttf",
+      "postscript": [
+        "NotoSansOriyaUI-CondensedThin"
+      ],
+      "sha256": "f54168307e152a7f1d29c1a4c863c7caec63e25b9ab5799c974d689393cc52d0",
+      "size": 96716,
+      "style": "normal",
+      "weight": 100,
+      "width": 75
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-ExtraCondensed.ttf",
+      "postscript": [
+        "NotoSansOriyaUI-ExtraCondensed"
+      ],
+      "sha256": "d7bfc2aadf59a23331bd82b99955be195eff648d8dfef43108fd1d5b2150d678",
+      "size": 93376,
+      "style": "normal",
+      "weight": 400,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-ExtraCondensedBlack.ttf",
+      "postscript": [
+        "NotoSansOriyaUI-ExtraCondensedBlack"
+      ],
+      "sha256": "110335699136092c14077c3c8fc56bf193d028821ba0271f4fdb8d2cab03897f",
+      "size": 90736,
+      "style": "normal",
+      "weight": 900,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-ExtraCondensedBold.ttf",
+      "postscript": [
+        "NotoSansOriyaUI-ExtraCondensedBold"
+      ],
+      "sha256": "291b94daf9438b16c692cf1ad5c62cf6010e7b3c94a08018da63c74fc3aa247c",
+      "size": 91260,
+      "style": "normal",
+      "weight": 700,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-ExtraCondensedThin.ttf",
+      "postscript": [
+        "NotoSansOriyaUI-ExtraCondensedThin"
+      ],
+      "sha256": "24d395694f5b25cfb978087a45ce0b84dfee914510ae7f607f9def15d367815d",
+      "size": 96020,
+      "style": "normal",
+      "weight": 100,
+      "width": 62.5
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-Regular.ttf",
+      "postscript": [
+        "NotoSansOriyaUI-Regular"
+      ],
+      "sha256": "457b61f15d8b76fca823c957b6c82bc034cbd28bf88fb4dae5370477ec2f9593",
+      "size": 95868,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-Thin.ttf",
+      "postscript": [
+        "NotoSansOriyaUI-Thin"
+      ],
+      "sha256": "351d1e268dd01bdaa0063cdf01860507ac0b4842aa604330e2a47cb4f09acd4e",
+      "size": 99136,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansOriyaUI/NotoSansOriyaUI-Black.otf",
+      "postscript": [
+        "NotoSansOriyaUI-Black"
+      ],
+      "sha256": "ea79d532d902cd450b820e57a4c52dd5f5d7f2e6e96e3ebbba0416b50a9a27ff",
       "size": 58276,
       "style": "normal",
       "weight": 900
@@ -20,12 +225,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansOriyaUI-Bold.otf",
+      "path": "unhinted/otf/NotoSansOriyaUI/NotoSansOriyaUI-Bold.otf",
       "postscript": [
         "NotoSansOriyaUI-Bold"
       ],
-      "sha256": "de86e3d2e5175f4612885c597b0c6ac7cae25ab34f1600cb226c38b49b7b4ff7",
+      "sha256": "34a049df5808eb9dc9b371465330b11aa012eb4fa173635cabb6551dce858322",
       "size": 61956,
       "style": "normal",
       "weight": 700
@@ -33,12 +239,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansOriyaUI-Condensed.otf",
+      "path": "unhinted/otf/NotoSansOriyaUI/NotoSansOriyaUI-Condensed.otf",
       "postscript": [
         "NotoSansOriyaUI-Condensed"
       ],
-      "sha256": "6c579fcc8b95212c013d9159d193e96097c98c6a4f35ce287cc081010fc79f6d",
+      "sha256": "c924797c20db3d88988065ccf25a89068a48c96b6856c646abf617a63b85ea74",
       "size": 62912,
       "style": "normal",
       "weight": 400,
@@ -47,12 +254,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansOriyaUI-CondensedBlack.otf",
+      "path": "unhinted/otf/NotoSansOriyaUI/NotoSansOriyaUI-CondensedBlack.otf",
       "postscript": [
         "NotoSansOriyaUI-CondensedBlack"
       ],
-      "sha256": "32381b71bc4922fd9b1b1816d71241832ac644b29b9e233e06bea25d8470dac4",
+      "sha256": "b6dcbdcb28e1c625e2f039aafb846127daaa3d48f84f3cea6fd89a0aa00a1950",
       "size": 61804,
       "style": "normal",
       "weight": 900,
@@ -61,12 +269,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansOriyaUI-CondensedBold.otf",
+      "path": "unhinted/otf/NotoSansOriyaUI/NotoSansOriyaUI-CondensedBold.otf",
       "postscript": [
         "NotoSansOriyaUI-CondensedBold"
       ],
-      "sha256": "0f31bca05b10ad751c78d44260549338e3ae4987699dab6a783dbc2d9a0dec38",
+      "sha256": "fc8ac955b85f2b1ab171c38b1486d285ee8eca1eda34aadd3a1df987d67aa1f5",
       "size": 62692,
       "style": "normal",
       "weight": 700,
@@ -75,12 +284,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansOriyaUI-CondensedThin.otf",
+      "path": "unhinted/otf/NotoSansOriyaUI/NotoSansOriyaUI-CondensedThin.otf",
       "postscript": [
         "NotoSansOriyaUI-CondensedThin"
       ],
-      "sha256": "6015b5a7e17dc79aef14a1d8451f55d6b64f4bf5ef6193ea9083ce1d5de216d7",
+      "sha256": "d4f765fdd6bcb2c46384ab197c42c4ea1347354e741fd597fc734427dea9f7b8",
       "size": 58924,
       "style": "normal",
       "weight": 100,
@@ -89,12 +299,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansOriyaUI-ExtraCondensed.otf",
+      "path": "unhinted/otf/NotoSansOriyaUI/NotoSansOriyaUI-ExtraCondensed.otf",
       "postscript": [
         "NotoSansOriyaUI-ExtraCondensed"
       ],
-      "sha256": "648500688f73c46ac2a2fa425c2dab1b917b805665d866fc2fd9ae231561f4ec",
+      "sha256": "e028b9f042524127fdd98beb4436ec62cd45826262831b821c82d471d92fd0ca",
       "size": 61472,
       "style": "normal",
       "weight": 400,
@@ -103,12 +314,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansOriyaUI-ExtraCondensedBlack.otf",
+      "path": "unhinted/otf/NotoSansOriyaUI/NotoSansOriyaUI-ExtraCondensedBlack.otf",
       "postscript": [
         "NotoSansOriyaUI-ExtraCondensedBlack"
       ],
-      "sha256": "3160af35d24a00db018aaa40bd6e945fdc7cb48cc79323f0d36541e79ab304ad",
+      "sha256": "3bec76744feb04e68cdc5f5ddf544295dc322aad1375e64cac50d7f97ed948c9",
       "size": 57808,
       "style": "normal",
       "weight": 900,
@@ -117,12 +329,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansOriyaUI-ExtraCondensedBold.otf",
+      "path": "unhinted/otf/NotoSansOriyaUI/NotoSansOriyaUI-ExtraCondensedBold.otf",
       "postscript": [
         "NotoSansOriyaUI-ExtraCondensedBold"
       ],
-      "sha256": "70a97bfe6bb0de670e481ff40a65001306a306be9b66f29a022fbed634941ccd",
+      "sha256": "2a357d4b63e977132b56f1990a330db90e0e88193f9f26c7792b85f4444726df",
       "size": 61412,
       "style": "normal",
       "weight": 700,
@@ -131,12 +344,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansOriyaUI-ExtraCondensedThin.otf",
+      "path": "unhinted/otf/NotoSansOriyaUI/NotoSansOriyaUI-ExtraCondensedThin.otf",
       "postscript": [
         "NotoSansOriyaUI-ExtraCondensedThin"
       ],
-      "sha256": "29dda6aba02774399484f6ab8f153e51cede4cb96f2d661f8fbf54be5c5cd26f",
+      "sha256": "80044ba4c35c419bb1880c4f1c46e54707ba3504a91cbb485dc035185ef7af26",
       "size": 54128,
       "style": "normal",
       "weight": 100,
@@ -145,12 +359,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansOriyaUI-Regular.otf",
+      "path": "unhinted/otf/NotoSansOriyaUI/NotoSansOriyaUI-Regular.otf",
       "postscript": [
         "NotoSansOriyaUI-Regular"
       ],
-      "sha256": "4d3c4c38a3c67da1ebaaac2eb09d2705d54a363267b6776050d646a3973ebc6c",
+      "sha256": "a7ce5e9b8014f5aa0a2a00f83dfca2c6e7afbbb41f723bf7b9c947d8bfb5f7e9",
       "size": 62764,
       "style": "normal",
       "weight": 400
@@ -158,12 +373,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansOriyaUI-Thin.otf",
+      "path": "unhinted/otf/NotoSansOriyaUI/NotoSansOriyaUI-Thin.otf",
       "postscript": [
         "NotoSansOriyaUI-Thin"
       ],
-      "sha256": "977fee4ffcc22e4e7afc45f1dd2e5383d142d8ead92eb3bfc456a31e5d3a7099",
+      "sha256": "7f34553749619424e269b20958e46c904825f0320db8645b3ab333c7cece7652",
       "size": 55168,
       "style": "normal",
       "weight": 100
@@ -171,12 +387,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOriyaUI-Black.ttf",
+      "path": "unhinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-Black.ttf",
       "postscript": [
         "NotoSansOriyaUI-Black"
       ],
-      "sha256": "d555eaaf5b0b94c43d264492f34f4923fe27df5a7181dad0c6e6701e17d97b86",
+      "sha256": "5c72aeacd49042fcd06b394b90a0bc1a11dd5a66108efe96a2b1a6574b40748f",
       "size": 91432,
       "style": "normal",
       "weight": 900
@@ -184,12 +401,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOriyaUI-Bold.ttf",
+      "path": "unhinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-Bold.ttf",
       "postscript": [
         "NotoSansOriyaUI-Bold"
       ],
-      "sha256": "90f98498be91cc3c9e3359d6982f28c9d7462007bfb4f6a6849a384ba3d54ec8",
+      "sha256": "e9aeff0a215a6c9f150b2ea9da304bc03b8aaa25b81182f47ab1f965973e3688",
       "size": 92996,
       "style": "normal",
       "weight": 700
@@ -197,12 +415,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOriyaUI-Condensed.ttf",
+      "path": "unhinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-Condensed.ttf",
       "postscript": [
         "NotoSansOriyaUI-Condensed"
       ],
-      "sha256": "e42552b7cdc712d97c79203740fddbb43070272144583eeeca78196f172b28ec",
+      "sha256": "602f7f571c859b2549401048075da9cc9b691de0c8a7eaf7c6ec852ec8a8490c",
       "size": 93644,
       "style": "normal",
       "weight": 400,
@@ -211,12 +430,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOriyaUI-CondensedBlack.ttf",
+      "path": "unhinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-CondensedBlack.ttf",
       "postscript": [
         "NotoSansOriyaUI-CondensedBlack"
       ],
-      "sha256": "e68c95d183d3571b47983ce12e66e5a9e4b03883078a7f6f39fade8d3b021b4d",
+      "sha256": "ca32234e11cc8e3d9b38199326cfe0b2e41675b85d689909f1ce1af6fe667960",
       "size": 90428,
       "style": "normal",
       "weight": 900,
@@ -225,12 +445,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOriyaUI-CondensedBold.ttf",
+      "path": "unhinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-CondensedBold.ttf",
       "postscript": [
         "NotoSansOriyaUI-CondensedBold"
       ],
-      "sha256": "4514d23983626fe89525aa2ffc90ecde7987806aaa5b423add35ae73dd1567a3",
+      "sha256": "1d3a5f765fa68275c467cce0567328c1f7a8483ef641a5163e61838e339365de",
       "size": 91444,
       "style": "normal",
       "weight": 700,
@@ -239,12 +460,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOriyaUI-CondensedThin.ttf",
+      "path": "unhinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-CondensedThin.ttf",
       "postscript": [
         "NotoSansOriyaUI-CondensedThin"
       ],
-      "sha256": "76a33fb18886f54b013f848b8b0ceb05ccadd3086ea1b21e22edf97988a70af9",
+      "sha256": "20a313cc413c6a0907467944124d538c49ced91c21df861ded1acfaa6274e528",
       "size": 96692,
       "style": "normal",
       "weight": 100,
@@ -253,12 +475,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOriyaUI-ExtraCondensed.ttf",
+      "path": "unhinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-ExtraCondensed.ttf",
       "postscript": [
         "NotoSansOriyaUI-ExtraCondensed"
       ],
-      "sha256": "a0c7c9d7395a4d7aaa2c118a7f93057411a5c6ddcb7ac66a48445fbaccba8ed0",
+      "sha256": "155a258c787227a480c99e80a216862ce181693cc764a9492eecde4c8f9db496",
       "size": 93352,
       "style": "normal",
       "weight": 400,
@@ -267,12 +490,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOriyaUI-ExtraCondensedBlack.ttf",
+      "path": "unhinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-ExtraCondensedBlack.ttf",
       "postscript": [
         "NotoSansOriyaUI-ExtraCondensedBlack"
       ],
-      "sha256": "7ab8eb99157f3b44c1da3aed8ecfe436f395e328e9fe485587bfcf86616fb512",
+      "sha256": "a2748f37cd8b49755d5257d9a9e42fff568958866ad52f25b3d2ce14f7082e7c",
       "size": 90712,
       "style": "normal",
       "weight": 900,
@@ -281,12 +505,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOriyaUI-ExtraCondensedBold.ttf",
+      "path": "unhinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-ExtraCondensedBold.ttf",
       "postscript": [
         "NotoSansOriyaUI-ExtraCondensedBold"
       ],
-      "sha256": "93a038b10f091905f7bee8039a033bf2cb0b83ebd313091e963e4052db1f546a",
+      "sha256": "872bcd4cba259c8006fb0e7a8fb84154fb666f36d8147316805bc94e3ea251ee",
       "size": 91236,
       "style": "normal",
       "weight": 700,
@@ -295,12 +520,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOriyaUI-ExtraCondensedThin.ttf",
+      "path": "unhinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-ExtraCondensedThin.ttf",
       "postscript": [
         "NotoSansOriyaUI-ExtraCondensedThin"
       ],
-      "sha256": "86bba729a000993bd472312a65e51af55de42dbf4a5d62068f6d87a21bb9c978",
+      "sha256": "e3424631612c68d4bba1295acf458d496e3ebe9aaf23954474d39c3334d03809",
       "size": 95996,
       "style": "normal",
       "weight": 100,
@@ -309,12 +535,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOriyaUI-Regular.ttf",
+      "path": "unhinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-Regular.ttf",
       "postscript": [
         "NotoSansOriyaUI-Regular"
       ],
-      "sha256": "c80251cb7f1c71f2d66605fb5f64e9c74bdbad6301a9cfc706f66b117a759dde",
+      "sha256": "ab0859d0a2aa5572066e8221cb0f13fafff05eeee774885b5035bb2776f1291a",
       "size": 95844,
       "style": "normal",
       "weight": 400
@@ -322,12 +549,13 @@
     {
       "axes": [],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansOriyaUI-Thin.ttf",
+      "path": "unhinted/ttf/NotoSansOriyaUI/NotoSansOriyaUI-Thin.ttf",
       "postscript": [
         "NotoSansOriyaUI-Thin"
       ],
-      "sha256": "cda9e90a3e1736df07e6e484e0f10123830f839a1cd9220509c2be3acbe97ed5",
+      "sha256": "35fba88c99ecd1dfa83dce48e3555f1bd9092fc90ed8293417d3af890b5315fe",
       "size": 99112,
       "style": "normal",
       "weight": 100
@@ -346,6 +574,7 @@
         }
       ],
       "cmap": "0,d,20-23,25,27-2c,2e-3f,5b-5f,7b-7e,a0,ad,d7,f7,964-965,b01-b03,b05-b0c,b0f-b10,b13-b28,b2a-b30,b32-b33,b35-b39,b3c-b44,b47-b48,b4b-b4d,b56-b57,b5c-b5d,b5f-b63,b66-b77,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,20b9,2212,25cc",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
       "instances": [
         {
@@ -433,11 +662,11 @@
           "name": "ExtraCondensed Black"
         }
       ],
-      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansOriyaUI-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansOriyaUI-VF.ttf",
       "postscript": [
         "NotoSansOriyaUI-Thin"
       ],
-      "sha256": "92d95d08aefb56cbd3ae8acd79088c1c14994bbad6437584f1e4f2ecb9e6a855",
+      "sha256": "7409e6852c694ab049584fa23a5d6e3407cb8b3dd6acce72d04d9292be73b34c",
       "size": 325664,
       "style": "normal",
       "weight": 100
@@ -447,8 +676,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -470,11 +699,11 @@
   "schema": 1,
   "slug": "noto-sans-oriya-ui",
   "upstream": {
-    "allowlist": "notofonts-notosansoriyaui",
-    "commit": "7c1e551cc2ee61f0c487d3e38766654d97e5e8cc",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/NotoSansOriyaUI"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "2.000"
+  "version": "1.01 uh"
 }

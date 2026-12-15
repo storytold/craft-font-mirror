@@ -1,0 +1,58 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved\rFont Name \"Righteous\"",
+  "designer": "Astigmatic (AOETI)",
+  "family": "Righteous",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17e,1fc-1ff,237,2c6-2c7,2d8-2dd,312,315,326,3c0,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2202,220f,2212,221e,2248,2260,fb01-fb02",
+      "fstype": 0,
+      "path": "font_data/Righteous-Regular.ttf",
+      "postscript": [
+        "Righteous-Regular"
+      ],
+      "sha256": "2ffb3fe5c27d7e6571210b800448c4e234e651b46c6b4426c1bb567e5341348a",
+      "size": 43104,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "b1db5fe20d21f924a8edcf8c6b7e1370c8a73329eafac9e58c6fcdbab8d6e41d",
+      "size": 1069
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License,\rVersion 1.1. This license is available with a FAQ at:\rhttp://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "font_data/Righteous-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "righteous--hngskj-font-vae",
+  "upstream": {
+    "allowlist": "hngskj-font-vae",
+    "commit": "4eeb3f49c44de79c4bb920a502f327e603faaf92",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/hngskj/Font-VAE"
+  },
+  "version": "1.000"
+}

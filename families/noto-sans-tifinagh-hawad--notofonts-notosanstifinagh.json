@@ -1,0 +1,81 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
+  "designer": "JamraPatel",
+  "family": "Noto Sans Tifinagh Hawad",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansTifinaghHawad-Regular.otf",
+      "postscript": [
+        "NotoSansTifinaghHawad-Regular"
+      ],
+      "sha256": "0b579f7ca8d8b6b78ccb66dcae629ee9094dfc1f8dddd07b7f9beabfb0cd71e8",
+      "size": 24496,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
+      "fstype": 0,
+      "path": "fonts/ttf/hinted/instance_ttf/NotoSansTifinaghHawad-Regular.ttf",
+      "postscript": [
+        "NotoSansTifinaghHawad-Regular"
+      ],
+      "sha256": "fc6f533a382e4cb0a6648319cc91357cb9c669a9ee62509d11f82539def7f7db",
+      "size": 39636,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,2c7,301-302,304,306-307,309,323,331,200c-200d,202e,25cc,2d30-2d67,2d6f-2d70,2d7f",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansTifinaghHawad-Regular.ttf",
+      "postscript": [
+        "NotoSansTifinaghHawad-Regular"
+      ],
+      "sha256": "3f62d8b77fc0bad97627b1e0fc82585bd063136401ec9edaa2242a15d88a03db",
+      "size": 27912,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-tifinagh-hawad--notofonts-notosanstifinagh",
+  "upstream": {
+    "allowlist": "notofonts-notosanstifinagh",
+    "commit": "a61422a2d9b9811d72bc6028dfec82157649fad3",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansTifinagh"
+  },
+  "version": "2.002"
+}

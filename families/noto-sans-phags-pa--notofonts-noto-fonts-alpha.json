@@ -1,0 +1,89 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2016 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Phags-Pa",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,3f,1801-1803,1805,200b-200f,2025-2026,25cc,3001-3002,3007-3011,3014-301b,a840-a877,fe00,feff",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansPhags/NotoSansPhags-Pa-Regular.otf",
+      "postscript": [
+        "NotoSansPhags-Pa-Regular"
+      ],
+      "sha256": "0b430a296394fb807412f1ea1a59d38c5a5e5fab3bbacf7355cdb8bbd3f40340",
+      "size": 27100,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,3f,1801-1803,1805,200b-200f,2025-2026,25cc,3001-3002,3007-3011,3014-301b,a840-a877,fe00,feff",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansPhags/NotoSansPhags-Pa-Regular.ttf",
+      "postscript": [
+        "NotoSansPhags-Pa-Regular"
+      ],
+      "sha256": "4d818a497d0e0ac00807c5c5d1378820c1a3580e5f1c8f0da0ab82338fb0ac1e",
+      "size": 35624,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,3f,1801-1803,1805,200b-200f,2025-2026,25cc,3001-3002,3007-3011,3014-301b,a840-a877,fe00,feff",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {},
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansPhags-Pa-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansPhags-Pa-Regular"
+      ],
+      "sha256": "d305da5f4174b8ffd1cc9a26675fec4ca05b1c7748a7f0984bfa5886f8e03b9f",
+      "size": 34912,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-phags-pa--notofonts-noto-fonts-alpha",
+  "upstream": {
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
+  },
+  "version": "1.901"
+}

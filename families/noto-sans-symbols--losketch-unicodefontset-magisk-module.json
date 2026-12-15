@@ -1,0 +1,60 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Symbols",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20bf,20d0-20e2,20e4-20f0,2102,2104,2107-2108,210a-2112,2114-2115,2118-211d,2124,2127-2129,212c-212d,212f-2131,2133-213a,213c-214c,214e,2190-2319,231c-23bd,23cd-23e8,23ed-23ef,23f1-23f2,2400-2426,2440-244a,2460-25fc,25ff,2602-260d,260f-2613,2616-261c,261e-2639,263b-2647,2654-265f,2661-2662,2664,2667-267e,2680-2692,2694-26a0,26a2-26a9,26ac-26bc,26bf-26c3,26c6-26cd,26cf-26d3,26d5-26e9,26eb-26f1,26f4,26f6-26f9,26fb-26fc,26fe-26ff,2701-2704,2706-2709,270d-2727,2729-2743,2745-274b,274d,274f-2752,2756,2758-2763,2765-2794,2798-27af,27b1-27be,27c0-2b1a,2b1d-2b4c,2b51-2b54,2b56-2b59,4dc0-4dff,10140-1018a,10190-1019b,101d0-101fd,1d000-1d0f5,1d100-1d126,1d129-1d1dd,1d200-1d245,1d300-1d356,1d360-1d371,1d400-1d454,1d456-1d49c,1d49e-1d49f,1d4a2,1d4a5-1d4a6,1d4a9-1d4ac,1d4ae-1d4b9,1d4bb,1d4bd-1d4c3,1d4c5-1d505,1d507-1d50a,1d50d-1d514,1d516-1d51c,1d51e-1d539,1d53b-1d53e,1d540-1d544,1d546,1d54a-1d550,1d552-1d6a5,1d6a8-1d7cb,1d7ce-1d7ff,1f000-1f003,1f005-1f02b,1f030-1f093,1f0a0-1f0ae,1f0b1-1f0be,1f0c1-1f0ce,1f0d1-1f0df,1f19b-1f1ac,1f23b,1f700-1f773",
+      "fstype": 0,
+      "path": "module/system/fonts/NotoSansSymbols-Regular-Subsetted.ttf",
+      "postscript": [
+        "NotoSansSymbols-Regular-Subsetted"
+      ],
+      "sha256": "695b40e69b5024db6d74b069510f5221c12776e2275c9141a27568cc9b370f2d",
+      "size": 708020,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "3c7834c34dc3acf6e7b814871092974559df98e025ea90ef322817f2240fcd72",
+      "size": 11343
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "module/system/fonts/NotoSansSymbols-Regular-Subsetted.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "noto-sans-symbols--losketch-unicodefontset-magisk-module",
+  "upstream": {
+    "allowlist": "losketch-unicodefontset-magisk-module",
+    "commit": "4b45060563a003f0391cd4587e6b0959fc7cf1d6",
+    "kind": "git",
+    "tag": "v2.0.0-beta.1",
+    "url": "https://github.com/Losketch/UnicodeFontSet-magisk-module"
+  },
+  "version": "1.09 uh"
+}

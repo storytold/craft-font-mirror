@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10a80-10a9f",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansOldNorthArabian/NotoSansOldNorthArabian-Regular.otf",
+      "path": "archive/hinted/NotoSansOldNorthArabian/NotoSansOldNorthArabian-Regular.ttf",
       "postscript": [
         "NotoSansOldNorthArabian-Regular"
       ],
-      "sha256": "319ab8ab6ed92f768bc34a73b3f71354a2286f1be3995ed3537032160a725a02",
-      "size": 6276,
+      "sha256": "8e7d8fdcbdc13153b84eca66a524f83a72abc9edb6dce85434c71b94fd5349e0",
+      "size": 7284,
       "style": "normal",
       "weight": 400
     },
@@ -23,12 +23,82 @@
       "axes": [],
       "cmap": "0,d,20,a0,10a80-10a9f",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansOldNorthArabian/NotoSansOldNorthArabian-Regular.ttf",
+      "path": "archive/unhinted/NotoSansOldNorthArabian/NotoSansOldNorthArabian-Regular.ttf",
       "postscript": [
         "NotoSansOldNorthArabian-Regular"
       ],
-      "sha256": "83ca7ccdbcc754d7107fdfd94a37793d73eeefdead42e2fbc4269fecc25ef409",
+      "sha256": "6d4e0f32ab4bc7bee8954e21ee80c3e20dc50b7b0961668a9455e7a809e78cf0",
       "size": 7284,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10a80-10a9f",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOldNorthArabian/NotoSansOldNorthArabian-Regular.ttf",
+      "postscript": [
+        "NotoSansOldNorthArabian-Regular"
+      ],
+      "sha256": "a1d5256f01dc14f8185f9e318e37a714b45573c5cea9f5cc5626f476b17afbf1",
+      "size": 7228,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10a80-10a9f",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansOldNorthArabian/NotoSansOldNorthArabian-Regular.otf",
+      "postscript": [
+        "NotoSansOldNorthArabian-Regular"
+      ],
+      "sha256": "da149d1b299bdcd84dbfc5af87372f77e174550b71578327b135120fd302a534",
+      "size": 6132,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10a80-10a9f",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansOldNorthArabian/NotoSansOldNorthArabian-Regular.ttf",
+      "postscript": [
+        "NotoSansOldNorthArabian-Regular"
+      ],
+      "sha256": "d347ae2af4290b755ca5adebe39e7aac8f42c93a61c853fdce7d833304861750",
+      "size": 7204,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,10a80-10a9f",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansOldNorthArabian-VF.ttf",
+      "postscript": [
+        "NotoSansOldNorthArabian-Regular"
+      ],
+      "sha256": "5dde23a2bfff02a875fd146cdf36bc4c2ed751bdcf3af47d8d1e3bc9e2a25d38",
+      "size": 7500,
       "style": "normal",
       "weight": 400
     }
@@ -37,8 +107,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -60,11 +130,11 @@
   "schema": 1,
   "slug": "noto-sans-old-north-arabian",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.000"
 }

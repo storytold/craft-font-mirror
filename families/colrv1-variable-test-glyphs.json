@@ -229,12 +229,246 @@
       ],
       "cmap": "f0100-f0103,f0200-f0247,f0300-f0305,f0500-f0508,f0600-f0603,f0700-f0705,f0800-f0803,f0900-f0906,f0a00-f0a1b,f0b00-f0b07,f0c00-f0c0a,f0d00,f0e00-f0e01,f0f00-f0f06,f1000,f1100-f1101,f1200,f1300-f1317,f1400-f140f,fe001-fe007",
       "fstype": 0,
-      "path": "font-test-data/test_data/ttf/test_glyphs-glyf_colr_1_variable.ttf",
+      "path": "fonts/test_glyphs-glyf_colr_1_variable.ttf",
       "postscript": [
         "COLRv1VariableTestGlyphs-Regular"
       ],
-      "sha256": "5647de2386d42946624145a43e80982978727dd27701bb38b791474b8417b91f",
+      "sha256": "ad575a09d6748aebcb3b90ffd384c64d5c64b5fd9927967e7cd7cc0d70c98d34",
       "size": 53096,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 90,
+          "min": -90,
+          "tag": "SWPS"
+        },
+        {
+          "max": 90,
+          "min": -90,
+          "tag": "SWPE"
+        },
+        {
+          "max": 2,
+          "min": -2,
+          "tag": "SWC1"
+        },
+        {
+          "max": 2,
+          "min": -2,
+          "tag": "SWC2"
+        },
+        {
+          "max": 2,
+          "min": -2,
+          "tag": "SWC3"
+        },
+        {
+          "max": 2,
+          "min": -2,
+          "tag": "SWC4"
+        },
+        {
+          "max": 200,
+          "min": -200,
+          "tag": "SCOX"
+        },
+        {
+          "max": 200,
+          "min": -200,
+          "tag": "SCOY"
+        },
+        {
+          "max": 2,
+          "min": -2,
+          "tag": "SCSX"
+        },
+        {
+          "max": 2,
+          "min": -2,
+          "tag": "SCSY"
+        },
+        {
+          "max": 1000,
+          "min": -1000,
+          "tag": "GRX0"
+        },
+        {
+          "max": 1000,
+          "min": -1000,
+          "tag": "GRY0"
+        },
+        {
+          "max": 1000,
+          "min": -1000,
+          "tag": "GRX1"
+        },
+        {
+          "max": 1000,
+          "min": -1000,
+          "tag": "GRY1"
+        },
+        {
+          "max": 1000,
+          "min": -1000,
+          "tag": "GRX2"
+        },
+        {
+          "max": 1000,
+          "min": -1000,
+          "tag": "GRY2"
+        },
+        {
+          "max": 1000,
+          "min": -1000,
+          "tag": "GRR0"
+        },
+        {
+          "max": 1000,
+          "min": -1000,
+          "tag": "GRR1"
+        },
+        {
+          "max": 2,
+          "min": -2,
+          "tag": "COL1"
+        },
+        {
+          "max": 2,
+          "min": -2,
+          "tag": "COL2"
+        },
+        {
+          "max": 2,
+          "min": -2,
+          "tag": "COL3"
+        },
+        {
+          "max": 539.99,
+          "min": 0,
+          "tag": "ROTA"
+        },
+        {
+          "max": 500,
+          "min": -500,
+          "tag": "ROTX"
+        },
+        {
+          "max": 500,
+          "min": -500,
+          "tag": "ROTY"
+        },
+        {
+          "max": 90,
+          "min": -90,
+          "tag": "SKXA"
+        },
+        {
+          "max": 90,
+          "min": -90,
+          "tag": "SKYA"
+        },
+        {
+          "max": 500,
+          "min": -500,
+          "tag": "SKCX"
+        },
+        {
+          "max": 500,
+          "min": -500,
+          "tag": "SKCY"
+        },
+        {
+          "max": 2,
+          "min": -2,
+          "tag": "TRXX"
+        },
+        {
+          "max": 2,
+          "min": -2,
+          "tag": "TRYX"
+        },
+        {
+          "max": 2,
+          "min": -2,
+          "tag": "TRXY"
+        },
+        {
+          "max": 2,
+          "min": -2,
+          "tag": "TRYY"
+        },
+        {
+          "max": 500,
+          "min": -500,
+          "tag": "TRDX"
+        },
+        {
+          "max": 500,
+          "min": -500,
+          "tag": "TRDY"
+        },
+        {
+          "max": 500,
+          "min": -500,
+          "tag": "TLDX"
+        },
+        {
+          "max": 500,
+          "min": -500,
+          "tag": "TLDY"
+        },
+        {
+          "max": 500,
+          "min": -500,
+          "tag": "CLXI"
+        },
+        {
+          "max": 500,
+          "min": -500,
+          "tag": "CLYI"
+        },
+        {
+          "max": 500,
+          "min": -500,
+          "tag": "CLXA"
+        },
+        {
+          "max": 500,
+          "min": -500,
+          "tag": "CLYA"
+        },
+        {
+          "max": 500,
+          "min": -500,
+          "tag": "CLIO"
+        },
+        {
+          "max": 0,
+          "min": -1,
+          "tag": "APH1"
+        },
+        {
+          "max": 0,
+          "min": -1,
+          "tag": "APH2"
+        },
+        {
+          "max": 0,
+          "min": -1,
+          "tag": "APH3"
+        }
+      ],
+      "cmap": "f0100-f0103,f0200-f0247,f0300-f0305,f0500-f0508,f0600-f0603,f0700-f0705,f0800-f0803,f0900-f0906,f0a00-f0a1b,f0b00-f0b07,f0c00-f0c0a,f0d00,f0e00-f0e01,f0f00-f0f06,f1000,f1100-f1101,f1200,f1300-f1317,f1400-f140f,fe001-fe007",
+      "fstype": 0,
+      "path": "fonts/test_glyphs-glyf_colr_1_variable_no_cliplist.ttf",
+      "postscript": [
+        "COLRv1VariableTestGlyphs-Regular"
+      ],
+      "sha256": "87cd083453a77e9f7b33d622aeda109730b5221890596f5370ec48128934e005",
+      "size": 50132,
       "style": "normal",
       "weight": 400
     }
@@ -242,9 +476,9 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "LICENSE-APACHE",
-      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
-      "size": 9701
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
     },
     "name_table": {},
     "spdx": "Apache-2.0"
@@ -256,9 +490,8 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; empty copyright (name ID 0)",
+    "note": "empty copyright (name ID 0)",
     "reasons": [
-      "license-mismatch",
       "other",
       "name-table-license-absent"
     ],
@@ -268,11 +501,11 @@
   "schema": 1,
   "slug": "colrv1-variable-test-glyphs",
   "upstream": {
-    "allowlist": "googlefonts-fontations",
-    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "allowlist": "googlefonts-color-fonts",
+    "commit": "e830e042b0e93fd5b0197a7fe9f0398f6d87f467",
     "kind": "git",
-    "tag": "incremental-font-transfer-v0.11.1",
-    "url": "https://github.com/googlefonts/fontations"
+    "tag": null,
+    "url": "https://github.com/googlefonts/color-fonts"
   },
-  "version": "2024-01-18T17:57:46.854866"
+  "version": "2024-05-27T11:29:29.747664"
 }

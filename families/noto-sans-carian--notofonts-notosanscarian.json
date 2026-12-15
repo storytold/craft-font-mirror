@@ -1,0 +1,83 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Carian",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansCarian-Regular.otf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "95a116eeb07a143f140a9f66f0465710f55bbf2e74e10d588463f7221fd51b42",
+      "size": 5592,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "path": "fonts/ttf/hinted/instance_ttf/NotoSansCarian-Regular.ttf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "51fb2d1f8dd68028c352e049fa5a553a519019b82a8a7b5bfed4b05a2121fe22",
+      "size": 12720,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,102a0-102d0",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansCarian-Regular.ttf",
+      "postscript": [
+        "NotoSansCarian-Regular"
+      ],
+      "sha256": "9a19e9b30449959d0f3b225bf34a17fd97851e89f73b39358504e0323bb05aa7",
+      "size": 6596,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-carian--notofonts-notosanscarian",
+  "upstream": {
+    "allowlist": "notofonts-notosanscarian",
+    "commit": "0ed56cd216d76b44c42925e345453c22f7922573",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansCarian"
+  },
+  "version": "2.000"
+}

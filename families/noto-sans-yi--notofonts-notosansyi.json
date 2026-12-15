@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Yi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansYi-Regular.otf",
+      "postscript": [
+        "NotoSansYi-Regular"
+      ],
+      "sha256": "0e8042e3632ff0a97860a19c717f4ac33ab1d9899b53fe20190ff3ff8f50f672",
+      "size": 92164,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansYi-Regular.ttf",
+      "postscript": [
+        "NotoSansYi-Regular"
+      ],
+      "sha256": "c051ac8ee0e37b5170af5e5f68b94fc8d0c39ef210b48e6363021cbabfc9e194",
+      "size": 182784,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-yi--notofonts-notosansyi",
+  "upstream": {
+    "allowlist": "notofonts-notosansyi",
+    "commit": "811aae2a943ef0cf7facda172ecce856bb7b55e0",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansYi"
+  },
+  "version": "2.000"
+}

@@ -1,0 +1,72 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "codicon",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "ea60-ea88,ea8a-ea8c,ea8f-eac7,eac9,eacc-eb09,eb0b-eb4e,eb50-ec1e",
+      "fstype": 0,
+      "path": "FontPatcher/src/glyphs/codicons/codicon.ttf",
+      "postscript": [
+        "codicon"
+      ],
+      "sha256": "9fa329ff7420642ec65d17085249dc639a635d83d6a58952b2431cfc934689e6",
+      "size": 70048,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ea60-ea88,ea8a-ea8c,ea8f-eac7,eac9,eacc-eb09,eb0b-eb4e,eb50-ec1e",
+      "fstype": 0,
+      "path": "FontPatcher/src/glyphs/codicons/codicon_orig.ttf",
+      "postscript": [
+        "codicon"
+      ],
+      "sha256": "e8eb23d7e283a9a866fb7a55f0096734f5cf947a419ffb99f0b6ffa07b14606d",
+      "size": 76140,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "FontPatcher/src/glyphs/codicons/LICENSE.txt",
+      "sha256": "d6239afa918961b465b07bf7411cbe34ff6685854f58553db7966f4881a0211f",
+      "size": 19047
+    },
+    "name_table": {},
+    "spdx": "CC-BY-4.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0); allowlist expects MIT, found CC-BY-4.0",
+    "reasons": [
+      "other",
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "codicon--iolo-6x2x1-fonts",
+  "upstream": {
+    "allowlist": "iolo-6x2x1-fonts",
+    "commit": "507377f60acd148dd70a9ac4b346aa150f3efa22",
+    "kind": "git",
+    "tag": "v0.0.3",
+    "url": "https://github.com/iolo/6x2x1-fonts"
+  },
+  "version": "1.10"
+}

@@ -1,0 +1,68 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Music",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,2669-266f,1d000-1d0f5,1d100-1d126,1d129-1d1e8,1d200-1d245",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoMusic-Regular.otf",
+      "postscript": [
+        "NotoMusic-Regular"
+      ],
+      "sha256": "4ab6bd44f70877f25c09a2a735e0c15eb1e5e4b370798f3b0b1347a65b612fec",
+      "size": 60824,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,2669-266f,1d000-1d0f5,1d100-1d126,1d129-1d1e8,1d200-1d245",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoMusic-Regular.ttf",
+      "postscript": [
+        "NotoMusic-Regular"
+      ],
+      "sha256": "6e1cc5a7551a40cdc36e2f1105591aa3dfc023df85d586ae1dd203f09e5b8ce5",
+      "size": 80964,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-music--notofonts-notomusic",
+  "upstream": {
+    "allowlist": "notofonts-notomusic",
+    "commit": "c440855386e89c990f21b60856c4448ab7964ef8",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoMusic"
+  },
+  "version": "2.000"
+}

@@ -1,0 +1,71 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2009-2010 Design Science, Inc.\nCopyright (c) 2014-2018 Khan Academy",
+  "designer": "",
+  "family": "KaTeX_Math",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,30-39,41-5a,61-7a,a0,393-394,398,39b,39e,3a0,3a3,3a5-3a6,3a8-3a9,3b1-3c9,3d1,3d5-3d6,3f1,3f5,e131,e237",
+      "fstype": 0,
+      "path": "fonts/KaTeX_Math-BoldItalic.ttf",
+      "postscript": [
+        "KaTeX_Math-BoldItalic"
+      ],
+      "sha256": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5",
+      "size": 31196,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20,30-39,41-5a,61-7a,a0,393-394,398,39b,39e,3a0,3a3,3a5-3a6,3a8-3a9,3b1-3c9,3d1,3d5-3d6,3f1,3f5,e131,e237",
+      "fstype": 0,
+      "path": "fonts/KaTeX_Math-Italic.ttf",
+      "postscript": [
+        "KaTeX_Math-Italic"
+      ],
+      "sha256": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a",
+      "size": 31308,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3",
+      "size": 1107
+    },
+    "name_table": {
+      "id13": "Copyright (c) 2009-2010, Design Science, Inc. (<www.mathjax.org>)\nCopyright (c) 2014-2018 Khan Academy (<www.khanacademy.org>),\nwith Reserved Font Name KaTeX_Math.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license available with a FAQ at:\nhttp://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/KaTeX_Math-BoldItalic.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; fonts/KaTeX_Math-Italic.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; allowlist expects Apache-2.0 AND MIT AND OFL-1.1, found MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "katex-math--khan-katex",
+  "upstream": {
+    "allowlist": "khan-katex",
+    "commit": "8000fbd4e29cca2c0cb1e88b745af3ed2f436b66",
+    "kind": "git",
+    "tag": "v0.19.1",
+    "url": "https://github.com/KaTeX/KaTeX"
+  },
+  "version": "1.1; ttfautohint (v1.8.3)"
+}

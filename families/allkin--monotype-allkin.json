@@ -1,0 +1,77 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2025 Monotype Imaging Inc., with Reserved Font Name Allkin.",
+  "designer": "Monotype Design Studio",
+  "family": "Allkin",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e000-e00b,e00d-e0c4",
+      "fstype": 0,
+      "path": "fonts/otf/Allkin-Regular.otf",
+      "postscript": [
+        "Allkin-Regular"
+      ],
+      "sha256": "d313b717d2a8d80d06c0b19190c73c42e334398ab42e03249e6a619328252008",
+      "size": 49244,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,e000-e00b,e00d-e0c4",
+      "fstype": 0,
+      "path": "fonts/ttf/Allkin-Regular.ttf",
+      "postscript": [
+        "Allkin-Regular"
+      ],
+      "sha256": "a42528bc602dde380c3ea3799adf81306fc34883dc336d3b8661576ab44555cf",
+      "size": 73664,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "1dddf4632c0f7c4eef0ed7a88621aae99d48efe5e4204a961ed2679a5d6505f2",
+      "size": 4409
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "be758e21184073176ffe83691cbd47bdd9c0a9c76f7758a93484668974c8b0af",
+      "size": 826
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Allkin"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "allkin--monotype-allkin",
+  "upstream": {
+    "allowlist": "monotype-allkin",
+    "commit": "2561f7810f44ae3a53147abb2f067e3e306a9254",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Monotype/Allkin"
+  },
+  "version": "1.01"
+}

@@ -8,7 +8,7 @@
       "axes": [],
       "cmap": "30-39,5f,61-7a,f0001-f1af0",
       "fstype": 0,
-      "path": "FontPatcher/src/glyphs/materialdesign/MaterialDesignIconsDesktop.ttf",
+      "path": "patcher/src/glyphs/materialdesign/MaterialDesignIconsDesktop.ttf",
       "postscript": [
         "MaterialDesignIconsDesktop"
       ],
@@ -21,7 +21,7 @@
       "axes": [],
       "cmap": "30-39,5f,61-7a,f0001-f1af0",
       "fstype": 0,
-      "path": "FontPatcher/src/glyphs/materialdesign/MaterialDesignIconsDesktop_orig.ttf",
+      "path": "patcher/src/glyphs/materialdesign/MaterialDesignIconsDesktop_orig.ttf",
       "postscript": [
         "MaterialDesignIconsDesktop"
       ],
@@ -34,7 +34,7 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "FontPatcher/src/glyphs/materialdesign/LICENSE",
+      "path": "patcher/src/glyphs/materialdesign/LICENSE",
       "sha256": "3bae6305bcaa6d10219b999f65c342034c2d40b1c0e8567fa08605e73ccba829",
       "size": 992
     },
@@ -48,7 +48,7 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "empty copyright (name ID 0); allowlist expects MIT, found Apache-2.0",
+    "note": "empty copyright (name ID 0); allowlist expects OFL-1.1, found Apache-2.0",
     "reasons": [
       "other",
       "license-mismatch",
@@ -60,11 +60,11 @@
   "schema": 1,
   "slug": "material-design-icons-desktop",
   "upstream": {
-    "allowlist": "iolo-8x4x4-fonts",
-    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
+    "allowlist": "dithernaut-quanta-strike",
+    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
     "kind": "git",
-    "tag": "v0.0.7",
-    "url": "https://github.com/iolo/8x4x4-fonts"
+    "tag": "v0.6.4",
+    "url": "https://github.com/dithernaut/quanta-strike"
   },
   "version": "1.0"
 }

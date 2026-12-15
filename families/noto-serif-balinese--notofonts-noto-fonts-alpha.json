@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Serif Balinese",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1b00-1b4b,1b50-1b7c,200b-200d,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSerifBalinese/NotoSerifBalinese-Regular.otf",
+      "postscript": [
+        "NotoSerifBalinese-Regular"
+      ],
+      "sha256": "0a254d5140354f5e769d33f47884bec178baf0d325f897c61710a68de79a97dd",
+      "size": 32620,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1b00-1b4b,1b50-1b7c,200b-200d,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/serif/NotoSerifBalinese/NotoSerifBalinese-Regular.ttf",
+      "postscript": [
+        "NotoSerifBalinese-Regular"
+      ],
+      "sha256": "d7991921878fd4feff0eebe02d6ff35a9eb05cb7bfffdd3eab9784272cc128ac",
+      "size": 51196,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,a0,1b00-1b4b,1b50-1b7c,200b-200d,25cc",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/serif/NotoSerifBalinese-Regular-VF.ttf",
+      "postscript": [
+        "NotoSerifBalinese-Regular"
+      ],
+      "sha256": "4559575d59e3974eba9255d2d6a767af7cf61575d8d0dc05b865d3fe62fd3e81",
+      "size": 52168,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-serif-balinese--notofonts-noto-fonts-alpha",
+  "upstream": {
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
+  },
+  "version": "2.000"
+}

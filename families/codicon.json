@@ -10,7 +10,7 @@
       "axes": [],
       "cmap": "ea60-ea88,ea8a-ea8c,ea8f-eac7,eac9,eacc-eb09,eb0b-eb4e,eb50-ec1e",
       "fstype": 0,
-      "path": "FontPatcher/src/glyphs/codicons/codicon.ttf",
+      "path": "patcher/src/glyphs/codicons/codicon.ttf",
       "postscript": [
         "codicon"
       ],
@@ -23,7 +23,7 @@
       "axes": [],
       "cmap": "ea60-ea88,ea8a-ea8c,ea8f-eac7,eac9,eacc-eb09,eb0b-eb4e,eb50-ec1e",
       "fstype": 0,
-      "path": "FontPatcher/src/glyphs/codicons/codicon_orig.ttf",
+      "path": "patcher/src/glyphs/codicons/codicon_orig.ttf",
       "postscript": [
         "codicon"
       ],
@@ -36,7 +36,7 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "FontPatcher/src/glyphs/codicons/LICENSE.txt",
+      "path": "patcher/src/glyphs/codicons/LICENSE.txt",
       "sha256": "d6239afa918961b465b07bf7411cbe34ff6685854f58553db7966f4881a0211f",
       "size": 19047
     },
@@ -50,7 +50,7 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "empty copyright (name ID 0); allowlist expects MIT, found CC-BY-4.0",
+    "note": "empty copyright (name ID 0); allowlist expects OFL-1.1, found CC-BY-4.0",
     "reasons": [
       "other",
       "license-mismatch",
@@ -62,11 +62,11 @@
   "schema": 1,
   "slug": "codicon",
   "upstream": {
-    "allowlist": "iolo-8x4x4-fonts",
-    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
+    "allowlist": "dithernaut-quanta-strike",
+    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
     "kind": "git",
-    "tag": "v0.0.7",
-    "url": "https://github.com/iolo/8x4x4-fonts"
+    "tag": "v0.6.4",
+    "url": "https://github.com/dithernaut/quanta-strike"
   },
   "version": "1.10"
 }

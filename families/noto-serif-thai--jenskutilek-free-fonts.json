@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SERIF"
+  ],
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
+  "family": "Noto Serif Thai",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,25cc,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Serif Thai/TTF/NotoSerifThai-Bold.ttf",
+      "postscript": [
+        "NotoSerifThai-Bold"
+      ],
+      "sha256": "614e59cb2675ae2cbdaf8cc68261ca461a928170835cac5601496f18a9057615",
+      "size": 28832,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,25cc,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Serif Thai/TTF/NotoSerifThai-Regular.ttf",
+      "postscript": [
+        "NotoSerifThai"
+      ],
+      "sha256": "720da8c48a0640883bca61c07d0c287695214da630b776aa30166320fe160df0",
+      "size": 29324,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Thai",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-serif-thai--jenskutilek-free-fonts",
+  "upstream": {
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
+  },
+  "version": "1.03"
+}

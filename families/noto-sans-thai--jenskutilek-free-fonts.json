@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2011 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
+  "family": "Noto Sans Thai",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,25cc,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Thai/TTF/NotoSansThai-Bold.ttf",
+      "postscript": [
+        "NotoSansThai-Bold"
+      ],
+      "sha256": "b9b327acc54a8f46d6b72b67efd93d60a36ef76f9bac7d44d4d4f0de77530219",
+      "size": 28436,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,2bc,2d7,303,331,e01-e3a,e3f-e5b,200b-200d,25cc,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Thai/TTF/NotoSansThai-Regular.ttf",
+      "postscript": [
+        "NotoSansThai"
+      ],
+      "sha256": "3a187fdc781daa26a12acd0cc26c311c3dd6ba45553d47281fb22d64fbfba016",
+      "size": 33444,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Thai",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-thai--jenskutilek-free-fonts",
+  "upstream": {
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
+  },
+  "version": "1.03"
+}

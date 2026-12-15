@@ -1,0 +1,69 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright (c) 2020, Chen",
+  "designer": "",
+  "family": "Untitled1",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "30,39,3f,41-43,5b,5d",
+      "fstype": 0,
+      "path": "example/output.otf",
+      "postscript": [
+        "Untitled1"
+      ],
+      "sha256": "a82fece1faf5472a3d9bd43352d0bfbae2648a366b2f96fccc214c36c5d60ac2",
+      "size": 5076,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "30,39,3f,41-43,5b,5d",
+      "fstype": 0,
+      "path": "example/output.ttf",
+      "postscript": [
+        "Untitled1"
+      ],
+      "sha256": "eb53bbbfb8ff4fa84f04a3ff594d41f28eff4820dd3782204e538493e89d42fb",
+      "size": 2996,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "0828af62592bfa7e38efaf1f8cf060332ef71548e2ed898e280a8f5d4d4221f5",
+      "size": 1100
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "untitled1--fontpixel-font-template",
+  "upstream": {
+    "allowlist": "fontpixel-font-template",
+    "commit": "6b613e2d73d7189b754db04fb5c62e198594d882",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/fontpixel/font-template"
+  },
+  "version": "001.000"
+}

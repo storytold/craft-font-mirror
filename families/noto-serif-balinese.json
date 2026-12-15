@@ -10,11 +10,50 @@
       "axes": [],
       "cmap": "0,d,20,a0,1b00-1b4b,1b50-1b7c,200b-200d,25cc",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSerifBalinese-Regular.otf",
+      "path": "archive/hinted/NotoSerifBalinese/NotoSerifBalinese-Regular.ttf",
       "postscript": [
         "NotoSerifBalinese-Regular"
       ],
-      "sha256": "4078d4e6b47bf7f14d64a940de9a5d7051150afd88d65ded62ece67592daee25",
+      "sha256": "7508bec05c0b40ea2b69cc6caee4ed048e3ae0acd3b3a2b10e4cda4ba7ce19fa",
+      "size": 51196,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1b00-1b4b,1b50-1b7c,200b-200d,25cc",
+      "fstype": 0,
+      "path": "archive/unhinted/NotoSerifBalinese/NotoSerifBalinese-Regular.ttf",
+      "postscript": [
+        "NotoSerifBalinese-Regular"
+      ],
+      "sha256": "9acc457771fea76407db19b6d7b4a4652c48d08e868e05fa6545a7c94b2ba5af",
+      "size": 51196,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1b00-1b4b,1b50-1b7c,200b-200d,25cc",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSerifBalinese/NotoSerifBalinese-Regular.ttf",
+      "postscript": [
+        "NotoSerifBalinese-Regular"
+      ],
+      "sha256": "386d06a3f5e3b32c651ba5dd82c4e5e0060b0709f77ce8a2a80b1d36a6ae1e97",
+      "size": 51200,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1b00-1b4b,1b50-1b7c,200b-200d,25cc",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSerifBalinese/NotoSerifBalinese-Regular.otf",
+      "postscript": [
+        "NotoSerifBalinese-Regular"
+      ],
+      "sha256": "6b3cb1283d73e3b07719f5b4cf50aace1d1262f072feb21ceb90f7f35f3508e2",
       "size": 32416,
       "style": "normal",
       "weight": 400
@@ -23,39 +62,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,1b00-1b4b,1b50-1b7c,200b-200d,25cc",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSerifBalinese-Regular.ttf",
+      "path": "unhinted/ttf/NotoSerifBalinese/NotoSerifBalinese-Regular.ttf",
       "postscript": [
         "NotoSerifBalinese-Regular"
       ],
-      "sha256": "fbf80e48a83f355d77d34d2357f018945342fd423d3d3799678445555735fed8",
+      "sha256": "345e7f27f79d720d0b7e43098d6bd0a9cbc165a36c42db8aa1965f067e9713c0",
       "size": 51176,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,1b00-1b4b,1b50-1b7c,200b-200d,25cc",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "fonts/ttf/unhinted/variable_ttf/NotoSerifBalinese-VF.ttf",
-      "postscript": [
-        "NotoSerifBalinese-Regular"
-      ],
-      "sha256": "67b2adeee59b77df40a0c8c663a132a706fe3b48eb2d6b9c9d7be16eefc66134",
-      "size": 51884,
       "style": "normal",
       "weight": 400
     }
@@ -64,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -87,11 +99,11 @@
   "schema": 1,
   "slug": "noto-serif-balinese",
   "upstream": {
-    "allowlist": "notofonts-notoserifbalinese",
-    "commit": "f288e7941b2e24167996e24b8411505e539c97b5",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/NotoSerifBalinese"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.000"
 }

@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansOsmanya-Regular.otf",
+      "path": "archive/hinted/NotoSansOsmanya/NotoSansOsmanya-Regular.ttf",
       "postscript": [
         "NotoSansOsmanya-Regular"
       ],
-      "sha256": "fd8bc9ee8a5600acceea2d12b327bb712b294a86e5c39e31d4cfc968e0823ccc",
-      "size": 7864,
+      "sha256": "4ec903293f5dc7355b35e68df37d740120b67e83db811552c9e440e053deb528",
+      "size": 16892,
       "style": "normal",
       "weight": 400
     },
@@ -23,31 +23,65 @@
       "axes": [],
       "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansOsmanya-Regular.ttf",
+      "path": "archive/unhinted/NotoSansOsmanya/NotoSansOsmanya-Regular.ttf",
       "postscript": [
         "NotoSansOsmanya-Regular"
       ],
-      "sha256": "e44f20bc605cfb3bdf50cb4c82b485e291ed062c3eb84e9ca1d467f68280b7c7",
-      "size": 9176,
+      "sha256": "23c39b51c92db08032a33f1727150e1dd8a07adf4e380f99ec7763fdb39414d7",
+      "size": 8512,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansOsmanya/NotoSansOsmanya-Regular.ttf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "0b306cdceca2bb523f7bf735e1ce1612696c23d9df26ca570c84d3e6370bbcc6",
+      "size": 16916,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansOsmanya/NotoSansOsmanya-Regular.otf",
+      "postscript": [
+        "NotoSansOsmanya-Regular"
+      ],
+      "sha256": "ec25393139cdc4510daa88f43602a6dfe95096263165001b04ae17b6ae7d62fb",
+      "size": 6784,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
       "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
       "fstype": 0,
       "instances": [
         {
-          "coordinates": {},
+          "coordinates": {
+            "wght": 400
+          },
           "name": "Regular"
         }
       ],
-      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansOsmanyaGX.ttf",
+      "path": "unhinted/slim-variable-ttf/NotoSansOsmanya-VF.ttf",
       "postscript": [
         "NotoSansOsmanya-Regular"
       ],
-      "sha256": "3ad5ee9097c726deee0c5c487e36e35b621688df93813e9d3c6102001a29c1c4",
-      "size": 10044,
+      "sha256": "77e36b7e3aa3713b3e3b8d92b47528669cccca2cb29eb86c9c57b193f050be0d",
+      "size": 8744,
       "style": "normal",
       "weight": 400
     },
@@ -55,25 +89,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansOsmanya/NotoSansOsmanya-Regular.otf",
+      "path": "unhinted/ttf/NotoSansOsmanya/NotoSansOsmanya-Regular.ttf",
       "postscript": [
         "NotoSansOsmanya-Regular"
       ],
-      "sha256": "7755944c4a6c983bcd3dc395888dbeec698f7dcdad1fe81ab079954cf6aabceb",
-      "size": 6864,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
-      "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansOsmanya/NotoSansOsmanya-Regular.ttf",
-      "postscript": [
-        "NotoSansOsmanya-Regular"
-      ],
-      "sha256": "1b550e23659b381d00abb2e7f90e8d93ac9bac8f7d81ce3029ce4792fde1bbed",
-      "size": 8536,
+      "sha256": "b698b3846b4c1034f952f28a33a446e1e7c9dcda3552043fa1bbda22862d4c31",
+      "size": 8512,
       "style": "normal",
       "weight": 400
     },
@@ -83,16 +104,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,10480-1049d,104a0-104a9",
@@ -100,19 +111,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansOsmanya-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansOsmanya-VF.ttf",
       "postscript": [
         "NotoSansOsmanya-Regular"
       ],
-      "sha256": "a4a13dceff50b889135cfb88e9bfcf8a49274b92fc62ac4165ffbe38de09c211",
-      "size": 9168,
+      "sha256": "6205cf2ecb8532a95d2fff2f5a003be5821be716e82374cd0f62cb2d0f6bf526",
+      "size": 8872,
       "style": "normal",
       "weight": 400
     }
@@ -121,8 +130,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -144,11 +153,11 @@
   "schema": 1,
   "slug": "noto-sans-osmanya",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900"
+  "version": "2.000; ttfautohint (v1.8.2)"
 }

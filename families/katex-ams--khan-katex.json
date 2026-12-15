@@ -1,0 +1,58 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2009-2010 Design Science, Inc.\nCopyright (c) 2014-2018 Khan Academy",
+  "designer": "",
+  "family": "KaTeX_AMS",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,41-5a,6b,a0,a5,ae,f0,127,2c6,2dc,302-303,3dd,3f0,2035,210f,2127,2132,2136-2138,2141,2190,2192,219a-219b,219e,21a0,21a2-21a3,21ab-21ae,21b0-21b1,21b6-21b7,21ba-21bb,21be-21bf,21c2-21c4,21c6-21cf,21da-21db,21dd,21e0,21e2,2201,2204-2205,220d,2212,2214,2216,221d,2220-2226,2234-2235,223c-223d,2241-2242,2246,2248,224a,224e-224f,2251-2253,2256-2257,225c,2266-2269,226c,226e-2273,2276-2277,227c-2281,2288-228b,228f-2290,229a-229b,229d-22a1,22a8-22aa,22ac-22af,22b2-22b5,22b8,22ba-22bc,22c5,22c7,22c9-22d4,22d6-22db,22de-22e1,22e6-22ed,2322-2323,24c8,250c,2510,2514,2518,2571-2572,25a0-25a1,25b2-25b3,25b6,25bc-25bd,25c0,25ca,2605,2713,2720,29eb,2a5e,2a7d-2a7e,2a85-2a8c,2a95-2a96,2ab5-2aba,2ac5-2ac6,2acb-2acc,e006-e009,e00c-e011,e016-e01b",
+      "fstype": 0,
+      "path": "fonts/KaTeX_AMS-Regular.ttf",
+      "postscript": [
+        "KaTeX_AMS-Regular"
+      ],
+      "sha256": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13",
+      "size": 63632,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3",
+      "size": 1107
+    },
+    "name_table": {
+      "id13": "Copyright (c) 2009-2010, Design Science, Inc. (<www.mathjax.org>)\nCopyright (c) 2014-2018 Khan Academy (<www.khanacademy.org>),\nwith Reserved Font Name KaTeX_AMS.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license available with a FAQ at:\nhttp://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/KaTeX_AMS-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; allowlist expects Apache-2.0 AND MIT AND OFL-1.1, found MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "katex-ams--khan-katex",
+  "upstream": {
+    "allowlist": "khan-katex",
+    "commit": "8000fbd4e29cca2c0cb1e88b745af3ed2f436b66",
+    "kind": "git",
+    "tag": "v0.19.1",
+    "url": "https://github.com/KaTeX/KaTeX"
+  },
+  "version": "1.1; ttfautohint (v1.8.3)"
+}

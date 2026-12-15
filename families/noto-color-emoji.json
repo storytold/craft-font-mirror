@@ -1,97 +1,1531 @@
 {
   "categories": [],
   "copyright": "Copyright 2022 Google Inc.",
-  "designer": "Google, Inc.",
+  "designer": "",
   "family": "Noto Color Emoji",
   "files": [
     {
       "axes": [],
-      "cmap": "20,23,2a,30-39,a9,ae,200d,203c,2049,20e3,2122,2139,2194-2199,21a9-21aa,231a-231b,2328,23cf,23e9-23f3,23f8-23fa,24c2,25aa-25ab,25b6,25c0,25fb-25fe,2600-2604,260e,2611,2614-2615,2618,261d,2620,2622-2623,2626,262a,262e-262f,2638-263a,2640,2642,2648-2653,265f-2660,2663,2665-2666,2668,267b,267e-267f,2692-2697,2699,269b-269c,26a0-26a1,26a7,26aa-26ab,26b0-26b1,26bd-26be,26c4-26c5,26c8,26ce-26cf,26d1,26d3-26d4,26e9-26ea,26f0-26f5,26f7-26fa,26fd,2702,2705,2708-270d,270f,2712,2714,2716,271d,2721,2728,2733-2734,2744,2747,274c,274e,2753-2755,2757,2763-2764,2795-2797,27a1,27b0,27bf,2934-2935,2b05-2b07,2b1b-2b1c,2b50,2b55,3030,303d,3297,3299,1f004,1f0cf,1f170-1f171,1f17e-1f17f,1f18e,1f191-1f19a,1f1e6-1f1ff,1f201-1f202,1f21a,1f22f,1f232-1f23a,1f250-1f251,1f300-1f321,1f324-1f393,1f396-1f397,1f399-1f39b,1f39e-1f3f0,1f3f3-1f3f5,1f3f7-1f4fd,1f4ff-1f53d,1f549-1f54e,1f550-1f567,1f56f-1f570,1f573-1f57a,1f587,1f58a-1f58d,1f590,1f595-1f596,1f5a4-1f5a5,1f5a8,1f5b1-1f5b2,1f5bc,1f5c2-1f5c4,1f5d1-1f5d3,1f5dc-1f5de,1f5e1,1f5e3,1f5e8,1f5ef,1f5f3,1f5fa-1f64f,1f680-1f6c5,1f6cb-1f6d2,1f6d5-1f6d9,1f6dc-1f6e5,1f6e9,1f6eb-1f6ec,1f6f0,1f6f3-1f6fc,1f7e0-1f7eb,1f7f0,1f90c-1f93a,1f93c-1f945,1f947-1f9ff,1fa70-1fa7c,1fa80-1fac6,1fac8,1facc-1fadd,1fadf-1faeb,1faef-1fafa,e0030-e0039,e0061-e007a,e007f,f0001-f001e,f0020-f0023,f0025-f0026,f0028-f00fc,f00fe-f01be,f01c0-f01d5,f01d7-f01d8,f01db-f01e8,f01ec,f01ef-f0260,f0262-f02b2,f02bb-f0772,f0776-f07ac,f07af,f07b2-f07b5,f07b8-f07b9,f07bb-f07be,f07c2-f07f8,f07fb,f07fe-f0801,f0804-f0805,f0807-f0920,f092b-f0e9a,f0e9c-f0eba,f0ebc-f0f31,f0f33-f0f3a,f0f3c-f0fcf,f0fd1-f0fe3,fe4e5-fe4ee,fe82c,fe82e-fe837",
+      "cmap": "1f1e8,1f1ea,1f1f8,1f1fb",
       "fstype": 0,
-      "path": "2D/fonts/Noto-COLRv1-emojicompat.ttf",
+      "path": "font-test-data/test_data/ttf/noto_color_emoji_flags.ttf",
       "postscript": [
         "NotoColorEmoji"
       ],
-      "sha256": "9a4f2cdc18466c3ee2a80adaadeffe1320703bdf458e05132e55db05e8632aa0",
-      "size": 5233108,
+      "sha256": "792b6a7e7388c9e9d8125a1b7d58acf241c38d17c70fc629a92816a5d540399b",
+      "size": 334912,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "20,23,2a,30-39,a9,ae,200d,203c,2049,20e3,2122,2139,2194-2199,21a9-21aa,231a-231b,2328,23cf,23e9-23f3,23f8-23fa,24c2,25aa-25ab,25b6,25c0,25fb-25fe,2600-2604,260e,2611,2614-2615,2618,261d,2620,2622-2623,2626,262a,262e-262f,2638-263a,2640,2642,2648-2653,265f-2660,2663,2665-2666,2668,267b,267e-267f,2692-2697,2699,269b-269c,26a0-26a1,26a7,26aa-26ab,26b0-26b1,26bd-26be,26c4-26c5,26c8,26ce-26cf,26d1,26d3-26d4,26e9-26ea,26f0-26f5,26f7-26fa,26fd,2702,2705,2708-270d,270f,2712,2714,2716,271d,2721,2728,2733-2734,2744,2747,274c,274e,2753-2755,2757,2763-2764,2795-2797,27a1,27b0,27bf,2934-2935,2b05-2b07,2b1b-2b1c,2b50,2b55,3030,303d,3297,3299,1f004,1f0cf,1f170-1f171,1f17e-1f17f,1f18e,1f191-1f19a,1f201-1f202,1f21a,1f22f,1f232-1f23a,1f250-1f251,1f300-1f321,1f324-1f393,1f396-1f397,1f399-1f39b,1f39e-1f3f0,1f3f3-1f3f5,1f3f7-1f4fd,1f4ff-1f53d,1f549-1f54e,1f550-1f567,1f56f-1f570,1f573-1f57a,1f587,1f58a-1f58d,1f590,1f595-1f596,1f5a4-1f5a5,1f5a8,1f5b1-1f5b2,1f5bc,1f5c2-1f5c4,1f5d1-1f5d3,1f5dc-1f5de,1f5e1,1f5e3,1f5e8,1f5ef,1f5f3,1f5fa-1f64f,1f680-1f6c5,1f6cb-1f6d2,1f6d5-1f6d9,1f6dc-1f6e5,1f6e9,1f6eb-1f6ec,1f6f0,1f6f3-1f6fc,1f7e0-1f7eb,1f7f0,1f90c-1f93a,1f93c-1f945,1f947-1f9ff,1fa70-1fa7c,1fa80-1fac6,1fac8,1facc-1fadd,1fadf-1faeb,1faef-1fafa,e0030-e0039,e0061-e007a,e007f,fe82c,fe82e-fe837",
+      "cmap": "38-39,ae,2049,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
       "fstype": 0,
-      "path": "2D/fonts/Noto-COLRv1-noflags.ttf",
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.default.0038,0039,00AE,2049,0038,20E3,FE0F.ttf",
       "postscript": [
         "NotoColorEmoji"
       ],
-      "sha256": "741815c198323b067670a1cfe6660ad8463ffcb8733314af30868eab9c4eb18b",
-      "size": 3038756,
+      "sha256": "0ae1c047311f6fbb07d7f1a2950f38cb96ebf3cef8ee63159b6fbb77bd909fa8",
+      "size": 10124,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "20,23,2a,30-39,a9,ae,200d,203c,2049,20e3,2122,2139,2194-2199,21a9-21aa,231a-231b,2328,23cf,23e9-23f3,23f8-23fa,24c2,25aa-25ab,25b6,25c0,25fb-25fe,2600-2604,260e,2611,2614-2615,2618,261d,2620,2622-2623,2626,262a,262e-262f,2638-263a,2640,2642,2648-2653,265f-2660,2663,2665-2666,2668,267b,267e-267f,2692-2697,2699,269b-269c,26a0-26a1,26a7,26aa-26ab,26b0-26b1,26bd-26be,26c4-26c5,26c8,26ce-26cf,26d1,26d3-26d4,26e9-26ea,26f0-26f5,26f7-26fa,26fd,2702,2705,2708-270d,270f,2712,2714,2716,271d,2721,2728,2733-2734,2744,2747,274c,274e,2753-2755,2757,2763-2764,2795-2797,27a1,27b0,27bf,2934-2935,2b05-2b07,2b1b-2b1c,2b50,2b55,3030,303d,3297,3299,1f004,1f0cf,1f170-1f171,1f17e-1f17f,1f18e,1f191-1f19a,1f1e6-1f1ff,1f201-1f202,1f21a,1f22f,1f232-1f23a,1f250-1f251,1f300-1f321,1f324-1f393,1f396-1f397,1f399-1f39b,1f39e-1f3f0,1f3f3-1f3f5,1f3f7-1f4fd,1f4ff-1f53d,1f549-1f54e,1f550-1f567,1f56f-1f570,1f573-1f57a,1f587,1f58a-1f58d,1f590,1f595-1f596,1f5a4-1f5a5,1f5a8,1f5b1-1f5b2,1f5bc,1f5c2-1f5c4,1f5d1-1f5d3,1f5dc-1f5de,1f5e1,1f5e3,1f5e8,1f5ef,1f5f3,1f5fa-1f64f,1f680-1f6c5,1f6cb-1f6d2,1f6d5-1f6d9,1f6dc-1f6e5,1f6e9,1f6eb-1f6ec,1f6f0,1f6f3-1f6fc,1f7e0-1f7eb,1f7f0,1f90c-1f93a,1f93c-1f945,1f947-1f9ff,1fa70-1fa7c,1fa80-1fac6,1fac8,1facc-1fadd,1fadf-1faeb,1faef-1fafa,e0030-e0039,e0061-e007a,e007f,fe4e5-fe4ee,fe82c,fe82e-fe837",
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
       "fstype": 0,
-      "path": "2D/fonts/Noto-COLRv1.ttf",
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.default.0038,00AE,2049,FE0F.ttf",
       "postscript": [
         "NotoColorEmoji"
       ],
-      "sha256": "b8e25ea68db82f9e4d0aee921f4420be2be39887bd5c893a2ad98710531f9d0c",
-      "size": 5038236,
+      "sha256": "dd80f9c32f69ae9c1473d8ab03c9727c3b2f16de31c961081e04a61982e16eb6",
+      "size": 7544,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20,23,2a,30-39,a9,ae,200d,203c,2049,20e3,2122,2139,2194-2199,21a9-21aa,231a-231b,2328,23cf,23e9-23f3,23f8-23fa,24c2,25aa-25ab,25b6,25c0,25fb-25fe,2600-2604,260e,2611,2614-2615,2618,261d,2620,2622-2623,2626,262a,262e-262f,2638-263a,2640,2642,2648-2653,265f-2660,2663,2665-2666,2668,267b,267e-267f,2692-2697,2699,269b-269c,26a0-26a1,26a7,26aa-26ab,26b0-26b1,26bd-26be,26c4-26c5,26c8,26ce-26cf,26d1,26d3-26d4,26e9-26ea,26f0-26f5,26f7-26fa,26fd,2702,2705,2708-270d,270f,2712,2714,2716,271d,2721,2728,2733-2734,2744,2747,274c,274e,2753-2755,2757,2763-2764,2795-2797,27a1,27b0,27bf,2934-2935,2b05-2b07,2b1b-2b1c,2b50,2b55,3030,303d,3297,3299,1f004,1f0cf,1f170-1f171,1f17e-1f17f,1f18e,1f191-1f19a,1f1e6-1f1ff,1f201-1f202,1f21a,1f22f,1f232-1f23a,1f250-1f251,1f300-1f321,1f324-1f393,1f396-1f397,1f399-1f39b,1f39e-1f3f0,1f3f3-1f3f5,1f3f7-1f4fd,1f4ff-1f53d,1f549-1f54e,1f550-1f567,1f56f-1f570,1f573-1f57a,1f587,1f58a-1f58d,1f590,1f595-1f596,1f5a4-1f5a5,1f5a8,1f5b1-1f5b2,1f5bc,1f5c2-1f5c4,1f5d1-1f5d3,1f5dc-1f5de,1f5e1,1f5e3,1f5e8,1f5ef,1f5f3,1f5fa-1f64f,1f680-1f6c5,1f6cb-1f6d2,1f6d5-1f6d9,1f6dc-1f6e5,1f6e9,1f6eb-1f6ec,1f6f0,1f6f3-1f6fc,1f7e0-1f7eb,1f7f0,1f90c-1f93a,1f93c-1f945,1f947-1f9ff,1fa70-1fa7c,1fa80-1fac6,1fac8,1facc-1fadd,1fadf-1faeb,1faef-1fafa,e0030-e0039,e0061-e007a,e007f,f0001-f001e,f0020-f0023,f0025-f0026,f0028-f00fc,f00fe-f01be,f01c0-f01d5,f01d7-f01d8,f01db-f01e8,f01ec,f01ef-f0260,f0262-f02b2,f02bb-f0772,f0776-f07ac,f07af,f07b2-f07b5,f07b8-f07b9,f07bb-f07be,f07c2-f07f8,f07fb,f07fe-f0801,f0804-f0805,f0807-f0920,f092b-f0e9a,f0e9c-f0eba,f0ebc-f0f31,f0f33-f0f3a,f0f3c-f0fcf,f0fd1-f0fe3,fe4e5-fe4ee,fe82c,fe82e-fe837",
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
       "fstype": 0,
-      "path": "2D/fonts/NotoColorEmoji-emojicompat.ttf",
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.default.0038,2049,FE0F.ttf",
       "postscript": [
         "NotoColorEmoji"
       ],
-      "sha256": "c7e2931d6bd9e0a78e3f7e50d6a9dad2217f4bb4b83b4ef2c0d34aeb88bbecf0",
-      "size": 10924240,
+      "sha256": "06292fb1caea56e2feb4b565a7581f8bc812b723f62f0736083a286cda3208fe",
+      "size": 4084,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20,23,2a,30-39,a9,ae,200d,203c,2049,20e3,2122,2139,2194-2199,21a9-21aa,231a-231b,2328,23cf,23e9-23f3,23f8-23fa,24c2,25aa-25ab,25b6,25c0,25fb-25fe,2600-2604,260e,2611,2614-2615,2618,261d,2620,2622-2623,2626,262a,262e-262f,2638-263a,2640,2642,2648-2653,265f-2660,2663,2665-2666,2668,267b,267e-267f,2692-2697,2699,269b-269c,26a0-26a1,26a7,26aa-26ab,26b0-26b1,26bd-26be,26c4-26c5,26c8,26ce-26cf,26d1,26d3-26d4,26e9-26ea,26f0-26f5,26f7-26fa,26fd,2702,2705,2708-270d,270f,2712,2714,2716,271d,2721,2728,2733-2734,2744,2747,274c,274e,2753-2755,2757,2763-2764,2795-2797,27a1,27b0,27bf,2934-2935,2b05-2b07,2b1b-2b1c,2b50,2b55,3030,303d,3297,3299,1f004,1f0cf,1f170-1f171,1f17e-1f17f,1f18e,1f191-1f19a,1f201-1f202,1f21a,1f22f,1f232-1f23a,1f250-1f251,1f300-1f321,1f324-1f393,1f396-1f397,1f399-1f39b,1f39e-1f3f0,1f3f3-1f3f5,1f3f7-1f4fd,1f4ff-1f53d,1f549-1f54e,1f550-1f567,1f56f-1f570,1f573-1f57a,1f587,1f58a-1f58d,1f590,1f595-1f596,1f5a4-1f5a5,1f5a8,1f5b1-1f5b2,1f5bc,1f5c2-1f5c4,1f5d1-1f5d3,1f5dc-1f5de,1f5e1,1f5e3,1f5e8,1f5ef,1f5f3,1f5fa-1f64f,1f680-1f6c5,1f6cb-1f6d2,1f6d5-1f6d9,1f6dc-1f6e5,1f6e9,1f6eb-1f6ec,1f6f0,1f6f3-1f6fc,1f7e0-1f7eb,1f7f0,1f90c-1f93a,1f93c-1f945,1f947-1f9ff,1fa70-1fa7c,1fa80-1fac6,1fac8,1facc-1fadd,1fadf-1faeb,1faef-1fafa,e0030-e0039,e0061-e007a,e007f,fe4e5-fe4ee,fe82c,fe82e-fe837",
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
       "fstype": 0,
-      "path": "2D/fonts/NotoColorEmoji-noflags.ttf",
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.default.0038,20E3,FE0F.ttf",
       "postscript": [
         "NotoColorEmoji"
       ],
-      "sha256": "4866f3e629648ee8a5de046828460061cbb2a12d987a9413bcdf50a2cde76ade",
-      "size": 9891544,
+      "sha256": "5ac9f40003aef55c932bd1864a8d637d3c0ce82fca06dfca795c6a854bd65ba9",
+      "size": 3568,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20,23,2a,30-39,a9,ae,200d,203c,2049,20e3,2122,2139,2194-2199,21a9-21aa,231a-231b,2328,23cf,23e9-23f3,23f8-23fa,24c2,25aa-25ab,25b6,25c0,25fb-25fe,2600-2604,260e,2611,2614-2615,2618,261d,2620,2622-2623,2626,262a,262e-262f,2638-263a,2640,2642,2648-2653,265f-2660,2663,2665-2666,2668,267b,267e-267f,2692-2697,2699,269b-269c,26a0-26a1,26a7,26aa-26ab,26b0-26b1,26bd-26be,26c4-26c5,26c8,26ce-26cf,26d1,26d3-26d4,26e9-26ea,26f0-26f5,26f7-26fa,26fd,2702,2705,2708-270d,270f,2712,2714,2716,271d,2721,2728,2733-2734,2744,2747,274c,274e,2753-2755,2757,2763-2764,2795-2797,27a1,27b0,27bf,2934-2935,2b05-2b07,2b1b-2b1c,2b50,2b55,3030,303d,3297,3299,1f004,1f0cf,1f170-1f171,1f17e-1f17f,1f18e,1f191-1f19a,1f1e6-1f1ff,1f201-1f202,1f21a,1f22f,1f232-1f23a,1f250-1f251,1f300-1f321,1f324-1f393,1f396-1f397,1f399-1f39b,1f39e-1f3f0,1f3f3-1f3f5,1f3f7-1f4fd,1f4ff-1f53d,1f549-1f54e,1f550-1f567,1f56f-1f570,1f573-1f57a,1f587,1f58a-1f58d,1f590,1f595-1f596,1f5a4-1f5a5,1f5a8,1f5b1-1f5b2,1f5bc,1f5c2-1f5c4,1f5d1-1f5d3,1f5dc-1f5de,1f5e1,1f5e3,1f5e8,1f5ef,1f5f3,1f5fa-1f64f,1f680-1f6c5,1f6cb-1f6d2,1f6d5-1f6d9,1f6dc-1f6e5,1f6e9,1f6eb-1f6ec,1f6f0,1f6f3-1f6fc,1f7e0-1f7eb,1f7f0,1f90c-1f93a,1f93c-1f945,1f947-1f9ff,1fa70-1fa7c,1fa80-1fac6,1fac8,1facc-1fadd,1fadf-1faeb,1faef-1fafa,e0030-e0039,e0061-e007a,e007f,fe4e5-fe4ee,fe82c,fe82e-fe837",
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
       "fstype": 0,
-      "path": "2D/fonts/NotoColorEmoji.ttf",
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.default.0039,FE0F.ttf",
       "postscript": [
         "NotoColorEmoji"
       ],
-      "sha256": "15671215ab769fdc7162a045d56fd7d7e477c51b04e6b3c761d914d8fdd6cc44",
-      "size": 10730124,
+      "sha256": "4b915f942c4273b904d826057384b0a02c251e245ef4c18a4336fb80c3de837c",
+      "size": 1920,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20,23,2a,30-39,a9,ae,200d,203c,2049,20e3,2122,2139,2194-2199,21a9-21aa,231a-231b,2328,23cf,23e9-23f3,23f8-23fa,24c2,25aa-25ab,25b6,25c0,25fb-25fe,2600-2604,260e,2611,2614-2615,2618,261d,2620,2622-2623,2626,262a,262e-262f,2638-263a,2640,2642,2648-2653,265f-2660,2663,2665-2666,2668,267b,267e-267f,2692-2697,2699,269b-269c,26a0-26a1,26a7,26aa-26ab,26b0-26b1,26bd-26be,26c4-26c5,26c8,26ce-26cf,26d1,26d3-26d4,26e9-26ea,26f0-26f5,26f7-26fa,26fd,2702,2705,2708-270d,270f,2712,2714,2716,271d,2721,2728,2733-2734,2744,2747,274c,274e,2753-2755,2757,2763-2764,2795-2797,27a1,27b0,27bf,2934-2935,2b05-2b07,2b1b-2b1c,2b50,2b55,3030,303d,3297,3299,1f004,1f0cf,1f170-1f171,1f17e-1f17f,1f18e,1f191-1f19a,1f1e6-1f1ff,1f201-1f202,1f21a,1f22f,1f232-1f23a,1f250-1f251,1f300-1f321,1f324-1f393,1f396-1f397,1f399-1f39b,1f39e-1f3f0,1f3f3-1f3f5,1f3f7-1f4fd,1f4ff-1f53d,1f549-1f54e,1f550-1f567,1f56f-1f570,1f573-1f57a,1f587,1f58a-1f58d,1f590,1f595-1f596,1f5a4-1f5a5,1f5a8,1f5b1-1f5b2,1f5bc,1f5c2-1f5c4,1f5d1-1f5d3,1f5dc-1f5de,1f5e1,1f5e3,1f5e8,1f5ef,1f5f3,1f5fa-1f64f,1f680-1f6c5,1f6cb-1f6d2,1f6d5-1f6d9,1f6dc-1f6e5,1f6e9,1f6eb-1f6ec,1f6f0,1f6f3-1f6fc,1f7e0-1f7eb,1f7f0,1f90c-1f93a,1f93c-1f945,1f947-1f9ff,1fa70-1fa7c,1fa80-1fac6,1fac8,1facc-1fadd,1fadf-1faeb,1faef-1fafa,e0030-e0039,e0061-e007a,e007f,fe4e5-fe4ee,fe82c,fe82e-fe837",
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
       "fstype": 0,
-      "path": "2D/fonts/NotoColorEmoji_WindowsCompatible.ttf",
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.default.00AE,FE0F.ttf",
       "postscript": [
         "NotoColorEmoji"
       ],
-      "sha256": "2c7ede2f5438f9c1da098778bd681535933a345334008bb03fc51119f6b1cd72",
-      "size": 10739048,
+      "sha256": "0463d068fd4b8a3a3008e02207905bb31fa2f6e8bdc555b35e7bb27641a15e26",
+      "size": 4412,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.default.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "b29c414127a1492bb9e02086466c85d4bbfa04d150562eafb9f743e7b567e162",
+      "size": 3112,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38-39,ae,2049,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.drop-hints-retain-gids.0038,0039,00AE,2049,0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "1f76b3fe69927014a1e32112a397692e1e20d1e804bb450d8875c1791bc9ed94",
+      "size": 10124,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.drop-hints-retain-gids.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "02322332ba0e5a797e39bdab98c4bb245fd7db96f3220453b9548a7d3651f927",
+      "size": 7564,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.drop-hints-retain-gids.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "9126543535d25bea98b2ca9b6856b80089e853f24d6a3199444bfcac7aa46eed",
+      "size": 4108,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.drop-hints-retain-gids.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "b8746cb0b6c4a5b9aa1af0298d24cf35cab1c19d74db93555fda7bee2fbf1e83",
+      "size": 3600,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.drop-hints-retain-gids.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "2f1884e91791914332717de0d2aa8d391e83197d93a684e7077c6ddeabe83562",
+      "size": 1928,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.drop-hints-retain-gids.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "8006155a61c2d28a29d958ec7e7253fefedf92fa0780bd1b778d8dccdf1236c5",
+      "size": 4428,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.drop-hints-retain-gids.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "192dfe74b38bcfa4d0c0305d90fe3db9bc9875618454a5096098616a700d56ab",
+      "size": 3136,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.drop-hints.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "f75680b283498763627b42644beadf22a0a3eb2b46af855578982a3c8ee61eb4",
+      "size": 7544,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.drop-hints.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "09db2a108edc8915e76d28a7226a71f03e6d3998c337662e6fc4942a9c26a1dc",
+      "size": 4084,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.drop-hints.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "efcd1da1203db893fb0ce23f6896eb9f30d98bbef0357f1beb3e4af368e363a3",
+      "size": 3568,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.drop-hints.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "42424b6e14d6f612fbcca44f1237452e6fd2dc6d5d55141876cc63597d119bc3",
+      "size": 1920,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.drop-hints.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "8a24f780eefff8e15370d160b4429d8fac6214ebd84b572d4addda13a3718478",
+      "size": 4412,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.drop-hints.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "4ae69dfffae37b7885b6a62af7358c02f0caa0ad4c84cda36e6d3bd585ff3e37",
+      "size": 3112,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38-39,ae,2049,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.default.0038,0039,00AE,2049,0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "55fe17e8bcf49b2c84bf7d176b4a680e798875ca2f55bb9772e1ffef19a5f8ea",
+      "size": 9188,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.default.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "81e851f877dd2095924a6e402004209ed71700d35b9dfd3feb183c22a78b4220",
+      "size": 7544,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.default.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "66bef95f85bae9f15e7b9ac4f10c40f1990f03a5d15c59a68ce791072832fe94",
+      "size": 4084,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.default.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "984cec805a230165f09c8e82eabc72445f44f63d1bf77bdf325528e8758f0e85",
+      "size": 3568,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.default.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "66d15b23b746d65e8f1325eb11e40afb982855c32f7d66aa2d603d1fc1ed8764",
+      "size": 908,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.default.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "2823091ea91ee87525c9d29d207b9a1fead611be59bd96c54bc86a7f460b092f",
+      "size": 4412,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.default.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "27fe10b85fa1aa7cfa3c4fd111232e3ff8d694fe3443c62287baddc9027bf056",
+      "size": 3112,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38-39,ae,2049,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.drop-hints-retain-gids.0038,0039,00AE,2049,0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "7ce3192e0e30399fa8435a0d58adb4443b486f11e6696497b4c97f2276a60366",
+      "size": 9188,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.drop-hints-retain-gids.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "86420251930a7b5217037efdcab2eee69c9d0646b71ec8971df6fff2437e7601",
+      "size": 7564,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.drop-hints-retain-gids.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "07bb6e048bb6b930e7cdde04d110b653d0b739eb9a3ef21e8d820618605750ad",
+      "size": 4108,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.drop-hints-retain-gids.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "15079d29a7ab2c0ed81235537da2f7f794f5a9ab3ede4e3ab76b44036ecbb6f3",
+      "size": 3600,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.drop-hints-retain-gids.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "92d1ecbb5e6791d56fefa4db2d425ef50119496bd11fa6b9e5686fb9ecc436a7",
+      "size": 916,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.drop-hints-retain-gids.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "c99c815634e757accc15e20acc5e3161880d31cba8651dfd28e919f16aba849c",
+      "size": 4428,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.drop-hints-retain-gids.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "db405b87d021f3420a0f0e98550255ba5dfbd931c943cb9c04f749c8475a12ec",
+      "size": 3136,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.drop-hints.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "e64bf97835356abb48c1fdd870c6b6354c316e7320f58cd990cc2d995fd8e97b",
+      "size": 7544,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.drop-hints.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "7542d6c7987af0dc0649a45f05433caf62ce3e5f8a4c5fe8228f9bf777949fc4",
+      "size": 4084,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.drop-hints.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "baaaac3b9195b1f12fd9d8ada113e1a9da3e7aede686e3e4ef23753deca86fb0",
+      "size": 3568,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.drop-hints.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "996584e04367e8b35346e6f60a285aae22c485b8739b067b2652c15b10509224",
+      "size": 908,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.drop-hints.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "cf85ac1094ff7257422e9dd32da609e50c85627eb345c4d6da4e7d975f5652aa",
+      "size": 4412,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.drop-hints.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "7ff58f1349c1080e0f36bf1ae9992771895fb6fe8721c1cc4a5aa6eba5f70654",
+      "size": 3112,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.retain-gids.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "1f56af2113be31079425f1fe7acf7a435e98410e1ff84ee57f4da55afbf57fb5",
+      "size": 7564,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.retain-gids.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "ce38e34b4b7a135b9c96aee12cdb5bd2fdb3ccfa9fa50794e4319b44fb11b68f",
+      "size": 4108,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.retain-gids.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "aeab14bb93341718d34eca1fee2d21695a71e981982eaf7f1c0ba5058250587b",
+      "size": 3600,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.retain-gids.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "c0e2686e5dcfa75f79bf7107fbd52a56a6b13bd58ca94c657d8bdd9a5e572311",
+      "size": 916,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.retain-gids.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "cc1103a77467185d7766090e69dd17db85a1e27c64c6d9053509e0f03ce484bd",
+      "size": 4428,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.gap.retain-gids.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "ab8dfa4cce1c7da0235cb5ab3c17cecff7f0df06bb8d956993c65f4358f3351a",
+      "size": 3136,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38-39,ae,2049,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.default.0038,0039,00AE,2049,0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "8b53c2731533a5a5a12a8de8c4a5c834b073acddddebad7d1419d2a2ef520d95",
+      "size": 10112,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.default.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "18b4386ac3b7560603ca9be08fca9319ac59c5fbc7e433b01d9147d6b450f33e",
+      "size": 7536,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.default.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "074a0ebc912ddd2f2839f3efba7c4f9ed2a1d1c045b576e460b5f3f11374ae6d",
+      "size": 4076,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.default.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "20009eee4387ed026706f07235f36e2dc8ffc64a234f6d64923adffae991f82f",
+      "size": 3560,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.default.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "4bc7d6c2598f42b1c6a65237d00842cbbeb9500005cc2e06facf7125684a19b7",
+      "size": 1916,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.default.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "596bef790aaca910b52d0b9273c5efc7d8029c122fd1e6ad15041ec7045ed4f6",
+      "size": 4408,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.default.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "d3da8fd7b6f84952e19daa149ea446c1b16180258f41964be199b08e3cc0228b",
+      "size": 3108,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38-39,ae,2049,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.drop-hints-retain-gids.0038,0039,00AE,2049,0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "ad9e03ddc1129df46eda0d8b641d3f1053815aefdb623456619afdcafd3dbc71",
+      "size": 10112,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.drop-hints-retain-gids.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "d394063247a60d1258f42da521aae9535118998895dae917da5e24aab2b1a3c9",
+      "size": 7552,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.drop-hints-retain-gids.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "953c28d7fc788762e9c08f1906c16f25caedca44331ab7e4e6422f2e5b4c4851",
+      "size": 4100,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.drop-hints-retain-gids.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "0f803680ace019a5264f8a48d02587f1a0c605f6fc7aa43a3a69f0bdf584f1a2",
+      "size": 3592,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.drop-hints-retain-gids.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "9a20fa283446eea3b44e8409df397b507ecc39061db3338f5c33697f23acf5f1",
+      "size": 1924,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.drop-hints-retain-gids.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "9080db055208f6138802cae46e1f6b00926cb75ffd5831a6f50460219e465df9",
+      "size": 4424,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.drop-hints-retain-gids.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "d3dc7ecf81ebea42b851d08556036de5348552fec483605a77fe2684c7ca6e0a",
+      "size": 3132,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.drop-hints.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "8ed1c7639bb75705f7ee95f97bd2253cafbb7fcaf7b2cabe56b4ccf3dad655dc",
+      "size": 7536,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.drop-hints.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "56d7c9df842602279d72722cd72c0da56cbff65b21b25a3ab07cf68e65017e2c",
+      "size": 4076,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.drop-hints.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "b155289c2dca5b66f88e6e673b8ab31a1f51e3f1f25869cca50a5a3b115c37ba",
+      "size": 3560,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.drop-hints.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "36047f957a7803ffc94040aa2c419b8d331c06dc9904f38d2b4f344811ac10ab",
+      "size": 1916,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.drop-hints.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "d72fca56a90a7232a56faf800937e70ae913c7a61a0f4212bf3cc38170189f00",
+      "size": 4408,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.drop-hints.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "1b7e09da8c85281a73ba169b1553c08479838b5a41d1f205c774c86aa4630759",
+      "size": 3108,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.retain-gids.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "3243f960240ca0b48eb75da65867d5769946a95f1bf13e2a3ca22900b3856db8",
+      "size": 7552,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.retain-gids.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "b169a9f34bf4b5f23383fa9ab926ee0e1af02284dfae33fe6197eda8f214057d",
+      "size": 4100,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.retain-gids.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "709fe8818c4d093d23ca8ccd462c2fc2eacb589633c82939c96688856e15b0ab",
+      "size": 3592,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.retain-gids.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "c8547d71633f6173a7ce9fcc5c894321b2f7cd17be86476a99ad9370e66272e0",
+      "size": 1924,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.retain-gids.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "ddd9b304d8cd4d76f61a709d97edba15c6239d7b08c42980a918fb6e3d54ba3e",
+      "size": 4424,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.index_format3.retain-gids.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "0146d4fa41be2f30814ec748ecd8fb3c9e9664afee109eb0cd565448da15c99c",
+      "size": 3132,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38-39,ae,2049,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.default.0038,0039,00AE,2049,0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "148ff87a6999b3cc74a2e838057d855c8f52e7353ddc03c86cf7345182de9b5d",
+      "size": 19280,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.default.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "1efc7d9251144d9ad6cf0d83e9912ef88946f7983b69f9db8e01e34e191ef480",
+      "size": 14140,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.default.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "02a7458f02167be0d7f07c78bfde068ac9292715c0d0ccba23de518ce6960e61",
+      "size": 7244,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.default.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "03cc1220104e8a588c0a1664973e759c83f69e084d913f9197b0b3f28cc7da0d",
+      "size": 6212,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.default.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "7200d9c767e7c55dd58e0922ec17b7ed02bb491340f03857ec188a38fa645d36",
+      "size": 2928,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.default.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "55cdc4e046160ab447f7eccef233e3b540d8bcdecb6abfc3ca84b129d9c9014d",
+      "size": 7916,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.default.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "063b872f9ad9fa5995a5215002f16146f4869ecbeeab13d95f765c08230d7e08",
+      "size": 5312,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38-39,ae,2049,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.drop-hints-retain-gids.0038,0039,00AE,2049,0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "4326575f13b7b6c836094d6fcc713ce5012d0f3685828b1c136795a60db3681e",
+      "size": 19280,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.drop-hints-retain-gids.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "0df6d8f910ce0a819e474a6691937523fdd1f3d44809c9a3a9e5a5d3c6f80a04",
+      "size": 14164,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.drop-hints-retain-gids.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "8c4abc5840aece3f842a1ba5a145206577fb0397aa1c314016409abde677a1b8",
+      "size": 7268,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.drop-hints-retain-gids.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "32d90c9d0bfec68fe0faa26f8e225b857307a93ca7df7fdac279c2ebd16e1e7a",
+      "size": 6244,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.drop-hints-retain-gids.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "5fc0a8c0eae869ca4bd512e96412fc3e459c127bf86361d12c1525bef3f033dd",
+      "size": 2936,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.drop-hints-retain-gids.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "fb344f6fac3e2e33cfaac780d52c03d38b74b6d0a78070d912595839fe4b45c4",
+      "size": 7932,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.drop-hints-retain-gids.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "f376fd95c40ef683addca653889f418254f1c92c93b73dc49f80b63ca9716326",
+      "size": 5336,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.drop-hints.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "3284fd0401407d9625688c378cd2adb23f79df6402f9bef9eb7122eba75a9105",
+      "size": 14140,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.drop-hints.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "abdce7bacd92f4baea9caf12bd9a1f7e3485ffc878ff21179a979bd98e063282",
+      "size": 7244,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.drop-hints.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "d078316dfb066ec714b48fd41dbe5f92809d3da6c37d540c63e3acd7884f4060",
+      "size": 6212,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.drop-hints.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "6c1b17ff4a015345ca7590a370989dde31ca40b4b213a5f9ed08bad5171890b9",
+      "size": 2928,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.drop-hints.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "112cc03bfa13456f59c765efb2280ce2234390cb51212a41f38162b04dfb1303",
+      "size": 7916,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.drop-hints.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "77d15b0d2b642430e0f1a5123ab6dae4aad186f64c510620015a0866739ab934",
+      "size": 5312,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.retain-gids.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "1c54d5d90f091483eb70f6d9322ca4706da079a9a5e842c295af58fc7a1755e0",
+      "size": 14164,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.retain-gids.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "e7799bc3e93a46dc9b20c86adb6f57123124d568bbe890034ea3c3cf39515b5f",
+      "size": 7268,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.retain-gids.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "c7008815409ded82dd867ddba8e0be0fe49f201b336688d21e58cb978241ec47",
+      "size": 6244,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.retain-gids.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "446a1799e98f059b11d864017ad106b7afcd70b2941b139bd07b39a8e6e3e29a",
+      "size": 2936,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.retain-gids.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "45d88a0f4bc13d1bf6c641b6ba7af2e8aae16993ec65539b39d6f49dd0c9d65b",
+      "size": 7932,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.multiple_size_tables.retain-gids.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "82fc83ce349388ca96a39fe429cdbb82f2371b5357933d1e52849f3fcbe2dbeb",
+      "size": 5336,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,ae,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.retain-gids.0038,00AE,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "60cb9b164eef63fa2839cb5581daa234e94d3d48a9e55bd7c505d013d99a3806",
+      "size": 7564,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.retain-gids.0038,2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "61e51988fd780380c7fe70b71cee783bc3e1f25aaeb89f4338494082d62033b7",
+      "size": 4108,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.retain-gids.0038,20E3,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "f64ebad6c15a1948b0b5fdc1db4b0a000a7cb2a79ff079a15e4990c568efc2e3",
+      "size": 3600,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "39",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.retain-gids.0039,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "676fc60a5cc63aada19c7e889948ee5ef1af2368c73563e5def23cb1ea958118",
+      "size": 1928,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "ae",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.retain-gids.00AE,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "ea32a45281577ad548dcfe0e7cfe109f9f04ad22656d0652df0dd079f0af6c41",
+      "size": 4428,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2049",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/expected/cbdt/NotoColorEmoji.subset.retain-gids.2049,FE0F.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "38061a0fa9647ed53791ecf42a44c8d0e6f10b004036ec32b6eff1b0c124b25f",
+      "size": 3136,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38-39,ae,2049,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/fonts/NotoColorEmoji.subset.gap.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "f8235e61c653bc6e5ddbce7dfaf2f541ff19f9bd1f0769d19fd337865f89d435",
+      "size": 9188,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38-39,ae,2049,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/fonts/NotoColorEmoji.subset.index_format3.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "eed4b14890a282e0dab6c3be5a4f11458c3fed5cf426aa249aadbf6ec7723236",
+      "size": 10112,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38-39,ae,2049,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/fonts/NotoColorEmoji.subset.multiple_size_tables.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "b4a059c85eefc9cdd83fb568bf39ffdb9f4d7f7c028386e95abd19ec6a5469e9",
+      "size": 19280,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "38-39,ae,2049,20e3",
+      "copyright": "Copyright 2013 Google Inc.",
+      "fstype": 0,
+      "path": "skera/test-data/fonts/NotoColorEmoji.subset.ttf",
+      "postscript": [
+        "NotoColorEmoji"
+      ],
+      "sha256": "67c04abfbef8f3a1102d21ae8112adeb4fed7e74a05dc1e40825d81b82086ab7",
+      "size": 10124,
       "style": "normal",
       "weight": 400
     }
@@ -99,34 +1533,24 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "2D/fonts/LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "path": "LICENSE-APACHE",
+      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
+      "size": 9701
     },
-    "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
-      "id14": "http://scripts.sil.org/OFL"
-    },
-    "spdx": "OFL-1.1"
+    "name_table": {},
+    "spdx": "Apache-2.0"
   },
-  "notice_files": [
-    {
-      "kind": "authors",
-      "path": "AUTHORS",
-      "sha256": "451de3fcfd07574e43cb5131f7a6cc688372fa8b1d4f52c26d1a3f7ce03aff32",
-      "size": 364
-    }
-  ],
+  "notice_files": [],
   "primary_script": "Latn",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "allowlist expects Apache-2.0 AND OFL-1.1, found OFL-1.1",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
     "reasons": [
       "license-mismatch",
-      "name-table-license-missing"
+      "name-table-license-absent"
     ],
     "rules": 2,
     "state": "review"
@@ -134,11 +1558,11 @@
   "schema": 1,
   "slug": "noto-color-emoji",
   "upstream": {
-    "allowlist": "googlefonts-noto-emoji",
-    "commit": "e20cbc2bbec1926686be9f9bee7d1d2cfa1fea0e",
+    "allowlist": "googlefonts-fontations",
+    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
     "kind": "git",
-    "tag": "v2026-09-24-unicode18_0",
-    "url": "https://github.com/googlefonts/noto-emoji"
+    "tag": "incremental-font-transfer-v0.11.1",
+    "url": "https://github.com/googlefonts/fontations"
   },
-  "version": "2.057;GOOG;noto-emoji:20260911:fc4ca365e7c20e78278ae702aa20434bfe704c8f"
+  "version": "2.051;GOOG;noto-emoji:20250818:e92753bfa55fd449e427d4d325f9c8c40408c74e"
 }

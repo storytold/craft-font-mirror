@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,16ad0-16aed,16af0-16af5",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansBassaVah/NotoSansBassaVah-Regular.otf",
+      "path": "archive/hinted/NotoSansBassaVah/NotoSansBassaVah-Regular.ttf",
       "postscript": [
         "NotoSansBassaVah-Regular"
       ],
-      "sha256": "865f1ae251fbbfbc2e2fd6293bf35bfce60f703baeb95d341066d86bfc710cb8",
-      "size": 6332,
+      "sha256": "3592c7f9e95c371852cd0c2f2b23c5ef6d9da42615a78f1ae616cc73c8c2b7bf",
+      "size": 7740,
       "style": "normal",
       "weight": 400
     },
@@ -23,12 +23,78 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,16ad0-16aed,16af0-16af5",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansBassaVah/NotoSansBassaVah-Regular.ttf",
+      "path": "archive/unhinted/NotoSansBassaVah/NotoSansBassaVah-Regular.ttf",
       "postscript": [
         "NotoSansBassaVah-Regular"
       ],
-      "sha256": "e08a1f1707385a25cba0107958a3041099e9fbf20d1f21a86abf8a9e3bebe6ef",
+      "sha256": "b2cb12dafa67d0a4aca432aa598b2e947361a3738d79cf9652c25b599e985f7d",
       "size": 7740,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,16ad0-16aed,16af0-16af5",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansBassaVah/NotoSansBassaVah-Regular.ttf",
+      "postscript": [
+        "NotoSansBassaVah-Regular"
+      ],
+      "sha256": "e3bc174b58be6d14efd921aedf305f4d09a427b66e40163c063c915769757345",
+      "size": 7808,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,16ad0-16aed,16af0-16af5",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansBassaVah/NotoSansBassaVah-Regular.otf",
+      "postscript": [
+        "NotoSansBassaVah-Regular"
+      ],
+      "sha256": "36883d909a50088a5d64f0257024a69496b562d67d1bd69a9a059b86e41cb622",
+      "size": 6300,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,25cc,16ad0-16aed,16af0-16af5",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansBassaVah-VF.ttf",
+      "postscript": [
+        "NotoSansBassaVah-Regular"
+      ],
+      "sha256": "eb358098b25915eb113787f7b4c925636667c236bc5ad0debb2f9a68d4f460bd",
+      "size": 8028,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,16ad0-16aed,16af0-16af5",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansBassaVah/NotoSansBassaVah-Regular.ttf",
+      "postscript": [
+        "NotoSansBassaVah-Regular"
+      ],
+      "sha256": "3246105ad51023a1fe47696c9c43b0149387dc84f63c7eb0b0281e8304bf1b80",
+      "size": 7784,
       "style": "normal",
       "weight": 400
     },
@@ -38,16 +104,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,25cc,16ad0-16aed,16af0-16af5",
@@ -55,19 +111,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansBassaVah-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansBassaVah-VF.ttf",
       "postscript": [
         "NotoSansBassaVah-Regular"
       ],
-      "sha256": "78d5a8aa7cff38c7afce91a5f1092ec8d8ee418ae0bd86b0b17fbd19067d7a39",
-      "size": 8384,
+      "sha256": "6981d039b057167ca5062f7bf5a1bf51e3d401fd33f2c0a0b8e543a48b838765",
+      "size": 8156,
       "style": "normal",
       "weight": 400
     }
@@ -76,8 +130,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +153,11 @@
   "schema": 1,
   "slug": "noto-sans-bassa-vah",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.000"
 }

@@ -1,0 +1,68 @@
+{
+  "categories": [],
+  "copyright": "No Rights Reserved",
+  "designer": "GGBotNet",
+  "family": "Braille CC0",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-23,26-3b,3d,3f,41-5a,5c,61-7a,7c,a0,ad,2b9,2012,202f,2212,2621,2800-28ff,fffd",
+      "fstype": 0,
+      "path": "Braille CC0/OpenType (.otf)/BrailleCC0.otf",
+      "postscript": [
+        "BrailleCC0"
+      ],
+      "sha256": "f8f5fa7a5457510efab75c54e3259c90a4405859f2e4379092f27be2b3f59754",
+      "size": 50536,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-23,26-3b,3d,3f,41-5a,5c,61-7a,7c,a0,ad,2b9,2012,202f,2212,2621,2800-28ff,fffd",
+      "fstype": 0,
+      "path": "Braille CC0/TrueType (.ttf)/BrailleCC0.ttf",
+      "postscript": [
+        "BrailleCC0"
+      ],
+      "sha256": "17e0b5e724f32d7c29ffc170f56fbd7c1874d31c1b88769ae56b1d0b9963bc2b",
+      "size": 50536,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "size": 7048
+    },
+    "name_table": {
+      "id13": "Creative Commons Zero v1.0 Universal",
+      "id14": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "spdx": "CC0-1.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "braille-cc0",
+  "upstream": {
+    "allowlist": "ggbotnet-fonts-cc0",
+    "commit": "670059749032c2310422b2287c24307b23656080",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ggbotnet/fonts-cc0"
+  },
+  "version": "1.00"
+}

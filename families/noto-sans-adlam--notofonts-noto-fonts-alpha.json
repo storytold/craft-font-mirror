@@ -1,0 +1,154 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Adlam",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,a0,61f,640,204f,2e41,1e900-1e94a,1e950-1e959,1e95e-1e95f",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansAdlam-Regular.otf",
+      "postscript": [
+        "NotoSansAdlam-Regular"
+      ],
+      "sha256": "fdacb8be87860c0920b0e5bc070531472fabf646b3ad2539885f62d017bf12e5",
+      "size": 32812,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,a0,61f,640,204f,2e41,1e900-1e94a,1e950-1e959,1e95e-1e95f",
+      "fstype": 0,
+      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansAdlam-Regular.ttf",
+      "postscript": [
+        "NotoSansAdlam-Regular"
+      ],
+      "sha256": "4a619b521865988518bad3a12f73793fa8779a74f1d679c3593683341701e27f",
+      "size": 69232,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,a0,61f,640,204f,2e41,1e900-1e94a,1e950-1e959,1e95e-1e95f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {},
+          "name": "Regular"
+        }
+      ],
+      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansAdlamGX.ttf",
+      "postscript": [
+        "NotoSansAdlam-Regular"
+      ],
+      "sha256": "c675206430b09d8483f9fb2bc51a631084df6968ebf200c57b6903ad13543d15",
+      "size": 71824,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,a0,61f,640,204f,2e41,1e900-1e94a,1e950-1e959,1e95e-1e95f",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansAdlam/NotoSansAdlam-Regular.otf",
+      "postscript": [
+        "NotoSansAdlam-Regular"
+      ],
+      "sha256": "544746ad021357c9b734ff9eb9235adf948264ddc7053ea3a2e32ca3ef1fde01",
+      "size": 30084,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,a0,61f,640,204f,2e41,1e900-1e94a,1e950-1e959,1e95e-1e95f",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansAdlam/NotoSansAdlam-Regular.ttf",
+      "postscript": [
+        "NotoSansAdlam-Regular"
+      ],
+      "sha256": "5014074fd15dd08601d5d3e882d32e451b693600173a03b4bf3632d397e028c0",
+      "size": 55800,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20-21,a0,61f,640,204f,2e41,1e900-1e94a,1e950-1e959,1e95e-1e95f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansAdlam-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansAdlam-Regular"
+      ],
+      "sha256": "35f8173c2f6a084753339623fa654bb2b839fb6f56be64178c407ea849c1abc0",
+      "size": 56992,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Arab",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-adlam--notofonts-noto-fonts-alpha",
+  "upstream": {
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
+  },
+  "version": "1.900"
+}

@@ -8,66 +8,66 @@
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11143",
+      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansChakma/NotoSansChakma-Regular.otf",
+      "path": "archive/hinted/NotoSansChakma/NotoSansChakma-Regular.ttf",
       "postscript": [
         "NotoSansChakma-Regular"
       ],
-      "sha256": "dca200542946fbf9f04291527bfaff0e6f4fcafe60067ffa04c9cd4e3606db82",
-      "size": 28492,
+      "sha256": "6995fd34042acd200aefcf9b354ecb36b0921a471a7625c49666b9077e857f10",
+      "size": 59472,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
-      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11143",
+      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansChakma/NotoSansChakma-Regular.ttf",
+      "path": "archive/unhinted/NotoSansChakma/NotoSansChakma-Regular.ttf",
       "postscript": [
         "NotoSansChakma-Regular"
       ],
-      "sha256": "92b7a7a68981248989defd1cd44febf19eacde62298b84a1382094c4c5a0d61f",
-      "size": 39956,
+      "sha256": "0f77c3051b3c5a7e0ec891ebe2262fae32a80e070298d21691961e290c3778bf",
+      "size": 41528,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
-        }
-      ],
-      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11143",
+      "axes": [],
+      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansChakma-Regular-VF.ttf",
+      "path": "hinted/ttf/NotoSansChakma/NotoSansChakma-Regular.ttf",
       "postscript": [
         "NotoSansChakma-Regular"
       ],
-      "sha256": "9055140e57dc113efe824e4733f314aa5e7c4f9e3e8705f4f808fba01787485a",
-      "size": 41188,
+      "sha256": "d2dfc4fcf762d88431a03b67d8c1890c57dbf1f730be9302c406a2542abbc43f",
+      "size": 59496,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansChakma/NotoSansChakma-Regular.otf",
+      "postscript": [
+        "NotoSansChakma-Regular"
+      ],
+      "sha256": "8a7ceb35ff3b17f46028c90758d1f68f9d00c0eaae737336fb5c722e21a9bc3f",
+      "size": 29488,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansChakma/NotoSansChakma-Regular.ttf",
+      "postscript": [
+        "NotoSansChakma-Regular"
+      ],
+      "sha256": "e0813cf8be5615fd2bd6ccba132a2e4b694e4c18f16a2d3df53365c789a1b8ea",
+      "size": 41528,
       "style": "normal",
       "weight": 400
     }
@@ -76,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-chakma",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "2.000"
+  "version": "2.001; ttfautohint (v1.8.2)"
 }

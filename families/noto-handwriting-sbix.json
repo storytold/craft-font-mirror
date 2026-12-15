@@ -8,7 +8,7 @@
       "axes": [],
       "cmap": "20,270d,1f3fb-1f3ff",
       "fstype": 4,
-      "path": "font-test-data/test_data/ttf/noto_handwriting-sbix.ttf",
+      "path": "fonts/noto_handwriting-sbix.ttf",
       "postscript": [
         "noto_handwriting-sbix-Regular"
       ],
@@ -21,9 +21,9 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "LICENSE-APACHE",
-      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
-      "size": 9701
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
     },
     "name_table": {},
     "spdx": "Apache-2.0"
@@ -35,9 +35,8 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; font-test-data/test_data/ttf/noto_handwriting-sbix.ttf: fsType 4; empty copyright (name ID 0)",
+    "note": "fonts/noto_handwriting-sbix.ttf: fsType 4; empty copyright (name ID 0)",
     "reasons": [
-      "license-mismatch",
       "fstype",
       "other",
       "name-table-license-absent"
@@ -48,11 +47,11 @@
   "schema": 1,
   "slug": "noto-handwriting-sbix",
   "upstream": {
-    "allowlist": "googlefonts-fontations",
-    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "allowlist": "googlefonts-color-fonts",
+    "commit": "e830e042b0e93fd5b0197a7fe9f0398f6d87f467",
     "kind": "git",
-    "tag": "incremental-font-transfer-v0.11.1",
-    "url": "https://github.com/googlefonts/fontations"
+    "tag": null,
+    "url": "https://github.com/googlefonts/color-fonts"
   },
   "version": "1.000"
 }

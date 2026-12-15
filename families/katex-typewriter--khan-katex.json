@@ -1,0 +1,58 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2009-2010 Design Science, Inc.\nCopyright (c) 2014-2018 Khan Academy",
+  "designer": "",
+  "family": "KaTeX_Typewriter",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7f,a0,a8,b0,b8,131,237,2c6-2c7,2c9-2cb,2d8-2da,2dc-2dd,393-394,398,39b,39e,3a0,3a3,3a5-3a6,3a8-3a9,2018-2019,2032,2423",
+      "fstype": 0,
+      "path": "fonts/KaTeX_Typewriter-Regular.ttf",
+      "postscript": [
+        "KaTeX_Typewriter-Regular"
+      ],
+      "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa",
+      "size": 27556,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3",
+      "size": 1107
+    },
+    "name_table": {
+      "id13": "Copyright (c) 2009-2010, Design Science, Inc. (<www.mathjax.org>)\nCopyright (c) 2014-2018 Khan Academy (<www.khanacademy.org>),\nwith Reserved Font Name KaTeX_Typewriter.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license available with a FAQ at:\nhttp://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/KaTeX_Typewriter-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; allowlist expects Apache-2.0 AND MIT AND OFL-1.1, found MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "katex-typewriter--khan-katex",
+  "upstream": {
+    "allowlist": "khan-katex",
+    "commit": "8000fbd4e29cca2c0cb1e88b745af3ed2f436b66",
+    "kind": "git",
+    "tag": "v0.19.1",
+    "url": "https://github.com/KaTeX/KaTeX"
+  },
+  "version": "1.1; ttfautohint (v1.8.3)"
+}

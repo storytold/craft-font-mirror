@@ -1,0 +1,76 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright © 2018—2022 Cyano Hao. Portions copyright © 2007, Google Corporation.",
+  "designer": "Steve Matteson",
+  "family": "WFM Sans LCG",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1ce,1d0,1d2,1d4,1d6,1d8,1da,1dc,1f0,1fa-1ff,218-21b,2bc,2c6-2c7,2c9-2cb,2cd,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2010,2013,2015-2017,201a-201b,201e,2020-2022,2025,2027,2030,2032-2033,2035,2039-203c,203e,2044,2074,207f,2081-2084,20a3-20a4,20a7,20ab-20ac,20b4,2103,2105,2109,2113,2116,2121-2122,2126,212b,212e,2153-2154,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb04,feff,fffc-fffd",
+      "fstype": 8,
+      "path": "font/WFM-Sans-LCG-Apache-Regular.ttf",
+      "postscript": [
+        "WFM-Sans-LCG-Regular"
+      ],
+      "sha256": "2aa0f2f0013c27bbd01a4dd9718281dbc551650d7261eab3f04b76556b30ff1e",
+      "size": 111904,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-377,37a-37f,384-38a,38c,38e-3a1,3a3-3e1,3f0-52f,1ab0-1abe,1c80-1c88,1d00-1df5,1dfb-1f15,1f18-1f1d,1f20-1f45,1f48-1f4d,1f50-1f57,1f59,1f5b,1f5d,1f5f-1f7d,1f80-1fb4,1fb6-1fc4,1fc6-1fd3,1fd6-1fdb,1fdd-1fef,1ff2-1ff4,1ff6-1ffe,2000-2013,2015-2017,201a-201b,201e-2025,2027-2064,2066-2071,2074-208e,2090-209c,20a0-20bf,20f0,2100-215f,2184,2189,25cc,2c60-2c7f,2de0-2e44,a640-a69f,a700-a7ae,a7b0-a7b7,a7f7-a7ff,a92e,ab30-ab65,fb00-fb06,fe00,fe20-fe2f,feff,fffc-fffd",
+      "copyright": "Copyright © 2018—2019 Cyano Hao. Portions Copyright 2015 Google Inc.",
+      "fstype": 0,
+      "path": "font/WFM-Sans-LCG-Medium.ttf",
+      "postscript": [
+        "WFM-Sans-LCG-Medium"
+      ],
+      "sha256": "d5d6f24ea7ccae3907bafe20d01b4db8e1ba39622ae17565578ba0e3a8f1846b",
+      "size": 189152,
+      "style": "normal",
+      "weight": 500,
+      "width": 87.5
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e287fda363acb242c9523fcabff8ded59911391b86680e23562366c0e9852100",
+      "size": 1108
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0.",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fsType differs across the family: {0, 8}; font/WFM-Sans-LCG-Apache-Regular.ttf: name table says Apache-2.0 (ID 13/14), licence file says MIT; font/WFM-Sans-LCG-Medium.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+    "reasons": [
+      "fstype",
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "wfm-sans-lcg--nowar-fonts-warcraft-font-merger",
+  "upstream": {
+    "allowlist": "nowar-fonts-warcraft-font-merger",
+    "commit": "9f0376aae0e2b68bd38bc1a16ec1981e05a1c6c3",
+    "kind": "git",
+    "tag": "v1.1.0",
+    "url": "https://github.com/nowar-fonts/Warcraft-Font-Merger"
+  },
+  "version": "1.1.0"
+}

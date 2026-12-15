@@ -1,0 +1,85 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Phoenician",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,feff,10900-1091b,1091f",
+      "fstype": 0,
+      "path": "unhinted/Phoenician/font-v1x-ttf/NotoSansPhoenician-Regular.ttf",
+      "postscript": [
+        "NotoSansPhoenician"
+      ],
+      "sha256": "4b77c819ef06a594c7796e341704a27e78be90b1e712eb3e7ff66c273f622493",
+      "size": 5404,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10900-1091b,1091f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Phoenician/otf/NotoSansPhoenician/NotoSansPhoenician-Regular.otf",
+      "postscript": [
+        "NotoSansPhoenician-Regular"
+      ],
+      "sha256": "5aec37f7a2420581e48e82c6941d1538fcffa1707f14a3497b99021db729df6f",
+      "size": 5288,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10900-1091b,1091f",
+      "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/Phoenician/ttf/NotoSansPhoenician/NotoSansPhoenician-Regular.ttf",
+      "postscript": [
+        "NotoSansPhoenician-Regular"
+      ],
+      "sha256": "16b7796b769da2c6513b7ed288ef6c83a50c6c5f637e6fc79e33636eab181539",
+      "size": 6168,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e6b88507eefaa88b594cef1a4c36e9a75f158222d46b1a0b2b2971db8e33138e",
+      "size": 4376
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-phoenician--notofonts-get-noto",
+  "upstream": {
+    "allowlist": "notofonts-get-noto",
+    "commit": "5b59a4fb2d453d73b39cbeae885efb5ea8f639df",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/get-noto"
+  },
+  "version": "1.04 uh"
+}

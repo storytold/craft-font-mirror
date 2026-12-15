@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google LLC. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Tagalog",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1700-170c,170e-1714,1735-1736,200b-200d,25cc",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansTagalog-Regular.otf",
+      "postscript": [
+        "NotoSansTagalog-Regular"
+      ],
+      "sha256": "24a0fb0bb6ed958e7319c2c33ca5a5990400c7a17e9ae19b5a1d48231c5f6a1f",
+      "size": 5548,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1700-170c,170e-1714,1735-1736,200b-200d,25cc",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansTagalog-Regular.ttf",
+      "postscript": [
+        "NotoSansTagalog-Regular"
+      ],
+      "sha256": "9b1407c48b6ea25f5ae9696e170980fc8fcf2cbbd2cd1b28f7ca1fddeadb2c93",
+      "size": 6588,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,1700-170c,170e-1714,1735-1736,200b-200d,25cc",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansTagalog-VF.ttf",
+      "postscript": [
+        "NotoSansTagalog-Regular"
+      ],
+      "sha256": "99df73ab180e39deb03641c3228b2f22d8cbe1935af7a43a067daaae0c06a685",
+      "size": 6920,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-tagalog--notofonts-notosanstagalog",
+  "upstream": {
+    "allowlist": "notofonts-notosanstagalog",
+    "commit": "09cba066983dadc05ad6adb2629ee116a7b236a1",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansTagalog"
+  },
+  "version": "2.000"
+}

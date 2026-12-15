@@ -14,7 +14,7 @@
           "tag": "wght"
         }
       ],
-      "cmap": "0,d,20,1e100-1e12c,1e130-1e13d,1e140-1e149,1e14e-1e14f",
+      "cmap": "0,d,20,a0,1e100-1e12c,1e130-1e13d,1e140-1e149,1e14e-1e14f",
       "fstype": 0,
       "instances": [
         {
@@ -42,12 +42,57 @@
           "name": "Bold"
         }
       ],
-      "path": "fonts/ttf/unhinted/variable_ttf/NotoSerifNyiakengPuachueHmong-VF.ttf",
+      "path": "unhinted/slim-variable-ttf/NotoSerifNyiakengPuachueHmong-VF.ttf",
       "postscript": [
         "NotoSerifHmongNyiakeng-Regular"
       ],
-      "sha256": "96158280e87c9df533a37b36995086aff6af770196958fb76ca0d6b63c3938d4",
-      "size": 40908,
+      "sha256": "d38852895402cb4bdd2ca77ad5961143821983aac37d274b706ea4c329a577b1",
+      "size": 41152,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,1e100-1e12c,1e130-1e13d,1e140-1e149,1e14e-1e14f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSerifNyiakengPuachueHmong-VF.ttf",
+      "postscript": [
+        "NotoSerifHmongNyiakeng-Regular"
+      ],
+      "sha256": "802b838de1cae59401c5140620479ee6dc4eaa28d877d4fcc5b79d92e8b43555",
+      "size": 40980,
       "style": "normal",
       "weight": 400
     }
@@ -56,8 +101,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -79,11 +124,11 @@
   "schema": 1,
   "slug": "noto-serif-nyiakeng-puachue-hmong",
   "upstream": {
-    "allowlist": "notofonts-notoserifnyiakengpuachuehmong",
-    "commit": "76dabb1046ca75d9798d7f20774724857ac2fbdc",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/NotoSerifNyiakengPuachueHmong"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "1.000"
 }

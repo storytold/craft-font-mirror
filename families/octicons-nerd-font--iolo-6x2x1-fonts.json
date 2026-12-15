@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "GitHub Inc.",
+  "designer": "",
+  "family": "Octicons Nerd Font",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,2665,26a1,f000-f002,f005-f00e,f010-f019,f01f-f020,f023-f024,f026-f028,f02a-f04a,f04c-f04f,f051-f053,f056-f064,f068,f06a-f06e,f070-f071,f075-f078,f07b-f081,f084-f085,f087-f088,f08c-f08d,f08f,f091-f092,f094,f096-f097,f099-f09a,f09c-f09d,f09f-f0a4,f0aa,f0ac-f0ad,f0b0-f0b2,f0b6,f0ba,f0be,f0c4-f0c5,f0c8-f0ca,f0cc,f0cf-f0d4,f0d6-f0d8,f0da-f0de,f0e0-f0e8,f101-f105,f27c-f306",
+      "fstype": 0,
+      "path": "FontPatcher/src/glyphs/octicons/octicons.otf",
+      "postscript": [
+        "OcticonsNerdFont-Regular"
+      ],
+      "sha256": "65549010f09586c48eccd00e4c32b381834ef537a4a5b6c2ef7dcd6b3911acea",
+      "size": 194864,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "FontPatcher/src/glyphs/octicons/LICENSE",
+      "sha256": "4f886642f9e8d99eeadd484acdac011c3fde8a338faf52f5ca1408c13b9a9b63",
+      "size": 1068
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "patched by Nerd Fonts",
+    "reasons": [
+      "provenance",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "octicons-nerd-font--iolo-6x2x1-fonts",
+  "upstream": {
+    "allowlist": "iolo-6x2x1-fonts",
+    "commit": "507377f60acd148dd70a9ac4b346aa150f3efa22",
+    "kind": "git",
+    "tag": "v0.0.3",
+    "url": "https://github.com/iolo/6x2x1-fonts"
+  },
+  "version": "v18.3.0.tar.gz; 3.4.0"
+}

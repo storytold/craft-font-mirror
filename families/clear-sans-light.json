@@ -10,7 +10,7 @@
       "axes": [],
       "cmap": "0,d,20-7e,a0-17f,192,1a0-1a1,1af-1b0,1cd-1dc,1fa-1ff,218-21b,237,2c0,2c6-2c7,2c9,2d8-2dd,300-304,306-30a,30c,323,374-375,37e,384-38a,38c,38e-3a1,3a3-3ce,400-45f,490-491,1e80-1e85,1e9e,1ea0-1ef9,2010,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c-203e,2044,2070,2074-2079,207f-2089,20a3-20a4,20a7,20ab-20ac,20b9-20ba,2105,2113,2116,2122,2126,212e,215b-215e,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e-221f,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2500,2502,250c,2510,2514,2518,251c,2524,252c,2534,253c,2550-256c,2580,2584,2588,258c,2590-2593,25a0-25a1,25aa-25ac,25b2,25ba,25bc,25c4,25ca-25cb,25cf,25d8-25d9,25e6,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,f001-f002,f6c3,fb00-fb04,feff",
       "fstype": 0,
-      "path": "Clear/Clear Sans/TTF/ClearSans-Light.ttf",
+      "path": "TTF/ClearSans-Light.ttf",
       "postscript": [
         "ClearSans-Light"
       ],
@@ -47,11 +47,11 @@
   "schema": 1,
   "slug": "clear-sans-light",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "intel-clear-sans",
+    "commit": "1993725b24a36af21e7ebaa8977103983b608572",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "url": "https://github.com/intel/clear-sans"
   },
   "version": "1.00"
 }

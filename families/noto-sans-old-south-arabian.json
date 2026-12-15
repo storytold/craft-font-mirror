@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10a60-10a7f",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansOldSouthArabian-Regular.ttf",
+      "path": "archive/hinted/NotoSansOldSouthArabian/NotoSansOldSouthArabian-Regular.ttf",
       "postscript": [
         "NotoSansOldSouthArabian-Regular"
       ],
-      "sha256": "1e176585eb75d28f87dbfa155f93e32cb22d8ec6002da71b42986e03dc25858f",
-      "size": 6252,
+      "sha256": "fb9f159ed080b9cc5756a4384382d216010f688ca7125c5a84b41169becbdf00",
+      "size": 4916,
       "style": "normal",
       "weight": 400
     },
@@ -23,18 +23,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10a60-10a7f",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {},
-          "name": "Regular"
-        }
-      ],
-      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansOldSouthArabianGX.ttf",
+      "path": "archive/unhinted/NotoSansOldSouthArabian/NotoSansOldSouthArabian-Regular.ttf",
       "postscript": [
         "NotoSansOldSouthArabian-Regular"
       ],
-      "sha256": "c1ba8fde605a959f135c683d59bda23874cb98fb4f3f868199a8f30bc87729a2",
-      "size": 7172,
+      "sha256": "3eb6f0527c08328d668ff8d5b06808ba17874a9d5d650f5f0694ad8f957cecd7",
+      "size": 4916,
       "style": "normal",
       "weight": 400
     },
@@ -42,12 +36,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10a60-10a7f",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansOldSouthArabian/NotoSansOldSouthArabian-Regular.otf",
+      "path": "hinted/ttf/NotoSansOldSouthArabian/NotoSansOldSouthArabian-Regular.ttf",
       "postscript": [
         "NotoSansOldSouthArabian-Regular"
       ],
-      "sha256": "6bc3769ffa6d81a28b1cc0a8428598d87d31fccf097b3531b0da199f90dfbebb",
-      "size": 4424,
+      "sha256": "37108a94a2834a13711cf42955a5e3e849719de89fe2e2964f89cfc963400dc4",
+      "size": 5276,
       "style": "normal",
       "weight": 400
     },
@@ -55,12 +49,25 @@
       "axes": [],
       "cmap": "0,d,20,a0,10a60-10a7f",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansOldSouthArabian/NotoSansOldSouthArabian-Regular.ttf",
+      "path": "unhinted/otf/NotoSansOldSouthArabian/NotoSansOldSouthArabian-Regular.otf",
       "postscript": [
         "NotoSansOldSouthArabian-Regular"
       ],
-      "sha256": "e809bd7b8e85b36ed2ad8ae9411b2d5ce1abd4af212805acb6f2bd0bf6912073",
-      "size": 5164,
+      "sha256": "1586e852cb095b44b3f30501349e82a011a52b84575bddca3a6f856dd7ebc657",
+      "size": 4624,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10a60-10a7f",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansOldSouthArabian/NotoSansOldSouthArabian-Regular.ttf",
+      "postscript": [
+        "NotoSansOldSouthArabian-Regular"
+      ],
+      "sha256": "e3294c7f8ce6621f249fa141bb986675804df57548ff6298a88cfce3befcda4c",
+      "size": 5252,
       "style": "normal",
       "weight": 400
     },
@@ -70,16 +77,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,10a60-10a7f",
@@ -87,19 +84,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansOldSouthArabian-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansOldSouthArabian-VF.ttf",
       "postscript": [
         "NotoSansOldSouthArabian-Regular"
       ],
-      "sha256": "56ac479704e9bca232453926a93d7cb19766f14545474a0d56719b8cd3a29ac4",
-      "size": 5724,
+      "sha256": "87f60dcd32e64070995290efea541d9551534a69f4e0c2e645bdea91fb836800",
+      "size": 5540,
       "style": "normal",
       "weight": 400
     }
@@ -108,8 +103,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -131,11 +126,11 @@
   "schema": 1,
   "slug": "noto-sans-old-south-arabian",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900; ttfautohint (v1.6)"
+  "version": "2.000"
 }

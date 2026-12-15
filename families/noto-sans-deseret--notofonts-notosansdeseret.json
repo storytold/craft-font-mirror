@@ -1,0 +1,83 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Deseret",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10400-1044f",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansDeseret-Regular.otf",
+      "postscript": [
+        "NotoSansDeseret-Regular"
+      ],
+      "sha256": "63c6f00bc873550065760a8700dab52f6e03af94512f2b8fc7cec0419f6486dd",
+      "size": 9016,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10400-1044f",
+      "fstype": 0,
+      "path": "fonts/ttf/hinted/instance_ttf/NotoSansDeseret-Regular.ttf",
+      "postscript": [
+        "NotoSansDeseret-Regular"
+      ],
+      "sha256": "cad0c6d23c73b48df687bd7ec4c635976971b37226fe43e020691591746ceef7",
+      "size": 19800,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10400-1044f",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansDeseret-Regular.ttf",
+      "postscript": [
+        "NotoSansDeseret-Regular"
+      ],
+      "sha256": "0e85a5005fc5a2c5b2147984f4a7a04eb923ca8263a6b3e35d7a09bb2dd350e1",
+      "size": 11000,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-deseret--notofonts-notosansdeseret",
+  "upstream": {
+    "allowlist": "notofonts-notosansdeseret",
+    "commit": "31f68508104e0668924bd705ea1c5b1da8b617ec",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansDeseret"
+  },
+  "version": "2.000"
+}

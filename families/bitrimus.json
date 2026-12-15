@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "GGBotNet",
+  "designer": "",
+  "family": "Bitrimus",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-bb,bf-11b,11e-123,126-131,136-13e,141-148,14a-14d,150-15b,15e-173,178-17e,186,18f-190,218-21b,254,259,25b,2b9-2bd,1e9e,2012-2015,2018-201f,2022,2026,20ac,20bf,2621,3000,fffd,1f47d,1f6ac",
+      "fstype": 0,
+      "path": "Bitrimus/TrueType (.ttf)/Bitrimus.ttf",
+      "postscript": [
+        "Bitrimus"
+      ],
+      "sha256": "ad22ed3e4888adee49332aeb20a8c3323cbc4858b3ee98c5827cbece7cd1d4a4",
+      "size": 30408,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "size": 7048
+    },
+    "name_table": {},
+    "spdx": "CC0-1.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "bitrimus",
+  "upstream": {
+    "allowlist": "ggbotnet-fonts-cc0",
+    "commit": "670059749032c2310422b2287c24307b23656080",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ggbotnet/fonts-cc0"
+  },
+  "version": "001.000"
+}

@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
+  "designer": "Lisa Huang",
+  "family": "Noto Sans Nushu",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,16fe1,1b170-1b2fb",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansNushu-Regular.otf",
+      "postscript": [
+        "NotoSansNushu-Regular"
+      ],
+      "sha256": "f7aaed8b648a50cdb6eecbf7fce9038b16835b1c7bba6eb2b3462a22d3ecfd4a",
+      "size": 70892,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,16fe1,1b170-1b2fb",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansNushu-Regular.ttf",
+      "postscript": [
+        "NotoSansNushu-Regular"
+      ],
+      "sha256": "e1f8be84fbd5b32b37df407985691325ea56255284ca64713539797f70b31a76",
+      "size": 115040,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,16fe1,1b170-1b2fb",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansNushu-VF.ttf",
+      "postscript": [
+        "NotoSansNushu-Regular"
+      ],
+      "sha256": "4a8c04f254b24f3507554e83876ca253f0a9c1a059a2fd234575baa90f52c7e5",
+      "size": 119312,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-nushu--notofonts-notosansnushu",
+  "upstream": {
+    "allowlist": "notofonts-notosansnushu",
+    "commit": "f282f735e6aade76599af9c3911fbec453b91181",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansNushu"
+  },
+  "version": "1.002"
+}

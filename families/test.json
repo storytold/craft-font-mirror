@@ -1,111 +1,43 @@
 {
   "categories": [],
-  "copyright": "",
+  "copyright": "Copyright 2019-2023 Google LLC. All Rights Reserved.",
   "designer": "",
   "family": "Test",
   "files": [
     {
-      "axes": [
-        {
-          "max": 100,
-          "min": 0,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 0,
-          "tag": "STRC"
-        }
-      ],
-      "cmap": "20,2c-2e,30-39,41-5a,61-7a",
-      "fstype": 8,
-      "instances": [
-        {
-          "coordinates": {
-            "STRC": 0,
-            "wght": 0
-          },
-          "name": "Normal"
-        },
-        {
-          "coordinates": {
-            "STRC": 0,
-            "wght": 75
-          },
-          "name": "Bold"
-        },
-        {
-          "coordinates": {
-            "STRC": 0,
-            "wght": 100
-          },
-          "name": "Black"
-        },
-        {
-          "coordinates": {
-            "STRC": 100,
-            "wght": 0
-          },
-          "name": "Normal Stretch"
-        },
-        {
-          "coordinates": {
-            "STRC": 75,
-            "wght": 75
-          },
-          "name": "Bold Stretch"
-        },
-        {
-          "coordinates": {
-            "STRC": 100,
-            "wght": 100
-          },
-          "name": "Black Stretch"
-        }
-      ],
-      "path": "Variable testfonts/TestGX.ttf",
+      "axes": [],
+      "cmap": "20,31,5f,62-63,65,68,6b,6e-6f,72-73,77-78,e032,e344,e357,e7c6,f904",
+      "fstype": 0,
+      "path": "resources/testdata/liga_test.otf",
       "postscript": [
         "Test-Regular"
       ],
-      "sha256": "9fad86a2acceb40c613ee8614ea990c9443e15bc11b7d4d966a2e65a7e891d53",
-      "size": 2868,
+      "sha256": "57bf7b9afda29ae14a6e57260bcfcacdee54bdf838f95f698d3994f404eb418f",
+      "size": 1692,
       "style": "normal",
-      "weight": 0
+      "weight": 400
     }
   ],
   "license": {
     "agree": false,
     "file": {
-      "path": "OFL.txt",
-      "sha256": "2b79a19d4c611849e232c3471fca0355e909526a2ed8e04acab933d5168a01f1",
-      "size": 4383
+      "path": "LICENSE-APACHE",
+      "sha256": "a14f7d685a79c0f4fb64aee305527a6d5fa55f2401f4e6d688d7b1301868e6c0",
+      "size": 9695
     },
     "name_table": {},
-    "spdx": "OFL-1.1"
+    "spdx": "Apache-2.0"
   },
-  "notice_files": [
-    {
-      "kind": "authors",
-      "path": "CONTRIBUTORS.txt",
-      "sha256": "ebaf6d75d1b0bcff0e5aeb590c36994e7220a624426a7d8f0d660ee3ab80a356",
-      "size": 435
-    },
-    {
-      "kind": "fontlog",
-      "path": "FONTLOG.txt",
-      "sha256": "90ac96c4628b3b67944d736776a52450b23fa192e1f866269c81a7baa621ec8e",
-      "size": 1292
-    }
-  ],
+  "notice_files": [],
   "primary_script": "Latn",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "empty copyright (name ID 0)",
+    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
     "reasons": [
-      "other",
+      "license-mismatch",
       "name-table-license-absent"
     ],
     "rules": 2,
@@ -114,11 +46,11 @@
   "schema": 1,
   "slug": "test",
   "upstream": {
-    "allowlist": "originaltype-kufam",
-    "commit": "ca255c8263a64f73a382758f4f7706a8e7a2d597",
+    "allowlist": "googlefonts-sleipnir",
+    "commit": "6b27bc50accec5e8ef6b440df7e24f87f89f9c9c",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/originaltype/kufam"
+    "tag": "v0.2.12",
+    "url": "https://github.com/googlefonts/sleipnir"
   },
-  "version": "1.000"
+  "version": "2024-06-17T22:36:50.490543"
 }

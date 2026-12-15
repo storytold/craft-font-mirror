@@ -1,0 +1,73 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "",
+  "designer": "GGBotNet",
+  "family": "Vaticanus",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5,a7,ad,b0-b1,b5,b7,bf,f7,2b9-2bd,2012-2015,2018-201f,2022,2026,203e,2044,2212,2215,2219,2621,3012,fffd,1f47d,1f6ac",
+      "fstype": 0,
+      "path": "Vaticanus/OpenType (.otf)/Vaticanus.otf",
+      "postscript": [
+        "Vaticanus"
+      ],
+      "sha256": "94d33b4c9d99e23d6bbffbb52a0e4648aed2cf608b7146f7c658383d7a176f2d",
+      "size": 9544,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5,a7,ad,b0-b1,b5,b7,bf,f7,2b9-2bd,2012-2015,2018-201f,2022,2026,203e,2044,2212,2215,2219,2621,3012,fffd,1f47d,1f6ac",
+      "fstype": 0,
+      "path": "Vaticanus/TrueType (.ttf)/Vaticanus.ttf",
+      "postscript": [
+        "Vaticanus"
+      ],
+      "sha256": "f75ae4d77452b76ea19108ea1fdf47cedf4eaac73719860900e97f1baf8fadb4",
+      "size": 9544,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "size": 7048
+    },
+    "name_table": {
+      "id13": "Creative Commons Zero v1.0 Universal",
+      "id14": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "spdx": "CC0-1.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "vaticanus",
+  "upstream": {
+    "allowlist": "ggbotnet-fonts-cc0",
+    "commit": "670059749032c2310422b2287c24307b23656080",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ggbotnet/fonts-cc0"
+  },
+  "version": "0.20"
+}

@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansCypriot-Regular.otf",
+      "path": "archive/hinted/NotoSansCypriot/NotoSansCypriot-Regular.ttf",
       "postscript": [
         "NotoSansCypriot-Regular"
       ],
-      "sha256": "ed63d0d83ccb2f7224cc320b3bddb5dbb6f010c216690e8b30d12b8a79fdb0bc",
-      "size": 8088,
+      "sha256": "256b976cc75d54e78e9fa5b62fe2b322e6c64247d7b65c3d852785dd482a8920",
+      "size": 14964,
       "style": "normal",
       "weight": 400
     },
@@ -23,31 +23,65 @@
       "axes": [],
       "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansCypriot-Regular.ttf",
+      "path": "archive/unhinted/NotoSansCypriot/NotoSansCypriot-Regular.ttf",
       "postscript": [
         "NotoSansCypriot-Regular"
       ],
-      "sha256": "1cebf779e54594c1432bde53dff0c3366714ce655227ea69fef57e4237a2ce68",
-      "size": 9404,
+      "sha256": "0d9c1ac20bfdd1c0c6d77fda371bf0666aa5826d830d2ce9d3d0124ca2d618e6",
+      "size": 8240,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
+      "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansCypriot/NotoSansCypriot-Regular.ttf",
+      "postscript": [
+        "NotoSansCypriot-Regular"
+      ],
+      "sha256": "96902b668b6fc5aaa8f7fa59760a26ad6db39af21280b91298e6a8905fc65b28",
+      "size": 14988,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansCypriot/NotoSansCypriot-Regular.otf",
+      "postscript": [
+        "NotoSansCypriot-Regular"
+      ],
+      "sha256": "3b59361ab18ab6bb0fc679ac0d32a3e3aac468de2c464c78459d497defb1a378",
+      "size": 7024,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
       "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
       "fstype": 0,
       "instances": [
         {
-          "coordinates": {},
+          "coordinates": {
+            "wght": 400
+          },
           "name": "Regular"
         }
       ],
-      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansCypriotGX.ttf",
+      "path": "unhinted/slim-variable-ttf/NotoSansCypriot-VF.ttf",
       "postscript": [
         "NotoSansCypriot-Regular"
       ],
-      "sha256": "04870c8660d75570c71b39b0297fc8d8b7c20a1eb3bdeade825f034cc408c76d",
-      "size": 10344,
+      "sha256": "1fcc081ee4eaeaa5b0d8d242ea0e3528f1fb9d5698877d1e1e073ea54baa45b6",
+      "size": 8468,
       "style": "normal",
       "weight": 400
     },
@@ -55,25 +89,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansCypriot/NotoSansCypriot-Regular.otf",
+      "path": "unhinted/ttf/NotoSansCypriot/NotoSansCypriot-Regular.ttf",
       "postscript": [
         "NotoSansCypriot-Regular"
       ],
-      "sha256": "b6b372bb69a258c7a0ec3f51ba84f30802495525682484821d5db75210ccafbe",
-      "size": 7116,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
-      "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansCypriot/NotoSansCypriot-Regular.ttf",
-      "postscript": [
-        "NotoSansCypriot-Regular"
-      ],
-      "sha256": "2a26a6b25e2195e3b017f91ec0cb70aa6b15642727f28b5a05d4cd12cfac47e7",
-      "size": 8264,
+      "sha256": "e29c5bc795c9d87303f998cfdd5d6b296388f89192718226bd5f5da393af6662",
+      "size": 8240,
       "style": "normal",
       "weight": 400
     },
@@ -83,16 +104,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,10800-10805,10808,1080a-10835,10837-10838,1083c,1083f",
@@ -100,19 +111,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansCypriot-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansCypriot-VF.ttf",
       "postscript": [
         "NotoSansCypriot-Regular"
       ],
-      "sha256": "9ed612249aa64ad317fff126ed08285392662fad207f2e12ff48e18adb6e292b",
-      "size": 8924,
+      "sha256": "4d882456aef7bd658b946066c08cc666985a3f7dfb339380ffdca9a5fb884ebb",
+      "size": 8628,
       "style": "normal",
       "weight": 400
     }
@@ -121,8 +130,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -144,11 +153,11 @@
   "schema": 1,
   "slug": "noto-sans-cypriot",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.900"
+  "version": "2.000; ttfautohint (v1.8.2)"
 }

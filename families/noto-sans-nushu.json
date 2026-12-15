@@ -2,7 +2,7 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
+  "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
   "designer": "Lisa Huang",
   "family": "Noto Sans Nushu",
   "files": [
@@ -10,12 +10,38 @@
       "axes": [],
       "cmap": "0,d,20,a0,16fe1,1b170-1b2fb",
       "fstype": 0,
-      "path": "fonts/NotoSansNushu-Regular.ttf",
+      "path": "hinted/ttf/NotoSansNushu/NotoSansNushu-Regular.ttf",
       "postscript": [
         "NotoSansNushu-Regular"
       ],
-      "sha256": "2ba9ff6d15d2b52544176c8d35729683970c53ae4cf7338b198a81c27091b115",
-      "size": 115124,
+      "sha256": "81302c9aef523a79f095c12cffde42fbb9bd0ee5455ccfeb035c251776a108f9",
+      "size": 115064,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,16fe1,1b170-1b2fb",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansNushu/NotoSansNushu-Regular.otf",
+      "postscript": [
+        "NotoSansNushu-Regular"
+      ],
+      "sha256": "0135b8f6b0fff20a32f8998df232638ea26d73b7518739393e8a0dbe1f8aa263",
+      "size": 70892,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,16fe1,1b170-1b2fb",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansNushu/NotoSansNushu-Regular.ttf",
+      "postscript": [
+        "NotoSansNushu-Regular"
+      ],
+      "sha256": "79b47453a2bbc250eea13dce9de9c04c990a40329d51ac7fe4e982c2275a7d12",
+      "size": 115040,
       "style": "normal",
       "weight": 400
     }
@@ -24,8 +50,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "4ec413b9f432d3ca94f33bae4f70c2cc175c590eeb7f25da6431476ba67fd496",
-      "size": 4378
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -47,11 +73,11 @@
   "schema": 1,
   "slug": "noto-sans-nushu",
   "upstream": {
-    "allowlist": "notofonts-noto-sans-nushu",
-    "commit": "43337739188aa3c95095a00ccb09d24c5796851f",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": "1.001",
-    "url": "https://github.com/notofonts/noto-sans-nushu"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "1.000"
+  "version": "1.002"
 }

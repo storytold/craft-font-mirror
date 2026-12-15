@@ -1,6 +1,8 @@
 {
-  "categories": [],
-  "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2019 Google Inc. All Rights Reserved.",
   "designer": "Monotype Design Team",
   "family": "Noto Sans Soyombo",
   "files": [
@@ -8,25 +10,110 @@
       "axes": [],
       "cmap": "0,d,20,a0,25cc,11a50-11aa2",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansSoyombo-Regular.otf",
+      "path": "archive/unhinted/NotoSansSoyombo/NotoSansSoyombo-Regular.ttf",
       "postscript": [
         "NotoSansSoyombo-Regular"
       ],
-      "sha256": "226de283680982f5d232835496bec47e290c395d2f1d7c0d97d2475cb567b6be",
-      "size": 52036,
+      "sha256": "3b77f3c77bde0e4192db99cc35f73640160673b4e208837fc743fe435b9caf25",
+      "size": 63608,
       "style": "normal",
       "weight": 400
     },
     {
       "axes": [],
       "cmap": "0,d,20,a0,25cc,11a50-11aa2",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
       "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansSoyombo-Regular.ttf",
+      "path": "hinted/ttf/NotoSansSoyombo/NotoSansSoyombo-Regular.ttf",
       "postscript": [
         "NotoSansSoyombo-Regular"
       ],
-      "sha256": "57453d8a082f0675bb1b5293909bebfa62afe1731949234470aee66a075587a1",
+      "sha256": "300dee89e95f8a95c4946db769e845c4344ff1790746ba765ccfd681b0a6b6af",
+      "size": 66968,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11a50-11aa2",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansSoyombo/NotoSansSoyombo-Regular.otf",
+      "postscript": [
+        "NotoSansSoyombo-Regular"
+      ],
+      "sha256": "84fa3d6c0ae448aad5d09924e95df8f9182aaf6c2044abc10d4701228659d1c7",
+      "size": 52036,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,25cc,11a50-11aa2",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansSoyombo-VF.ttf",
+      "postscript": [
+        "NotoSansSoyombo-Regular"
+      ],
+      "sha256": "320b9ba03027d4eae3b2d8fa2f9b652011c9a1553b0c233dbc1de58abb5fbdb8",
+      "size": 72168,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11a50-11aa2",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansSoyombo/NotoSansSoyombo-Regular.ttf",
+      "postscript": [
+        "NotoSansSoyombo-Regular"
+      ],
+      "sha256": "469ff5b3298d877b75d8d136fff15892a5d03b4fd0c2f1f3d35de8ff320b0692",
       "size": 66944,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,25cc,11a50-11aa2",
+      "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/variable-ttf/NotoSansSoyombo-VF.ttf",
+      "postscript": [
+        "NotoSansSoyombo-Regular"
+      ],
+      "sha256": "4d448756cd7c23f3bdf700fdbf6d0d1dc6d35b77d4d2ea3cedffa79bafdd2425",
+      "size": 72852,
       "style": "normal",
       "weight": 400
     }
@@ -35,8 +122,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -58,11 +145,11 @@
   "schema": 1,
   "slug": "noto-sans-soyombo",
   "upstream": {
-    "allowlist": "notofonts-notosanssoyombo",
-    "commit": "7176c12efa5829e4b48db3335806ebbf66073534",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/NotoSansSoyombo"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.000"
 }

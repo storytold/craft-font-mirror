@@ -1,0 +1,891 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2020 The Saira Project Authors (https://github.com/Omnibus-Type/Saira)",
+  "designer": "Hector Gatti with collaboration of the Omnibus-Type team",
+  "family": "Saira",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 150,
+          "min": 25,
+          "tag": "wdth"
+        },
+        {
+          "max": 125,
+          "min": 25,
+          "tag": "XTRA"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "XOPQ"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "YOPQ"
+        },
+        {
+          "max": 144,
+          "min": 8,
+          "tag": "opsz"
+        },
+        {
+          "max": 200,
+          "min": 100,
+          "tag": "XTUD"
+        },
+        {
+          "max": 150,
+          "min": 25,
+          "tag": "XTSP"
+        },
+        {
+          "max": 150,
+          "min": -100,
+          "tag": "GRAD"
+        }
+      ],
+      "cmap": "d,20-7e,a0-17f,18f,192,19d,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1f1-1f5,1fa-21b,22a-22d,230-233,237,259,272,2b9-2bd,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-336,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2002-2005,2010,2013-2014,2017-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2052,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2113,2116,2122,2126,212e,2153-2154,215b-215e,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,2302,25ca,27e8-27e9,a78b-a78c,e0ff,effd,f8ff,fb01-fb02",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "GRAD": 100,
+            "XOPQ": 400,
+            "XTRA": 100,
+            "XTSP": 100,
+            "XTUD": 100,
+            "YOPQ": 400,
+            "opsz": 24,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/Saira-PARAMETRIC.ttf",
+      "postscript": [
+        "Saira-REGULAR"
+      ],
+      "sha256": "8fafbe63b28756196480744e12b1e694c2fc920512597affba67fc69ca05f862",
+      "size": 175780,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 160,
+          "min": 70,
+          "tag": "XTRA"
+        },
+        {
+          "max": 212,
+          "min": 32,
+          "tag": "XOPQ"
+        },
+        {
+          "max": 212,
+          "min": 32,
+          "tag": "YOPQ"
+        },
+        {
+          "max": 24,
+          "min": 8,
+          "tag": "opsz"
+        }
+      ],
+      "cmap": "41,48-49,4e-50,55-56,61-65,68-69,6c-76,131,301,307-308",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XOPQ": 84,
+            "XTRA": 89,
+            "YOPQ": 84,
+            "opsz": 24
+          },
+          "name": "Condensed"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 180,
+            "XTRA": 80,
+            "YOPQ": 160,
+            "opsz": 24
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 50,
+            "XTRA": 100,
+            "YOPQ": 50,
+            "opsz": 24
+          },
+          "name": "100-50-50-24"
+        }
+      ],
+      "path": "old_files/2026.03.25/fonts/SairaVF.ttf",
+      "postscript": [
+        "Saira-Regular",
+        "Saira-Condensed",
+        "Saira-Black",
+        "Saira-100-50-50-24"
+      ],
+      "sha256": "ea9f78d6f9bb338e9fffd07c08fdee5f118e58bb9bc0b53940ec3f47e7a47445",
+      "size": 11516,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 125,
+          "min": 25,
+          "tag": "XTRA"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "XOPQ"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "YOPQ"
+        },
+        {
+          "max": 24,
+          "min": 8,
+          "tag": "opsz"
+        }
+      ],
+      "cmap": "20-4a,4c-7e,a0,a2-a3,a5,a9,ae,b0,b7,d7,f7,131,237,2bb,2bd,301,307-308,2013-2014,2018-201a,201c-201e,2022,2026,20ac,2122,2212",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XOPQ": 200,
+            "XTRA": 105,
+            "YOPQ": 190,
+            "opsz": 24
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 100,
+            "YOPQ": 380,
+            "opsz": 24
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 700,
+            "XTRA": 58,
+            "YOPQ": 665,
+            "opsz": 24
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 840,
+            "XTRA": 50,
+            "YOPQ": 800,
+            "opsz": 24
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 25,
+            "YOPQ": 400,
+            "opsz": 24
+          },
+          "name": "XTRA-min"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 125,
+            "YOPQ": 400,
+            "opsz": 24
+          },
+          "name": "XTRA-max"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 100,
+            "XTRA": 100,
+            "YOPQ": 400,
+            "opsz": 24
+          },
+          "name": "XOPQ-min"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 100,
+            "YOPQ": 100,
+            "opsz": 24
+          },
+          "name": "YOPQ-min"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 900,
+            "XTRA": 100,
+            "YOPQ": 400,
+            "opsz": 24
+          },
+          "name": "XOPQ-max"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 100,
+            "YOPQ": 900,
+            "opsz": 24
+          },
+          "name": "YOPQ-max"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 100,
+            "YOPQ": 400,
+            "opsz": 8
+          },
+          "name": "OPSZ-min"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 105,
+            "XTRA": 50,
+            "YOPQ": 100,
+            "opsz": 24
+          },
+          "name": "tcnd"
+        }
+      ],
+      "path": "old_files/2026.04.09/fonts/SairaVF.ttf",
+      "postscript": [
+        "Saira-Regular",
+        "Saira-ExtraLight",
+        "Saira-Regular",
+        "Saira-Bold",
+        "Saira-Black",
+        "Saira-XTRA-min",
+        "Saira-XTRA-max",
+        "Saira-XOPQ-min",
+        "Saira-YOPQ-min",
+        "Saira-XOPQ-max",
+        "Saira-YOPQ-max",
+        "Saira-OPSZ-min",
+        "Saira-tcnd"
+      ],
+      "sha256": "654813417bbed60c025e7c8c56d51c76c9f1a3a93ccb4974e1aefb4b4786be97",
+      "size": 32400,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 125,
+          "min": 25,
+          "tag": "XTRA"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "XOPQ"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "YOPQ"
+        },
+        {
+          "max": 72,
+          "min": 8,
+          "tag": "opsz"
+        }
+      ],
+      "cmap": "20-7e,a0,a2-a3,a5,a9,ae,b0,b7,d7,f7,131,237,2bb,2bd,301,307-308,2013-2014,2018-201a,201c-201e,2022,2026,20ac,2122,2212",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 100,
+            "YOPQ": 380,
+            "opsz": 24
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 100,
+            "YOPQ": 400,
+            "opsz": 8
+          },
+          "name": "OPSZ-min"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 100,
+            "YOPQ": 400,
+            "opsz": 72
+          },
+          "name": "OPSZ-max"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 25,
+            "YOPQ": 400,
+            "opsz": 24
+          },
+          "name": "XTRA-min"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 125,
+            "YOPQ": 400,
+            "opsz": 24
+          },
+          "name": "XTRA-max"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 100,
+            "XTRA": 100,
+            "YOPQ": 400,
+            "opsz": 24
+          },
+          "name": "XOPQ-min"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 100,
+            "YOPQ": 100,
+            "opsz": 24
+          },
+          "name": "YOPQ-min"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 900,
+            "XTRA": 100,
+            "YOPQ": 400,
+            "opsz": 24
+          },
+          "name": "XOPQ-max"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 100,
+            "YOPQ": 900,
+            "opsz": 24
+          },
+          "name": "YOPQ-max"
+        },
+        {
+          "coordinates": {
+            "XOPQ": 850,
+            "XTRA": 38,
+            "YOPQ": 850,
+            "opsz": 24
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "old_files/2026.04.20/fonts/SairaVF.ttf",
+      "postscript": [
+        "Saira-Regular",
+        "Saira-Regular",
+        "Saira-OPSZ-min",
+        "Saira-OPSZ-max",
+        "Saira-XTRA-min",
+        "Saira-XTRA-max",
+        "Saira-XOPQ-min",
+        "Saira-YOPQ-min",
+        "Saira-XOPQ-max",
+        "Saira-YOPQ-max",
+        "Saira-Black"
+      ],
+      "sha256": "fc27ac0aa756ca0769ea7a9e288466cc91e9af8bcdff61b5b5d984ab457ad6e5",
+      "size": 39468,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 125,
+          "min": 25,
+          "tag": "XTRA"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "XOPQ"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "YOPQ"
+        },
+        {
+          "max": 72,
+          "min": 8,
+          "tag": "opsz"
+        },
+        {
+          "max": 200,
+          "min": 100,
+          "tag": "XTUD"
+        }
+      ],
+      "cmap": "d,20-7e,a0-17f,18f,192,19d,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1f1-1f5,1fa-21b,22a-22d,230-233,237,259,272,2b9-2bd,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-336,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2002-2005,2010,2013-2014,2017-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2052,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2113,2116,2122,2126,212e,2153-2154,215b-215e,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,2302,25ca,27e8-27e9,a78b-a78c,e0ff,effd,f8ff,fb01-fb02",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 100,
+            "XTUD": 100,
+            "YOPQ": 400,
+            "opsz": 24
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "old_files/2026.04.27/fonts/Saira-PARAMETRIC-APRIL.ttf",
+      "postscript": [
+        "Saira-REGULAR"
+      ],
+      "sha256": "4a49d7ad933040e9a27c255e00f6d72cc7cbd9f67a934932c072199e10f10494",
+      "size": 120548,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 125,
+          "min": 25,
+          "tag": "XTRA"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "XOPQ"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "YOPQ"
+        },
+        {
+          "max": 144,
+          "min": 8,
+          "tag": "opsz"
+        },
+        {
+          "max": 200,
+          "min": 100,
+          "tag": "XTUD"
+        },
+        {
+          "max": 150,
+          "min": 25,
+          "tag": "XTSP"
+        }
+      ],
+      "cmap": "d,20-7e,a0-17f,18f,192,19d,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1f1-1f5,1fa-21b,22a-22d,230-233,237,259,272,2b9-2bd,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-336,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2002-2005,2010,2013-2014,2017-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2052,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2113,2116,2122,2126,212e,2153-2154,215b-215e,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,2302,25ca,27e8-27e9,a78b-a78c,e0ff,effd,f8ff,fb01-fb02",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "XOPQ": 400,
+            "XTRA": 100,
+            "XTSP": 100,
+            "XTUD": 100,
+            "YOPQ": 400,
+            "opsz": 24
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "old_files/2026.05.04/fonts/Saira-PARAMETRIC-APRIL.ttf",
+      "postscript": [
+        "Saira-REGULAR"
+      ],
+      "sha256": "98824afd8bd81d3b6f4cdc0f051445f23bd816ee49e31d6c2ecede0d1ac1b768",
+      "size": 134792,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 125,
+          "min": 25,
+          "tag": "XTRA"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "XOPQ"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "YOPQ"
+        },
+        {
+          "max": 144,
+          "min": 8,
+          "tag": "opsz"
+        },
+        {
+          "max": 200,
+          "min": 100,
+          "tag": "XTUD"
+        },
+        {
+          "max": 150,
+          "min": 25,
+          "tag": "XTSP"
+        },
+        {
+          "max": 150,
+          "min": -100,
+          "tag": "GRAD"
+        }
+      ],
+      "cmap": "d,20-7e,a0-17f,18f,192,19d,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1f1-1f5,1fa-21b,22a-22d,230-233,237,259,272,2b9-2bd,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-336,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2002-2005,2010,2013-2014,2017-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2052,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2113,2116,2122,2126,212e,2153-2154,215b-215e,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,2302,25ca,27e8-27e9,a78b-a78c,e0ff,effd,f8ff,fb01-fb02",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "GRAD": 100,
+            "XOPQ": 400,
+            "XTRA": 100,
+            "XTSP": 100,
+            "XTUD": 100,
+            "YOPQ": 400,
+            "opsz": 24,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "old_files/2026.05.13/fonts/Saira-PARAMETRIC-APRIL copy.ttf",
+      "postscript": [
+        "Saira-REGULAR"
+      ],
+      "sha256": "6e0b1e89242eac895d3fec78164361814252d6f59bdff3981455ce8c25c7d9ba",
+      "size": 152788,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 150,
+          "min": 25,
+          "tag": "wdth"
+        },
+        {
+          "max": 125,
+          "min": 25,
+          "tag": "XTRA"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "XOPQ"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "YOPQ"
+        },
+        {
+          "max": 144,
+          "min": 8,
+          "tag": "opsz"
+        },
+        {
+          "max": 200,
+          "min": 100,
+          "tag": "XTUD"
+        },
+        {
+          "max": 150,
+          "min": 25,
+          "tag": "XTSP"
+        },
+        {
+          "max": 150,
+          "min": -100,
+          "tag": "GRAD"
+        }
+      ],
+      "cmap": "d,20-7e,a0-17f,18f,192,19d,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1f1-1f5,1fa-21b,22a-22d,230-233,237,259,272,2b9-2bd,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-336,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2002-2005,2010,2013-2014,2017-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2052,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2113,2116,2122,2126,212e,2153-2154,215b-215e,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,2302,25ca,27e8-27e9,a78b-a78c,e0ff,effd,f8ff,fb01-fb02",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "GRAD": 100,
+            "XOPQ": 400,
+            "XTRA": 100,
+            "XTSP": 100,
+            "XTUD": 100,
+            "YOPQ": 400,
+            "opsz": 24,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "old_files/2026.0527/fonts/Saira-PARAMETRIC-MAY.ttf",
+      "postscript": [
+        "Saira-REGULAR"
+      ],
+      "sha256": "f4faf897d2ca67efb0cd153efc4e3c3a39cdade774831d5eb41b84e428b8bfde",
+      "size": 174256,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 150,
+          "min": 25,
+          "tag": "wdth"
+        },
+        {
+          "max": 125,
+          "min": 25,
+          "tag": "XTRA"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "XOPQ"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "YOPQ"
+        },
+        {
+          "max": 144,
+          "min": 8,
+          "tag": "opsz"
+        },
+        {
+          "max": 200,
+          "min": 100,
+          "tag": "XTUD"
+        },
+        {
+          "max": 150,
+          "min": 25,
+          "tag": "XTSP"
+        },
+        {
+          "max": 150,
+          "min": -100,
+          "tag": "GRAD"
+        }
+      ],
+      "cmap": "d,20-7e,a0-17f,18f,192,19d,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1f1-1f5,1fa-21b,22a-22d,230-233,237,259,272,2b9-2bd,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-336,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2002-2005,2010,2013-2014,2017-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2052,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2113,2116,2122,2126,212e,2153-2154,215b-215e,2190-2195,21a8,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,2302,25ca,27e8-27e9,a78b-a78c,e0ff,effd,f8ff,fb01-fb02",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "GRAD": 100,
+            "XOPQ": 400,
+            "XTRA": 100,
+            "XTSP": 100,
+            "XTUD": 100,
+            "YOPQ": 400,
+            "opsz": 24,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "old_files/2026.0610/fonts/Saira-PARAMETRIC.ttf",
+      "postscript": [
+        "Saira-REGULAR"
+      ],
+      "sha256": "f760214e8864b509becdb42de4c4ce3b319f53c5d99307cc4db13f095bc75f73",
+      "size": 175088,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 125,
+          "min": 25,
+          "tag": "wdth"
+        },
+        {
+          "max": 125,
+          "min": 25,
+          "tag": "XTRA"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "XOPQ"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "YOPQ"
+        },
+        {
+          "max": 144,
+          "min": 8,
+          "tag": "opsz"
+        },
+        {
+          "max": 200,
+          "min": 100,
+          "tag": "XTUD"
+        },
+        {
+          "max": 300,
+          "min": 0,
+          "tag": "XTSP"
+        },
+        {
+          "max": 150,
+          "min": -100,
+          "tag": "GRAD"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "VENU"
+        },
+        {
+          "max": 100,
+          "min": -100,
+          "tag": "DIAG"
+        }
+      ],
+      "cmap": "20-7e,a0-a3,a5,a7-ab,ae-b0,b4,b6-b8,ba-bb,bf-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-131,136-137,139-13e,141-148,150-155,158-15b,15e-161,164-165,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "DIAG": 0,
+            "GRAD": 100,
+            "VENU": 0,
+            "XOPQ": 400,
+            "XTRA": 100,
+            "XTSP": 100,
+            "XTUD": 100,
+            "YOPQ": 400,
+            "opsz": 24,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "source-OMNIBUS_DS + UFO + TTF/Saira.ttf",
+      "postscript": [
+        "Saira-REGULAR"
+      ],
+      "sha256": "21b6345694b2c3578181239877d599eb56418cc245f2bcbda9454ec174911f10",
+      "size": 77176,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "0e90d47cb2321be4f5969b8d759064e4b17a66598203888c2513fc8a4ebd1062",
+      "size": 4421
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fsType differs across the family: {0, 4}; fonts/Saira-PARAMETRIC.ttf: fsType 4; old_files/2026.04.27/fonts/Saira-PARAMETRIC-APRIL.ttf: fsType 4; old_files/2026.05.04/fonts/Saira-PARAMETRIC-APRIL.ttf: fsType 4; old_files/2026.05.13/fonts/Saira-PARAMETRIC-APRIL copy.ttf: fsType 4; old_files/2026.0527/fonts/Saira-PARAMETRIC-MAY.ttf: fsType 4; old_files/2026.0610/fonts/Saira-PARAMETRIC.ttf: fsType 4; source-OMNIBUS_DS + UFO + TTF/Saira.ttf: fsType 4",
+    "reasons": [
+      "fstype"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "saira--omnibus-type-saira-parametric",
+  "upstream": {
+    "allowlist": "omnibus-type-saira-parametric",
+    "commit": "ba7deb7b35ec9da3f57d86d64e5c67442a8eeb02",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Omnibus-Type/Saira_Parametric"
+  },
+  "version": "2.000"
+}

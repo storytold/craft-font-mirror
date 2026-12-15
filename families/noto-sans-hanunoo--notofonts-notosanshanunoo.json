@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Hanunoo",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1720-1736,200b-200d,25cc",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansHanunoo-Regular.otf",
+      "postscript": [
+        "NotoSansHanunoo-Regular"
+      ],
+      "sha256": "6df0c4d97bc878737873cb76f86b7b7cc900de3ba9998ad274d7c7ff1bb4e332",
+      "size": 6596,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,1720-1736,200b-200d,25cc",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansHanunoo-Regular.ttf",
+      "postscript": [
+        "NotoSansHanunoo-Regular"
+      ],
+      "sha256": "c09728780393be17bc78884c2048738fff6b6545c661d2ff3adbf42029262908",
+      "size": 7828,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,1720-1736,200b-200d,25cc",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansHanunoo-VF.ttf",
+      "postscript": [
+        "NotoSansHanunoo-Regular"
+      ],
+      "sha256": "1d63b2e27654f09f3bb9788a6b043e891797f675b79c53909bd584cad9dcb53c",
+      "size": 8192,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-hanunoo--notofonts-notosanshanunoo",
+  "upstream": {
+    "allowlist": "notofonts-notosanshanunoo",
+    "commit": "ba250024896b6b7d4aef40c7af0186ccf28100fa",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansHanunoo"
+  },
+  "version": "2.000"
+}

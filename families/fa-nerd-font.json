@@ -8,7 +8,7 @@
       "axes": [],
       "cmap": "20,ed00-edff,ee0c-efce,f000-f2ff",
       "fstype": 0,
-      "path": "FontPatcher/src/glyphs/font-awesome/FontAwesome.otf",
+      "path": "patcher/src/glyphs/font-awesome/FontAwesome.otf",
       "postscript": [
         "FA-NerdFont-Regular"
       ],
@@ -21,7 +21,7 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "FontPatcher/src/glyphs/font-awesome/LICENSE.txt",
+      "path": "patcher/src/glyphs/font-awesome/LICENSE.txt",
       "sha256": "de784a808496d49f5f80dd9d1d6e9a51cff712cfbc339e7c25155631ae3cdb5d",
       "size": 7427
     },
@@ -37,7 +37,7 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "patched by Nerd Fonts; allowlist expects MIT, found OFL-1.1 AND CC-BY-4.0",
+    "note": "patched by Nerd Fonts; allowlist expects OFL-1.1, found OFL-1.1 AND CC-BY-4.0",
     "reasons": [
       "provenance",
       "license-class-review",
@@ -50,11 +50,11 @@
   "schema": 1,
   "slug": "fa-nerd-font",
   "upstream": {
-    "allowlist": "iolo-8x4x4-fonts",
-    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
+    "allowlist": "dithernaut-quanta-strike",
+    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
     "kind": "git",
-    "tag": "v0.0.7",
-    "url": "https://github.com/iolo/8x4x4-fonts"
+    "tag": "v0.6.4",
+    "url": "https://github.com/dithernaut/quanta-strike"
   },
   "version": "fontawesome-free-6.5.1-desktop.zip; 3.2.0"
 }

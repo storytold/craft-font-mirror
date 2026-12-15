@@ -1,0 +1,64 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Jelle Bosma - Monotype Design Team",
+  "family": "Noto Sans Tamil",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,25,27-3f,5b-5f,7b-7e,a0,ad,b2-b3,d7,f7,951-952,964-965,b82-b83,b85-b8a,b8e-b90,b92-b95,b99-b9a,b9c,b9e-b9f,ba3-ba4,ba8-baa,bae-bb9,bbe-bc2,bc6-bc8,bca-bcd,bd0,bd7,be6-bfa,1cda,200b-200d,2010,2013-2014,2018-2019,201c-201d,2026,2074,2082-2084,20b9,2212,25cc,a8f3,11301,11303,1133b-1133c",
+      "fstype": 0,
+      "path": "sources/upstream/NotoSansTamil-Bold.ttf",
+      "postscript": [
+        "NotoSansTamil-Bold"
+      ],
+      "sha256": "7ef7071ba2fad67dcae397dc7f5bfd4dbce69d86cdc453c2cc4abe640df0b442",
+      "size": 75740,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "b419eb2511b26dc8e0d7fa2e809d1f041644408b8a8eb2410bde076c130c7dce",
+      "size": 4558
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "4170dcda363578e8ab5c43132aa1114ad7454dc62d5ddf44049a9a6f01296a3d",
+      "size": 275
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-tamil--fawzar-thoorigai",
+  "upstream": {
+    "allowlist": "fawzar-thoorigai",
+    "commit": "7650375927ee1940f3541c0bef8fbc94457df87d",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/fawzar/thoorigai"
+  },
+  "version": "2.001; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D taml -f none -a qsq -X \"\""
+}

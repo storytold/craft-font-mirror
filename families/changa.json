@@ -1,41 +1,281 @@
 {
   "categories": [],
-  "copyright": "Copyright 2011 Eduardo Tunni (www.tipo.net.ar)",
-  "designer": "",
+  "copyright": "Copyright 2018 The Changa Project Authors (https://github.com/eliheuer/changa-vf)",
+  "designer": "Eduardo Rodriguez Tunni",
   "family": "Changa",
   "files": [
     {
       "axes": [],
-      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
       "fstype": 0,
-      "path": "app/lib/bower_components/opentype.js/fonts/Changa-Regular.ttf",
+      "path": "fonts/otf/Changa-Bold.otf",
+      "postscript": [
+        "Changa-Bold"
+      ],
+      "sha256": "1e603b0ed32c1f7bc81693e0a6d45b4c1af008a9c2600c7c3f358b2b16c62e1e",
+      "size": 61800,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "path": "fonts/otf/Changa-ExtraBold.otf",
+      "postscript": [
+        "Changa-ExtraBold"
+      ],
+      "sha256": "50ec325cdd57893fffcd30d6c707b388577c5ed25c37c0c33891a304fab80957",
+      "size": 57448,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "path": "fonts/otf/Changa-ExtraLight.otf",
+      "postscript": [
+        "Changa-ExtraLight"
+      ],
+      "sha256": "695bd67cc5bcadb7d5b7c125f34726f148717c32ef65c1f16a8a335f37c95f3a",
+      "size": 57464,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "path": "fonts/otf/Changa-Light.otf",
+      "postscript": [
+        "Changa-Light"
+      ],
+      "sha256": "18b871f6119fa2bb2035dd1421a2fa7bff36446702757a5121aad15b86cac090",
+      "size": 60656,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "path": "fonts/otf/Changa-Medium.otf",
+      "postscript": [
+        "Changa-Medium"
+      ],
+      "sha256": "0a4f99287f19f6308b0ec3ed045ebf39cb677062ee1b17f4191c97c6824e048a",
+      "size": 61536,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "path": "fonts/otf/Changa-Regular.otf",
       "postscript": [
         "Changa-Regular"
       ],
-      "sha256": "64efd0f9ef5de29f6ac8d20214b043e348ee86a19ec505a1777ef6593adddf98",
-      "size": 147848,
+      "sha256": "229bcc46f8bce083c7b8a7815a0687a2e0e782a0cdc45fe615ad3a95c1eeb225",
+      "size": 56764,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "path": "fonts/otf/Changa-SemiBold.otf",
+      "postscript": [
+        "Changa-SemiBold"
+      ],
+      "sha256": "f6763cebb51bc1984f1b4795e3137899be8a6dba350d5c2df6c44939377a93cb",
+      "size": 61428,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "path": "fonts/ttf/Changa-Bold.ttf",
+      "postscript": [
+        "Changa-Bold"
+      ],
+      "sha256": "d2015fb807cdd2cdc4d2f539db75117f7f009e407fe9d4b3e7555d94c4ff2c9f",
+      "size": 98368,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "path": "fonts/ttf/Changa-ExtraBold.ttf",
+      "postscript": [
+        "Changa-ExtraBold"
+      ],
+      "sha256": "753f51a941e41c57cfa116d808aebe47ebfe622684ca295104b6637ec88ffaa9",
+      "size": 94544,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "path": "fonts/ttf/Changa-ExtraLight.ttf",
+      "postscript": [
+        "Changa-ExtraLight"
+      ],
+      "sha256": "9bfdbf51d30dfd3b3e4a333d9ba728939f9c9cd6487d3cc661bc470519e66349",
+      "size": 100536,
+      "style": "normal",
+      "weight": 200
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "path": "fonts/ttf/Changa-Light.ttf",
+      "postscript": [
+        "Changa-Light"
+      ],
+      "sha256": "329ab527c242f5582e50c56e9d138d460c28196e8b7d4f9638cceaa091b5dcee",
+      "size": 99204,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "path": "fonts/ttf/Changa-Medium.ttf",
+      "postscript": [
+        "Changa-Medium"
+      ],
+      "sha256": "9399974a6951736969345fc957ec6053f6167625c29603199f1a4820cd07e819",
+      "size": 98900,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "path": "fonts/ttf/Changa-Regular.ttf",
+      "postscript": [
+        "Changa-Regular"
+      ],
+      "sha256": "27433e2f33264d55309323b706fdcfb231569b1fa49d6688f5cbadaff49646c4",
+      "size": 98656,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "path": "fonts/ttf/Changa-SemiBold.ttf",
+      "postscript": [
+        "Changa-SemiBold"
+      ],
+      "sha256": "529aa4d9e954e0592fc73400222238e7a3e8d45b833262956573b2ac699573ff",
+      "size": 97736,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [
+        {
+          "max": 800,
+          "min": 200,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,a0-ac,ae-148,14a-17e,192,1fa-1ff,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,335-338,394,3a9,3c0,60c,615,61b,61f,621-63a,640-656,658,660-671,679,67e,686,688,691,698,6a1,6a4,6a9,6af,6ba,6be,6c1-6c3,6cc,6d2-6d4,6f0-6f9,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,2080-2089,20a3-20a4,20ac,2113,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,f8ff,fb00-fb04,fb51,fb57-fb59,fb67-fb69,fb6b-fb6d,fb7b-fb7d,fb89,fb8b,fb8d,fb8f-fb91,fb93-fb95,fb9f,fba7-fba9,fbab-fbad,fbaf,fbb1-fbb9,fbbd-fbbe,fbfd-fbff,fc64-fc65,fc67-fc6b,fc6d-fc71,fc73-fc77,fc79-fc7b,fc8a-fc8b,fc8d-fc8f,fc91-fc92,fc94,fcfb-fcfc,fd0d-fd10,fd17-fd18,fd29-fd2c,fd3e-fd3f,fdf2,fe82,fe84,fe86,fe88,fe8a-fe8c,fe8e,fe90-fe92,fe94,fe96-fe98,fe9a-fe9c,fe9e-fea0,fea2-fea4,fea6-fea8,feaa,feac,feae,feb0,feb2-feb4,feb6-feb8,feba-febc,febe-fec0,fec2-fec4,fec6-fec8,feca-fecc,fece-fed0,fed2-fed4,fed6-fed8,feda-fedc,fede-fee0,fee2-fee4,fee6-fee8,feea-feec,feee,fef0,fef2-fefc",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        }
+      ],
+      "path": "fonts/variable/Changa[wght].ttf",
+      "postscript": [
+        "Changa-Regular",
+        "Changa-ExtraLight",
+        "Changa-Light",
+        "Changa-Regular",
+        "Changa-Medium",
+        "Changa-SemiBold",
+        "Changa-Bold",
+        "Changa-ExtraBold"
+      ],
+      "sha256": "7c4f7a14d4b70ac8816ea8df3a0b127aee4c5f5af7239aca2afecc84ddc7f4d3",
+      "size": 132140,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
-      "path": "app/lib/bower_components/opentype.js/LICENSE",
-      "sha256": "2db633a29122e6297185afaa2fb8e120b02fe63a5c4fb747c442a3625729ab4c",
-      "size": 1085
+      "path": "OFL.txt",
+      "sha256": "6b12c8d417bb766fa017d1161c7ca050392817a7eecbf3110fc2a8616564b956",
+      "size": 4388
     },
     "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
       "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "MIT"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [
     {
       "kind": "authors",
-      "path": "app/lib/bower_components/opentype.js/AUTHORS.md",
-      "sha256": "064eaeb01dd240df09a6e2b2d6b56e1d8e3e58be9f67b7acc796add5fbfa159c",
-      "size": 672
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "68a900984884d6a81f71a0eed3b9fd8b8163e91eb95b357c3a03da235d7a85b0",
+      "size": 579
     }
   ],
   "primary_script": "Latn",
@@ -44,21 +284,18 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "app/lib/bower_components/opentype.js/fonts/Changa-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; allowlist expects OFL-1.1, found MIT",
-    "reasons": [
-      "license-mismatch"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "changa",
   "upstream": {
-    "allowlist": "graphicore-librebarcode",
-    "commit": "f9864c42b2c467f255659c8851c124e4cd56c67a",
+    "allowlist": "googlefonts-changa-vf",
+    "commit": "fb3207d4fe7234f610d0d4ef77dce01cfda57027",
     "kind": "git",
-    "tag": "v1.008",
-    "url": "https://github.com/graphicore/librebarcode"
+    "tag": null,
+    "url": "https://github.com/googlefonts/changa-vf"
   },
-  "version": "2.002; ttfautohint (v1.5.10-5e6f)"
+  "version": "3.003"
 }

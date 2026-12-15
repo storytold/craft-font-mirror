@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,a66-a6f,11280-11286,11288,1128a-1128d,1128f-1129d,1129f-112a9",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansMultani/NotoSansMultani-Regular.otf",
+      "path": "archive/hinted/NotoSansMultani/NotoSansMultani-Regular.ttf",
       "postscript": [
         "NotoSansMultani-Regular"
       ],
-      "sha256": "8c991e4fb6ed7d7bdb316257a7790f9c8a12787dc85029c44301c963dc7d4bc4",
-      "size": 7808,
+      "sha256": "d1ef5d9d476cbdd1ba26244808cdfdf5c7ad369407af81de58f84bb5f4e7a2fc",
+      "size": 16676,
       "style": "normal",
       "weight": 400
     },
@@ -23,12 +23,82 @@
       "axes": [],
       "cmap": "0,d,20,a0,a66-a6f,11280-11286,11288,1128a-1128d,1128f-1129d,1129f-112a9",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansMultani/NotoSansMultani-Regular.ttf",
+      "path": "archive/unhinted/NotoSansMultani/NotoSansMultani-Regular.ttf",
       "postscript": [
         "NotoSansMultani-Regular"
       ],
-      "sha256": "9b42b4bd4e475704bd9bb8264d759239c5101f4e06e2ea03c5aaa779e3623e9c",
-      "size": 9964,
+      "sha256": "fce81e8f9a463f40793136cc446653085a46aa82e635d9520e31a70ee6f629f3",
+      "size": 9856,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,a66-a6f,11280-11286,11288,1128a-1128d,1128f-1129d,1129f-112a9",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansMultani/NotoSansMultani-Regular.ttf",
+      "postscript": [
+        "NotoSansMultani-Regular"
+      ],
+      "sha256": "55f16dd2f804057a6e68225dd997e81960ac25f6327b713806ff3a985e450b19",
+      "size": 16828,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,a66-a6f,11280-11286,11288,1128a-1128d,1128f-1129d,1129f-112a9",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansMultani/NotoSansMultani-Regular.otf",
+      "postscript": [
+        "NotoSansMultani-Regular"
+      ],
+      "sha256": "507be7d622936f2e685bd87cfda908a4857e8d1cf98324bd8f5f739edb85fa33",
+      "size": 7852,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,a66-a6f,11280-11286,11288,1128a-1128d,1128f-1129d,1129f-112a9",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "unhinted/slim-variable-ttf/NotoSansMultani-VF.ttf",
+      "postscript": [
+        "NotoSansMultani-Regular"
+      ],
+      "sha256": "6ea1db84abf90894b68bc38c7240d036fa1e0c0e4f818ffec859e84ba58fd262",
+      "size": 10276,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,a66-a6f,11280-11286,11288,1128a-1128d,1128f-1129d,1129f-112a9",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansMultani/NotoSansMultani-Regular.ttf",
+      "postscript": [
+        "NotoSansMultani-Regular"
+      ],
+      "sha256": "9a05a8d1875e43c5554aada1eb680fce14a76702407867f70b060c114d07057b",
+      "size": 9984,
       "style": "normal",
       "weight": 400
     },
@@ -38,36 +108,25 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,a66-a6f,11280-11286,11288,1128a-1128d,1128f-1129d,1129f-112a9",
+      "copyright": "Copyright 2018 Google LLC. All Rights Reserved.",
       "fstype": 0,
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansMultani-Regular-VF.ttf",
+      "path": "unhinted/variable-ttf/NotoSansMultani-VF.ttf",
       "postscript": [
         "NotoSansMultani-Regular"
       ],
-      "sha256": "3720799b8e50d609dc33bac412a88f61c0140d71e5935aea701ced1fdb8417b3",
-      "size": 10672,
+      "sha256": "b8a44c0ff88d0aaeb38f2173af94b399f3e6dc10e0f9079c984ffb5055a4c088",
+      "size": 10420,
       "style": "normal",
       "weight": 400
     }
@@ -76,8 +135,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +158,11 @@
   "schema": 1,
   "slug": "noto-sans-multani",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
-  "version": "2.000"
+  "version": "2.000; ttfautohint (v1.8.2)"
 }

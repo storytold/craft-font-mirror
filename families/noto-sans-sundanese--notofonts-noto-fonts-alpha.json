@@ -1,0 +1,109 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Sundanese",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,1b80-1bbf,1cc0-1cc7,200b-200d,2010,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/otf/NotoSansSundanese/NotoSansSundanese-Regular.otf",
+      "postscript": [
+        "NotoSansSundanese-Regular"
+      ],
+      "sha256": "49dcb92ae5df97bcc0690e32dbd6c9e4cfe5286c5440a2e09637bf37e98dcb0d",
+      "size": 9416,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,2d,a0,1b80-1bbf,1cc0-1cc7,200b-200d,2010,25cc",
+      "fstype": 0,
+      "path": "from-pipeline/unhinted/ttf/sans/NotoSansSundanese/NotoSansSundanese-Regular.ttf",
+      "postscript": [
+        "NotoSansSundanese-Regular"
+      ],
+      "sha256": "88a6d0fab4d4f83707b1723819df025a1a7d968fa2f00b2f82b62c22d87ebebd",
+      "size": 11444,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        },
+        {
+          "max": 100,
+          "min": 100,
+          "tag": "wdth"
+        },
+        {
+          "max": 0,
+          "min": 0,
+          "tag": "XXXX"
+        }
+      ],
+      "cmap": "0,d,20,2d,a0,1b80-1bbf,1cc0-1cc7,200b-200d,2010,25cc",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "XXXX": 0,
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansSundanese-Regular-VF.ttf",
+      "postscript": [
+        "NotoSansSundanese-Regular"
+      ],
+      "sha256": "0d9c1b0e77a1e3268fe8faf8b0dc993e6c716e2427b4eee571a6bc444705ccd8",
+      "size": 12132,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-sundanese--notofonts-noto-fonts-alpha",
+  "upstream": {
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
+  },
+  "version": "1.900"
+}

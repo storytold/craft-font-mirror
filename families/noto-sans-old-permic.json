@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,300,306-308,313,483,20db,25cc,10350-1037a",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansOldPermic/NotoSansOldPermic-Regular.otf",
+      "path": "archive/hinted/NotoSansOldPermic/NotoSansOldPermic-Regular.ttf",
       "postscript": [
         "NotoSansOldPermic-Regular"
       ],
-      "sha256": "a4d0fd72d883854463247468d4732ba3b7fd6f640edfbc019867a523dac022dd",
-      "size": 8628,
+      "sha256": "da85044642b706bf094c658f9ec5304e602bfff7e3da2fe130093b5c8717fde4",
+      "size": 9984,
       "style": "normal",
       "weight": 400
     },
@@ -23,51 +23,51 @@
       "axes": [],
       "cmap": "0,d,20,a0,300,306-308,313,483,20db,25cc,10350-1037a",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansOldPermic/NotoSansOldPermic-Regular.ttf",
+      "path": "archive/unhinted/NotoSansOldPermic/NotoSansOldPermic-Regular.ttf",
       "postscript": [
         "NotoSansOldPermic-Regular"
       ],
-      "sha256": "1271d70f1c9cf7f24a4e7825e8936efd4046ab7d3ccdf76b048660b8cea064e3",
+      "sha256": "8897b1d76fa4d872add20b23244ec351e80cb8df1e2a9434aabfc778a1a247e8",
       "size": 9984,
       "style": "normal",
       "weight": 400
     },
     {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
-        }
-      ],
+      "axes": [],
       "cmap": "0,d,20,a0,300,306-308,313,483,20db,25cc,10350-1037a",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansOldPermic-Regular-VF.ttf",
+      "path": "hinted/ttf/NotoSansOldPermic/NotoSansOldPermic-Regular.ttf",
       "postscript": [
         "NotoSansOldPermic-Regular"
       ],
-      "sha256": "26ba9eb96a3d0670459297a3dcede7042dd6b5e722a8766026472c7de5a2528b",
-      "size": 10944,
+      "sha256": "ff54a0b8f6724392214d327cc7ad68bcc84baf53a8a99372b6c7087ebb5361dd",
+      "size": 10008,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,300,306-308,313,483,20db,25cc,10350-1037a",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansOldPermic/NotoSansOldPermic-Regular.otf",
+      "postscript": [
+        "NotoSansOldPermic-Regular"
+      ],
+      "sha256": "cfdd66180f03968cf7995c3051a59ee11e080a093005607aec866b63e66da1e6",
+      "size": 8544,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,300,306-308,313,483,20db,25cc,10350-1037a",
+      "fstype": 0,
+      "path": "unhinted/ttf/NotoSansOldPermic/NotoSansOldPermic-Regular.ttf",
+      "postscript": [
+        "NotoSansOldPermic-Regular"
+      ],
+      "sha256": "df5f8bcf44114d3cf1f00d35e56dc4f7963b662c87478e579bd912ffa1f67f70",
+      "size": 9984,
       "style": "normal",
       "weight": 400
     }
@@ -76,8 +76,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -99,11 +99,11 @@
   "schema": 1,
   "slug": "noto-sans-old-permic",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.000"
 }

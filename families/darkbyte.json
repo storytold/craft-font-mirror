@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "GGBotNet",
+  "designer": "",
+  "family": "DarkByte",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a9,ab-ac,ae-b1,b4-b7,bb,bf-c1,c3-c9,cb-cd,cf,d1-d3,d5-da,dc,de-e1,e3-e9,eb-ed,ef,f1-f3,f5-fa,fc,fe,100-101,104-105,10c-10d,112-113,116-119,11e-11f,122-123,128-12b,12e-131,136-137,13b-13c,141-142,145-146,14a-14d,152-153,15e-161,168-16b,172-173,17b-17e,1e6-1e7,2b9-2bd,1e9e,2012-2015,2018-201f,2022-2023,2026,20ac,20b8,20bf,2117,2122,2621,3000,3012,a78b-a78c,fffd,1f12f,1f47d,1f6ac",
+      "fstype": 0,
+      "path": "DarkByte/TrueType (.ttf)/DarkByte.ttf",
+      "postscript": [
+        "DarkByte"
+      ],
+      "sha256": "3f6dc4334e3cff61c2ea9ce17e4ebd866fbf050f20adb6270da48611457a64e8",
+      "size": 32996,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "size": 7048
+    },
+    "name_table": {},
+    "spdx": "CC0-1.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "darkbyte",
+  "upstream": {
+    "allowlist": "ggbotnet-fonts-cc0",
+    "commit": "670059749032c2310422b2287c24307b23656080",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/ggbotnet/fonts-cc0"
+  },
+  "version": "001.000"
+}

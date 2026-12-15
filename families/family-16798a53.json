@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": ".",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-23,2a-2b,2d,30-3a,3e-5f,61-7e,a0,ad,2000-200a,2010-2014,202f,205f,20ac,25fc,e000-e001",
+      "fstype": 4,
+      "path": "docs/fonts/fontstore-icon.ttf",
+      "postscript": [
+        "fontstore-icon"
+      ],
+      "sha256": "b75926f7729c8be232c6ee1b7ae03bdc1de0d315f40125179e928554118da207",
+      "size": 16628,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "252d34bc93c528f147e4a233d46f008340a20c1ddb4457f30ac43bd2f09cbcf5",
+      "size": 4374
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "docs/fonts/fontstore-icon.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "family-16798a53",
+  "upstream": {
+    "allowlist": "font-store-behdadfont",
+    "commit": "7c302bb454eef288edbaf67792d3f4e5abb91f24",
+    "kind": "git",
+    "tag": "1.0.0",
+    "url": "https://github.com/font-store/BehdadFont"
+  },
+  "version": "1"
+}

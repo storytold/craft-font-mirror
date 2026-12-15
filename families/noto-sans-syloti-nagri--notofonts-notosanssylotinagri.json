@@ -1,0 +1,137 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Syloti Nagri",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-965,9e6-9ef,200b-200d,2010-2011,2055,25cc,a800-a82b",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansSylotiNagri-Regular.otf",
+      "postscript": [
+        "NotoSansSylotiNagri-Regular"
+      ],
+      "sha256": "ff6e94ef4066facc17aa4fe8d9512ca44deca035dacefc48b907dd93620c90ba",
+      "size": 13016,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-965,9e6-9ef,200b-200d,2010-2011,2055,25cc,a800-a82b",
+      "fstype": 0,
+      "path": "fonts/ttf/hinted/instance_ttf/NotoSansSylotiNagri-Regular.ttf",
+      "postscript": [
+        "NotoSansSylotiNagri-Regular"
+      ],
+      "sha256": "3b18d2c5ef2bc0af62fe8e0f0851f904b69362d1bc7a9ad197389b99072128a0",
+      "size": 26716,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,964-965,9e6-9ef,200b-200d,2010-2011,2055,25cc,a800-a82b",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/hinted/variable_ttf/NotoSansSylotiNagri-VF.ttf",
+      "postscript": [
+        "NotoSansSylotiNagri-Regular"
+      ],
+      "sha256": "1dec3e0ad390ee410e1d5a97b8e3a108d3d28d6bc63a7a53c8bd021137b31470",
+      "size": 27320,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,964-965,9e6-9ef,200b-200d,2010-2011,2055,25cc,a800-a82b",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansSylotiNagri-Regular.ttf",
+      "postscript": [
+        "NotoSansSylotiNagri-Regular"
+      ],
+      "sha256": "892f8f093d7e2bceb3f63a37023578ef1b2347296dd523000edb49baeadccad5",
+      "size": 16720,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,964-965,9e6-9ef,200b-200d,2010-2011,2055,25cc,a800-a82b",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansSylotiNagri-VF.ttf",
+      "postscript": [
+        "NotoSansSylotiNagri-Regular"
+      ],
+      "sha256": "61fc6a537ddec6aeba5d586375c53e163b7346bcc7c5b817d26a3f96142c1b27",
+      "size": 17168,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Beng",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-syloti-nagri--notofonts-notosanssylotinagri",
+  "upstream": {
+    "allowlist": "notofonts-notosanssylotinagri",
+    "commit": "fefc2bbde0576158c3667803764fe9bb057b68e2",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansSylotiNagri"
+  },
+  "version": "2.000"
+}

@@ -1,0 +1,82 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 IBM Corp. All rights reserved.",
+  "designer": "Mike Abbink, Paul van der Laan, Pieter van Rosmalen",
+  "family": "IBM Plex Sans",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17e,18f,192,1a0-1a1,1af-1b0,1fa-1ff,218-21b,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,312,315,31b,323,326-328,37e,384-38a,38c,38e-3a1,3a3-3ce,400-45f,472-473,490-49d,4a0-4a5,4aa-4ab,4ae-4b3,4b6-4bb,4c0-4c2,4cf-4d9,4dc-4df,4e2-4e9,4ee-4f5,4f8-4f9,e3f,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a4,20a6,20a8-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bd,20bf,2113,2116,2122,2126,212e,2150-2151,2153-215e,2190-2199,21a9-21aa,21b0-21b3,21b6-21b7,21ba-21bb,21c4,21c6,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,2713,274c,2b0e-2b11,ece0,efcc,f6d7-f6d8,fb01-fb02",
+      "fstype": 0,
+      "path": "Tests/data/IBM-Plex/IBMPlexSans-Regular.otf",
+      "postscript": [
+        "IBMPlexSans"
+      ],
+      "sha256": "c2d471ed566d2b4ca41edd775812edb1139fe9378398778a3c22dd1b1ef09203",
+      "size": 131036,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-17e,18f,192,1a0-1a1,1af-1b0,1fa-1ff,218-21b,237,259,2bb-2bc,2c6-2c7,2d8-2dd,300-304,306-30c,312,315,31b,323,326-328,37e,384-38a,38c,38e-3a1,3a3-3ce,400-45f,472-473,490-49d,4a0-4a5,4aa-4ab,4ae-4b3,4b6-4bb,4c0-4c2,4cf-4d9,4dc-4df,4e2-4e9,4ee-4f5,4f8-4f9,e3f,1e80-1e85,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a4,20a6,20a8-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bd,20bf,2113,2116,2122,2126,212e,2150-2151,2153-215e,2190-2199,21a9-21aa,21b0-21b3,21b6-21b7,21ba-21bb,21c4,21c6,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,2713,274c,2b0e-2b11,ece0,efcc,f6d7-f6d8,fb01-fb02",
+      "fstype": 0,
+      "path": "Tests/data/IBM-Plex/IBMPlexSans-Regular.ttf",
+      "postscript": [
+        "IBMPlexSans"
+      ],
+      "sha256": "f1090ad34ee3187c3360cc2a5dfb0fa21441adb1c1a80408b161d290451aa891",
+      "size": 186360,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "Tests/data/IBM-Plex/LICENSE.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "size": 4456
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "364b2154f32ab923f871358eb3a8874ebb9107e74bc628c1dcb0712391611116",
+      "size": 250
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Plex"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "allowlist expects Apache-2.0, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ibm-plex-sans--justvanrossum-fontgoggles",
+  "upstream": {
+    "allowlist": "justvanrossum-fontgoggles",
+    "commit": "e5d153489a4aa9d3b1ea7edc67dec0320df0b8a1",
+    "kind": "git",
+    "tag": "v1.9.5",
+    "url": "https://github.com/justvanrossum/fontgoggles"
+  },
+  "version": "3.1"
+}

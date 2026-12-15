@@ -1,0 +1,183 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2011, 2017 Google Inc. All Rights Reserved.",
+  "designer": "Berlow after Robertson",
+  "family": "RobotoDelta",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 144,
+          "min": 8,
+          "tag": "opsz"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 125,
+          "min": 75,
+          "tag": "wdth"
+        },
+        {
+          "max": 1,
+          "min": -1,
+          "tag": "GRAD"
+        },
+        {
+          "max": 171,
+          "min": 26,
+          "tag": "XOPQ"
+        },
+        {
+          "max": 513,
+          "min": 210,
+          "tag": "XTRA"
+        },
+        {
+          "max": 132,
+          "min": 26,
+          "tag": "YOPQ"
+        },
+        {
+          "max": 1,
+          "min": -1,
+          "tag": "YTRA"
+        },
+        {
+          "max": 570,
+          "min": 416,
+          "tag": "YTLC"
+        },
+        {
+          "max": 760,
+          "min": 528,
+          "tag": "YTUC"
+        },
+        {
+          "max": -98,
+          "min": -305,
+          "tag": "YTDE"
+        },
+        {
+          "max": 854,
+          "min": 649,
+          "tag": "YTAS"
+        },
+        {
+          "max": 600,
+          "min": 460,
+          "tag": "YTAD"
+        },
+        {
+          "max": 1,
+          "min": -1,
+          "tag": "YTDD"
+        },
+        {
+          "max": 0,
+          "min": -195,
+          "tag": "UDLN"
+        },
+        {
+          "max": 1,
+          "min": -1,
+          "tag": "POPS"
+        },
+        {
+          "max": 867,
+          "min": 560,
+          "tag": "PWDT"
+        },
+        {
+          "max": 150,
+          "min": 44,
+          "tag": "PWGT"
+        }
+      ],
+      "cmap": "20-7e,a0-bf,c6,d0,d7-d8,de-df,e6,f0,f7-f8,fe,131,152-153,2c6,2da,2dc,1e9e,2013-2014,2018-201a,201c-201e,2020,2022,2026,2030,2039-203a,2044,2074,2081-2084,20a9,20ac,20b9,2116,2122,2212,2215,fb01-fb04",
+      "fstype": 0,
+      "path": "fonts/RobotoDelta-VF.ttf",
+      "postscript": [
+        "RobotoDelta-Regular"
+      ],
+      "sha256": "c3ed4ed66c4dc41e4c19dc805516d65d4185a4cae84cc454859cfb7ddcc8e0b6",
+      "size": 299860,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 125,
+          "min": 75,
+          "tag": "wdth"
+        },
+        {
+          "max": 144,
+          "min": 8,
+          "tag": "opsz"
+        },
+        {
+          "max": 1,
+          "min": -1,
+          "tag": "GRAD"
+        }
+      ],
+      "cmap": "20-7e,a0-bf,c6,d0,d7-d8,de-df,e6,f0,f7-f8,fe,131,152-153,2c6,2da,2dc,1e9e,2013-2014,2018-201a,201c-201e,2020,2022,2026,2030,2039-203a,2044,2074,2081-2084,20a9,20ac,20b9,2116,2122,2212,2215,fb01-fb04",
+      "fstype": 0,
+      "path": "fonts/RobotoDelta_v2-VF.ttf",
+      "postscript": [
+        "RobotoDelta-Regular"
+      ],
+      "sha256": "55702efc115a895e6a191d4a1d845f728e4734aa87b34a9c3642fa07c4a6b771",
+      "size": 182156,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "227935a037e1bbb80377e0007821556a70fd9eed6210637e3bf8d3325c1c3f91",
+      "size": 4397
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/RobotoDelta-VF.ttf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1; fonts/RobotoDelta_v2-VF.ttf: name table says Apache-2.0 (ID 13/14), licence file says OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "robotodelta--googlefonts-roboto-delta-2018",
+  "upstream": {
+    "allowlist": "googlefonts-roboto-delta-2018",
+    "commit": "588cc1040a9108b08b51e6460c10f458980e2acf",
+    "kind": "git",
+    "tag": "sent-to-sam-2018-07-25",
+    "url": "https://github.com/googlefonts/roboto-delta-2018"
+  },
+  "version": "2.136"
+}

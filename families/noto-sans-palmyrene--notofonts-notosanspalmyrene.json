@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2018 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Palmyrene",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10860-1087f",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansPalmyrene-Regular.otf",
+      "postscript": [
+        "NotoSansPalmyrene-Regular"
+      ],
+      "sha256": "db8dc9dd18235b131f0ce1d6b56b2db8103b1ea50313601fc96f5717c4109784",
+      "size": 8528,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,10860-1087f",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansPalmyrene-Regular.ttf",
+      "postscript": [
+        "NotoSansPalmyrene-Regular"
+      ],
+      "sha256": "4ae333a3f510a798e2102eef762455514c39d147bca0ebda21ca8132cb96d724",
+      "size": 15684,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,10860-1087f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansPalmyrene-VF.ttf",
+      "postscript": [
+        "NotoSansPalmyrene-Regular"
+      ],
+      "sha256": "cfbe1225224d29d2ed0ad0a83ddfdacd3fad6b74424111df312bd19b2b8b6d52",
+      "size": 16104,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-palmyrene--notofonts-notosanspalmyrene",
+  "upstream": {
+    "allowlist": "notofonts-notosanspalmyrene",
+    "commit": "11addc4f6af7e938e97f65f406fd65c18b010eca",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansPalmyrene"
+  },
+  "version": "2.000"
+}

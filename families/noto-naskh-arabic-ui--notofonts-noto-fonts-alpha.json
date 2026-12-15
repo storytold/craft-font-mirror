@@ -1,0 +1,96 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Naskh Arabic UI",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c,2e,30-3a,a0,ab,bb,600-604,606-61b,61e-6ff,750-77f,8a0,8a2-8ac,8e4-8fe,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc,feff",
+      "fstype": 0,
+      "path": "from-thirdparty/hinted/ttf/serif/NotoNaskhArabicUI-Bold.ttf",
+      "postscript": [
+        "NotoNaskhArabicUI-Bold"
+      ],
+      "sha256": "dac0eae9f48ef7a599a78e2f7d46dc466ce2074d8879d036d0f1067775afc329",
+      "size": 241108,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c,2e,30-3a,a0,ab,bb,600-604,606-61b,61e-6ff,750-77f,8a0,8a2-8ac,8e4-8fe,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc,feff",
+      "fstype": 0,
+      "path": "from-thirdparty/hinted/ttf/serif/NotoNaskhArabicUI-Regular.ttf",
+      "postscript": [
+        "NotoNaskhArabicUI"
+      ],
+      "sha256": "70371dbcd82aacd736b89fac7336a55fe760575e965873fc6f179705319be6ea",
+      "size": 256116,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c,2e,30-3a,a0,ab,bb,600-604,606-61b,61e-6ff,750-77f,8a0,8a2-8ac,8e4-8fe,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc,feff",
+      "fstype": 0,
+      "path": "from-thirdparty/unhinted/ttf/serif/NotoNaskhArabicUI-Bold.ttf",
+      "postscript": [
+        "NotoNaskhArabicUI-Bold"
+      ],
+      "sha256": "008ab9c7c8c0860da3b024522ff9cbaadb893c7383953441f0722c451d1da5fa",
+      "size": 148972,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,2c,2e,30-3a,a0,ab,bb,600-604,606-61b,61e-6ff,750-77f,8a0,8a2-8ac,8e4-8fe,200b-2011,204f,25cc,2e41,fb50-fbc1,fbd3-fd3f,fd50-fd8f,fd92-fdc7,fdf0-fdfd,fe70-fe74,fe76-fefc,feff",
+      "fstype": 0,
+      "path": "from-thirdparty/unhinted/ttf/serif/NotoNaskhArabicUI-Regular.ttf",
+      "postscript": [
+        "NotoNaskhArabicUI"
+      ],
+      "sha256": "4d575872bdc01ca6724423499c75371ddfdaac2684c5c56450607b777d7935aa",
+      "size": 150460,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Arab",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-naskh-arabic-ui--notofonts-noto-fonts-alpha",
+  "upstream": {
+    "allowlist": "notofonts-noto-fonts-alpha",
+    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/noto-fonts-alpha"
+  },
+  "version": "1.07"
+}

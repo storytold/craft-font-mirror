@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2015 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
+  "family": "Noto Sans Tibetan",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,7c,a0,f00-f47,f49-f6c,f71-f97,f99-fbc,fbe-fcc,fce-fda,200b-200d,25cc,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Tibetan/TTF/NotoSansTibetan-Bold.ttf",
+      "postscript": [
+        "NotoSansTibetan-Bold"
+      ],
+      "sha256": "108db6fcfe43b2696d3f263b8aa94135fc3ae8ad30458897a40470936f3927d4",
+      "size": 667924,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,7c,a0,f00-f47,f49-f6c,f71-f97,f99-fbc,fbe-fcc,fce-fda,200b-200d,25cc,feff",
+      "fstype": 0,
+      "path": "Noto/Noto Sans Tibetan/TTF/NotoSansTibetan-Regular.ttf",
+      "postscript": [
+        "NotoSansTibetan"
+      ],
+      "sha256": "2d852f3e1210537c038c2d2c09b2ec2c1871ee6343fc36add7f8137ab0199389",
+      "size": 709040,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-tibetan--jenskutilek-free-fonts",
+  "upstream": {
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
+  },
+  "version": "1.00"
+}

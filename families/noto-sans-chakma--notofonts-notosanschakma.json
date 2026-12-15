@@ -1,0 +1,137 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design Team",
+  "family": "Noto Sans Chakma",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansChakma-Regular.otf",
+      "postscript": [
+        "NotoSansChakma-Regular"
+      ],
+      "sha256": "6bdb32aa8758ced52a3d2a7d156f30d0718ec5a5faec767d8b59ceb678bd1437",
+      "size": 29488,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
+      "fstype": 0,
+      "path": "fonts/ttf/hinted/instance_ttf/NotoSansChakma-Regular.ttf",
+      "postscript": [
+        "NotoSansChakma-Regular"
+      ],
+      "sha256": "51f87199b16cfc64348faee779dc2e1351f65ad960ba6eeaeba8e13b15850b33",
+      "size": 59460,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/hinted/variable_ttf/NotoSansChakma-VF.ttf",
+      "postscript": [
+        "NotoSansChakma-Regular"
+      ],
+      "sha256": "df6c72a4ff744cf5b66a1962b4b017b9b9b8e4c967c20ebdb15727de0157e3c6",
+      "size": 61956,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansChakma-Regular.ttf",
+      "postscript": [
+        "NotoSansChakma-Regular"
+      ],
+      "sha256": "3d0a0e1dff2ea852bf91d271b98de2ca037bde663eb740cb3c41db6958904c91",
+      "size": 41528,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,9e6-9ef,1040-1049,200c-200d,25cc,11100-11134,11136-11146",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansChakma-VF.ttf",
+      "postscript": [
+        "NotoSansChakma-Regular"
+      ],
+      "sha256": "4db00fcc8796f051f903c14ed87887b2195632451fb9e6c912e874e55b01bad5",
+      "size": 42664,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Beng",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-sans-chakma--notofonts-notosanschakma",
+  "upstream": {
+    "allowlist": "notofonts-notosanschakma",
+    "commit": "d59830695d5a6321de39a644f34bef9b6380fc83",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoSansChakma"
+  },
+  "version": "2.001"
+}

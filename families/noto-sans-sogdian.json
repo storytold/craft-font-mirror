@@ -10,11 +10,37 @@
       "axes": [],
       "cmap": "0,d,20,a0,640,200c,25cc,10f30-10f59",
       "fstype": 0,
-      "path": "fonts/otf/unhinted/instance_otf/NotoSansSogdian-Regular.otf",
+      "path": "archive/unhinted/NotoSansSogdian/NotoSansSogdian-Regular.ttf",
       "postscript": [
         "NotoSansSogdian-Regular"
       ],
-      "sha256": "aef805ff2e29350bd23b7d3e71e3ce16754bff329c370044ab1da82875095e5a",
+      "sha256": "894938f89a54728be8b3ec2d0152f32dfc7f4cf2c06742d1e6b56edc3ebdf9e4",
+      "size": 77232,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,200c,25cc,10f30-10f59",
+      "fstype": 0,
+      "path": "hinted/ttf/NotoSansSogdian/NotoSansSogdian-Regular.ttf",
+      "postscript": [
+        "NotoSansSogdian-Regular"
+      ],
+      "sha256": "6e0e00f899a2aece3e39fc884b237dcae7ecb40054a64fde914b4e27ec613778",
+      "size": 101556,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,640,200c,25cc,10f30-10f59",
+      "fstype": 0,
+      "path": "unhinted/otf/NotoSansSogdian/NotoSansSogdian-Regular.otf",
+      "postscript": [
+        "NotoSansSogdian-Regular"
+      ],
+      "sha256": "2af55fc000f7f2c5d1604d47b1d61b91ad63bb451f75f90199aa9758a2d270d6",
       "size": 48356,
       "style": "normal",
       "weight": 400
@@ -23,79 +49,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,640,200c,25cc,10f30-10f59",
       "fstype": 0,
-      "path": "fonts/ttf/hinted/instance_ttf/NotoSansSogdian-Regular.ttf",
+      "path": "unhinted/ttf/NotoSansSogdian/NotoSansSogdian-Regular.ttf",
       "postscript": [
         "NotoSansSogdian-Regular"
       ],
-      "sha256": "b026022098f0e566ecccd527c6516cc11e4aaacb019aa7f1811295d92fd699b9",
-      "size": 101520,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,640,200c,25cc,10f30-10f59",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "fonts/ttf/hinted/variable_ttf/NotoSansSogdian-VF.ttf",
-      "postscript": [
-        "NotoSansSogdian-Regular"
-      ],
-      "sha256": "8124ed9e648f400e611dd193935d69a9c0fc715a7127c455e9b357bf3d8c82f2",
-      "size": 102496,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,640,200c,25cc,10f30-10f59",
-      "fstype": 0,
-      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansSogdian-Regular.ttf",
-      "postscript": [
-        "NotoSansSogdian-Regular"
-      ],
-      "sha256": "d7089df323c71f718ff002ff1fd85c4ab511b38eadd1faf4a5a5c906aee10932",
+      "sha256": "88cb13bc00bb1ad9d71cbde7569659010812aa318de0ef690aa67bbd439ab266",
       "size": 77232,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,640,200c,25cc,10f30-10f59",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "fonts/ttf/unhinted/variable_ttf/NotoSansSogdian-VF.ttf",
-      "postscript": [
-        "NotoSansSogdian-Regular"
-      ],
-      "sha256": "e55bc2f5d74766708a0d0682aa8e1a316acf4bbfeb19a49b75274ec114369e14",
-      "size": 78196,
       "style": "normal",
       "weight": 400
     }
@@ -104,8 +63,8 @@
     "agree": true,
     "file": {
       "path": "LICENSE",
-      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
-      "size": 4301
+      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "size": 4377
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
@@ -127,11 +86,11 @@
   "schema": 1,
   "slug": "noto-sans-sogdian",
   "upstream": {
-    "allowlist": "notofonts-notosanssogdian",
-    "commit": "e4c0a74ab22c9be3df0296a146b62179963768cd",
+    "allowlist": "googlei18n-noto-fonts",
+    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/notofonts/NotoSansSogdian"
+    "tag": "v20201206-phase3",
+    "url": "https://github.com/notofonts/noto-fonts"
   },
   "version": "2.000"
 }

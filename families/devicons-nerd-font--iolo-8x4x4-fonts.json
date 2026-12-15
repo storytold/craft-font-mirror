@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "See https://github.com/devicons/devicon",
+  "designer": "",
+  "family": "Devicons Nerd Font",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,e600-e7ef",
+      "fstype": 0,
+      "path": "FontPatcher/src/glyphs/devicons/devicons.otf",
+      "postscript": [
+        "Devicons-NerdFont-Regular"
+      ],
+      "sha256": "5d25c4140c64dde78b4ab273e537ae22f2bc4f5a6f21482bdae396fb4a36fb58",
+      "size": 1121728,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-MIT.txt",
+      "sha256": "ce572f0aa0aa80e072df6f2792fc67ab8289c8a6c2da579d2a3fd2be2001f537",
+      "size": 1078
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-MIT.txt names MIT but LICENSE-OFL.txt names OFL-1.1; patched by Nerd Fonts",
+    "reasons": [
+      "license-mismatch",
+      "provenance",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "devicons-nerd-font--iolo-8x4x4-fonts",
+  "upstream": {
+    "allowlist": "iolo-8x4x4-fonts",
+    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
+    "kind": "git",
+    "tag": "v0.0.7",
+    "url": "https://github.com/iolo/8x4x4-fonts"
+  },
+  "version": "v2.16.0.tar.gz; 3.4.0"
+}
