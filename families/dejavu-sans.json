@@ -1,0 +1,110 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nCopyright (c) 2006 by Tavmjong Bah. All Rights Reserved.\nDejaVu changes are in public domain",
+  "designer": "",
+  "family": "DejaVu Sans",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "41",
+      "fstype": 0,
+      "path": "tools/font-cmap-cleaner/tests/fixtures/edge_fonts/C1LegacySlot.ttf",
+      "postscript": [
+        "DejaVuSans"
+      ],
+      "sha256": "b4f73d7fb23cd7aed10cc218921f8eb7021a154b21ec51db43166ab3f2cd2243",
+      "size": 4580,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41,80-9f",
+      "fstype": 0,
+      "path": "tools/font-cmap-cleaner/tests/fixtures/edge_fonts/C1Unicode.ttf",
+      "postscript": [
+        "DejaVuSans"
+      ],
+      "sha256": "ee6edb2de86427414eebe823aa90ee02cfe7e0a5fec5ec7ed18ef3f66488bda3",
+      "size": 4380,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-43",
+      "fstype": 0,
+      "path": "tools/font-cmap-cleaner/tests/fixtures/edge_fonts/UvsModule.ttf",
+      "postscript": [
+        "DejaVuSans"
+      ],
+      "sha256": "3559cdca27e6036d2cad5c01527edbc7aa953f8b2e136e3b2048e33ec63b40bc",
+      "size": 4400,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-42",
+      "fstype": 0,
+      "path": "tools/font-cmap-cleaner/tests/fixtures/fully_covered_module/FullyCovered.ttf",
+      "postscript": [
+        "DejaVuSans"
+      ],
+      "sha256": "6ea6a740a024b40c0f77b973530daf83befac9e522ac1a84dc9923d0811c9d2d",
+      "size": 4180,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "41-43",
+      "fstype": 0,
+      "path": "tools/font-cmap-cleaner/tests/fixtures/module_fonts/TestModule.ttf",
+      "postscript": [
+        "DejaVuSans"
+      ],
+      "sha256": "6a2763b47fbabb89214027cbbe4cdc3d96775ac23edc352e89b380df904b1944",
+      "size": 4352,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "tools/font-cmap-cleaner/LICENSE",
+      "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+      "size": 16725
+    },
+    "name_table": {},
+    "spdx": null
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "licence file matches no known licence text",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "dejavu-sans",
+  "upstream": {
+    "allowlist": "losketch-unicodefontset-magisk-module",
+    "commit": "4b45060563a003f0391cd4587e6b0959fc7cf1d6",
+    "kind": "git",
+    "tag": "v2.0.0-beta.1",
+    "url": "https://github.com/Losketch/UnicodeFontSet-magisk-module"
+  },
+  "version": "2.37"
+}

@@ -2,126 +2,20 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design Team",
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
   "family": "Noto Sans Deseret",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,10400-1044f",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSansDeseret/NotoSansDeseret-Regular.ttf",
+      "cmap": "0,d,20,a0,feff,10400-1044f",
+      "fstype": 8,
+      "path": "Noto/Noto Sans Deseret/TTF/NotoSansDeseret-Regular.ttf",
       "postscript": [
-        "NotoSansDeseret-Regular"
+        "NotoSansDeseret"
       ],
-      "sha256": "db0ff6989f4eb5f232f6b75821b9ba83d2783a10e1e750c1e9fd65455e578ed4",
-      "size": 19812,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10400-1044f",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansDeseret/NotoSansDeseret-Regular.ttf",
-      "postscript": [
-        "NotoSansDeseret-Regular"
-      ],
-      "sha256": "5a3916a134093df6c49291bebc346395a099ba296b036e3abe4dea5be5b81e83",
-      "size": 11000,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10400-1044f",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansDeseret/NotoSansDeseret-Regular.ttf",
-      "postscript": [
-        "NotoSansDeseret-Regular"
-      ],
-      "sha256": "ace7a1ff13dfe32d080ae603fc2fa60b51a0270896cad1dc067ae4d9fc8c9d2c",
-      "size": 19836,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10400-1044f",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansDeseret/NotoSansDeseret-Regular.otf",
-      "postscript": [
-        "NotoSansDeseret-Regular"
-      ],
-      "sha256": "de467aa50872539b19d6e327e112f0f1fd01ecb7ea5fddae8f1b73a5f50c88b8",
-      "size": 9016,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 700,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,10400-1044f",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/slim-variable-ttf/NotoSansDeseret-VF.ttf",
-      "postscript": [
-        "NotoSansDeseret-Regular"
-      ],
-      "sha256": "533c6ca8f0106cb9d45b4eeebb93b09c143ed3bd2af8513f4e929fb5c3a4eef4",
-      "size": 11240,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10400-1044f",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansDeseret/NotoSansDeseret-Regular.ttf",
-      "postscript": [
-        "NotoSansDeseret-Regular"
-      ],
-      "sha256": "f1460948932c94d62c0afed006858cdbbc76eb784981ab505d881a19479df10d",
-      "size": 11000,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,10400-1044f",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/variable-ttf/NotoSansDeseret-VF.ttf",
-      "postscript": [
-        "NotoSansDeseret-Regular"
-      ],
-      "sha256": "1ea010779485e934e49dbb2590aa09a28c98b22dce2e763220a0b375e338c086",
-      "size": 11448,
+      "sha256": "876a49d751cfdc51016d3cce9652b92d8c1605d0d211019cd0bcf8915abf3f6e",
+      "size": 10112,
       "style": "normal",
       "weight": 400
     }
@@ -129,15 +23,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
     },
     "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
-      "id14": "http://scripts.sil.org/OFL"
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
     },
-    "spdx": "OFL-1.1"
+    "spdx": "Apache-2.0"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -153,11 +47,11 @@
   "schema": 1,
   "slug": "noto-sans-deseret",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
   },
-  "version": "2.000; ttfautohint (v1.8.2)"
+  "version": "1.00"
 }

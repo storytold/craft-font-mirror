@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Digitized data copyright © 2010, Google Corporation.",
+  "designer": "Pascal Zoghbi",
+  "family": "Droid Arabic Kufi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,a0,600-603,60b-615,61b,61e-61f,621-63a,640-65e,660-673,675-6eb,6ed-6ff,750-76d,25cc,fb50-fb51,fb56-fb59,fb66-fb6d,fb7a-fb7d,fb88-fb95,fb9e-fb9f,fba4-fbb1,fbe6-fbe9,fbfc-fbff,fc5e-fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e,fe80-fefc",
+      "fstype": 8,
+      "path": "Droid/Droid Arabic Kufi/TTF/DroidKufi-Bold.ttf",
+      "postscript": [
+        "DroidArabicKufi-Bold"
+      ],
+      "sha256": "b9699e2c12780e649d7541ea8713377b3a04663d778823cd252cd7feee4a2024",
+      "size": 81220,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20,a0,600-603,60b-615,61b,61e-61f,621-63a,640-65e,660-673,675-6eb,6ed-6ff,750-76d,25cc,fb50-fb51,fb56-fb59,fb66-fb6d,fb7a-fb7d,fb88-fb95,fb9e-fb9f,fba4-fbb1,fbe6-fbe9,fbfc-fbff,fc5e-fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e,fe80-fefc",
+      "fstype": 8,
+      "path": "Droid/Droid Arabic Kufi/TTF/DroidKufi-Regular.ttf",
+      "postscript": [
+        "DroidArabicKufi"
+      ],
+      "sha256": "ae57aea1cb701121475bcd38a9264115c401927701f4b04a54f9166143c52fe0",
+      "size": 81224,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Arab",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "droid-arabic-kufi",
+  "upstream": {
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
+  },
+  "version": "1.00"
+}

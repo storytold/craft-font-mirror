@@ -2,72 +2,20 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design Team",
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
   "family": "Noto Sans Kaithi",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,2d,a0,966-96f,200b-200d,2010,25cc,a830-a839,11080-110c1",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSansKaithi/NotoSansKaithi-Regular.ttf",
+      "cmap": "0,d,20,30-39,a0,feff,11080-110c1",
+      "fstype": 8,
+      "path": "Noto/Noto Sans Kaithi/TTF/NotoSansKaithi-Regular.ttf",
       "postscript": [
-        "NotoSansKaithi-Regular"
+        "NotoSansKaithi"
       ],
-      "sha256": "9b880b6877d16f6b762f90c57841ed691e2eb4879b4417ba2b6aefffc39e3f5f",
-      "size": 87260,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,966-96f,200b-200d,2010,25cc,a830-a839,11080-110c1,110cd",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansKaithi/NotoSansKaithi-Regular.ttf",
-      "postscript": [
-        "NotoSansKaithi-Regular"
-      ],
-      "sha256": "5b6ab42d6eb6a491edb9a751ed1b1b9d7dd7456eca70b2970e29e3173b78cbbe",
-      "size": 64956,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,966-96f,200b-200d,2010,25cc,a830-a839,11080-110c1,110cd",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansKaithi/NotoSansKaithi-Regular.ttf",
-      "postscript": [
-        "NotoSansKaithi-Regular"
-      ],
-      "sha256": "a15a60f4db0ab87e710cda1b3e3b55b9588f16975c845539f20e9eec6cb57404",
-      "size": 91184,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,966-96f,200b-200d,2010,25cc,a830-a839,11080-110c1,110cd",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansKaithi/NotoSansKaithi-Regular.otf",
-      "postscript": [
-        "NotoSansKaithi-Regular"
-      ],
-      "sha256": "f89f73a0ad3e1caa12e5d6ff6935540fd281906c21e486970df18dbcb50dd1f4",
-      "size": 39756,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,2d,a0,966-96f,200b-200d,2010,25cc,a830-a839,11080-110c1,110cd",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansKaithi/NotoSansKaithi-Regular.ttf",
-      "postscript": [
-        "NotoSansKaithi-Regular"
-      ],
-      "sha256": "84a513adad1bb96a000b529d555166a245bb94a2da4c476548f79ddf5e09c0b7",
-      "size": 64956,
+      "sha256": "75f4dcef0c52e7b85110699373801a1bab42dec73ab871ba212947176d477ddf",
+      "size": 58944,
       "style": "normal",
       "weight": 400
     }
@@ -75,18 +23,18 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
     },
     "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
-      "id14": "http://scripts.sil.org/OFL"
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
     },
-    "spdx": "OFL-1.1"
+    "spdx": "Apache-2.0"
   },
   "notice_files": [],
-  "primary_script": "Deva",
+  "primary_script": "Latn",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
@@ -99,11 +47,11 @@
   "schema": 1,
   "slug": "noto-sans-kaithi",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
   },
-  "version": "2.000; ttfautohint (v1.8.2)"
+  "version": "1.00"
 }

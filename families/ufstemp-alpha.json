@@ -1,0 +1,58 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2025 by Losketch. All rights reserved.",
+  "designer": "Losketch",
+  "family": "UFSTemp Alpha",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "558,58b-58c,5c8-5c9,984,9ff,b53-b54,1879,1ade-1adf,1aec-1af0,208f,209d-209f,20c2-20c4,2e60-2e63,a7dd,a7e2,ab6c-ab6d,107bb-107bf,10ec9-10ecf,10ed9-10eee,10ef0-10ef9,11b0a,1246f,12475-1247f,12550-12686,16d80-16d9d,16da0-16da9,18cd6-18cda,18d1f-18d20,18e00-19191,191a0-191d2,1b123-1b128,1b168,1ced2-1ced4,1cedd-1cedf,1cef1-1cefd,1d127-1d128,1d1eb-1d1ff,1d250-1d281,1d6a6,1db00-1db1c,1df1f-1df24,1df2b-1df81,1df90-1df96,1dfcd-1dfff,1f1ae,1f6d9,1f7da-1f7db,1f7f1-1f7ff,1fa8b-1fa8d,1facc,1fadd,1faeb,1faf9-1fafa,2b81e",
+      "fstype": 0,
+      "path": "module/system/fonts/UFSTempAlpha.otf",
+      "postscript": [
+        "UFSTempAlpha-Regular"
+      ],
+      "sha256": "004787a5a206af18d29a0c287a382584c072b9fe5d88805ac3a33fb30f35afd9",
+      "size": 388152,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "3c7834c34dc3acf6e7b814871092974559df98e025ea90ef322817f2240fcd72",
+      "size": 11343
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Armn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "module/system/fonts/UFSTempAlpha.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ufstemp-alpha",
+  "upstream": {
+    "allowlist": "losketch-unicodefontset-magisk-module",
+    "commit": "4b45060563a003f0391cd4587e6b0959fc7cf1d6",
+    "kind": "git",
+    "tag": "v2.0.0-beta.1",
+    "url": "https://github.com/Losketch/UnicodeFontSet-magisk-module"
+  },
+  "version": "18.002;March 28, 2026;FontCreator 15.0.0.3017 64-bit"
+}

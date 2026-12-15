@@ -1,126 +1,154 @@
 {
-  "categories": [],
-  "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
-  "designer": "Monotype Design Team",
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Digitized data copyright © 2010-2011, Google Corporation.",
+  "designer": "",
   "family": "Open Sans",
   "files": [
     {
-      "axes": [
-        {
-          "max": 800,
-          "min": 300,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 75,
-          "tag": "wdth"
-        }
-      ],
-      "cmap": "0,d,20-7e,a0-17f,192,1a0-1a1,1af-1b0,1ea-1ed,1f0,1fa-1ff,218-21b,237,259,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-304,306-30c,30f,312,323,326-328,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,5b0-5be,5c1-5c2,5c7,5d0-5ea,1e00-1e01,1e3e-1e3f,1e80-1e85,1e9e,1ea0-1ef9,1f4d,1fde,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2070,2074-207a,207c-208a,208c-208e,2095-209c,20a3-20a4,20a7,20aa-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25ca,a7b3-a7b5,ab53,fb00-fb04,fb2a-fb36,fb38-fb3c,fb3e,fb40-fb41,fb43-fb44,fb46-fb4b,feff,fffc-fffd",
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04,feff,fffc-fffd",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wdth": 100,
-            "wght": 300
-          },
-          "name": "Light"
-        },
-        {
-          "coordinates": {
-            "wdth": 100,
-            "wght": 400
-          },
-          "name": "Regular"
-        },
-        {
-          "coordinates": {
-            "wdth": 100,
-            "wght": 600
-          },
-          "name": "SemiBold"
-        },
-        {
-          "coordinates": {
-            "wdth": 100,
-            "wght": 700
-          },
-          "name": "Bold"
-        },
-        {
-          "coordinates": {
-            "wdth": 100,
-            "wght": 800
-          },
-          "name": "ExtraBold"
-        },
-        {
-          "coordinates": {
-            "wdth": 75,
-            "wght": 300
-          },
-          "name": "Condensed Light"
-        },
-        {
-          "coordinates": {
-            "wdth": 75,
-            "wght": 400
-          },
-          "name": "Condensed Regular"
-        },
-        {
-          "coordinates": {
-            "wdth": 75,
-            "wght": 600
-          },
-          "name": "Condensed SemiBold"
-        },
-        {
-          "coordinates": {
-            "wdth": 75,
-            "wght": 700
-          },
-          "name": "Condensed Bold"
-        },
-        {
-          "coordinates": {
-            "wdth": 75,
-            "wght": 800
-          },
-          "name": "Condensed ExtraBold"
-        }
-      ],
-      "path": "tests/fonts/OpenSans-VariableFont_wdth,wght.ttf",
+      "path": "Open/Open Sans/TTF/OpenSans-Bold.ttf",
       "postscript": [
-        "OpenSans-Regular",
-        "OpenSansRoman-Light",
-        "OpenSansRoman-Regular",
-        "OpenSansRoman-SemiBold",
-        "OpenSansRoman-Bold",
-        "OpenSansRoman-ExtraBold",
-        "OpenSansRoman-CondensedLight",
-        "OpenSansRoman-CondensedRegular",
-        "OpenSansRoman-CondensedSemiBold",
-        "OpenSansRoman-CondensedBold",
-        "OpenSansRoman-CondensedExtraBold"
+        "OpenSans-Bold"
       ],
-      "sha256": "13744bbc079f0f492e4fb3b14a15d242b8d9600faacd423d58cdf937fea7ce6b",
-      "size": 529700,
+      "sha256": "1b43de2449d39b65ff6f63315d4afda585f72fbbec2e3d9a56f59de6c75149d3",
+      "size": 224452,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "Open/Open Sans/TTF/OpenSans-BoldItalic.ttf",
+      "postscript": [
+        "OpenSans-BoldItalic"
+      ],
+      "sha256": "3575d2afaaad69970380237a5d6357b6db241f53b77607482eaf9f299b8c07ec",
+      "size": 213168,
+      "style": "italic",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04,feff,fffc-fffd",
+      "copyright": "Digitized data copyright © 2011, Google Corporation.",
+      "fstype": 0,
+      "path": "Open/Open Sans/TTF/OpenSans-ExtraBold.ttf",
+      "postscript": [
+        "OpenSans-ExtraBold"
+      ],
+      "sha256": "395f150240d43dff8baea6586baf5665337de57b8204a501fbd6148b2fe165b7",
+      "size": 222424,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "Open/Open Sans/TTF/OpenSans-ExtraBoldItalic.ttf",
+      "postscript": [
+        "OpenSans-ExtraBoldItalic"
+      ],
+      "sha256": "d5de39bcdd010089d9db8dd1aebaefaf9e691bf9a49282ff43e1d1869b417892",
+      "size": 213336,
+      "style": "italic",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "Open/Open Sans/TTF/OpenSans-Italic.ttf",
+      "postscript": [
+        "OpenSans-Italic"
+      ],
+      "sha256": "6cb918a707a06c4f98221d09344af4b98c9cb6184b13309a579caf0418d5eb74",
+      "size": 212760,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "Open/Open Sans/TTF/OpenSans-Light.ttf",
+      "postscript": [
+        "OpenSans-Light"
+      ],
+      "sha256": "1c8d3cc6810ecd3623ebff7d2c3db1a44024260c5ae662f8166d69b9425828ed",
+      "size": 222236,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "Open/Open Sans/TTF/OpenSans-LightItalic.ttf",
+      "postscript": [
+        "OpenSans-LightItalic"
+      ],
+      "sha256": "fda70df85987b394ff384b899703bc0e55ac7bdba94d06f47462e155cf0c0350",
+      "size": 213024,
+      "style": "italic",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "Open/Open Sans/TTF/OpenSans-Regular.ttf",
+      "postscript": [
+        "OpenSans-Regular"
+      ],
+      "sha256": "13c03e22a633919beb2847c58c8285fb8a735ee97097d7c48fd403f8294b05f8",
+      "size": 217276,
       "style": "normal",
       "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04,feff,fffc-fffd",
+      "copyright": "Digitized data copyright © 2011, Google Corporation.",
+      "fstype": 0,
+      "path": "Open/Open Sans/TTF/OpenSans-Semibold.ttf",
+      "postscript": [
+        "OpenSans-SemiBold"
+      ],
+      "sha256": "b4c2050b25d3d296d5cf58589ca00816dc72df42262c2f629d5c6a984a161aa4",
+      "size": 221164,
+      "style": "normal",
+      "weight": 600
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,237,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb00-fb04,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "Open/Open Sans/TTF/OpenSans-SemiboldItalic.ttf",
+      "postscript": [
+        "OpenSans-SemiBoldItalic"
+      ],
+      "sha256": "a8f2af8e79f46686b1cfcfb3a1fd53e94e88308d7c6ee7f85c733f4796fcc3a0",
+      "size": 212732,
+      "style": "italic",
+      "weight": 600
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
-      "path": "LICENSE",
-      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
-      "size": 11324
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
     },
     "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-      "id14": "http://scripts.sil.org/OFL"
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
     },
     "spdx": "Apache-2.0"
   },
@@ -131,21 +159,18 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "tests/fonts/OpenSans-VariableFont_wdth,wght.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
-    "reasons": [
-      "license-mismatch"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "open-sans",
   "upstream": {
-    "allowlist": "googlefonts-fontquant",
-    "commit": "f1c9e8fc86a463e91d0affbfb016a45143b154fc",
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
     "kind": "git",
-    "tag": "v0.1.5",
-    "url": "https://github.com/googlefonts/fontquant"
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
   },
-  "version": "3.003"
+  "version": "1.10"
 }

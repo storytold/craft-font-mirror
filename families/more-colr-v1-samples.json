@@ -1,0 +1,63 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "More COLR v1 Samples",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "2b,41-59,61-7a,2580",
+      "fstype": 0,
+      "path": "Tests/data/GoogleColorTestFonts/more_samples-glyf_colr_1.ttf",
+      "postscript": [
+        "MoreCOLRv1Samples-Regular"
+      ],
+      "sha256": "abe67532bdabdc0cbae518caa2ecc4b6a64948a1955a63c37fd2df549762b386",
+      "size": 5864,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "Tests/data/GoogleColorTestFonts/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "364b2154f32ab923f871358eb3a8874ebb9107e74bc628c1dcb0712391611116",
+      "size": 250
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "more-colr-v1-samples",
+  "upstream": {
+    "allowlist": "justvanrossum-fontgoggles",
+    "commit": "e5d153489a4aa9d3b1ea7edc67dec0320df0b8a1",
+    "kind": "git",
+    "tag": "v1.9.5",
+    "url": "https://github.com/justvanrossum/fontgoggles"
+  },
+  "version": "2021-10-06T10:20:48.036948"
+}

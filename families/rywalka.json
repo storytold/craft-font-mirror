@@ -1,0 +1,56 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "© 2019 Adam Jagosz. All Rights Reserved.",
+  "designer": "Adam Jagosz",
+  "family": "Rywalka",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-148,14a-17f,181,186-18a,18e-194,196-199,19d,19f-1a1,1a4-1a5,1a7-1a9,1ac-1ad,1af-1b4,1b7,1c0-1c3,1cd-1d4,1dd,1e2-1f0,1f8-1ff,218-21b,21e-21f,232-233,237,244-245,250-2bc,2be-2c1,2c6-2e1,2e4,2ec,2f3,2f7,300-30f,311-313,315-31a,31c-333,339-33d,33f,344,346,351,357,35c,361,374-375,37e,384-38a,38c,38e-3a1,3a3-3e1,3f0-3f2,3f4-3f5,3f9,3fc,400-45f,490-491,4ae-4af,4e8-4e9,1e02-1e05,1e0a-1e0d,1e1e-1e1f,1e22-1e25,1e32-1e33,1e36-1e37,1e3e-1e47,1e56-1e5b,1e60-1e63,1e6a-1e6d,1e7c-1e87,1e8e-1e8f,1e92-1e93,1e9e,1ea0-1ef9,2000-2005,2008-200c,2010-201a,201c-201e,2020-2022,2024-2027,2030-2034,2039-203a,203e-203f,2044,204a,2052,2057,2070,2074-207b,207f-208b,20a9,20ab-20ae,20b1-20b2,20b4,20b8-20ba,20bc-20bd,20bf,2113,2122,212e,2190-2199,21b9,21d0-21d9,21e4-21ea,2205,2212-2213,2215-2216,221a-221b,221e,2264-2265,2318,2325-2326,232b,23ce,2422-2423,25cc,266d-266f,2713,2717,27e8-27e9,2c71,2e17,a78b-a78c,a7b5,ab53",
+      "fstype": 0,
+      "path": "public/fonts/Rywalka-Regular.ttf",
+      "postscript": [
+        "Rywalka-Regular"
+      ],
+      "sha256": "fb7324c1ae26d4b444b67471c4269477bee4956f47e3e9a1dbfad52c6b04c5d9",
+      "size": 556764,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.OpenType.js.txt",
+      "sha256": "6c7ab80224c7d6a8b7306ca48e3f2e5b84ffefa589e8e71ed0293645ddac7997",
+      "size": 1084
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "rywalka",
+  "upstream": {
+    "allowlist": "hyvyys-bulletproof",
+    "commit": "12e62a149d3092282727a4a6a2dc64f74f7ea00a",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/hyvyys/Bulletproof"
+  },
+  "version": "1.0"
+}

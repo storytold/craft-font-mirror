@@ -1,0 +1,67 @@
+{
+  "categories": [],
+  "copyright": "catloaf / Original design of glyphs by SQUARE ENIX CO., LTD.",
+  "designer": "catloaf",
+  "family": "Augmented Far Eastern Script",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,2d,30-39,3f,a0,2013-2014,2022,2026,2329-232a,3000-3002,3005,300a-3011,3014-3015,3041-308d,308f,3092-3094,3099-309a,309f,30a1-30ed,30ef,30f2-30f4,30f7,30fb-30fc,30ff,4eba,5730,5929,fe10-fe12,fe19,fe31-fe32,fe35-fe36,fe39-fe3e,fe41-fe44,fe47-fe48,ff01,ff08-ff09,ff0c,ff10-ff1b,ff1f,ff3b,ff3d,ff5e",
+      "fstype": 8,
+      "path": "fonts/AugmentedFarEasternScript-Regular.otf",
+      "postscript": [
+        "AFarEasternScript-Rg"
+      ],
+      "sha256": "bcc7333b152c5d1a2da41b7acd18c3c9f7de09dc0fa6de692545e8872e327c6e",
+      "size": 65776,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-21,2d,30-39,3f,a0,2013-2014,2022,2026,2329-232a,3000-3002,3005,300a-3011,3014-3015,3041-308d,308f,3092-3094,3099-309a,309f,30a1-30ed,30ef,30f2-30f4,30f7,30fb-30fc,30ff,4eba,5730,5929,fe10-fe12,fe19,fe31-fe32,fe35-fe36,fe39-fe3e,fe41-fe44,fe47-fe48,ff01,ff08-ff09,ff0c,ff10-ff1b,ff1f,ff3b,ff3d,ff5e",
+      "fstype": 8,
+      "path": "fonts/AugmentedFarEasternScript-Regular.ttf",
+      "postscript": [
+        "AFarEasternScript-Rg"
+      ],
+      "sha256": "27664963bfdd015552cce9978892a5eedf2b5d0b31cb83b391a243c4c9debe2b",
+      "size": 69084,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "2c09fcc1f2f6a91a99649147745054e94e2fc5183ef27face864463ba987ad0f",
+      "size": 1068
+    },
+    "name_table": {
+      "id13": "MIT License\n\nCopyright (c) 2023-2024 Catloaf\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Kana",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "augmented-far-eastern-script",
+  "upstream": {
+    "allowlist": "karaipsum-kugane-moji",
+    "commit": "9fb8a759d63f6d345a0a1f48b99c2c9cfdd04fd2",
+    "kind": "git",
+    "tag": "v1.002",
+    "url": "https://github.com/karaipsum/Kugane-Moji"
+  },
+  "version": "1.002;Glyphs 3.2.3 (3260)"
+}

@@ -1,0 +1,67 @@
+{
+  "categories": [],
+  "copyright": "MIT License\n\nCopyright (c) 2018 Shannon Miwa\nCopyright (c) 2023 Jesus Gonzalez\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+  "designer": "",
+  "family": "Comic Shanns Mono",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-a6,a8,ab-ac,af-b1,b4,b8,bb-bc,bf-cf,d1-d7,d9-de,e0-ef,f1-f7,f9-10f,112-125,128-131,134-137,139-13c,143-148,14c-161,164-165,168-17f,1bf,1f7,218-21b,237,2c6-2c7,2d8-2dd,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201d,2020-2022,2026,2039-203a,2044,20ac,2190-2193,2200,2203-2204,2212,2264-2265,2500-251b,2800-28ff,a75b,f6c3",
+      "fstype": 0,
+      "path": "fonts/ComicShannsMono-Regular.otf",
+      "postscript": [
+        "ComicShannsMono-Regular"
+      ],
+      "sha256": "bbf79110ebe9cfe04f1f45322462a8e226a694687dcbd788bf4401a9a7055296",
+      "size": 183488,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-a6,a8,ab-ac,af-b1,b4,b8,bb-bc,bf-cf,d1-d7,d9-de,e0-ef,f1-f7,f9-10f,112-125,128-131,134-137,139-13c,143-148,14c-161,164-165,168-17f,1bf,1f7,218-21b,237,2c6-2c7,2d8-2dd,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201d,2020-2022,2026,2039-203a,2044,20ac,2190-2193,2200,2203-2204,2212,2264-2265,2500-251b,2800-28ff,a75b,f6c3",
+      "fstype": 0,
+      "path": "fonts/ComicShannsMono-Regular.ttf",
+      "postscript": [
+        "ComicShannsMono-Regular"
+      ],
+      "sha256": "4d4aabeee5c5c0827988d55303346bde931c3bbdf89ba042b82e973ee318714b",
+      "size": 127748,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.md",
+      "sha256": "d11d2829ba3f9dd21e8851a96c315694319f454a6de0fefc5d56495b09a758c1",
+      "size": 1103
+    },
+    "name_table": {
+      "id13": "MIT License\n\nCopyright (c) 2018 Shannon Miwa\nCopyright (c) 2023 Jesus Gonzalez\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "comic-shanns-mono",
+  "upstream": {
+    "allowlist": "jesusmgg-comic-shanns-mono",
+    "commit": "9dfa787b1aa4800dbbdc1587db3b1b794b1a3b9b",
+    "kind": "git",
+    "tag": "v1.3.0",
+    "url": "https://github.com/jesusmgg/comic-shanns-mono"
+  },
+  "version": "1.3.0"
+}

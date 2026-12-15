@@ -1,0 +1,98 @@
+{
+  "categories": [],
+  "copyright": "Copyright ©1993–2016 by The Font Bureau, Inc. with Reserved Font Name “Zycon”",
+  "designer": "David Berlow",
+  "family": "Zycon",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "T1  "
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "T2  "
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "T3  "
+        },
+        {
+          "max": 1,
+          "min": 0,
+          "tag": "T4  "
+        },
+        {
+          "max": 1,
+          "min": -1,
+          "tag": "M1  "
+        },
+        {
+          "max": 1,
+          "min": -1,
+          "tag": "M2  "
+        }
+      ],
+      "cmap": "20,231a,2600,272f,279f,2b24,1f31d,1f3f5,1f408,1f415,1f422,1f4a1,1f512,1f55b,1f590,1f6b4,1f989,1f98e",
+      "fstype": 1,
+      "path": "src/fonts/Zycon.ttf",
+      "postscript": [
+        "Zycon-Regular"
+      ],
+      "sha256": "5188939e66d3fd5b20eef5bb9b3e44d0ef73465a7cb9a2b74cd8af0abc8fe903",
+      "size": 21036,
+      "style": "normal",
+      "weight": 5
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "size": 11357
+    },
+    "name_table": {
+      "id14": "https://opensource.org/licenses/OFL-1.1"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "b81cf70e2cea68fc73da06d8ca78cedc35995fb3f10fa2a1cbea388967845538",
+      "size": 504
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Zycon"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "src/fonts/Zycon.ttf: fsType 1",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "zycon",
+  "upstream": {
+    "allowlist": "lorp-samsa",
+    "commit": "3a8a228a931e123a8c8385e1da6a2e698e8c3682",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Lorp/samsa"
+  },
+  "version": "1.8"
+}

@@ -1,0 +1,57 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2024, Wang Chujiang <https://wangchujiang.com>",
+  "designer": "",
+  "family": "pinyinstep",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-22,26-29,2c-2e,30-3b,3f-5b,5d,5f,61-7b,7d,e0-e1,e8-e9,ec-ed,f2-f3,f9-fa,fc,101,113,11b,12b,14d,16b,1ce,1d0,1d2,1d4,1d6,1d8,1da,1dc",
+      "fstype": 0,
+      "path": "docs/pinyin-step.ttf",
+      "postscript": [
+        "pinyinstep"
+      ],
+      "sha256": "e01cc77de1db363b74c3ff043c9262ce09b04a6661a20ff2fcbc9be911cffa58",
+      "size": 79884,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "89b0d332c246d79e9054f2ca54a1868cd3ba6955593566a27aaf3ea01395f897",
+      "size": 4424
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "<pinyin>",
+    "<宝宝字帖拼音字体>"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "pinyinstep",
+  "upstream": {
+    "allowlist": "jaywcjlove-pinyin-font",
+    "commit": "53f421acd4e811cda427e0478a2abc5cad9fb340",
+    "kind": "git",
+    "tag": "v1.10.2",
+    "url": "https://github.com/jaywcjlove/pinyin-font"
+  },
+  "version": "1.10"
+}

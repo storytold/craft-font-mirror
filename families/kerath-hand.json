@@ -1,0 +1,71 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "Lauren Herda",
+  "family": "Kerath Hand",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "d,20,27,41-50,52-5a,61-70,72-7a,a0,c1,c6-c7,c9,cd,d0,d3,da,de,e1,e6-e7,e9,ed,f0,f3,fa,fe,160-161,26a,2019",
+      "fstype": 8,
+      "path": "Kerath Hand/KerathHand-Cursive.otf",
+      "postscript": [
+        "KerathHand-Cursive"
+      ],
+      "sha256": "07f78978fb778ab389850a299f384799bb4ef007f1247777aa3a2bbc4ced638f",
+      "size": 17436,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "d,20,27,41-50,52-5a,61-70,72-7a,a0,c1,c6-c7,c9,cd,d0,d3,da,de,e1,e6-e7,e9,ed,f0,f3,fa,fe,160-161,26a,2019",
+      "fstype": 8,
+      "path": "Kerath Hand/KerathHand-Cursive.ttf",
+      "postscript": [
+        "KerathHand-Cursive"
+      ],
+      "sha256": "91f22b832f2ee1ac01b54ce3eede75b8e873755b71b3cd1434ebccee10f4a7fd",
+      "size": 51604,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.md",
+      "sha256": "63d90ff32384c55b6eba969cb05f7c94eb4f93ad8205ec062644214746638a50",
+      "size": 3213
+    },
+    "name_table": {},
+    "spdx": "LicenseRef-Personal-Use"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0); licence LicenseRef-Personal-Use is in the DENY class; allowlist expects OFL-1.1, found LicenseRef-Personal-Use",
+    "reasons": [
+      "other",
+      "license-class-review",
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "kerath-hand",
+  "upstream": {
+    "allowlist": "isosceles-dunny-fonts",
+    "commit": "1f003f49393a8701618a83413068655f83856548",
+    "kind": "git",
+    "tag": "v1.0.0",
+    "url": "https://github.com/Isosceles/Dunny-Fonts"
+  },
+  "version": "1.000;PS 001.000;hotconv 1.0.88;makeotf.lib2.5.64775"
+}

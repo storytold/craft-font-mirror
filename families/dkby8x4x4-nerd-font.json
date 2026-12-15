@@ -1,0 +1,60 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "Dkby8x4x4 Nerd Font",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,20-7e,a0-a3,a5,a7,aa-ac,b0-b2,b5-b7,ba-bd,bf,c4-c7,c9,d1,d6,dc,df-e2,e4-ef,f1-f4,f6-f7,f9-fc,ff,192,393,398,3a3,3a6,3a9,3b1,3b4-3b5,3c0,3c3-3c4,3c6,1100-1111,1161-1174,11a8-11c1,2022,203c,207f,20a7,2190-2195,21a8,2219-221a,221e-221f,2229,2248,2261,2264-2265,2302,2310,2320-2321,23fb-23fe,2500-25a0,25ac,25b2,25ba,25bc,25c4,25cb,25d8-25d9,2630,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,26a1,276c-2771,2b58,ac00-d7a3,e000-e00a,e0a0-e0a3,e0b0-e0c8,e0ca,e0cc-e0d2,e0d4,e0d6-e0d7,e200-e2a9,e300-e3e3,e5fa-e6b8,e700-e8ef,ea60-ea88,ea8a-ea8c,ea8f-eac7,eac9,eacc-eb09,eb0b-eb4e,eb50-ec1e,ed00-efce,f000-f381,f400-f533,f600-f767,f0001-f1af0",
+      "fstype": 0,
+      "path": "fonts/Dkby8x4x4NerdFont-Regular.ttf",
+      "postscript": [
+        "Dkby8x4x4NF"
+      ],
+      "sha256": "1b20e2c72606581df1c0c5829bbb162cd784d8517fcdc7476e575bbdab838f9c",
+      "size": 2897356,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-MIT.txt",
+      "sha256": "ce572f0aa0aa80e072df6f2792fc67ab8289c8a6c2da579d2a3fd2be2001f537",
+      "size": 1078
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Hang",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-MIT.txt names MIT but LICENSE-OFL.txt names OFL-1.1; patched by Nerd Fonts; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "provenance",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "dkby8x4x4-nerd-font",
+  "upstream": {
+    "allowlist": "iolo-8x4x4-fonts",
+    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
+    "kind": "git",
+    "tag": "v0.0.7",
+    "url": "https://github.com/iolo/8x4x4-fonts"
+  },
+  "version": "1.0"
+}

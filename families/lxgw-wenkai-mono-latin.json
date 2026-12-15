@@ -1,0 +1,93 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2021 LXGW (https://github.com/lxgw/LxgwWenKai)\r\nCopyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)",
+  "designer": "Fontworks Inc.",
+  "family": "Lxgw WenKai Mono Latin",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0-7,a-c,e-7e,a0-17f,192,1c0,1cd-1d4,1d6,1d8,1da,1dc,1f9,1fd,237,2c6,2dc,300,302-305,327,332,336,391-3a1,3a3-3a9,3b1-3c1,3c3-3c9,3d0-3d1,3d5,3db,401,410-44f,451,1e9e,1ebc-1ebd,2002,2011-2014,201a,201e,2022,2032-2033,2039-203a,203e,2044,2070,2074-2079,2080-2089",
+      "fstype": 0,
+      "path": "documentation/old_files/MonoLatin/LxgwWenKaiMonoLatin-Bold.ttf",
+      "postscript": [
+        "LxgwWenKaiMonoLatin-Bold"
+      ],
+      "sha256": "af5b9cf2a60b8a771d89c04bb76d6ba9c384368081bae0092093be7c5bf59887",
+      "size": 161320,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0-7,a-c,e-7e,a0-17f,192,1c0,1cd-1d4,1d6,1d8,1da,1dc,1f9,1fd,237,2c6,2dc,300,302-305,327,332,336,391-3a1,3a3-3a9,3b1-3c1,3c3-3c9,3d0-3d1,3d5,3db,401,410-44f,451,1e9e,1ebc-1ebd,2002,2011-2014,201a,201e,2022,2032-2033,2039-203a,203e,2044,2070,2074-2079,2080-2089",
+      "copyright": "Copyright 2021 LXGW (https://github.com/lxgw/LxgwWenKai)",
+      "fstype": 0,
+      "path": "documentation/old_files/MonoLatin/LxgwWenKaiMonoLatin-Light.ttf",
+      "postscript": [
+        "LxgwWenKaiMonoLatin-Light"
+      ],
+      "sha256": "7fe2d32cb82792f7f36be9a188f7eab5fa62974e7bcc0bcb59fa6450b4dda440",
+      "size": 96348,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "0-7,a-c,e-7e,a0-17f,192,1c0,1cd-1d4,1d6,1d8,1da,1dc,1f9,1fd,237,2c6,2dc,300,302-305,327,332,336,391-3a1,3a3-3a9,3b1-3c1,3c3-3c9,3d0-3d1,3d5,3db,401,410-44f,451,1e9e,1ebc-1ebd,2002,2011-2014,201a,201e,2022,2032-2033,2039-203a,203e,2044,2070,2074-2079,2080-2089",
+      "copyright": "Copyright 2021 LXGW (https://github.com/lxgw/LxgwWenKai)",
+      "fstype": 0,
+      "path": "documentation/old_files/MonoLatin/LxgwWenKaiMonoLatin-Regular.ttf",
+      "postscript": [
+        "LxgwWenKaiMonoLatin"
+      ],
+      "sha256": "0f8905176bca3d8639b1b445f891a20a519ab8c83320db4e62b7af763c1496b0",
+      "size": 167060,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "1a25e35da1031c6c3436fde545bb9cb5aca954e9873afe510c834b8b79bd21a0",
+      "size": 5171
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "LicenseRef-Personal-Use AND OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "LXGW",
+    "落霞孤鶩",
+    "落霞孤鹜",
+    "霞鶩",
+    "霞鹜"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "documentation/old_files/MonoLatin/LxgwWenKaiMonoLatin-Bold.ttf: name table says OFL-1.1 (ID 13/14), licence file says LicenseRef-Personal-Use AND OFL-1.1; documentation/old_files/MonoLatin/LxgwWenKaiMonoLatin-Light.ttf: name table says OFL-1.1 (ID 13/14), licence file says LicenseRef-Personal-Use AND OFL-1.1; documentation/old_files/MonoLatin/LxgwWenKaiMonoLatin-Regular.ttf: name table says OFL-1.1 (ID 13/14), licence file says LicenseRef-Personal-Use AND OFL-1.1; licence LicenseRef-Personal-Use AND OFL-1.1 is in the DENY class; allowlist expects OFL-1.1, found LicenseRef-Personal-Use AND OFL-1.1",
+    "reasons": [
+      "license-mismatch",
+      "license-class-review"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "lxgw-wenkai-mono-latin",
+  "upstream": {
+    "allowlist": "lxgw-lxgwwenkai",
+    "commit": "4becfb4d5cf0c92cfdb60a6e9b504bda43315325",
+    "kind": "git",
+    "tag": "v1.530",
+    "url": "https://github.com/lxgw/LxgwWenKai"
+  },
+  "version": "1.00;July 21, 2021;FontCreator 13.0.0.2613 64-bit"
+}

@@ -1,0 +1,159 @@
+{
+  "categories": [],
+  "copyright": "License same as MutatorMath. BSD 3-clause. [test-token: C]",
+  "designer": "",
+  "family": "MutatorMathTest",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "wdth"
+        },
+        {
+          "max": 1000,
+          "min": 0,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20,2c,2e,3a-3b,41-5a,a8,b4,c1,c4,201a,201c-201e,2190-2193,27d1",
+      "fstype": 4,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 0,
+            "wght": 0
+          },
+          "name": "LightCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 0,
+            "wght": 1000
+          },
+          "name": "BoldCondensed"
+        },
+        {
+          "coordinates": {
+            "wdth": 1000,
+            "wght": 0
+          },
+          "name": "LightWide"
+        },
+        {
+          "coordinates": {
+            "wdth": 1000,
+            "wght": 1000
+          },
+          "name": "BoldWide"
+        },
+        {
+          "coordinates": {
+            "wdth": 327,
+            "wght": 500
+          },
+          "name": "Medium_Narrow_I"
+        },
+        {
+          "coordinates": {
+            "wdth": 569.08,
+            "wght": 1000
+          },
+          "name": "Two"
+        },
+        {
+          "coordinates": {
+            "wdth": 1000,
+            "wght": 500
+          },
+          "name": "One"
+        },
+        {
+          "coordinates": {
+            "wdth": 794.52,
+            "wght": 775.61
+          },
+          "name": "width_794.52_weight_775.61"
+        },
+        {
+          "coordinates": {
+            "wdth": 93.05,
+            "wght": 658.6
+          },
+          "name": "width_93.05_weight_658.60"
+        },
+        {
+          "coordinates": {
+            "wdth": 328,
+            "wght": 500
+          },
+          "name": "Medium_Wide_I"
+        }
+      ],
+      "path": "Tests/data/MutatorSans/MutatorSans.ttf",
+      "postscript": [
+        "MutatorMathTest-LightCondensed",
+        "MutatorMathTest-LightCondensed",
+        "MutatorMathTest-BoldCondensed",
+        "MutatorMathTest-LightWide",
+        "MutatorMathTest-BoldWide",
+        "MutatorMathTest-Medium_Narrow_I",
+        "MutatorMathTest-Two",
+        "MutatorMathTest-One",
+        "MutatorSans-width_794.52_weight_775.61",
+        "MutatorMathTest-Medium_Narrow_I"
+      ],
+      "sha256": "84678203d9c1b7af6a648237f3d84ded2b1a1b603f102e89578cc9deec6ce6c6",
+      "size": 17248,
+      "style": "normal",
+      "weight": 0,
+      "width": 50
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "Tests/data/MutatorSans/LICENSE.txt",
+      "sha256": "33e448660381c9c32de3f1778f50ba3ef75230b69b91ea01732fb68bcb3769bb",
+      "size": 1074
+    },
+    "name_table": {
+      "id13": "License same as MutatorMath. BSD 3-clause. [test-token: C]"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "364b2154f32ab923f871358eb3a8874ebb9107e74bc628c1dcb0712391611116",
+      "size": 250
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "Tests/data/MutatorSans/MutatorSans.ttf: fsType 4; allowlist expects Apache-2.0, found MIT",
+    "reasons": [
+      "fstype",
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "mutatormathtest",
+  "upstream": {
+    "allowlist": "justvanrossum-fontgoggles",
+    "commit": "e5d153489a4aa9d3b1ea7edc67dec0320df0b8a1",
+    "kind": "git",
+    "tag": "v1.9.5",
+    "url": "https://github.com/justvanrossum/fontgoggles"
+  },
+  "version": "1.002"
+}

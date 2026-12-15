@@ -8,7 +8,7 @@
       "axes": [],
       "cmap": "f001-f847",
       "fstype": 8,
-      "path": "patcher/src/glyphs/materialdesign/materialdesignicons-webfont.ttf",
+      "path": "FontPatcher/src/glyphs/materialdesign/materialdesignicons-webfont.ttf",
       "postscript": [
         "Material Design Icons"
       ],
@@ -21,7 +21,7 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "patcher/src/glyphs/materialdesign/LICENSE",
+      "path": "FontPatcher/src/glyphs/materialdesign/LICENSE",
       "sha256": "3bae6305bcaa6d10219b999f65c342034c2d40b1c0e8567fa08605e73ccba829",
       "size": 992
     },
@@ -35,7 +35,7 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "empty copyright (name ID 0); allowlist expects OFL-1.1, found Apache-2.0",
+    "note": "empty copyright (name ID 0); allowlist expects MIT, found Apache-2.0",
     "reasons": [
       "other",
       "license-mismatch",
@@ -47,11 +47,11 @@
   "schema": 1,
   "slug": "material-design-icons",
   "upstream": {
-    "allowlist": "dithernaut-quanta-strike",
-    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
+    "allowlist": "iolo-8x4x4-fonts",
+    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
     "kind": "git",
-    "tag": "v0.6.4",
-    "url": "https://github.com/dithernaut/quanta-strike"
+    "tag": "v0.0.7",
+    "url": "https://github.com/iolo/8x4x4-fonts"
   },
   "version": "1.0"
 }

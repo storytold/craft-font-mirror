@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2016 by Kyle Welsby. All rights reserved.",
+  "designer": "Kyle Welsby",
+  "family": "dotsfont",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-b4,b6-ff,131,2c6-2c7,2d8-2dd,3bc,2018-2019,2212",
+      "fstype": 8,
+      "path": "dist/dotsfont.ttf",
+      "postscript": [
+        "dotsfont-regular"
+      ],
+      "sha256": "e54fad0c5b1d701a72e10bfd1d4b5b2a70198295083e5ec84769ccb16ad5cfcf",
+      "size": 10588,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "0ae091a2bdda902070c85d3b098195f5fd3b32b0d0852239106c8103db67eaad",
+      "size": 4352
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "dotsfont",
+  "upstream": {
+    "allowlist": "kylewelsby-dotsfont",
+    "commit": "0ee8473d9470b99734da852579e421629c79e6e4",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/kylewelsby/dotsfont"
+  },
+  "version": "1.000"
+}

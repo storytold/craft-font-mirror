@@ -1,0 +1,2137 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2019 The Commissioner Project Authors (github.com/kosbarts/Commissioner)",
+  "designer": "Kostas Bartsokas",
+  "family": "CommissionerCyr",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 0,
+          "min": -12,
+          "tag": "slnt"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "FLAR"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "VOLM"
+        }
+      ],
+      "cmap": "0,d,20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bb-2bc,2be-2bf,2c6-2cc,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,374-375,37e,384-38a,38c,38e-3a1,3a3-3ce,3d7,400-45f,462-463,46a-46b,472-475,48a-4ff,510-513,51a-51d,524-529,52e-52f,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e69,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1e9e,1ea0-1ef9,2007-200b,2010,2012-2015,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bd,2113,2116,2122,2126,212e,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        }
+      ],
+      "path": "fonts-tests/variable_fm213-fb724/Commissioner-fm213-original[FLAR,VOLM,slnt,wght].ttf",
+      "postscript": [
+        "CommissionerCyr-Thin"
+      ],
+      "sha256": "4369946e8e41014411e353cf3ce8ac94a52f3d63250dfe0c1adfed57584262ab",
+      "size": 669440,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 0,
+          "min": -12,
+          "tag": "slnt"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "FLAR"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "VOLM"
+        }
+      ],
+      "cmap": "0,d,20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bb-2bc,2be-2bf,2c6-2cc,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,374-375,37e,384-38a,38c,38e-3a1,3a3-3ce,3d7,400-45f,462-463,46a-46b,472-475,48a-4ff,510-513,51a-51d,524-529,52e-52f,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e69,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1e9e,1ea0-1ef9,2007-200b,2010,2012-2015,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bd,2113,2116,2122,2126,212e,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        }
+      ],
+      "path": "fonts-tests/variable_fm213-fb726/Commissioner-fm213-original[FLAR,VOLM,slnt,wght].ttf",
+      "postscript": [
+        "CommissionerCyr-Thin"
+      ],
+      "sha256": "bc6c2ace72f1a52ec247720c8a3e1e9322b83245604892e01b80138bc7d5dc01",
+      "size": 669440,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 0,
+          "min": -12,
+          "tag": "slnt"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "FLAR"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "VOLM"
+        }
+      ],
+      "cmap": "0,d,20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bb-2bc,2be-2bf,2c6-2cc,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,374-375,37e,384-38a,38c,38e-3a1,3a3-3ce,3d7,400-45f,462-463,46a-46b,472-475,48a-4ff,510-513,51a-51d,524-529,52e-52f,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e69,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1e9e,1ea0-1ef9,2007-200b,2010,2012-2015,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bd,2113,2116,2122,2126,212e,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        }
+      ],
+      "path": "fonts-tests/variable_fm214/Commissioner-fm214-original[FLAR,VOLM,slnt,wght].ttf",
+      "postscript": [
+        "CommissionerCyr-Thin"
+      ],
+      "sha256": "a13d1a1bacb153468694cd72a0aa3a4e143b364c8ff6c059641658477bc2faf3",
+      "size": 668576,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        },
+        {
+          "max": 0,
+          "min": -12,
+          "tag": "slnt"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "FLAR"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "VOLM"
+        }
+      ],
+      "cmap": "0,d,20-7e,a0-131,134-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2bb-2bc,2be-2bf,2c6-2cc,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,374-375,37e,384-38a,38c,38e-3a1,3a3-3ce,3d7,400-45f,462-463,46a-46b,472-475,48a-4ff,510-513,51a-51d,524-529,52e-52f,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e69,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e8e-1e8f,1e92-1e93,1e97,1e9e,1ea0-1ef9,2007-200b,2010,2012-2015,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ae,20b1-20b2,20b4-20b5,20b8-20ba,20bc-20bd,2113,2116,2122,2126,212e,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 900
+          },
+          "name": "Black"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 100
+          },
+          "name": "Thin Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 200
+          },
+          "name": "ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 300
+          },
+          "name": "Light Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 400
+          },
+          "name": "Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 500
+          },
+          "name": "Medium Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 600
+          },
+          "name": "SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 700
+          },
+          "name": "Bold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 800
+          },
+          "name": "ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 0,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 900
+          },
+          "name": "Black Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 100
+          },
+          "name": "Flair Thin"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 200
+          },
+          "name": "Flair ExtraLight"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 300
+          },
+          "name": "Flair Light"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 400
+          },
+          "name": "Flair Regular"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 500
+          },
+          "name": "Flair Medium"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 600
+          },
+          "name": "Flair SemiBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 700
+          },
+          "name": "Flair Bold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 800
+          },
+          "name": "Flair ExtraBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": 0,
+            "wght": 900
+          },
+          "name": "Flair Black"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 100
+          },
+          "name": "Flair Thin Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 200
+          },
+          "name": "Flair ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 300
+          },
+          "name": "Flair Light Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 400
+          },
+          "name": "Flair Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 500
+          },
+          "name": "Flair Medium Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 600
+          },
+          "name": "Flair SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 700
+          },
+          "name": "Flair Bold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 800
+          },
+          "name": "Flair ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 0,
+            "slnt": -12,
+            "wght": 900
+          },
+          "name": "Flair Black Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 100
+          },
+          "name": "Loud Thin"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 200
+          },
+          "name": "Loud ExtraLight"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 300
+          },
+          "name": "Loud Light"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 400
+          },
+          "name": "Loud Regular"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 500
+          },
+          "name": "Loud Medium"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 600
+          },
+          "name": "Loud SemiBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 700
+          },
+          "name": "Loud Bold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 800
+          },
+          "name": "Loud ExtraBold"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": 0,
+            "wght": 900
+          },
+          "name": "Loud Black"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 100
+          },
+          "name": "Loud Thin Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 200
+          },
+          "name": "Loud ExtraLight Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 300
+          },
+          "name": "Loud Light Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 400
+          },
+          "name": "Loud Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 500
+          },
+          "name": "Loud Medium Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 600
+          },
+          "name": "Loud SemiBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 700
+          },
+          "name": "Loud Bold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 800
+          },
+          "name": "Loud ExtraBold Italic"
+        },
+        {
+          "coordinates": {
+            "FLAR": 100,
+            "VOLM": 100,
+            "slnt": -12,
+            "wght": 900
+          },
+          "name": "Loud Black Italic"
+        }
+      ],
+      "path": "fonts-tests/variable_only_fm214/Commissioner-fm214-original[FLAR,VOLM,slnt,wght].ttf",
+      "postscript": [
+        "CommissionerCyr-Thin"
+      ],
+      "sha256": "12bdad1e5de2370daa43f17aa459f568cefa6b5fd20ddcc8606dbe6cad6addaa",
+      "size": 671060,
+      "style": "normal",
+      "weight": 100
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "4a7d88c77b4bc39ff84f2e058ba8f015636c50ce33588a86d9da97defe519933",
+      "size": 4395
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "5fe2ab51fc198fe6327f811f49c2ea8ad0e09f6be41b06866ac9c13d29205d26",
+      "size": 572
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "commissionercyr",
+  "upstream": {
+    "allowlist": "kosbarts-commissioner",
+    "commit": "fad98e97ec75d237fbda45968f4669b9034a7263",
+    "kind": "git",
+    "tag": "1.012",
+    "url": "https://github.com/kosbarts/Commissioner"
+  },
+  "version": "1.000"
+}

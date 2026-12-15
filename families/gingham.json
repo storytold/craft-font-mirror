@@ -1,0 +1,141 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2016 by Christoph Koeberlin. All rights reserved.",
+  "designer": "Christoph Koeberlin",
+  "family": "Gingham",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 700,
+          "min": 300,
+          "tag": "wght"
+        },
+        {
+          "max": 150,
+          "min": 1,
+          "tag": "wdth"
+        }
+      ],
+      "cmap": "20,22,27,2c,2e-2f,41-5a,61-7a,a0",
+      "fstype": 8,
+      "instances": [
+        {
+          "coordinates": {
+            "wdth": 1,
+            "wght": 300
+          },
+          "name": "Condensed Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 1,
+            "wght": 400
+          },
+          "name": "Condensed Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 1,
+            "wght": 700
+          },
+          "name": "Condensed Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 100,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "wdth": 150,
+            "wght": 300
+          },
+          "name": "Wide Light"
+        },
+        {
+          "coordinates": {
+            "wdth": 150,
+            "wght": 400
+          },
+          "name": "Wide Regular"
+        },
+        {
+          "coordinates": {
+            "wdth": 150,
+            "wght": 700
+          },
+          "name": "Wide Bold"
+        }
+      ],
+      "path": "src/fonts/Gingham.ttf",
+      "postscript": [
+        "Gingham-Regular"
+      ],
+      "sha256": "fe2c6c000b0a08bee3540daefdd9e04291b280b49d0c3f87bf5e417d5916cc18",
+      "size": 20384,
+      "style": "normal",
+      "weight": 300
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "size": 11357
+    },
+    "name_table": {
+      "id13": "CC BY-NC-ND 4.0",
+      "id14": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "b81cf70e2cea68fc73da06d8ca78cedc35995fb3f10fa2a1cbea388967845538",
+      "size": 504
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "src/fonts/Gingham.ttf: name table says CC-BY-NC-4.0 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "gingham",
+  "upstream": {
+    "allowlist": "lorp-samsa",
+    "commit": "3a8a228a931e123a8c8385e1da6a2e698e8c3682",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Lorp/samsa"
+  },
+  "version": "1.003"
+}

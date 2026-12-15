@@ -1,0 +1,102 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2023 The Hedvig Letters Project Authors (https://github.com/KanonFoundry/HedvigLetters)",
+  "designer": "Alexander Örn & Tor Weibull",
+  "family": "Hedvig Letters Serif",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-b4,b6-113,116-12b,12e-137,139-13e,141-148,14a-14d,150-165,168-17e,192,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,1e20-1e21,1e80-1e85,1e9e,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2028-2029,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2122,2153-215e,2190-2193,2196-2199,2202,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,24bd,25f0",
+      "fstype": 0,
+      "path": "fonts/HedvigLettersSerif/otf/HedvigLettersSerif-Regular.otf",
+      "postscript": [
+        "HedvigLettersSerif-Regular"
+      ],
+      "sha256": "060f8686db4199302760f2df9235d0a364e0525854a9fbe7f1c99874a376d185",
+      "size": 70208,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-b4,b6-113,116-12b,12e-137,139-13e,141-148,14a-14d,150-165,168-17e,192,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,1e20-1e21,1e80-1e85,1e9e,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2028-2029,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2122,2153-215e,2190-2193,2196-2199,2202,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,24bd,25f0",
+      "fstype": 0,
+      "path": "fonts/HedvigLettersSerif/ttf/HedvigLettersSerif-Regular.ttf",
+      "postscript": [
+        "HedvigLettersSerif-Regular"
+      ],
+      "sha256": "e937ac40e68535855abcca42b71783ec83c2711051f99654520288dc5c295d08",
+      "size": 98908,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 24,
+          "min": 12,
+          "tag": "opsz"
+        }
+      ],
+      "cmap": "20-7e,a0-ac,ae-b4,b6-113,116-12b,12e-137,139-13e,141-148,14a-14d,150-165,168-17e,192,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,1e20-1e21,1e80-1e85,1e9e,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2028-2029,2030,2039-203a,2044,2070,2074-2079,2080-2089,20ac,2122,2153-215e,2190-2193,2196-2199,2202,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,24bd,25f0",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "opsz": 24
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/HedvigLettersSerif/variable/HedvigLettersSerif[opsz].ttf",
+      "postscript": [
+        "HedvigLettersSerif-24ptRegular"
+      ],
+      "sha256": "10eb164574c5858855e2708bb12a628a385e021be5dd9ff2f586c4ff73b8ce5c",
+      "size": 122240,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "c0de2f095d2e43a90ddd7e18705b41e49e3536669cd2b7ed57bfeac5a2a988a9",
+      "size": 4402
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "ec1f9e3774fda46b6085cbfe00a81aedf9e4894b81d42d98e52b416f575e31f2",
+      "size": 554
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "hedvig-letters-serif",
+  "upstream": {
+    "allowlist": "kanonfoundry-hedvigletters",
+    "commit": "d05ac773fd287039be44147027a3787188ddb859",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/KanonFoundry/HedvigLetters"
+  },
+  "version": "1.001"
+}

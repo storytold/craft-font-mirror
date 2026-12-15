@@ -1,0 +1,60 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "Scrn96x2x1 Nerd Font",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,20-7e,a7,b6,1100-1111,1161-1174,11a8-11c2,2022,203c,2190-2195,21a8,221f,2302,23fb-23fe,2500-259f,25ac,25b2,25ba,25bc,25c4,25cb,25d8-25d9,2630,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,26a1,276c-2771,2b58,ac00-d7a3,e000-e00a,e0a0-e0a3,e0b0-e0c8,e0ca,e0cc-e0d2,e0d4,e0d6-e0d7,e200-e2a9,e300-e3e3,e5fa-e6b8,e700-e8ef,ea60-ea88,ea8a-ea8c,ea8f-eac7,eac9,eacc-eb09,eb0b-eb4e,eb50-ec1e,ed00-efce,f000-f381,f400-f533,f600-f6bf,f0001-f1af0",
+      "fstype": 0,
+      "path": "fonts/Scrn96x2x1NerdFont-Regular.ttf",
+      "postscript": [
+        "Scrn96x2x1NF"
+      ],
+      "sha256": "8c583b3ceb6a254dd7cc60fc1982cd96f6943e26006cc5a4aa2b79290b626910",
+      "size": 2874200,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-MIT.txt",
+      "sha256": "ce572f0aa0aa80e072df6f2792fc67ab8289c8a6c2da579d2a3fd2be2001f537",
+      "size": 1078
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Hang",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-MIT.txt names MIT but LICENSE-OFL.txt names OFL-1.1; patched by Nerd Fonts; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "provenance",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "scrn96x2x1-nerd-font",
+  "upstream": {
+    "allowlist": "iolo-6x2x1-fonts",
+    "commit": "507377f60acd148dd70a9ac4b346aa150f3efa22",
+    "kind": "git",
+    "tag": "v0.0.3",
+    "url": "https://github.com/iolo/6x2x1-fonts"
+  },
+  "version": "1.0"
+}

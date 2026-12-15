@@ -1,0 +1,71 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2026 Harshpreet Singh",
+  "designer": "Harshpreet Singh (handwriting)",
+  "family": "Harshpreet Hand",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,b0,b7,c0-c5,c7-cf,d1-d7,d9-dd,e0-e5,e7-ef,f1-f7,f9-fd,ff,131,2013-2014,2018-2019,201c-201d,2022,2026,2190-2193",
+      "fstype": 0,
+      "path": "dist/HarshpreetHand-Bold.ttf",
+      "postscript": [
+        "HarshpreetHand-Bold"
+      ],
+      "sha256": "8b3621f76d51c9d40b3be280ba668670b0682451045cf869410ebaa508ddc297",
+      "size": 235576,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,b0,b7,c0-c5,c7-cf,d1-d7,d9-dd,e0-e5,e7-ef,f1-f7,f9-fd,ff,131,2013-2014,2018-2019,201c-201d,2022,2026,2190-2193",
+      "fstype": 0,
+      "path": "dist/HarshpreetHand-Regular.ttf",
+      "postscript": [
+        "HarshpreetHand-Regular"
+      ],
+      "sha256": "014d8a90b69819a89a4467e3f1532385897ce14143d4528066def7dfe48c7ea0",
+      "size": 222612,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "f2d92bce71dd2064fd014c21fa494f2bab8159b1b984d25b4b203512c4e3aac9",
+      "size": 4370
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "OFL.txt names OFL-1.1 but LICENSE names MIT; allowlist expects MIT, found OFL-1.1",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "harshpreet-hand",
+  "upstream": {
+    "allowlist": "harshpreet931-harshpreet-hand",
+    "commit": "2b6320210110fd6aaca9f7d22c5cf2b4623e967d",
+    "kind": "git",
+    "tag": "v1.0.0",
+    "url": "https://github.com/harshpreet931/harshpreet-hand"
+  },
+  "version": "1.000"
+}

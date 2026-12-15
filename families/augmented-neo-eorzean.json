@@ -1,0 +1,69 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "catloaf / Original design of letterforms by SQUARE ENIX CO., LTD.",
+  "designer": "catloaf",
+  "family": "Augmented Neo-Eorzean",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,7d-7e,a0-a1,a4-a5,a8,ab,b1,b4,b8,bb,bf-dd,df-fd,ff-107,10a-113,116-11b,11e-123,128-12b,12e-133,136-137,139-13e,141-148,14c-14d,150-15b,15e-165,168-16b,16e-17e,218-21b,237,2c6,2d9-2da,2dc,300-304,306-308,30a-30c,312,326-328,1e20-1e21,1e80-1e85,1e9e,1ebc-1ebd,1ef2-1ef3,1ef8-1ef9,2013-2014,2018,201a,201c,201e,2022,2026,2039-203a,20ac,2212",
+      "fstype": 8,
+      "path": "fonts/AugmentedNeo-Eorzean-Regular.otf",
+      "postscript": [
+        "ANeoEorzean-Rg"
+      ],
+      "sha256": "49e209eae42309e5742302684ade79ee7207064d65e89f8dede7fb2f34b6ba0b",
+      "size": 51536,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-24,26-7b,7d-7e,a0-a1,a4-a5,a8,ab,b1,b4,b8,bb,bf-dd,df-fd,ff-107,10a-113,116-11b,11e-123,128-12b,12e-133,136-137,139-13e,141-148,14c-14d,150-15b,15e-165,168-16b,16e-17e,218-21b,237,2c6,2d9-2da,2dc,300-304,306-308,30a-30c,312,326-328,1e20-1e21,1e80-1e85,1e9e,1ebc-1ebd,1ef2-1ef3,1ef8-1ef9,2013-2014,2018,201a,201c,201e,2022,2026,2039-203a,20ac,2212",
+      "fstype": 8,
+      "path": "fonts/AugmentedNeo-Eorzean-Regular.ttf",
+      "postscript": [
+        "ANeoEorzean-Rg"
+      ],
+      "sha256": "7e83397ec8d0b359cf384ca4bd40337174e124f60a5f0bacfcb701890172a843",
+      "size": 85064,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "2c09fcc1f2f6a91a99649147745054e94e2fc5183ef27face864463ba987ad0f",
+      "size": 1068
+    },
+    "name_table": {
+      "id13": "MIT License\n\nCopyright (c) 2023-2024 Catloaf\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "augmented-neo-eorzean",
+  "upstream": {
+    "allowlist": "karaipsum-eorzean-typeface",
+    "commit": "19b704298cf9f34e9404aafe92ad5a4b2ab09787",
+    "kind": "git",
+    "tag": "v1.051",
+    "url": "https://github.com/karaipsum/Eorzean-Typeface"
+  },
+  "version": "1.051;Glyphs 3.2.3 (3260)"
+}

@@ -2,126 +2,20 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design Team",
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
   "family": "Noto Sans Phoenician",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,10900-1091b,1091f",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSansPhoenician/NotoSansPhoenician-Regular.ttf",
+      "cmap": "0,d,20,a0,feff,10900-1091b,1091f",
+      "fstype": 8,
+      "path": "Noto/Noto Sans Phoenician/TTF/NotoSansPhoenician-Regular.ttf",
       "postscript": [
-        "NotoSansPhoenician-Regular"
+        "NotoSansPhoenician"
       ],
-      "sha256": "9bbdb1cbd66998b57e22685bf14d36aff0a0f1eb1fea12ca6afd09f5597953a3",
-      "size": 6144,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10900-1091b,1091f",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansPhoenician/NotoSansPhoenician-Regular.ttf",
-      "postscript": [
-        "NotoSansPhoenician-Regular"
-      ],
-      "sha256": "b583fc21dd96952c79b4409dedd8ea98afd3c5f7d6b8fb31538ea91a9dba63a2",
-      "size": 6144,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10900-1091b,1091f",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansPhoenician/NotoSansPhoenician-Regular.ttf",
-      "postscript": [
-        "NotoSansPhoenician-Regular"
-      ],
-      "sha256": "0c4dbc2c21af37c0e69455966082b50beefb0bc0cb59e933b27271fc548f74ec",
-      "size": 6192,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10900-1091b,1091f",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansPhoenician/NotoSansPhoenician-Regular.otf",
-      "postscript": [
-        "NotoSansPhoenician-Regular"
-      ],
-      "sha256": "fa9a1af65b7556d1398366ae8f52d3e14434ccffd4ce9d4d0dd4cf0d4085687d",
-      "size": 5288,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 700,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,10900-1091b,1091f",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/slim-variable-ttf/NotoSansPhoenician-VF.ttf",
-      "postscript": [
-        "NotoSansPhoenician-Regular"
-      ],
-      "sha256": "62b53b72627e3693af41c50a3fd93016c827084d21990eb526f6b2a863955c0b",
-      "size": 6404,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,10900-1091b,1091f",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansPhoenician/NotoSansPhoenician-Regular.ttf",
-      "postscript": [
-        "NotoSansPhoenician-Regular"
-      ],
-      "sha256": "a13bf4f128af37ff9b9e7a97ab63dd789397b0096c4da8da7153452ef64defb1",
-      "size": 6168,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,10900-1091b,1091f",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/variable-ttf/NotoSansPhoenician-VF.ttf",
-      "postscript": [
-        "NotoSansPhoenician-Regular"
-      ],
-      "sha256": "1f56160767fc13df547b505a2d62cce98ceed3b3c5d36bd3ac6a3011edda628c",
-      "size": 6512,
+      "sha256": "e6ef2c4cd1ca29eb0db34a1acea8711380a72ba95fcaf0d0372e6acfb06fa963",
+      "size": 5112,
       "style": "normal",
       "weight": 400
     }
@@ -129,15 +23,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
     },
     "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
-      "id14": "http://scripts.sil.org/OFL"
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
     },
-    "spdx": "OFL-1.1"
+    "spdx": "Apache-2.0"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -153,11 +47,11 @@
   "schema": 1,
   "slug": "noto-sans-phoenician",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
   },
-  "version": "2.000"
+  "version": "1.01"
 }

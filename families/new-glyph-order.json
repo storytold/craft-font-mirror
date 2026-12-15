@@ -1,0 +1,70 @@
+{
+  "categories": [],
+  "copyright": "2024 by Jens Kutilek",
+  "designer": "Jens Kutilek after a concept by Peter Saville",
+  "family": "New Glyph Order",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 60,
+          "min": 0,
+          "tag": "BRDG"
+        }
+      ],
+      "cmap": "20,30-39,41-5a,61-7a,a0,2500,2580,2584,2588,1f5ac",
+      "fstype": 8,
+      "instances": [
+        {
+          "coordinates": {
+            "BRDG": 20
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/NewGlyphOrder.ttf",
+      "postscript": [
+        "NewGlyphOrder-Regular",
+        "NewGlyphOrder-Regular"
+      ],
+      "sha256": "5c9594a09bce29dc58f0c9bb6b809b56717688ef94385ceb849a6836e27d2d9e",
+      "size": 11716,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "626bea485b8b9f1f94e1abf00f4286c63a1373f8b98ebce37177435912cb6b54",
+      "size": 4387
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org/"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "new-glyph-order",
+  "upstream": {
+    "allowlist": "jenskutilek-newglyphorder-font",
+    "commit": "1463ef2eacb5bb40d935b203f4d12dbafce99ab0",
+    "kind": "git",
+    "tag": "v1.0.0",
+    "url": "https://github.com/jenskutilek/NewGlyphOrder-Font"
+  },
+  "version": "1.000;Glyphs 3.3 (3326)"
+}

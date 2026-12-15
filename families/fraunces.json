@@ -27,17 +27,17 @@
           "tag": "WONK"
         }
       ],
-      "cmap": "26,66,69,124-125",
+      "cmap": "20-7e,a0-148,14a-17e,18f,192,1a0-1a1,1af-1b0,1c4-1cc,1d9-1da,1e6-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,259,2b9-2ba,2bc,2c6-2c7,2d8-2dd,300-304,306-308,30b-30c,30f,311-312,315,31b,323-324,326-328,32e,331,1e08-1e09,1e0c-1e0f,1e14-1e17,1e1c-1e1d,1e20-1e21,1e24-1e25,1e2a-1e2b,1e2e-1e2f,1e36-1e37,1e3a-1e3b,1e42-1e43,1e46-1e49,1e4c-1e53,1e5a-1e5b,1e5e-1e5f,1e62-1e65,1e6c-1e6f,1e78-1e7b,1e80-1e85,1e92-1e93,1e97,1e9e,1ea0-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2116,2122,2212,2215,2219,2248,2260,2264-2265,27e8-27e9,e132-e133,fb00-fb04",
       "fstype": 0,
       "instances": [
         {
           "coordinates": {
-            "SOFT": 0,
+            "SOFT": 100,
             "WONK": 1,
             "opsz": 9,
             "wght": 100
           },
-          "name": "Thin"
+          "name": "Thin Italic"
         },
         {
           "coordinates": {
@@ -46,7 +46,7 @@
             "opsz": 9,
             "wght": 300
           },
-          "name": "Light"
+          "name": "Light Italic"
         },
         {
           "coordinates": {
@@ -55,7 +55,7 @@
             "opsz": 9,
             "wght": 400
           },
-          "name": "Regular"
+          "name": "Italic"
         },
         {
           "coordinates": {
@@ -64,7 +64,7 @@
             "opsz": 9,
             "wght": 600
           },
-          "name": "SemiBold"
+          "name": "SemiBold Italic"
         },
         {
           "coordinates": {
@@ -73,7 +73,7 @@
             "opsz": 9,
             "wght": 700
           },
-          "name": "Bold"
+          "name": "Bold Italic"
         },
         {
           "coordinates": {
@@ -82,310 +82,22 @@
             "opsz": 9,
             "wght": 900
           },
-          "name": "Black"
+          "name": "Black Italic"
         }
       ],
-      "path": "skera/test-data/expected/variable/Fraunces.default.26,66,69,124,125.ttf",
+      "path": "public/fonts/Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf",
       "postscript": [
-        "Fraunces-9ptBlack",
-        "Fraunces-Thin",
-        "Fraunces-Light",
-        "Fraunces-Regular",
-        "Fraunces-SemiBold",
-        "Fraunces-Bold",
-        "Fraunces-Black"
+        "Fraunces-9ptBlackItalic",
+        "Fraunces-ThinItalic",
+        "Fraunces-LightItalic",
+        "Fraunces-Italic",
+        "Fraunces-SemiBoldItalic",
+        "Fraunces-BoldItalic",
+        "Fraunces-BlackItalic"
       ],
-      "sha256": "1799d9d0e1fd66acd1930dfb353f9ababfdddc7d2d88dee357b0765b94a4f70d",
-      "size": 15840,
-      "style": "normal",
-      "weight": 900
-    },
-    {
-      "axes": [
-        {
-          "max": 144,
-          "min": 9,
-          "tag": "opsz"
-        },
-        {
-          "max": 900,
-          "min": 100,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 0,
-          "tag": "SOFT"
-        },
-        {
-          "max": 1,
-          "min": 0,
-          "tag": "WONK"
-        }
-      ],
-      "cmap": "61",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 100
-          },
-          "name": "Thin"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 300
-          },
-          "name": "Light"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 400
-          },
-          "name": "Regular"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 600
-          },
-          "name": "SemiBold"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 700
-          },
-          "name": "Bold"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 900
-          },
-          "name": "Black"
-        }
-      ],
-      "path": "skera/test-data/expected/variable/Fraunces.default.61.ttf",
-      "postscript": [
-        "Fraunces-9ptBlack",
-        "Fraunces-Thin",
-        "Fraunces-Light",
-        "Fraunces-Regular",
-        "Fraunces-SemiBold",
-        "Fraunces-Bold",
-        "Fraunces-Black"
-      ],
-      "sha256": "94e9496cabe965f0b818b0f7efa814a37fff421c18184b07bcbe1bc5b06bd525",
-      "size": 4224,
-      "style": "normal",
-      "weight": 900
-    },
-    {
-      "axes": [
-        {
-          "max": 144,
-          "min": 9,
-          "tag": "opsz"
-        },
-        {
-          "max": 900,
-          "min": 100,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 0,
-          "tag": "SOFT"
-        },
-        {
-          "max": 1,
-          "min": 0,
-          "tag": "WONK"
-        }
-      ],
-      "cmap": "26,66,69,124-125",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 100
-          },
-          "name": "Thin"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 300
-          },
-          "name": "Light"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 400
-          },
-          "name": "Regular"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 600
-          },
-          "name": "SemiBold"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 700
-          },
-          "name": "Bold"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 900
-          },
-          "name": "Black"
-        }
-      ],
-      "path": "skera/test-data/expected/variable/Fraunces.retain-gids.26,66,69,124,125.ttf",
-      "postscript": [
-        "Fraunces-9ptBlack",
-        "Fraunces-Thin",
-        "Fraunces-Light",
-        "Fraunces-Regular",
-        "Fraunces-SemiBold",
-        "Fraunces-Bold",
-        "Fraunces-Black"
-      ],
-      "sha256": "1d0a8939cb3ed04d59272aa97d7818973858166ae08e1d558577cff3e92b81c0",
-      "size": 20744,
-      "style": "normal",
-      "weight": 900
-    },
-    {
-      "axes": [
-        {
-          "max": 144,
-          "min": 9,
-          "tag": "opsz"
-        },
-        {
-          "max": 900,
-          "min": 100,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 0,
-          "tag": "SOFT"
-        },
-        {
-          "max": 1,
-          "min": 0,
-          "tag": "WONK"
-        }
-      ],
-      "cmap": "61",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 100
-          },
-          "name": "Thin"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 300
-          },
-          "name": "Light"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 400
-          },
-          "name": "Regular"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 600
-          },
-          "name": "SemiBold"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 700
-          },
-          "name": "Bold"
-        },
-        {
-          "coordinates": {
-            "SOFT": 0,
-            "WONK": 1,
-            "opsz": 9,
-            "wght": 900
-          },
-          "name": "Black"
-        }
-      ],
-      "path": "skera/test-data/expected/variable/Fraunces.retain-gids.61.ttf",
-      "postscript": [
-        "Fraunces-9ptBlack",
-        "Fraunces-Thin",
-        "Fraunces-Light",
-        "Fraunces-Regular",
-        "Fraunces-SemiBold",
-        "Fraunces-Bold",
-        "Fraunces-Black"
-      ],
-      "sha256": "734ab580c63d63761e590919a8804b17c9353d7b4f45cba98a1ed492b5a1a61d",
-      "size": 4476,
-      "style": "normal",
+      "sha256": "ca6cb935cf1551a883af7904cfd83125d4322176a529c7ceff6438b180ebebdb",
+      "size": 407152,
+      "style": "italic",
       "weight": 900
     },
     {
@@ -469,7 +181,7 @@
           "name": "Black"
         }
       ],
-      "path": "skera/test-data/fonts/Fraunces.ttf",
+      "path": "public/fonts/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf",
       "postscript": [
         "Fraunces-9ptBlack",
         "Fraunces-Thin",
@@ -479,8 +191,8 @@
         "Fraunces-Bold",
         "Fraunces-Black"
       ],
-      "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
-      "size": 360440,
+      "sha256": "62f98d8e481af48f40faa1f8c3871e79532a6b7f7ff07a232469d0c46e5f5a7a",
+      "size": 355624,
       "style": "normal",
       "weight": 900
     }
@@ -488,12 +200,15 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "LICENSE-APACHE",
-      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
-      "size": 9701
+      "path": "LICENSE.OpenType.js.txt",
+      "sha256": "6c7ab80224c7d6a8b7306ca48e3f2e5b84ffefa589e8e71ed0293645ddac7997",
+      "size": 1084
     },
-    "name_table": {},
-    "spdx": "Apache-2.0"
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "MIT"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -502,10 +217,9 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT; skera/test-data/fonts/Fraunces.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "note": "public/fonts/Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; public/fonts/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
     "reasons": [
-      "license-mismatch",
-      "name-table-license-absent"
+      "license-mismatch"
     ],
     "rules": 2,
     "state": "review"
@@ -513,11 +227,11 @@
   "schema": 1,
   "slug": "fraunces",
   "upstream": {
-    "allowlist": "googlefonts-fontations",
-    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "allowlist": "hyvyys-bulletproof",
+    "commit": "12e62a149d3092282727a4a6a2dc64f74f7ea00a",
     "kind": "git",
-    "tag": "incremental-font-transfer-v0.11.1",
-    "url": "https://github.com/googlefonts/fontations"
+    "tag": null,
+    "url": "https://github.com/hyvyys/Bulletproof"
   },
   "version": "1.000;[b76b70a41]"
 }

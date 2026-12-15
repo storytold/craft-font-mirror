@@ -1,0 +1,59 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "Extra",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "5f",
+      "fstype": 0,
+      "path": "src/fonts/lib/Extra.otf",
+      "postscript": [
+        "Extra"
+      ],
+      "sha256": "6988f536e73250abbf858ca4ecc8a42a125c7d725d1460c2832a4d3bbca63779",
+      "size": 1332,
+      "style": "normal",
+      "weight": 200
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3",
+      "size": 1107
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0); allowlist expects Apache-2.0 AND MIT AND OFL-1.1, found MIT",
+    "reasons": [
+      "other",
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "extra",
+  "upstream": {
+    "allowlist": "khan-katex",
+    "commit": "8000fbd4e29cca2c0cb1e88b745af3ed2f436b66",
+    "kind": "git",
+    "tag": "v0.19.1",
+    "url": "https://github.com/KaTeX/KaTeX"
+  },
+  "version": "001.000"
+}

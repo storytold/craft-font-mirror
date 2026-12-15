@@ -1,0 +1,72 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "Hlink_6x2x1",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,20-7e,a7,b6,1100-1111,1161-1174,11a8-11c2,2022,203c,2190-2195,21a8,221f,2302,25ac,25b2,25ba,25bc,25c4,25cb,25d8-25d9,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,ac00-d7a3,f600-f6bf",
+      "fstype": 0,
+      "path": "fonts/Hlink_6x2x1.otf",
+      "postscript": [
+        "Hlink6x2x1"
+      ],
+      "sha256": "9701f9b20ff4ece4af350ba1ff9f08c4bd48f5237d282b3d8893e9b030c2cce3",
+      "size": 1074552,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,20-7e,a7,b6,1100-1111,1161-1174,11a8-11c2,2022,203c,2190-2195,21a8,221f,2302,25ac,25b2,25ba,25bc,25c4,25cb,25d8-25d9,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,ac00-d7a3,f600-f6bf",
+      "fstype": 0,
+      "path": "fonts/Hlink_6x2x1.ttf",
+      "postscript": [
+        "Hlink6x2x1"
+      ],
+      "sha256": "a400d2b1db09e3855d8f131fad59248ea65fe8aa211c16a2f9e991f3aa8803d3",
+      "size": 427716,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE-MIT.txt",
+      "sha256": "ce572f0aa0aa80e072df6f2792fc67ab8289c8a6c2da579d2a3fd2be2001f537",
+      "size": 1078
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Hang",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "LICENSE-MIT.txt names MIT but LICENSE-OFL.txt names OFL-1.1; empty copyright (name ID 0)",
+    "reasons": [
+      "license-mismatch",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "hlink-6x2x1",
+  "upstream": {
+    "allowlist": "iolo-6x2x1-fonts",
+    "commit": "507377f60acd148dd70a9ac4b346aa150f3efa22",
+    "kind": "git",
+    "tag": "v0.0.3",
+    "url": "https://github.com/iolo/6x2x1-fonts"
+  },
+  "version": "1.0"
+}

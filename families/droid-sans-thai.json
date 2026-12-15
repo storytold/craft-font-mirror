@@ -1,0 +1,71 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Digitized data copyright Google Corporation © 2011",
+  "designer": "Steve Matteson",
+  "family": "Droid Sans Thai",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "d,20,e01-e3a,e3f-e5b,200b,25cc",
+      "fstype": 8,
+      "path": "Droid/Droid Sans Thai/TTF/DroidSansThai-Bold.ttf",
+      "postscript": [
+        "DroidSansThai-Bold"
+      ],
+      "sha256": "7735ae72fd843ab9698f07dfc5c4ee46bafce6c465f80a426c30b5f74a4c7609",
+      "size": 28124,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "d,20,e01-e3a,e3f-e5b,200b,25cc",
+      "copyright": "Digitized data copyright Google Corporation © 2009",
+      "fstype": 8,
+      "path": "Droid/Droid Sans Thai/TTF/DroidSansThai-Regular.ttf",
+      "postscript": [
+        "DroidSansThai"
+      ],
+      "sha256": "88d82d39abd0b4e6eb28f9f0062a1789f3f62f85e68f6fe835e2d0c70f41ac0b",
+      "size": 35584,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Thai",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "droid-sans-thai",
+  "upstream": {
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
+  },
+  "version": "1.00"
+}

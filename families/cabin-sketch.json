@@ -1,0 +1,94 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright 2011 The Cabin Project Authors (impallari@gmail.com), with Reserved Font Name \"Cabin\", \"Cabin Sketch\".",
+  "designer": "Pablo Impallari",
+  "family": "Cabin Sketch",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-ae,b0-ff,131,152-153,160-161,178,17d-17e,192,237,2c6-2c7,2da,2dc,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,20ac,2122",
+      "fstype": 0,
+      "path": "fonts/CabinSketch-Bold.ttf",
+      "postscript": [
+        "CabinSketch-Bold"
+      ],
+      "sha256": "0961688037b97947495c2e35e6e5a93f2b234490514e33346605ffedf9c7e6be",
+      "size": 271012,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-ae,b0-ff,131,152-153,160-161,178,17d-17e,192,237,2c6-2c7,2da,2dc,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,20ac,2122",
+      "fstype": 0,
+      "path": "fonts/CabinSketch-Regular.ttf",
+      "postscript": [
+        "CabinSketch-Regular"
+      ],
+      "sha256": "a6f989fcc910ca321e06cd6a20dbcab20f9e41bce084911432857cfe286355e7",
+      "size": 156232,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-ae,b0-ff,131,152-153,160-161,178,17d-17e,192,237,2c6-2c7,2da,2dc,3bc,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,20ac,2122",
+      "copyright": "Copyright (c) 2011 by Pablo Impallari. www.impallari.com Igino Marini. www.ikern.com. All rights reserved.",
+      "fstype": 0,
+      "path": "old/version-1.002/CabinSketch-Regular.ttf",
+      "postscript": [
+        "CabinSketch-Regular"
+      ],
+      "sha256": "e87bf418e498424284c289c6ba57eaba29f2fc072ee780326823650a67a48f4f",
+      "size": 194436,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "f6fc9fbae062e4efc1b0306e27715d43cd64a48b8ffba81c22034b8efee4fce2",
+      "size": 4416
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "3865a67c79d8356e9e21d6e4ab93332aaa551b2206eb280477be4d2d34f452e6",
+      "size": 1447
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Cabin",
+    "Cabin Sketch"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "cabin-sketch",
+  "upstream": {
+    "allowlist": "impallari-cabinsketch",
+    "commit": "f74674fd7ba37fdfcdad88b58d8d3983a320a68d",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/impallari/CabinSketch"
+  },
+  "version": "1.100"
+}

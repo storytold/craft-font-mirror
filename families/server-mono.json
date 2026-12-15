@@ -1,0 +1,76 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright ©2025 by Internet Development Studio. All rights reserved.",
+  "designer": "Internet Development Studio, Caidan Williams",
+  "family": "Server Mono",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-5d,5f-7e,a0-a1,a6,a8,ab,af,b2-b4,b7-b9,bb-d6,d8-f6,f8-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-131,136-137,139-13e,141-148,14c-14d,150-15b,15e-165,16a-16b,16e-17e,18f,218-21b,237,259,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,323,326-328,331,335,337-338,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,2070,2074-2079,2080-2089,215b-215e,2212,2500-25a1,25b2,25b4,25b6,25bc,25be,25c0,25c2,25ca-25cb,25cf,25e6",
+      "fstype": 0,
+      "path": "public/fonts/ServerMono-Regular.otf",
+      "postscript": [
+        "ServerMono-Regular"
+      ],
+      "sha256": "9816671e227e54fcde0186b94951549ea79c6f91c9fe7bf4938942d2b81d742a",
+      "size": 41792,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-5d,5f-7e,a0-a1,a6,a8,ab,af,b2-b4,b7-b9,bb-d6,d8-f6,f8-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-131,136-137,139-13e,141-148,14c-14d,150-15b,15e-165,16a-16b,16e-17e,18f,218-21b,237,259,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,323,326-328,331,335,337-338,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,2044,2070,2074-2079,2080-2089,215b-215e,2212,2500-25a1,25b2,25b4,25b6,25bc,25be,25c0,25c2,25ca-25cb,25cf,25e6",
+      "fstype": 0,
+      "path": "public/fonts/ServerMono-RegularOblique.otf",
+      "postscript": [
+        "ServerMono-RegularOblique"
+      ],
+      "sha256": "77e6ad2bda575926d6b6577b05f2f39455efe64f2e90bc06d81c564550fc4e6d",
+      "size": 37492,
+      "style": "italic",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.md",
+      "sha256": "5311646ce5c5a3b108a89d75aa0330f794d68b2a785d5d425d8b2786751c17f9",
+      "size": 4315
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "AUTHORS.TXT",
+      "sha256": "855cdba91bf3b2be4cc3c94c0db6ad2a04bdc189a860ad96ed4d35b976f1f712",
+      "size": 342
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "server-mono",
+  "upstream": {
+    "allowlist": "internet-development-www-server-mono",
+    "commit": "befed0b6c1462e7fe877f0c57c2a85a020f1a761",
+    "kind": "git",
+    "tag": "v0.1.0",
+    "url": "https://github.com/internet-development/www-server-mono"
+  },
+  "version": "1.200;Glyphs 3.3.1 (3343)"
+}

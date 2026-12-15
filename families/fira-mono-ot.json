@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Digitized data copyright Â© 2012-2013, The Mozilla Corporation and Telefonica S.A.",
+  "designer": "Carrois Corporate & Edenspiekermann",
+  "family": "Fira Mono OT",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-17e,192,1fc-1ff,218-21b,237,2c6-2c7,2c9,2d8-2dd,300-304,306-308,30a-30c,312-313,326-328,335-336,384-386,388-38a,38c,38e-3a1,3a3-3ce,401-40c,40e-44f,451-45c,45e-45f,462-463,472-475,490-493,496-49d,4a0-4a3,4aa-4ab,4ae-4b3,4b8-4bb,4c0,4cb-4cc,4cf,4d8-4d9,4e2-4e3,4e8-4e9,4ee-4ef,2007-2008,200b,2012-2015,2017-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-208e,20ac,2113,2116,2122,2126,212e,2153-215f,2190-2199,21e6-21ea,2202,2206,220f,2211-2212,2215,2219-221a,221e,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2326-2328,232b,23ce,2500-2503,250c-256c,2571-25a3,25aa-25af,25b2,25ba,25bc,25c4,25c6-25c7,25c9-25cb,25ce-25d3,25d5-25d7,25d9-25e5,25e7-25eb,25ef-25f7,2620,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,27a1,2b05-2b07,e000-e003,fb01-fb02,feff,1f310",
+      "fstype": 0,
+      "path": "Fira/Fira Mono/OTF/FiraMonoOT-Bold.otf",
+      "postscript": [
+        "FiraMonoOT-Bold"
+      ],
+      "sha256": "c0b5c962f74b36707b551951c9755a45e25e7d101141717aca1e6da29d7abf32",
+      "size": 71788,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-17e,192,1fc-1ff,218-21b,237,2c6-2c7,2c9,2d8-2dd,300-304,306-308,30a-30c,312-313,326-328,335-336,384-386,388-38a,38c,38e-3a1,3a3-3ce,401-40c,40e-44f,451-45c,45e-45f,462-463,472-475,490-493,496-49d,4a0-4a3,4aa-4ab,4ae-4b3,4b8-4bb,4c0,4cb-4cc,4cf,4d8-4d9,4e2-4e3,4e8-4e9,4ee-4ef,2007-2008,200b,2012-2015,2017-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-208e,20ac,2113,2116,2122,2126,212e,2153-215f,2190-2199,21e6-21ea,2202,2206,220f,2211-2212,2215,2219-221a,221e,2229,222b,2248,2260-2261,2264-2265,2302,2310,2320-2321,2326-2328,232b,23ce,2500-2503,250c-256c,2571-25a3,25aa-25af,25b2,25ba,25bc,25c4,25c6-25c7,25c9-25cb,25ce-25d3,25d5-25d7,25d9-25e5,25e7-25eb,25ef-25f7,2620,263a-263c,2640,2642,2660,2663,2665-2666,266a-266b,27a1,2b05-2b07,e000-e003,fb01-fb02,feff,1f310",
+      "fstype": 0,
+      "path": "Fira/Fira Mono/OTF/FiraMonoOT-Regular.otf",
+      "postscript": [
+        "FiraMonoOT"
+      ],
+      "sha256": "3f9bf203e7fafde91507364e30e2143a68db5e1a89fbdedce6d8c1460af171a8",
+      "size": 68892,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "fira-mono-ot",
+  "upstream": {
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
+  },
+  "version": "2.001"
+}

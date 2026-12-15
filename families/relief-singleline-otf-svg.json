@@ -1,0 +1,62 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2021 The Relief SingleLine Project Authors (https://github.com/isdat-type/Relief-SingleLine)",
+  "designer": "François Chastanet, Noëlie Dayma, Élisa Garzelli",
+  "family": "Relief SingleLine OTF-SVG",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-131,134-137,139-148,14a-17e,192,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,3c0,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2042,2044,2070,2074-2079,20ac,2113,2122,2126,212e,2153-2154,2190-2199,2202,2206,220f,2211-2212,2219-221a,221e,222b,2248,2260,2264-2265,25a1,25b3,25b5,25c7,25ca-25cb,25e3,25fb,26aa,27f2-27f3,fb01-fb02",
+      "fstype": 0,
+      "path": "fonts/open_otf-svg/ReliefSingleLineOTF-SVG-Regular.otf",
+      "postscript": [
+        "ReliefSingleLineOTF-SVG-Regular"
+      ],
+      "sha256": "617d6a7cccf011663bd17f052f3430894ef182290cef361cf8709b590f25c877",
+      "size": 299552,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "005834fd32a01fb021a44167cafd4fa3df8058a7b0fb7319bd19b445d2fe24a3",
+      "size": 4404
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "a72cc2cc5fb472b6a661c3b15a68e0c876bc1c8487928447c284bb76124ca25f",
+      "size": 670
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "relief-singleline-otf-svg",
+  "upstream": {
+    "allowlist": "isdat-type-relief-singleline",
+    "commit": "01dfc5779ec1e9e4b288d96c6c96c23bfccbaf9d",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/isdat-type/Relief-SingleLine"
+  },
+  "version": "2.000;hotconv 1.0.109;makeotfexe 2.5.65596 DEVELOPMENT"
+}

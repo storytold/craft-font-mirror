@@ -436,7 +436,7 @@
           "name": "ExtraBlack Italic"
         }
       ],
-      "path": "tests/fonts/RobotoFlex-Var.ttf",
+      "path": "public/fonts/RobotoFlex-VariableFont_GRAD,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght.ttf",
       "postscript": [
         "RobotoFlex-Regular",
         "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-Thin",
@@ -460,7 +460,7 @@
         "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-BlackItalic",
         "RobotoFlexNormalNormalNormalNormalNormalNormalNormalNormalNormalDefault-ExtraBlackItalic"
       ],
-      "sha256": "aacc203a71696369450859703a7149531b057e286cf352b050ae8a65d718726c",
+      "sha256": "314ab0c9930f187e664e54b6af388f01c43bf330a52675f4eee69a5fd1137687",
       "size": 1654412,
       "style": "normal",
       "weight": 400
@@ -469,15 +469,15 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "LICENSE",
-      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
-      "size": 11324
+      "path": "LICENSE.OpenType.js.txt",
+      "sha256": "6c7ab80224c7d6a8b7306ca48e3f2e5b84ffefa589e8e71ed0293645ddac7997",
+      "size": 1084
     },
     "name_table": {
       "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
       "id14": "https://scripts.sil.org/OFL"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "MIT"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -486,7 +486,7 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "tests/fonts/RobotoFlex-Var.ttf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "note": "public/fonts/RobotoFlex-VariableFont_GRAD,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
     "reasons": [
       "license-mismatch"
     ],
@@ -496,11 +496,11 @@
   "schema": 1,
   "slug": "roboto-flex",
   "upstream": {
-    "allowlist": "googlefonts-fontquant",
-    "commit": "f1c9e8fc86a463e91d0affbfb016a45143b154fc",
+    "allowlist": "hyvyys-bulletproof",
+    "commit": "12e62a149d3092282727a4a6a2dc64f74f7ea00a",
     "kind": "git",
-    "tag": "v0.1.5",
-    "url": "https://github.com/googlefonts/fontquant"
+    "tag": null,
+    "url": "https://github.com/hyvyys/Bulletproof"
   },
   "version": "3.100"
 }

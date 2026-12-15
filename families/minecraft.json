@@ -1,0 +1,65 @@
+{
+  "categories": [],
+  "copyright": "Idrees Hassan",
+  "designer": "",
+  "family": "Minecraft",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-fd,20ac,263a-263b,2665,3000",
+      "fstype": 0,
+      "path": "Minecraft-Bold.otf",
+      "postscript": [
+        "Minecraft-Bold"
+      ],
+      "sha256": "2a7216d047fd2991aa8a2fcbc002e0782a903d68de3cc248092ffa88aa941b4f",
+      "size": 11584,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-fd,20ac,263a-263b,2665,3000",
+      "fstype": 0,
+      "path": "Minecraft.otf",
+      "postscript": [
+        "Minecraft"
+      ],
+      "sha256": "ebc7a7be9f69479f02875af1fe79a2b93cc868b83be4f6369ecceb45fabe5ee6",
+      "size": 11424,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": null,
+    "name_table": {},
+    "spdx": null
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "",
+    "reasons": [
+      "no-license-file",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "minecraft",
+  "upstream": {
+    "allowlist": "idreesinc-minecraft-font",
+    "commit": "283aba67ed74ea560dc04395b1e01b38c0943ec2",
+    "kind": "git",
+    "tag": "v1.0",
+    "url": "https://github.com/IdreesInc/Minecraft-Font"
+  },
+  "version": "001.000"
+}

@@ -1,0 +1,72 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2025 Ivo Dolenc",
+  "designer": "Ivo Dolenc",
+  "family": "Aspekta Variable",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-5d,5f-7d,a0-a3,a5,a8-a9,ae,b0,b4,b7-b8,bf-cf,d1-dd,df-ef,f1-fd,ff,102-111,114-121,124-125,128-129,12c-131,134-135,139-13a,13d-13e,141-144,147-148,14e-14f,154-155,158-165,168-169,16c-16f,172-17e,1cd-1d4,1e6-1eb,1f4-1f5,1f8-1f9,226-229,22e-22f,237,2c6-2c7,2d8-2dc,300-303,306-308,30a,30c,323,327-328,1e02-1e03,1e0a-1e0b,1e1e-1e1f,1e22-1e23,1e28-1e29,1e30-1e31,1e3e-1e41,1e44-1e45,1e56-1e59,1e60-1e61,1e6a-1e6b,1e7c-1e7d,1e80-1e87,1e8a-1e8b,1e8e-1e8f,1ebc-1ebd,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2021,2026,2030,20ac,20bf,2117,2120,2122,2190-2199,2212,2264-2265,25a0-25a1,25b2-25b3,25b6-25b7,25bc-25bd,25c0-25c1,25cb,25cf",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "packages/fonts/variable/AspektaVF.ttf",
+      "postscript": [
+        "AspektaVariable-Regular",
+        "AspektaVariable-Regular"
+      ],
+      "sha256": "aca4bea0033de37093916756e44cfa4e823a928316905732ecc03a070d218dda",
+      "size": 69480,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "packages/fonts/LICENSE.txt",
+      "sha256": "16b9f63b7b39b7f134cf5660edd39814376442fa40922bd7609d43d88300f904",
+      "size": 4399
+    },
+    "name_table": {
+      "id13": "SIL Open Font License (OFL), Version 1.1",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Aspekta"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "aspekta-variable",
+  "upstream": {
+    "allowlist": "ivodolenc-aspekta",
+    "commit": "cd08efde1a0484c3626818ac59a6933e59f71531",
+    "kind": "git",
+    "tag": "@aspekta/fonts@2.100",
+    "url": "https://github.com/ivodolenc/aspekta"
+  },
+  "version": "2.100"
+}

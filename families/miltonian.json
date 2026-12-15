@@ -1,0 +1,77 @@
+{
+  "categories": [
+    "DISPLAY"
+  ],
+  "copyright": "Copyright (c) 2011 by Pablo Impallari. www.impallari.com Igino Marini. www.ikern.com. All rights reserved.",
+  "designer": "Pablo Impallari",
+  "family": "Miltonian",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-ae,b0-ff,131,152-153,160-161,178,17d-17e,192,2c6-2c7,2d8,2da-2dc,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,20ac,2122,2639-263a,2661,2665,2698,269c,2766,e0b5-e0bc,1f33f",
+      "fstype": 0,
+      "path": "fonts/OTF/Miltonian-Regular.otf",
+      "postscript": [
+        "Miltonian"
+      ],
+      "sha256": "6860ab65befdbfcdcddf13a4d0989648f6fa0865f32d24e77fddca1f815cbca9",
+      "size": 151576,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ae,b0-ff,131,152-153,160-161,178,17d-17e,192,2c6-2c7,2d8,2da-2dc,2000-200a,2010-2014,2018-201a,201c-201e,2020-2022,2026,202f-2030,2039-203a,205f,20ac,2122,2639-263a,2661,2665,2698,269c,2766,e000,e0b5-e0bc,1f33f",
+      "fstype": 0,
+      "path": "fonts/TTF/Miltonian-Regular-TTF.ttf",
+      "postscript": [
+        "Miltonian"
+      ],
+      "sha256": "94195c8ff5a3574c029a18402bcaef91879278f836d1e7ef224ef8afd6773bdf",
+      "size": 169460,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "d93ffec8ba90ca45c91a7f861eba9bc05bdb0fe56429aaa8769cf8e24f522f0b",
+      "size": 4451
+    },
+    "name_table": {
+      "id13": "Copyright (c) 2010, Pablo Impallari (www.impallari.com|impallari@gmail.com),\r\nwith Reserved Font Name Miltonian.\r\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\r\nThis license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "ef798c10b06fde223bea6def40d5e57709a37333c5b7710336da954f501257c2",
+      "size": 1234
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "miltonian",
+  "upstream": {
+    "allowlist": "impallari-miltonian",
+    "commit": "95d180e8744380f93a8437226e58032d484882c7",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/impallari/Miltonian"
+  },
+  "version": "1.007"
+}

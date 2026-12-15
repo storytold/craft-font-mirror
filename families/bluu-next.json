@@ -1,0 +1,69 @@
+{
+  "categories": [],
+  "copyright": "Created by Jean Baptiste Morizot, certains droits reserves (c) 2014",
+  "designer": "Jean-Baptiste Morizot",
+  "family": "Bluu Next",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-a9,ab-b4,b6-b9,bb-ff,106-109,10b-10f,116-117,11a-11b,131-133,139-13a,13d-144,147-148,152-155,158-15b,160-161,164-165,16e-16f,174-17e,192,2c6-2c7,2d9-2da,2dc,39b,3bc,3c0,1e80-1e85,1ef2-1ef3,2009,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,2070,2074-2079,20ac,2122,215b-215e,2202,2205,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,2607,261d,2620,2661,2665,fb02",
+      "fstype": 8,
+      "path": "Fonts/BluuNext-Bold.otf",
+      "postscript": [
+        "BluuNext-Bold"
+      ],
+      "sha256": "43f02dd67aa13a6eaceba7fb9aac0081a4bca72cabe3c1a9428b9afd1987148b",
+      "size": 33796,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-a2,a4,a8,ab,ad,af,b2-b4,b6-b9,bb-f6,f8-ff,106-109,10b-10f,116-117,11a-11b,131-133,139,13d,13f-141,143,147,152-155,158-15b,160-161,164,16e-16f,174-17e,2c6-2c7,2d9-2da,2dc,1e80-1e85,1ef2-1ef3,2009,2013-2014,2018-201a,201c-201e,2020-2022,2026,2039-203a,2044,2070,2074-2079,215b-215e,2665,fb00",
+      "fstype": 8,
+      "path": "Fonts/BluuNext-Bolditalic.otf",
+      "postscript": [
+        "BluuNext-BoldItalic"
+      ],
+      "sha256": "c532be4f52719bbc13d81d9b3120acc41b6f16a6946363fab56435e3078fce52",
+      "size": 24652,
+      "style": "italic",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL_BluuNext.txt",
+      "sha256": "8fe83859eb724952fde6687b8f05189a04890f03e7a4880d69a121634628aac3",
+      "size": 9144
+    },
+    "name_table": {},
+    "spdx": null
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "licence file matches no known licence text",
+    "reasons": [
+      "license-mismatch",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "bluu-next",
+  "upstream": {
+    "allowlist": "jbmorizot-bluunext",
+    "commit": "82101a9970b26a7421cfe27bce32fd6533f02109",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jbmorizot/BluuNext"
+  },
+  "version": "1.004;PS 001.004;hotconv 1.0.70;makeotf.lib2.5.58329"
+}

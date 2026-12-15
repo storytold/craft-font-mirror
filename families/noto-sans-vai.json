@@ -2,126 +2,20 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design Team",
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
   "family": "Noto Sans Vai",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,a500-a62b",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSansVai/NotoSansVai-Regular.ttf",
+      "cmap": "0,d,20,a0,a500-a62b,feff",
+      "fstype": 8,
+      "path": "Noto/Noto Sans Vai/TTF/NotoSansVai-Regular.ttf",
       "postscript": [
-        "NotoSansVai-Regular"
+        "NotoSansVai"
       ],
-      "sha256": "42118bd34e644add6826ad1fb27c60e4d253918bdd5e47c567a93fa0de6e93e3",
-      "size": 91568,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,a500-a62b",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansVai/NotoSansVai-Regular.ttf",
-      "postscript": [
-        "NotoSansVai-Regular"
-      ],
-      "sha256": "7f5f5cbfc5052d82eeafc6d52610bcce767744fbb1e361929f68b4eb71033cd1",
-      "size": 55272,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,a500-a62b",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansVai/NotoSansVai-Regular.ttf",
-      "postscript": [
-        "NotoSansVai-Regular"
-      ],
-      "sha256": "66ff3c6ac4050a9565dcc0c79e38422e64442c4d560b9b24d3e5529d4c182f7f",
-      "size": 91592,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,a500-a62b",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansVai/NotoSansVai-Regular.otf",
-      "postscript": [
-        "NotoSansVai-Regular"
-      ],
-      "sha256": "150c028a020d2f34f8c67269086657b0947f213cb9314fda924109da809903b8",
-      "size": 24088,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 700,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,a500-a62b",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/slim-variable-ttf/NotoSansVai-VF.ttf",
-      "postscript": [
-        "NotoSansVai-Regular"
-      ],
-      "sha256": "5279eb324aa8fd6c9577cbbca413fd82aa8ac23c558dc731d8226d6c5b19d27e",
-      "size": 55468,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,a500-a62b",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansVai/NotoSansVai-Regular.ttf",
-      "postscript": [
-        "NotoSansVai-Regular"
-      ],
-      "sha256": "1a46a11370442244e0995aef4635501ed0bc8ee382d6d6465f31147369f984a2",
-      "size": 55272,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,a500-a62b",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/variable-ttf/NotoSansVai-VF.ttf",
-      "postscript": [
-        "NotoSansVai-Regular"
-      ],
-      "sha256": "cda45f609b5879f644877de06f3e3f8b846a3a555ebd9b5dad73255d6084cb9c",
-      "size": 56116,
+      "sha256": "d71226d8bc25bdf92883f42fe455d329a1e76e4d3ea9f18335bd6e091aeaa8d6",
+      "size": 63804,
       "style": "normal",
       "weight": 400
     }
@@ -129,15 +23,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
     },
     "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
-      "id14": "http://scripts.sil.org/OFL"
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
     },
-    "spdx": "OFL-1.1"
+    "spdx": "Apache-2.0"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -153,11 +47,11 @@
   "schema": 1,
   "slug": "noto-sans-vai",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
   },
-  "version": "2.000; ttfautohint (v1.8.2)"
+  "version": "1.00"
 }

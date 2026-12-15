@@ -1,0 +1,141 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2021 The Sixtyfour Project Authors (https://github.com/jenskutilek/homecomputer-fonts)",
+  "designer": "Jens Kutilek",
+  "family": "Sixtyfour",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 100,
+          "min": -53,
+          "tag": "SCAN"
+        },
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "BLED"
+        }
+      ],
+      "cmap": "0,d,20-7e,a0-ac,ae-ff,131,152-153,17f,192,2c6,2d9-2da,2dc,394,3a9,3bc,3c0,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2074,20ac,2122,2126,2190-2193,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,2501,2503,250f,2513,2517,251b,2523,252b,2533,253b,254b,256d-2573,2580-2590,2593-259f,25a7-25a8,25ca-25cb,25cf,25d8-25d9,25e2-25e5,2660-2667,2713,e000-e09d",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "BLED": 0,
+            "SCAN": -53
+          },
+          "name": "Delicate"
+        },
+        {
+          "coordinates": {
+            "BLED": 0,
+            "SCAN": -45
+          },
+          "name": "Slight"
+        },
+        {
+          "coordinates": {
+            "BLED": 0,
+            "SCAN": -27
+          },
+          "name": "Evenly"
+        },
+        {
+          "coordinates": {
+            "BLED": 0,
+            "SCAN": 0
+          },
+          "name": "Close"
+        },
+        {
+          "coordinates": {
+            "BLED": 0,
+            "SCAN": 21
+          },
+          "name": "Touching"
+        },
+        {
+          "coordinates": {
+            "BLED": 0,
+            "SCAN": 37
+          },
+          "name": "Overlapping"
+        },
+        {
+          "coordinates": {
+            "BLED": 0,
+            "SCAN": 67
+          },
+          "name": "Overexposed"
+        },
+        {
+          "coordinates": {
+            "BLED": 0,
+            "SCAN": 100
+          },
+          "name": "Maximum"
+        }
+      ],
+      "path": "Sixtyfour/fonts/variable/Sixtyfour[BLED,SCAN].ttf",
+      "postscript": [
+        "Sixtyfour-Regular",
+        "SixtyfourDelicate-Regular",
+        "SixtyfourSlight-Regular",
+        "SixtyfourEvenly-Regular",
+        "Sixtyfour-Regular",
+        "SixtyfourTouching-Regular",
+        "SixtyfourOverlapping-Regular",
+        "SixtyfourOverexposed-Regular",
+        "SixtyfourMaximum-Regular"
+      ],
+      "sha256": "492892a07d70dc7c8a0246c6facfe4891bc1445ed1254cd7884d3dba10209c82",
+      "size": 53836,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "a5ef1337c7efa6a7dfb4f23ada5dc9319653b60acb34601ed734608608fee39d",
+      "size": 4401
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "1325dad0cd680cb47e1a6e9bf6c0974fcbeab324f6d50c5d04a41a328c2606a5",
+      "size": 48
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "sixtyfour",
+  "upstream": {
+    "allowlist": "jenskutilek-homecomputer-fonts",
+    "commit": "bd0d63a351d04341ced8bf1b03b044b31bac59e7",
+    "kind": "git",
+    "tag": "v2.3",
+    "url": "https://github.com/jenskutilek/homecomputer-fonts"
+  },
+  "version": "2.002"
+}

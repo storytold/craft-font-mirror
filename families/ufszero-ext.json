@@ -1,0 +1,58 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2025 by Losketch. All rights reserved.",
+  "designer": "Losketch",
+  "family": "UFSZero Ext",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "558,58b-58c,88f,897,9ff,2800,fbc3-fbd2,fd90-fd91,fdc8-fdce,10ec2-10ec7,10ed0-10ed8,10efa-10efc,17121,17c51,17d0b,180df,18761,187f8-187ff,18aaf,18d09-18d20,18d80-18df2,1d127-1d128,1d1eb-1d1ff,1df1f-1df24,1df2b-1df81,1df90-1df96,1dfcd-1dfff,2f9d6",
+      "fstype": 0,
+      "path": "module/system/fonts/UFSZeroExt.otf",
+      "postscript": [
+        "UFSZeroExt-Regular"
+      ],
+      "sha256": "ba2f3bf74d49caab38e4835a26a90fae877c689e33e70fc9f150caf53542d73f",
+      "size": 140692,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "3c7834c34dc3acf6e7b814871092974559df98e025ea90ef322817f2240fcd72",
+      "size": 11343
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Armn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "module/system/fonts/UFSZeroExt.otf: name table says OFL-1.1 (ID 13/14), licence file says Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "ufszero-ext",
+  "upstream": {
+    "allowlist": "losketch-unicodefontset-magisk-module",
+    "commit": "4b45060563a003f0391cd4587e6b0959fc7cf1d6",
+    "kind": "git",
+    "tag": "v2.0.0-beta.1",
+    "url": "https://github.com/Losketch/UnicodeFontSet-magisk-module"
+  },
+  "version": "3.178;February 21, 2026;FontCreator 15.0.0.3017 64-bit"
+}

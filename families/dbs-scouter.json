@@ -1,0 +1,68 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "",
+  "designer": "",
+  "family": "DBS Scouter",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "2e,30-39,41-45,47-49,4b-50,52-55,57,59,61-65,67-69,6b-70,72-75,77,79",
+      "fstype": 0,
+      "path": "DBSScouter.otf",
+      "postscript": [
+        "DBSScouter"
+      ],
+      "sha256": "5e066413555826f9a6e3e35747d9a41edd9b6bcceb65717809a613b1eecea319",
+      "size": 7072,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "2e,30-39,41-45,47-49,4b-50,52-55,57,59,61-65,67-69,6b-70,72-75,77,79",
+      "fstype": 0,
+      "path": "DBSScouter.ttf",
+      "postscript": [
+        "DBSScouter"
+      ],
+      "sha256": "11188463bbfae189437787d2218fe2cfbee4e07b7000cc30dd07597a42c89bbe",
+      "size": 8148,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": null,
+    "name_table": {},
+    "spdx": null
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "no-license-file",
+      "other",
+      "name-table-license-missing"
+    ],
+    "rules": 2,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "dbs-scouter",
+  "upstream": {
+    "allowlist": "haideralipunjabi-dbsscouterfont",
+    "commit": "1eb416ef641af2716afc59fa78c3d569e7c16b7c",
+    "kind": "git",
+    "tag": "v1.1",
+    "url": "https://github.com/haideralipunjabi/DBSScouterFont"
+  },
+  "version": "001.000"
+}

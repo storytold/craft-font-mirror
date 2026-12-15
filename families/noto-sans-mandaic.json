@@ -2,131 +2,20 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design Team",
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
   "family": "Noto Sans Mandaic",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSansMandaic/NotoSansMandaic-Regular.ttf",
+      "cmap": "0,d,20,a0,640,840-85b,85e,feff",
+      "fstype": 8,
+      "path": "Noto/Noto Sans Mandaic/TTF/NotoSansMandaic-Regular.ttf",
       "postscript": [
-        "NotoSansMandaic-Regular"
+        "NotoSansMandaic"
       ],
-      "sha256": "45875043021ce2ea5c062da53360f2b999c85ca0a57e1d690706a0df87d8cfb2",
-      "size": 28884,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansMandaic/NotoSansMandaic-Regular.ttf",
-      "postscript": [
-        "NotoSansMandaic-Regular"
-      ],
-      "sha256": "d0256028712e12c43787ed8910a2250354917481b62f8ede19c11a471af711bb",
-      "size": 18816,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
-      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansMandaic/NotoSansMandaic-Regular.ttf",
-      "postscript": [
-        "NotoSansMandaic-Regular"
-      ],
-      "sha256": "a059ab04f7d50244ba2156a0217987ba37efd6c0f39a7cbb6400fdded14e571b",
-      "size": 28976,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
-      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansMandaic/NotoSansMandaic-Regular.otf",
-      "postscript": [
-        "NotoSansMandaic-Regular"
-      ],
-      "sha256": "1581080e3f2a9cde2d946069a70e30eb72dfb80df94ee93c0c3cb4e428b8452b",
-      "size": 13160,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 700,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
-      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/slim-variable-ttf/NotoSansMandaic-VF.ttf",
-      "postscript": [
-        "NotoSansMandaic-Regular"
-      ],
-      "sha256": "3d305209241b6fdce2bf7e4e44871bc66a1b335f66e25b4da2890b923e70b74c",
-      "size": 19188,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
-      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansMandaic/NotoSansMandaic-Regular.ttf",
-      "postscript": [
-        "NotoSansMandaic-Regular"
-      ],
-      "sha256": "bca8199844228a6dc31844c3ffb8e5549972f01e37bd60b3a2515db4f3c46144",
-      "size": 18884,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        }
-      ],
-      "cmap": "0,d,20,a0,640,840-85b,85e,200c-200d,25cc",
-      "copyright": "Copyright 2020 Google Inc. All Rights Reserved.",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "unhinted/variable-ttf/NotoSansMandaic-VF.ttf",
-      "postscript": [
-        "NotoSansMandaic-Regular"
-      ],
-      "sha256": "bb7f9ba0421c463f824d421b3be77886d51caa45eccafc876cc095f144bd5039",
-      "size": 19492,
+      "sha256": "6b6c3a7cc6095d0d5764c9f6dbc66f7d7f3b3add83414828f4dfa4c89fa2f86c",
+      "size": 15300,
       "style": "normal",
       "weight": 400
     }
@@ -134,15 +23,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
     },
     "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
-      "id14": "http://scripts.sil.org/OFL"
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
     },
-    "spdx": "OFL-1.1"
+    "spdx": "Apache-2.0"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -158,11 +47,11 @@
   "schema": 1,
   "slug": "noto-sans-mandaic",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
   },
-  "version": "2.000; ttfautohint (v1.8.2)"
+  "version": "1.00"
 }

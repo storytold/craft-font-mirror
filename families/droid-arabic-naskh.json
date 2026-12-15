@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Digitized data copyright © 2010, Google Corporation.",
+  "designer": "Pascal Zoghbi",
+  "family": "Droid Arabic Naskh",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,a0,600-603,60b-615,61b,61e-61f,621-63a,640-65e,660-673,675-6eb,6ed-6ff,750-76d,25cc,fb50-fb51,fb56-fb59,fb66-fb6d,fb7a-fb7d,fb88-fb95,fb9e-fb9f,fba4-fbb1,fbe6-fbe9,fbfc-fbff,fc5e-fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e,fe80-fefc",
+      "fstype": 8,
+      "path": "Droid/Droid Arabic Naskh/TTF/DroidNaskh-Bold.ttf",
+      "postscript": [
+        "DroidArabicNaskh-Bold"
+      ],
+      "sha256": "d4649fd5dbe3b8c1d334373ebdd6c587ed2c4b613bc1af998463a23205cdefaf",
+      "size": 94620,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20,a0,600-603,60b-615,61b,61e-61f,621-63a,640-65e,660-673,675-6eb,6ed-6ff,750-76d,25cc,fb50-fb51,fb56-fb59,fb66-fb6d,fb7a-fb7d,fb88-fb95,fb9e-fb9f,fba4-fbb1,fbe6-fbe9,fbfc-fbff,fc5e-fc63,fd3e-fd3f,fdf2,fdfc,fe70,fe72,fe74,fe76,fe78,fe7a,fe7c,fe7e,fe80-fefc",
+      "fstype": 8,
+      "path": "Droid/Droid Arabic Naskh/TTF/DroidNaskh-Regular.ttf",
+      "postscript": [
+        "DroidArabicNaskh"
+      ],
+      "sha256": "5f8a99466db9566c5248677741870b3d15c678d9c6e53bf803bc908063f0848b",
+      "size": 91340,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Arab",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "droid-arabic-naskh",
+  "upstream": {
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
+  },
+  "version": "1.00"
+}

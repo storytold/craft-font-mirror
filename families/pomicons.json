@@ -8,7 +8,7 @@
       "axes": [],
       "cmap": "20,a0,e000-e00a",
       "fstype": 4,
-      "path": "patcher/src/glyphs/pomicons/Pomicons.otf",
+      "path": "FontPatcher/src/glyphs/pomicons/Pomicons.otf",
       "postscript": [
         "Pomicons"
       ],
@@ -21,7 +21,7 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "patcher/src/glyphs/pomicons/LICENSE",
+      "path": "FontPatcher/src/glyphs/pomicons/LICENSE",
       "sha256": "cb4797a9745683f287c28833db596e9d68ec43082d59359b3a49c504f0f610ce",
       "size": 4395
     },
@@ -39,10 +39,11 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "patcher/src/glyphs/pomicons/Pomicons.otf: fsType 4",
+    "note": "FontPatcher/src/glyphs/pomicons/Pomicons.otf: fsType 4; allowlist expects MIT, found OFL-1.1",
     "reasons": [
       "fstype",
-      "name-table-license-absent"
+      "license-mismatch",
+      "name-table-license-missing"
     ],
     "rules": 2,
     "state": "review"
@@ -50,11 +51,11 @@
   "schema": 1,
   "slug": "pomicons",
   "upstream": {
-    "allowlist": "dithernaut-quanta-strike",
-    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
+    "allowlist": "iolo-8x4x4-fonts",
+    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
     "kind": "git",
-    "tag": "v0.6.4",
-    "url": "https://github.com/dithernaut/quanta-strike"
+    "tag": "v0.0.7",
+    "url": "https://github.com/iolo/8x4x4-fonts"
   },
   "version": "1.000"
 }

@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2015, HATSUMATSU",
+  "designer": "",
+  "family": "Lab Mono",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,8c-8d,a1,a3,a5,a7-a9,ab,ae-b1,b4-b5,b7-b8,bb,bf-10f,112-121,128-131,134-135,139-13a,13d-144,147-148,14c-155,158-161,164-165,168-17e,1cd-1d4,1e6-1e7,1f0,1f4-1f5,1f8-1f9,226-227,22e-22f,232-233,237,2da-2db,300-308,30a-30c,327-328,332,2013-2015,2018-201f,2022,2026,2039-203a,20ac,2190-2193,2196-2199,21b2-21b3,23b8-23b9,256d-2570,25b2-25b3,25cf,263a,2713-2714,2764,27f5-27f6,2b1b-2b1c,2b21-2b22,2b24-2b26,2b55,301c,3030,1f440-1f441,1f60a",
+      "fstype": 0,
+      "path": "LabMono-Regular.otf",
+      "postscript": [
+        "LabMono-Regular"
+      ],
+      "sha256": "83bf2c00151debcaf25e6899153a1d3c854b376358a95fcff7c7df5233b1b2d6",
+      "size": 32096,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "9919d074053572b32c95f0cc2c939a45bc84b95888fd50b78cb46532cc64841b",
+      "size": 4489
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Lab Mono"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "lab-mono",
+  "upstream": {
+    "allowlist": "hatsumatsu-lab-mono",
+    "commit": "115db6a84da0b1dc8e63e489a0e900736b90ee89",
+    "kind": "git",
+    "tag": "v0.24",
+    "url": "https://github.com/hatsumatsu/Lab-Mono"
+  },
+  "version": "0.23"
+}

@@ -3,7 +3,7 @@
     "MONOSPACE"
   ],
   "copyright": "Copyright 2021 The Sixtyfour Convergence Project Authors (https://github.com/jenskutilek/homecomputer-fonts)",
-  "designer": "",
+  "designer": "Jens Kutilek",
   "family": "Sixtyfour Convergence",
   "files": [
     {
@@ -29,7 +29,7 @@
           "tag": "YELA"
         }
       ],
-      "cmap": "61",
+      "cmap": "0,d,20-7e,a0-ac,ae-ff,131,152-153,17f,192,2c6,2d9-2da,2dc,394,3a9,3bc,3c0,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2074,20ac,2122,2126,2190-2193,2202,2206,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,2501,2503,250f,2513,2517,251b,2523,252b,2533,253b,254b,256d-2573,2580-2590,2593-259f,25a7-25a8,25ca-25cb,25cf,25d8-25d9,25e2-25e5,2660-2667,2713,e000-e09d",
       "fstype": 0,
       "instances": [
         {
@@ -105,7 +105,7 @@
           "name": "Maximum"
         }
       ],
-      "path": "skera/test-data/expected/colrv1_partial_instance/sixtyfour_subset.default.all.ttf",
+      "path": "Sixtyfour/fonts/variable/SixtyfourConvergence[BLED,SCAN,XELA,YELA].ttf",
       "postscript": [
         "SixtyfourConvergence-Regular",
         "SixtyfourConvergenceDelicate-Regular",
@@ -117,161 +117,51 @@
         "SixtyfourConvergenceOverexposed-Regular",
         "SixtyfourConvergenceMaximum-Regular"
       ],
-      "sha256": "b9aa78ea788dbce7ac70ccd0b504a95cf6fc58725d6b36751ebfba573d6430cd",
-      "size": 4608,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 100,
-          "min": -53,
-          "tag": "SCAN"
-        },
-        {
-          "max": 100,
-          "min": 0,
-          "tag": "BLED"
-        },
-        {
-          "max": 100,
-          "min": -100,
-          "tag": "XELA"
-        },
-        {
-          "max": 100,
-          "min": -100,
-          "tag": "YELA"
-        }
-      ],
-      "cmap": "61",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "BLED": 0,
-            "SCAN": -53,
-            "XELA": 0,
-            "YELA": 0
-          },
-          "name": "Delicate"
-        },
-        {
-          "coordinates": {
-            "BLED": 0,
-            "SCAN": -45,
-            "XELA": 0,
-            "YELA": 0
-          },
-          "name": "Slight"
-        },
-        {
-          "coordinates": {
-            "BLED": 0,
-            "SCAN": -27,
-            "XELA": 0,
-            "YELA": 0
-          },
-          "name": "Evenly"
-        },
-        {
-          "coordinates": {
-            "BLED": 0,
-            "SCAN": 0,
-            "XELA": 0,
-            "YELA": 0
-          },
-          "name": "Close"
-        },
-        {
-          "coordinates": {
-            "BLED": 0,
-            "SCAN": 21,
-            "XELA": 0,
-            "YELA": 0
-          },
-          "name": "Touching"
-        },
-        {
-          "coordinates": {
-            "BLED": 0,
-            "SCAN": 37,
-            "XELA": 0,
-            "YELA": 0
-          },
-          "name": "Overlapping"
-        },
-        {
-          "coordinates": {
-            "BLED": 0,
-            "SCAN": 67,
-            "XELA": 0,
-            "YELA": 0
-          },
-          "name": "Overexposed"
-        },
-        {
-          "coordinates": {
-            "BLED": 0,
-            "SCAN": 100,
-            "XELA": 0,
-            "YELA": 0
-          },
-          "name": "Maximum"
-        }
-      ],
-      "path": "skera/test-data/fonts/sixtyfour_subset.ttf",
-      "postscript": [
-        "SixtyfourConvergence-Regular",
-        "SixtyfourConvergenceDelicate-Regular",
-        "SixtyfourConvergenceSlight-Regular",
-        "SixtyfourConvergenceEvenly-Regular",
-        "SixtyfourConvergence-Regular",
-        "SixtyfourConvergenceTouching-Regular",
-        "SixtyfourConvergenceOverlapping-Regular",
-        "SixtyfourConvergenceOverexposed-Regular",
-        "SixtyfourConvergenceMaximum-Regular"
-      ],
-      "sha256": "afd6def3d22c539c82bf0edf6938e4687556bcde27b32b2fef63c2c5afef8dad",
-      "size": 4608,
+      "sha256": "457d3bc4c1c7223f766c982134b471c5c474e92897d471b072a4687174e3608a",
+      "size": 104476,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
-      "path": "LICENSE-APACHE",
-      "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0",
-      "size": 9701
+      "path": "OFL.txt",
+      "sha256": "a5ef1337c7efa6a7dfb4f23ada5dc9319653b60acb34601ed734608608fee39d",
+      "size": 4401
     },
-    "name_table": {},
-    "spdx": "Apache-2.0"
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
   },
-  "notice_files": [],
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "1325dad0cd680cb47e1a6e9bf6c0974fcbeab324f6d50c5d04a41a328c2606a5",
+      "size": 48
+    }
+  ],
   "primary_script": "Latn",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "LICENSE-APACHE names Apache-2.0 but LICENSE-MIT names MIT",
-    "reasons": [
-      "license-mismatch",
-      "name-table-license-absent"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "sixtyfour-convergence",
   "upstream": {
-    "allowlist": "googlefonts-fontations",
-    "commit": "158e6ad06971bc55fc3283c867315117bd4d757f",
+    "allowlist": "jenskutilek-homecomputer-fonts",
+    "commit": "bd0d63a351d04341ced8bf1b03b044b31bac59e7",
     "kind": "git",
-    "tag": "incremental-font-transfer-v0.11.1",
-    "url": "https://github.com/googlefonts/fontations"
+    "tag": "v2.3",
+    "url": "https://github.com/jenskutilek/homecomputer-fonts"
   },
-  "version": "2.001"
+  "version": "2.002"
 }

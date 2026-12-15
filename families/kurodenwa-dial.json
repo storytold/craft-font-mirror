@@ -1,0 +1,58 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Kurodenwa Dial",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,a5,d7,f7,2010-2013,2022,203b,20e3,2121,2212,2460-2487,24ea-24f4,24ff,260e,2776-277f,3012,301c,30fb,3251-325f,32b1-32bf,fe0f,ff0d,ff10-ff19,1f51f,1f522",
+      "fstype": 8,
+      "path": "release/KurodenwaDial-Regular.ttf",
+      "postscript": [
+        "KurodenwaDial-Regular"
+      ],
+      "sha256": "e9f0b4b56eff714f05c4a379addf4fc21dcbdf992ac8b6009fc3d44450c8a657",
+      "size": 53416,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "6557e5711995efc87c39f4ff6e059baa6c762643db8b3e52157addac05c7ae18",
+      "size": 4331
+    },
+    "name_table": {
+      "id13": "SIL Open Font License",
+      "id14": "https://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=ofl"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "kurodenwa-dial",
+  "upstream": {
+    "allowlist": "jz5-fonts-kurodenwadial",
+    "commit": "5285c1c7404962f515957de07e43cc77cc4ee029",
+    "kind": "git",
+    "tag": "v1.000",
+    "url": "https://github.com/jz5/fonts-kurodenwadial"
+  },
+  "version": "1.000"
+}

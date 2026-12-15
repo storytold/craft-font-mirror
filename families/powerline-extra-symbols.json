@@ -10,7 +10,7 @@
       "axes": [],
       "cmap": "25ca,2630,e0a0-e0a3,e0b0-e0c8,e0ca,e0cc-e0d2,e0d4,e0d6-e0d7,fb01-fb04,feff,fffc-fffd",
       "fstype": 8,
-      "path": "patcher/src/glyphs/powerline-extra/PowerlineExtraSymbols.otf",
+      "path": "FontPatcher/src/glyphs/powerline-extra/PowerlineExtraSymbols.otf",
       "postscript": [
         "PowerlineExtraSymbols"
       ],
@@ -21,9 +21,9 @@
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
-      "path": "patcher/src/glyphs/powerline-extra/LICENSE",
+      "path": "FontPatcher/src/glyphs/powerline-extra/LICENSE",
       "sha256": "544307a58e6826c24145b2af1c3578b53e2e21ae0e6c67ab4c6abd544304d26a",
       "size": 1072
     },
@@ -40,21 +40,18 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "allowlist expects OFL-1.1, found MIT",
-    "reasons": [
-      "license-mismatch"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "powerline-extra-symbols",
   "upstream": {
-    "allowlist": "dithernaut-quanta-strike",
-    "commit": "3bd926d358b18e6d9f7c3d67ddf325585012562d",
+    "allowlist": "iolo-8x4x4-fonts",
+    "commit": "a347d2ecd90d8ddb6a4a537b261ede536bd78e03",
     "kind": "git",
-    "tag": "v0.6.4",
-    "url": "https://github.com/dithernaut/quanta-strike"
+    "tag": "v0.0.7",
+    "url": "https://github.com/iolo/8x4x4-fonts"
   },
   "version": "001.200"
 }

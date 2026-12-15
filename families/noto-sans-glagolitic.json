@@ -2,72 +2,20 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design Team",
+  "copyright": "Copyright 2012 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
   "family": "Noto Sans Glagolitic",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,303,305,484,487,2c00-2c2e,2c30-2c5e,a66f,1e000-1e006,1e008-1e018,1e01b-1e021,1e023-1e024,1e026-1e02a",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSansGlagolitic/NotoSansGlagolitic-Regular.ttf",
+      "cmap": "0,d,20,a0,2c00-2c2e,2c30-2c5e,feff",
+      "fstype": 8,
+      "path": "Noto/Noto Sans Glagolitic/TTF/NotoSansGlagolitic-Regular.ttf",
       "postscript": [
-        "NotoSansGlagolitic-Regular"
+        "NotoSansGlagolitic"
       ],
-      "sha256": "632607d3acd76ff8a40351c22173647446a8cd0f32bc0010859bb042ea69ee31",
-      "size": 39716,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,303,305,484,487,2c00-2c2e,2c30-2c5e,a66f,1e000-1e006,1e008-1e018,1e01b-1e021,1e023-1e024,1e026-1e02a",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansGlagolitic/NotoSansGlagolitic-Regular.ttf",
-      "postscript": [
-        "NotoSansGlagolitic-Regular"
-      ],
-      "sha256": "5dd07a8a9cce06d3f71993d302cfd73e16d7dcd9924035bb2ef6acac71413156",
-      "size": 23196,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,303,305,484,487,2c00-2c2e,2c30-2c5e,a66f,1e000-1e006,1e008-1e018,1e01b-1e021,1e023-1e024,1e026-1e02a",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansGlagolitic/NotoSansGlagolitic-Regular.ttf",
-      "postscript": [
-        "NotoSansGlagolitic-Regular"
-      ],
-      "sha256": "6215c13e82db02b2d2874a4c2e608493a0b8bb01e8e5a68b8ec16073c1f61326",
-      "size": 39740,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,303,305,484,487,2c00-2c2e,2c30-2c5e,a66f,1e000-1e006,1e008-1e018,1e01b-1e021,1e023-1e024,1e026-1e02a",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansGlagolitic/NotoSansGlagolitic-Regular.otf",
-      "postscript": [
-        "NotoSansGlagolitic-Regular"
-      ],
-      "sha256": "de1fddab816761b19e4162a1ed8dbd03e350efbed40c1113760b2c9e0438cc9a",
-      "size": 17252,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,303,305,484,487,2c00-2c2e,2c30-2c5e,a66f,1e000-1e006,1e008-1e018,1e01b-1e021,1e023-1e024,1e026-1e02a",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansGlagolitic/NotoSansGlagolitic-Regular.ttf",
-      "postscript": [
-        "NotoSansGlagolitic-Regular"
-      ],
-      "sha256": "2279175282b5970dfa586e1b66b15fcb7cc61e8139ad9d204a888e45368275a0",
-      "size": 23196,
+      "sha256": "09d95409399941bc3775a64f224fd7d6d21bb64a80e41f8a8dcdb0880e08e0b0",
+      "size": 15456,
       "style": "normal",
       "weight": 400
     }
@@ -75,18 +23,18 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
     },
     "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
-      "id14": "http://scripts.sil.org/OFL"
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
     },
-    "spdx": "OFL-1.1"
+    "spdx": "Apache-2.0"
   },
   "notice_files": [],
-  "primary_script": "Cyrl",
+  "primary_script": "Latn",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
@@ -99,11 +47,11 @@
   "schema": 1,
   "slug": "noto-sans-glagolitic",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
   },
-  "version": "2.000; ttfautohint (v1.8.2)"
+  "version": "1.01"
 }

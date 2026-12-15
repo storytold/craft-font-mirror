@@ -426,7 +426,7 @@
           "name": "Mayhem"
         }
       ],
-      "path": "docs/assets/fonts/DecovarAlpha-VF.ttf",
+      "path": "src/fonts/DecovarAlpha-VF.ttf",
       "postscript": [
         "DecovarAlpha-Regular24"
       ],
@@ -439,21 +439,28 @@
   "license": {
     "agree": false,
     "file": {
-      "path": "LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE.txt",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "size": 11357
     },
     "name_table": {},
     "spdx": "Apache-2.0"
   },
-  "notice_files": [],
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "b81cf70e2cea68fc73da06d8ca78cedc35995fb3f10fa2a1cbea388967845538",
+      "size": 504
+    }
+  ],
   "primary_script": "Latn",
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "docs/assets/fonts/DecovarAlpha-VF.ttf: fsType 4; empty copyright (name ID 0)",
+    "note": "src/fonts/DecovarAlpha-VF.ttf: fsType 4; empty copyright (name ID 0)",
     "reasons": [
       "fstype",
       "other",
@@ -465,11 +472,11 @@
   "schema": 1,
   "slug": "decovar-alpha",
   "upstream": {
-    "allowlist": "googlefonts-fluid",
-    "commit": "ad7fc960779f0bcb3a905ec3c7e8f2a3041098de",
+    "allowlist": "lorp-samsa",
+    "commit": "3a8a228a931e123a8c8385e1da6a2e698e8c3682",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/googlefonts/fluid"
+    "url": "https://github.com/Lorp/samsa"
   },
   "version": "0.000"
 }

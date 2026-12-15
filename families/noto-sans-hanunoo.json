@@ -1,73 +1,19 @@
 {
-  "categories": [
-    "SANS_SERIF"
-  ],
-  "copyright": "Copyright 2017 Google Inc. All Rights Reserved.",
-  "designer": "Monotype Design Team",
+  "categories": [],
+  "copyright": "Copyright 2013 Google Inc. All Rights Reserved.",
+  "designer": "Monotype Design team",
   "family": "Noto Sans Hanunoo",
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,1720-1736,200b-200d,25cc",
-      "fstype": 0,
-      "path": "archive/hinted/NotoSansHanunoo/NotoSansHanunoo-Regular.ttf",
+      "cmap": "0,d,20,a0,1720-1736,feff",
+      "fstype": 8,
+      "path": "Noto/Noto Sans Hanunoo/TTF/NotoSansHanunoo-Regular.ttf",
       "postscript": [
-        "NotoSansHanunoo-Regular"
+        "NotoSansHanunoo"
       ],
-      "sha256": "d3d52da26f1bc80afcefb91f710332439684f64bb715cd4cb5cd46770f0977b0",
-      "size": 7828,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1720-1736,200b-200d,25cc",
-      "fstype": 0,
-      "path": "archive/unhinted/NotoSansHanunoo/NotoSansHanunoo-Regular.ttf",
-      "postscript": [
-        "NotoSansHanunoo-Regular"
-      ],
-      "sha256": "846aa275e3283e188fe67056fc740afe120f725a7befa01cecbe17d9b0c8374e",
-      "size": 7828,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1720-1736,200b-200d,25cc",
-      "fstype": 0,
-      "path": "hinted/ttf/NotoSansHanunoo/NotoSansHanunoo-Regular.ttf",
-      "postscript": [
-        "NotoSansHanunoo-Regular"
-      ],
-      "sha256": "8ca73679c887abe5644430de6ffb2196b2bfa1808d05af37078966b0e7a22b13",
-      "size": 7852,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1720-1736,200b-200d,25cc",
-      "fstype": 0,
-      "path": "unhinted/otf/NotoSansHanunoo/NotoSansHanunoo-Regular.otf",
-      "postscript": [
-        "NotoSansHanunoo-Regular"
-      ],
-      "sha256": "bb9d06971040c95ec7533f4cdfc3efa4845e0d24c08117189be452f2b510db10",
-      "size": 6596,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,1720-1736,200b-200d,25cc",
-      "fstype": 0,
-      "path": "unhinted/ttf/NotoSansHanunoo/NotoSansHanunoo-Regular.ttf",
-      "postscript": [
-        "NotoSansHanunoo-Regular"
-      ],
-      "sha256": "090e4acb547316bcc3918c6bb02f4d31de27696c20f25c45f08ef3bd807ed799",
-      "size": 7828,
+      "sha256": "315d2ee653f449d1c35cedfd6528048f5d4362b0db4bf6febfbe6fb7288e4aec",
+      "size": 6436,
       "style": "normal",
       "weight": 400
     }
@@ -75,15 +21,15 @@
   "license": {
     "agree": true,
     "file": {
-      "path": "LICENSE",
-      "sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
-      "size": 4377
+      "path": "LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
     },
     "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
-      "id14": "http://scripts.sil.org/OFL"
+      "id13": "Licensed under the Apache License, Version 2.0",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
     },
-    "spdx": "OFL-1.1"
+    "spdx": "Apache-2.0"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -99,11 +45,11 @@
   "schema": 1,
   "slug": "noto-sans-hanunoo",
   "upstream": {
-    "allowlist": "googlei18n-noto-fonts",
-    "commit": "20bc5918912503bc1537a407a694738c33c048aa",
+    "allowlist": "jenskutilek-free-fonts",
+    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
     "kind": "git",
-    "tag": "v20201206-phase3",
-    "url": "https://github.com/notofonts/noto-fonts"
+    "tag": null,
+    "url": "https://github.com/jenskutilek/free-fonts"
   },
-  "version": "2.000"
+  "version": "1.00"
 }

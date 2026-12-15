@@ -1,0 +1,64 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "QuadBlob",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,61-62",
+      "fstype": 4,
+      "path": "Tests/data/FontGoggles/QuadTest-Regular.ttf",
+      "postscript": [
+        "QuadBlob-Regular"
+      ],
+      "sha256": "c5219f740909dde0be917b3fc5f2d03ef4ebb70e25ac6d596482edf6b75bd253",
+      "size": 1156,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "name_table": {},
+    "spdx": "Apache-2.0"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "364b2154f32ab923f871358eb3a8874ebb9107e74bc628c1dcb0712391611116",
+      "size": 250
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "Tests/data/FontGoggles/QuadTest-Regular.ttf: fsType 4; empty copyright (name ID 0)",
+    "reasons": [
+      "fstype",
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "quadblob",
+  "upstream": {
+    "allowlist": "justvanrossum-fontgoggles",
+    "commit": "e5d153489a4aa9d3b1ea7edc67dec0320df0b8a1",
+    "kind": "git",
+    "tag": "v1.9.5",
+    "url": "https://github.com/justvanrossum/fontgoggles"
+  },
+  "version": "0.000;hotconv 1.0.109;makeotfexe 2.5.65596"
+}
