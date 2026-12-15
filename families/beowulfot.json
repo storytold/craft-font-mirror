@@ -1,0 +1,54 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 1993-2015 by Peter S. Baker",
+  "designer": "",
+  "family": "BeowulfOT",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,20-7e,a0-101,112-113,119,12a-12b,131,14c-14d,16a-16b,17f,1bf,1e2-1e3,1f7,1fc-1fd,232-233,237,2c6,2db-2dc,300-304,308,323,328,10fb,1e8f,2010-2011,2013-2014,2018-2019,201c-201d,204a,2e4e,a765,a783,a785,a787,f149,f160,f162",
+      "fstype": 0,
+      "path": "font/BeowulfOT.otf",
+      "postscript": [
+        "BeowulfOT"
+      ],
+      "sha256": "945cef9c2a511b2a5c68afc2d5ec3caf768a6ddf8d3dcbd6ec3fb93aacf23ed9",
+      "size": 41068,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "a485b160d5cdd410a9390f39abcb9ef5842072b1a9b376f8e3cda79a8182f86e",
+      "size": 4356
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "beowulfot",
+  "upstream": {
+    "allowlist": "psb1558-beowulfot-font",
+    "commit": "d46840789f718e3178eb36a80efc523727d14e44",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/psb1558/BeowulfOT-font"
+  },
+  "version": "1.000;hotconv 1.0.109;makeotfexe 2.5.65596"
+}

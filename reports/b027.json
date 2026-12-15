@@ -1,0 +1,2550 @@
+{
+  "entries": [
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 3.9,
+      "kind": "git",
+      "notes": "Listed by: github; notofonts (znamenny).",
+      "skipped": [],
+      "total_seconds": 3.9,
+      "upstream": "notofonts-znamenny"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "Droid Sans",
+          "files": 1,
+          "notes": [
+            "font-builder/src/DroidSans.ttf: name table says Apache-2.0 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "droid-sans",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Droid Sans Fallback",
+          "files": 3,
+          "notes": [
+            "font-builder/droid-sans-fallback-builder/DroidSansFallbackFull.ttf: name table says Apache-2.0 (ID 13/14), licence file says MIT",
+            "font-builder/droid-sans-fallback-builder/DroidSansFallbackLegacy.ttf: name table says Apache-2.0 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "name-table-license-absent"
+          ],
+          "slug": "droid-sans-fallback",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Noto Sans",
+          "files": 1,
+          "notes": [
+            "font-builder/src/NotoSans-SemiCondensedMedium.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "noto-sans",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Source Han Sans K",
+          "files": 1,
+          "notes": [
+            "font-builder/src/SourceHanSansCL-Medium.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "source-han-sans-k",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "Source Han Sans SC",
+          "files": 1,
+          "notes": [
+            "font-builder/src/SourceHanSansSC-Medium.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "source-han-sans-sc",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "WFM Sans CJK Classic",
+          "files": 1,
+          "notes": [
+            "font/WFM-Sans-CJK-CL-Medium.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "wfm-sans-cjk-classic",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "WFM Sans CJK Compressed",
+          "files": 1,
+          "notes": [
+            "font/WFM-Sans-CJK-XS-Regular.ttf: name table says Apache-2.0 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "wfm-sans-cjk-compressed",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "WFM Sans CJK SC",
+          "files": 1,
+          "notes": [
+            "font/WFM-Sans-CJK-SC-Medium.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "wfm-sans-cjk-sc",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "WFM Sans LCG",
+          "files": 2,
+          "notes": [
+            "fsType differs across the family: {0, 8}",
+            "font/WFM-Sans-LCG-Apache-Regular.ttf: name table says Apache-2.0 (ID 13/14), licence file says MIT",
+            "font/WFM-Sans-LCG-Medium.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT"
+          ],
+          "reasons": [
+            "fstype",
+            "license-mismatch"
+          ],
+          "slug": "wfm-sans-lcg",
+          "spdx": "MIT",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 6.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 6.4,
+      "upstream": "nowar-fonts-warcraft-font-merger"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.3,
+      "upstream": "nschloe-fontman"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.7,
+      "upstream": "nuskey8-ase2ttf"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Obvia",
+          "files": 38,
+          "notes": [],
+          "reasons": [],
+          "slug": "obvia",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Obvia Mono",
+          "files": 38,
+          "notes": [],
+          "reasons": [],
+          "slug": "obvia-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Obvia Pixel",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "obvia-pixel",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.4,
+      "kind": "git",
+      "notes": "Listed by: fontsource (obvia, obvia-mono, obvia-pixel-circle, ...).",
+      "skipped": [
+        "format: fonts/Obvia/webfonts/Obvia-Black.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-BlackItalic.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-Bold.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-BoldItalic.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-ExtraBold.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-ExtraBoldItalic.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-ExtraLight.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-ExtraLightItalic.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-Italic.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-Italic[wght].woff2",
+        "format: fonts/Obvia/webfonts/Obvia-Light.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-LightItalic.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-Medium.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-MediumItalic.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-Regular.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-SemiBold.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-SemiBoldItalic.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-Thin.woff2",
+        "format: fonts/Obvia/webfonts/Obvia-ThinItalic.woff2",
+        "format: fonts/Obvia/webfonts/Obvia[wght].woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-Black.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-BlackItalic.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-Bold.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-BoldItalic.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-ExtraBold.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-ExtraBoldItalic.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-ExtraLight.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-ExtraLightItalic.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-Italic.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-Italic[wght].woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-Light.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-LightItalic.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-Medium.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-MediumItalic.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-Regular.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-SemiBold.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-SemiBoldItalic.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-Thin.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono-ThinItalic.woff2",
+        "format: fonts/ObviaMono/webfonts/ObviaMono[wght].woff2",
+        "format: fonts/ObviaPixel/webfonts/ObviaPixel-Circle.woff2",
+        "format: fonts/ObviaPixel/webfonts/ObviaPixel-Grid.woff2",
+        "format: fonts/ObviaPixel/webfonts/ObviaPixel-Line.woff2",
+        "format: fonts/ObviaPixel/webfonts/ObviaPixel-Square.woff2",
+        "format: fonts/ObviaPixel/webfonts/ObviaPixel-Triangle.woff2"
+      ],
+      "total_seconds": 4.4,
+      "upstream": "obvialabs-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "EB Garamond",
+          "files": 22,
+          "notes": [],
+          "reasons": [],
+          "slug": "eb-garamond",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/EBGaramond-Bold.woff2",
+        "format: fonts/webfonts/EBGaramond-BoldItalic.woff2",
+        "format: fonts/webfonts/EBGaramond-ExtraBold.woff2",
+        "format: fonts/webfonts/EBGaramond-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/EBGaramond-Italic.woff2",
+        "format: fonts/webfonts/EBGaramond-Italic[wdth,wght].woff2",
+        "format: fonts/webfonts/EBGaramond-Italic[wght].woff2",
+        "format: fonts/webfonts/EBGaramond-Medium.woff2",
+        "format: fonts/webfonts/EBGaramond-MediumItalic.woff2",
+        "format: fonts/webfonts/EBGaramond-Regular.woff2",
+        "format: fonts/webfonts/EBGaramond-SemiBold.woff2",
+        "format: fonts/webfonts/EBGaramond-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/EBGaramond[wdth,wght].woff2",
+        "format: fonts/webfonts/EBGaramond[wght].woff2"
+      ],
+      "total_seconds": 3.8,
+      "upstream": "octaviopardo-ebgaramond12"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Heebo",
+          "files": 19,
+          "notes": [],
+          "reasons": [],
+          "slug": "heebo",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Heebo-Black.woff2",
+        "format: fonts/webfonts/Heebo-Bold.woff2",
+        "format: fonts/webfonts/Heebo-ExtraBold.woff2",
+        "format: fonts/webfonts/Heebo-ExtraLight.woff2",
+        "format: fonts/webfonts/Heebo-Light.woff2",
+        "format: fonts/webfonts/Heebo-Medium.woff2",
+        "format: fonts/webfonts/Heebo-Regular.woff2",
+        "format: fonts/webfonts/Heebo-SemiBold.woff2",
+        "format: fonts/webfonts/Heebo-Thin.woff2",
+        "format: fonts/webfonts/Heebo[wght].woff2"
+      ],
+      "total_seconds": 1.2,
+      "upstream": "odedezer-heebo"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "Baloo 2",
+          "files": 5,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE.md names MIT",
+            "allowlist expects MIT, found OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "baloo-2",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Lato",
+          "files": 10,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE.md names MIT",
+            "allowlist expects MIT, found OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "lato",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.3,
+      "upstream": "okfn-brasil-querido-diario-frontend"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Doto",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "doto",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Doto.woff2",
+        "format: fonts/webfonts/Doto[ROND,wght].woff2"
+      ],
+      "total_seconds": 1.1,
+      "upstream": "oliverlalan-doto"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Accessiway Accessible Archivo",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "accessiway-accessible-archivo",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Archivo",
+          "files": 38,
+          "notes": [],
+          "reasons": [],
+          "slug": "archivo",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Archivo Condensed",
+          "files": 36,
+          "notes": [],
+          "reasons": [],
+          "slug": "archivo-condensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Archivo Expanded",
+          "files": 36,
+          "notes": [],
+          "reasons": [],
+          "slug": "archivo-expanded",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Archivo ExtraCondensed",
+          "files": 36,
+          "notes": [],
+          "reasons": [],
+          "slug": "archivo-extracondensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Archivo SemiCondensed",
+          "files": 36,
+          "notes": [],
+          "reasons": [],
+          "slug": "archivo-semicondensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Archivo SemiExpanded",
+          "files": 36,
+          "notes": [],
+          "reasons": [],
+          "slug": "archivo-semiexpanded",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 6.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: AAA/fonts/WOFF/ArchivoAccWay-Bold.woff",
+        "format: AAA/fonts/WOFF/ArchivoAccWay-BoldItalic.woff",
+        "format: AAA/fonts/WOFF/ArchivoAccWay-Italic.woff",
+        "format: AAA/fonts/WOFF/ArchivoAccWay-Regular.woff",
+        "format: AAA/fonts/WOFF2/ArchivoAccWay-Bold.woff2",
+        "format: AAA/fonts/WOFF2/ArchivoAccWay-BoldItalic.woff2",
+        "format: AAA/fonts/WOFF2/ArchivoAccWay-Italic.woff2",
+        "format: AAA/fonts/WOFF2/ArchivoAccWay-Regular.woff2",
+        "format: fonts/webfonts/Archivo-Black.woff2",
+        "format: fonts/webfonts/Archivo-BlackItalic.woff2",
+        "format: fonts/webfonts/Archivo-Bold.woff2",
+        "format: fonts/webfonts/Archivo-BoldItalic.woff2",
+        "format: fonts/webfonts/Archivo-ExtraBold.woff2",
+        "format: fonts/webfonts/Archivo-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/Archivo-ExtraLight.woff2",
+        "format: fonts/webfonts/Archivo-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/Archivo-Italic.woff2",
+        "format: fonts/webfonts/Archivo-Light.woff2",
+        "format: fonts/webfonts/Archivo-LightItalic.woff2",
+        "format: fonts/webfonts/Archivo-Medium.woff2",
+        "format: fonts/webfonts/Archivo-MediumItalic.woff2",
+        "format: fonts/webfonts/Archivo-Regular.woff2",
+        "format: fonts/webfonts/Archivo-SemiBold.woff2",
+        "format: fonts/webfonts/Archivo-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/Archivo-Thin.woff2",
+        "format: fonts/webfonts/Archivo-ThinItalic.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-Black.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-BlackItalic.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-Bold.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-BoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-ExtraBold.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-ExtraLight.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-Italic.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-Light.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-LightItalic.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-Medium.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-MediumItalic.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-Regular.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-SemiBold.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-Thin.woff2",
+        "format: fonts/webfonts/ArchivoCondensed-ThinItalic.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-Black.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-BlackItalic.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-Bold.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-BoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-ExtraBold.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-ExtraLight.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-Italic.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-Light.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-LightItalic.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-Medium.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-MediumItalic.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-Regular.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-SemiBold.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-Thin.woff2",
+        "format: fonts/webfonts/ArchivoExpanded-ThinItalic.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-Black.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-BlackItalic.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-Bold.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-BoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-ExtraBold.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-ExtraLight.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-Italic.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-Light.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-LightItalic.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-Medium.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-MediumItalic.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-Regular.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-SemiBold.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-Thin.woff2",
+        "format: fonts/webfonts/ArchivoExtraCondensed-ThinItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-Black.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-BlackItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-Bold.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-BoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-ExtraBold.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-ExtraLight.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-Italic.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-Light.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-LightItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-Medium.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-MediumItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-Regular.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-SemiBold.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-Thin.woff2",
+        "format: fonts/webfonts/ArchivoSemiCondensed-ThinItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-Black.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-BlackItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-Bold.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-BoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-ExtraBold.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-ExtraLight.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-Italic.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-Light.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-LightItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-Medium.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-MediumItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-Regular.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-SemiBold.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-Thin.woff2",
+        "format: fonts/webfonts/ArchivoSemiExpanded-ThinItalic.woff2"
+      ],
+      "total_seconds": 6.5,
+      "upstream": "omnibus-type-archivo"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Archivo Narrow",
+          "files": 18,
+          "notes": [],
+          "reasons": [],
+          "slug": "archivo-narrow",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/ArchivoNarrow-Bold.woff2",
+        "format: fonts/webfonts/ArchivoNarrow-BoldItalic.woff2",
+        "format: fonts/webfonts/ArchivoNarrow-Italic.woff2",
+        "format: fonts/webfonts/ArchivoNarrow-Medium.woff2",
+        "format: fonts/webfonts/ArchivoNarrow-MediumItalic.woff2",
+        "format: fonts/webfonts/ArchivoNarrow-Regular.woff2",
+        "format: fonts/webfonts/ArchivoNarrow-SemiBold.woff2",
+        "format: fonts/webfonts/ArchivoNarrow-SemiBoldItalic.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "omnibus-type-archivonarrow"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Asap",
+          "files": 94,
+          "notes": [],
+          "reasons": [],
+          "slug": "asap",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Asap Condensed",
+          "files": 72,
+          "notes": [],
+          "reasons": [],
+          "slug": "asap-condensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Asap Expanded",
+          "files": 72,
+          "notes": [],
+          "reasons": [],
+          "slug": "asap-expanded",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Asap Semi Condensed",
+          "files": 72,
+          "notes": [],
+          "reasons": [],
+          "slug": "asap-semi-condensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Asap Semi Expanded",
+          "files": 72,
+          "notes": [],
+          "reasons": [],
+          "slug": "asap-semi-expanded",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 5.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Asap-Black.woff2",
+        "format: fonts/webfonts/Asap-BlackItalic.woff2",
+        "format: fonts/webfonts/Asap-Bold.woff2",
+        "format: fonts/webfonts/Asap-BoldItalic.woff2",
+        "format: fonts/webfonts/Asap-ExtraBold.woff2",
+        "format: fonts/webfonts/Asap-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/Asap-ExtraLight.woff2",
+        "format: fonts/webfonts/Asap-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/Asap-Italic.woff2",
+        "format: fonts/webfonts/Asap-Italic[wdth,wght].woff2",
+        "format: fonts/webfonts/Asap-Light.woff2",
+        "format: fonts/webfonts/Asap-LightItalic.woff2",
+        "format: fonts/webfonts/Asap-Medium.woff2",
+        "format: fonts/webfonts/Asap-MediumItalic.woff2",
+        "format: fonts/webfonts/Asap-Regular.woff2",
+        "format: fonts/webfonts/Asap-SemiBold.woff2",
+        "format: fonts/webfonts/Asap-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/Asap-Thin.woff2",
+        "format: fonts/webfonts/Asap-ThinItalic.woff2",
+        "format: fonts/webfonts/AsapCondensed-Black.woff2",
+        "format: fonts/webfonts/AsapCondensed-BlackItalic.woff2",
+        "format: fonts/webfonts/AsapCondensed-Bold.woff2",
+        "format: fonts/webfonts/AsapCondensed-BoldItalic.woff2",
+        "format: fonts/webfonts/AsapCondensed-ExtraBold.woff2",
+        "format: fonts/webfonts/AsapCondensed-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/AsapCondensed-ExtraLight.woff2",
+        "format: fonts/webfonts/AsapCondensed-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/AsapCondensed-Italic.woff2",
+        "format: fonts/webfonts/AsapCondensed-Light.woff2",
+        "format: fonts/webfonts/AsapCondensed-LightItalic.woff2",
+        "format: fonts/webfonts/AsapCondensed-Medium.woff2",
+        "format: fonts/webfonts/AsapCondensed-MediumItalic.woff2",
+        "format: fonts/webfonts/AsapCondensed-Regular.woff2",
+        "format: fonts/webfonts/AsapCondensed-SemiBold.woff2",
+        "format: fonts/webfonts/AsapCondensed-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/AsapCondensed-Thin.woff2",
+        "format: fonts/webfonts/AsapCondensed-ThinItalic.woff2",
+        "format: fonts/webfonts/AsapExpanded-Black.woff2",
+        "format: fonts/webfonts/AsapExpanded-BlackItalic.woff2",
+        "format: fonts/webfonts/AsapExpanded-Bold.woff2",
+        "format: fonts/webfonts/AsapExpanded-BoldItalic.woff2",
+        "format: fonts/webfonts/AsapExpanded-ExtraBold.woff2",
+        "format: fonts/webfonts/AsapExpanded-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/AsapExpanded-ExtraLight.woff2",
+        "format: fonts/webfonts/AsapExpanded-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/AsapExpanded-Italic.woff2",
+        "format: fonts/webfonts/AsapExpanded-Light.woff2",
+        "format: fonts/webfonts/AsapExpanded-LightItalic.woff2",
+        "format: fonts/webfonts/AsapExpanded-Medium.woff2",
+        "format: fonts/webfonts/AsapExpanded-MediumItalic.woff2",
+        "format: fonts/webfonts/AsapExpanded-Regular.woff2",
+        "format: fonts/webfonts/AsapExpanded-SemiBold.woff2",
+        "format: fonts/webfonts/AsapExpanded-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/AsapExpanded-Thin.woff2",
+        "format: fonts/webfonts/AsapExpanded-ThinItalic.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-Black.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-BlackItalic.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-Bold.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-BoldItalic.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-ExtraBold.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-ExtraLight.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-Italic.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-Light.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-LightItalic.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-Medium.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-MediumItalic.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-Regular.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-SemiBold.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-Thin.woff2",
+        "format: fonts/webfonts/AsapSemiCondensed-ThinItalic.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-Black.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-BlackItalic.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-Bold.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-BoldItalic.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-ExtraBold.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-ExtraLight.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-Italic.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-Light.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-LightItalic.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-Medium.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-MediumItalic.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-Regular.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-SemiBold.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-Thin.woff2",
+        "format: fonts/webfonts/AsapSemiExpanded-ThinItalic.woff2",
+        "format: fonts/webfonts/Asap[wdth,wght].woff2",
+        "format: old-files/old-fonts/webfonts/Asap-Bold.woff2",
+        "format: old-files/old-fonts/webfonts/Asap-BoldItalic.woff2",
+        "format: old-files/old-fonts/webfonts/Asap-Italic.woff2",
+        "format: old-files/old-fonts/webfonts/Asap-Medium.woff2",
+        "format: old-files/old-fonts/webfonts/Asap-MediumItalic.woff2",
+        "format: old-files/old-fonts/webfonts/Asap-Regular.woff2",
+        "format: old-files/old-fonts/webfonts/Asap-SemiBold.woff2",
+        "format: old-files/old-fonts/webfonts/Asap-SemiBoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-Black.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-BlackItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-Bold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-BoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-ExtraBold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-ExtraBoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-ExtraLight.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-ExtraLightItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-Italic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-Light.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-LightItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-Medium.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-MediumItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-Regular.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-SemiBold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-SemiBoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-Thin.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/Asap-ThinItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-Black.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-BlackItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-Bold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-BoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-ExtraBold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-ExtraBoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-ExtraLight.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-ExtraLightItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-Italic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-Light.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-LightItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-Medium.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-MediumItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-Regular.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-SemiBold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-SemiBoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-Thin.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapCondensed-ThinItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-Black.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-BlackItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-Bold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-BoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-ExtraBold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-ExtraBoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-ExtraLight.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-ExtraLightItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-Italic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-Light.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-LightItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-Medium.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-MediumItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-Regular.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-SemiBold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-SemiBoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-Thin.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapExpanded-ThinItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-Black.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-BlackItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-Bold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-BoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-ExtraBold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-ExtraBoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-ExtraLight.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-ExtraLightItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-Italic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-Light.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-LightItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-Medium.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-MediumItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-Regular.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-SemiBold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-SemiBoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-Thin.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiCondensed-ThinItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-Black.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-BlackItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-Bold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-BoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-ExtraBold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-ExtraBoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-ExtraLight.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-ExtraLightItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-Italic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-Light.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-LightItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-Medium.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-MediumItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-Regular.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-SemiBold.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-SemiBoldItalic.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-Thin.woff2",
+        "format: old-files/old-fonts_30.09.22/webfonts/AsapSemiExpanded-ThinItalic.woff2"
+      ],
+      "total_seconds": 5.2,
+      "upstream": "omnibus-type-asap"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Asap Sharp",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "asap-sharp",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 2.8,
+      "upstream": "omnibus-type-asap-sharp"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Asap",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "asap",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Asap Symbol",
+          "files": 12,
+          "notes": [],
+          "reasons": [],
+          "slug": "asap-symbol",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Fonts/Asap-Symbol.woff",
+        "format: Fonts/Asap-Symbol.woff2",
+        "format: Fonts/Fonts-by-SS/Arrows/AsapSymbol-Arrows.woff",
+        "format: Fonts/Fonts-by-SS/Arrows/AsapSymbol-Arrows.woff2",
+        "format: Fonts/Fonts-by-SS/Elevators/AsapSymbol-Elevators.woff",
+        "format: Fonts/Fonts-by-SS/Elevators/AsapSymbol-Elevators.woff2",
+        "format: Fonts/Fonts-by-SS/Objects/AsapSymbol-Objects.woff",
+        "format: Fonts/Fonts-by-SS/Objects/AsapSymbol-Objects.woff2",
+        "format: Fonts/Fonts-by-SS/People/AsapSymbol-People.woff",
+        "format: Fonts/Fonts-by-SS/People/AsapSymbol-People.woff2",
+        "format: Fonts/Fonts-by-SS/Signal/AsapSymbol-Signal.woff",
+        "format: Fonts/Fonts-by-SS/Signal/AsapSymbol-Signal.woff2",
+        "format: Fonts/Fonts-by-SS/Transport/AsapSymbol-Transport.woff",
+        "format: Fonts/Fonts-by-SS/Transport/AsapSymbol-Transport.woff2"
+      ],
+      "total_seconds": 1.0,
+      "upstream": "omnibus-type-asap-symbol"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Asap Condensed",
+          "files": 18,
+          "notes": [],
+          "reasons": [],
+          "slug": "asap-condensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: documentation/Webtests/fonts/Asap-CondensedBold.woff",
+        "format: documentation/Webtests/fonts/Asap-CondensedBold.woff2",
+        "format: documentation/Webtests/fonts/Asap-CondensedBoldItalic.woff",
+        "format: documentation/Webtests/fonts/Asap-CondensedBoldItalic.woff2",
+        "format: documentation/Webtests/fonts/Asap-CondensedItalic.woff",
+        "format: documentation/Webtests/fonts/Asap-CondensedItalic.woff2",
+        "format: documentation/Webtests/fonts/Asap-CondensedMedium.woff",
+        "format: documentation/Webtests/fonts/Asap-CondensedMedium.woff2",
+        "format: documentation/Webtests/fonts/Asap-CondensedMediumItalic.woff",
+        "format: documentation/Webtests/fonts/Asap-CondensedMediumItalic.woff2",
+        "format: documentation/Webtests/fonts/Asap-CondensedRegular.woff",
+        "format: documentation/Webtests/fonts/Asap-CondensedRegular.woff2",
+        "format: documentation/Webtests/fonts/Asap-CondensedSemibold.woff",
+        "format: documentation/Webtests/fonts/Asap-CondensedSemibold.woff2",
+        "format: documentation/Webtests/fonts/Asap-CondensedSemiboldItalic.woff",
+        "format: documentation/Webtests/fonts/Asap-CondensedSemiboldItalic.woff2",
+        "format: fonts/webfonts/woff/AsapCondensed-Bold.woff",
+        "format: fonts/webfonts/woff/AsapCondensed-BoldItalic.woff",
+        "format: fonts/webfonts/woff/AsapCondensed-Italic.woff",
+        "format: fonts/webfonts/woff/AsapCondensed-Medium.woff",
+        "format: fonts/webfonts/woff/AsapCondensed-MediumItalic.woff",
+        "format: fonts/webfonts/woff/AsapCondensed-Regular.woff",
+        "format: fonts/webfonts/woff/AsapCondensed-SemiBold.woff",
+        "format: fonts/webfonts/woff/AsapCondensed-SemiBoldItalic.woff",
+        "format: fonts/webfonts/woff2/AsapCondensed-Bold.woff2",
+        "format: fonts/webfonts/woff2/AsapCondensed-BoldItalic.woff2",
+        "format: fonts/webfonts/woff2/AsapCondensed-Italic.woff2",
+        "format: fonts/webfonts/woff2/AsapCondensed-Medium.woff2",
+        "format: fonts/webfonts/woff2/AsapCondensed-MediumItalic.woff2",
+        "format: fonts/webfonts/woff2/AsapCondensed-Regular.woff2",
+        "format: fonts/webfonts/woff2/AsapCondensed-SemiBold.woff2",
+        "format: fonts/webfonts/woff2/AsapCondensed-SemiBoldItalic.woff2"
+      ],
+      "total_seconds": 1.0,
+      "upstream": "omnibus-type-asapcondensed"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Ballet",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "ballet",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Ballet 16pt",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "ballet-16pt",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Ballet 72pt",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "ballet-72pt",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/web/Ballet16pt-Regular.woff",
+        "format: fonts/web/Ballet16pt-Regular.woff2",
+        "format: fonts/web/Ballet72pt-Regular.woff",
+        "format: fonts/web/Ballet72pt-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "omnibus-type-ballet"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Chivo",
+          "files": 106,
+          "notes": [],
+          "reasons": [],
+          "slug": "chivo",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Chivo Italic Variable",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "chivo-italic-variable",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Chivo Mono",
+          "files": 74,
+          "notes": [],
+          "reasons": [],
+          "slug": "chivo-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Chivo Variable",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "chivo-variable",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Chivo-Mono",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "chivo-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/Chivo/webfonts/Chivo-Black.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-BlackItalic.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-Bold.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-BoldItalic.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-ExtraBold.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-ExtraBoldItalic.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-ExtraLight.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-ExtraLightItalic.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-Italic.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-Light.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-LightItalic.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-Medium.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-MediumItalic.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-Regular.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-SemiBold.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-SemiBoldItalic.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-Thin.woff2",
+        "format: fonts/Chivo/webfonts/Chivo-ThinItalic.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-Black.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-BlackItalic.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-Bold.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-BoldItalic.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-ExtraBold.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-ExtraBoldItalic.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-ExtraLight.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-ExtraLightItalic.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-Italic.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-Light.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-LightItalic.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-Medium.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-MediumItalic.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-Regular.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-SemiBold.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-SemiBoldItalic.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-Thin.woff2",
+        "format: fonts/Chivo Mono/webfonts/ChivoMono-ThinItalic.woff2",
+        "format: old files/fonts/webfonts/woff/Chivo-Black.woff",
+        "format: old files/fonts/webfonts/woff/Chivo-BlackItalic.woff",
+        "format: old files/fonts/webfonts/woff/Chivo-Bold.woff",
+        "format: old files/fonts/webfonts/woff/Chivo-BoldItalic.woff",
+        "format: old files/fonts/webfonts/woff/Chivo-ExtraBold.woff",
+        "format: old files/fonts/webfonts/woff/Chivo-ExtraBoldItalic.woff",
+        "format: old files/fonts/webfonts/woff/Chivo-Italic.woff",
+        "format: old files/fonts/webfonts/woff/Chivo-Light.woff",
+        "format: old files/fonts/webfonts/woff/Chivo-LightItalic.woff",
+        "format: old files/fonts/webfonts/woff/Chivo-Medium.woff",
+        "format: old files/fonts/webfonts/woff/Chivo-MediumItalic.woff",
+        "format: old files/fonts/webfonts/woff/Chivo-Regular.woff",
+        "format: old files/fonts/webfonts/woff/Chivo-Thin.woff",
+        "format: old files/fonts/webfonts/woff/Chivo-ThinItalic.woff",
+        "format: old files/fonts/webfonts/woff2/Chivo-Black.woff2",
+        "format: old files/fonts/webfonts/woff2/Chivo-BlackItalic.woff2",
+        "format: old files/fonts/webfonts/woff2/Chivo-Bold.woff2",
+        "format: old files/fonts/webfonts/woff2/Chivo-BoldItalic.woff2",
+        "format: old files/fonts/webfonts/woff2/Chivo-ExtraBold.woff2",
+        "format: old files/fonts/webfonts/woff2/Chivo-ExtraBoldItalic.woff2",
+        "format: old files/fonts/webfonts/woff2/Chivo-Italic.woff2",
+        "format: old files/fonts/webfonts/woff2/Chivo-Light.woff2",
+        "format: old files/fonts/webfonts/woff2/Chivo-LightItalic.woff2",
+        "format: old files/fonts/webfonts/woff2/Chivo-Medium.woff2",
+        "format: old files/fonts/webfonts/woff2/Chivo-MediumItalic.woff2",
+        "format: old files/fonts/webfonts/woff2/Chivo-Regular.woff2",
+        "format: old files/fonts/webfonts/woff2/Chivo-Thin.woff2",
+        "format: old files/fonts/webfonts/woff2/Chivo-ThinItalic.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-Black.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-BlackItalic.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-Bold.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-BoldItalic.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-ExtraBold.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-ExtraBoldItalic.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-ExtraLight.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-ExtraLightItalic.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-Italic-Variable.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-Italic.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-Light.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-LightItalic.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-Medium.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-MediumItalic.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-Regular.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-SemiBold.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-SemiBoldItalic.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-Thin.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-ThinItalic.woff2",
+        "format: old files/sept22/Chivo/fonts/webfonts/Chivo-Variable.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-Black.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-BlackItalic.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-Bold.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-BoldItalic.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-ExtraBold.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-ExtraBoldItalic.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-ExtraLight.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-ExtraLightItalic.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-Italic.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-Light.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-LightItalic.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-Medium.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-MediumItalic.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-Regular.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-SemiBold.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-SemiBoldItalic.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-Thin.woff2",
+        "format: old files/sept22/Chivo-Mono/webfonts/ChivoMono-ThinItalic.woff2"
+      ],
+      "total_seconds": 2.2,
+      "upstream": "omnibus-type-chivo"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Faustina",
+          "files": 26,
+          "notes": [],
+          "reasons": [],
+          "slug": "faustina",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.2,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Faustina-Bold.woff2",
+        "format: fonts/webfonts/Faustina-BoldItalic.woff2",
+        "format: fonts/webfonts/Faustina-ExtraBold.woff2",
+        "format: fonts/webfonts/Faustina-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/Faustina-Italic.woff2",
+        "format: fonts/webfonts/Faustina-Light.woff2",
+        "format: fonts/webfonts/Faustina-LightItalic.woff2",
+        "format: fonts/webfonts/Faustina-Medium.woff2",
+        "format: fonts/webfonts/Faustina-MediumItalic.woff2",
+        "format: fonts/webfonts/Faustina-Regular.woff2",
+        "format: fonts/webfonts/Faustina-SemiBold.woff2",
+        "format: fonts/webfonts/Faustina-SemiBoldItalic.woff2"
+      ],
+      "total_seconds": 1.3,
+      "upstream": "omnibus-type-faustina"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Grenze",
+          "files": 38,
+          "notes": [],
+          "reasons": [],
+          "slug": "grenze",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Grenze-Black.woff2",
+        "format: fonts/webfonts/Grenze-BlackItalic.woff2",
+        "format: fonts/webfonts/Grenze-Bold.woff2",
+        "format: fonts/webfonts/Grenze-BoldItalic.woff2",
+        "format: fonts/webfonts/Grenze-ExtraBold.woff2",
+        "format: fonts/webfonts/Grenze-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/Grenze-ExtraLight.woff2",
+        "format: fonts/webfonts/Grenze-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/Grenze-Italic.woff2",
+        "format: fonts/webfonts/Grenze-Italic[wght].woff2",
+        "format: fonts/webfonts/Grenze-Light.woff2",
+        "format: fonts/webfonts/Grenze-LightItalic.woff2",
+        "format: fonts/webfonts/Grenze-Medium.woff2",
+        "format: fonts/webfonts/Grenze-MediumItalic.woff2",
+        "format: fonts/webfonts/Grenze-Regular.woff2",
+        "format: fonts/webfonts/Grenze-SemiBold.woff2",
+        "format: fonts/webfonts/Grenze-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/Grenze-Thin.woff2",
+        "format: fonts/webfonts/Grenze-ThinItalic.woff2",
+        "format: fonts/webfonts/Grenze[wght].woff2"
+      ],
+      "total_seconds": 1.3,
+      "upstream": "omnibus-type-grenze"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Grenze Gotisch",
+          "files": 19,
+          "notes": [],
+          "reasons": [],
+          "slug": "grenze-gotisch",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/GrenzeGotisch-Black.woff2",
+        "format: fonts/webfonts/GrenzeGotisch-Bold.woff2",
+        "format: fonts/webfonts/GrenzeGotisch-ExtraBold.woff2",
+        "format: fonts/webfonts/GrenzeGotisch-ExtraLight.woff2",
+        "format: fonts/webfonts/GrenzeGotisch-Light.woff2",
+        "format: fonts/webfonts/GrenzeGotisch-Medium.woff2",
+        "format: fonts/webfonts/GrenzeGotisch-Regular.woff2",
+        "format: fonts/webfonts/GrenzeGotisch-SemiBold.woff2",
+        "format: fonts/webfonts/GrenzeGotisch-Thin.woff2"
+      ],
+      "total_seconds": 1.0,
+      "upstream": "omnibus-type-grenze-gotisch"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Jaldi",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "jaldi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Fonts/Jaldi-Bold.woff",
+        "format: Fonts/Jaldi-Bold.woff2",
+        "format: Fonts/Jaldi-Regular.woff",
+        "format: Fonts/Jaldi-Regular.woff2"
+      ],
+      "total_seconds": 2.3,
+      "upstream": "omnibus-type-jaldi"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Labrada",
+          "files": 38,
+          "notes": [],
+          "reasons": [],
+          "slug": "labrada",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Labrada-Black.woff2",
+        "format: fonts/webfonts/Labrada-BlackItalic.woff2",
+        "format: fonts/webfonts/Labrada-Bold.woff2",
+        "format: fonts/webfonts/Labrada-BoldItalic.woff2",
+        "format: fonts/webfonts/Labrada-ExtraBold.woff2",
+        "format: fonts/webfonts/Labrada-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/Labrada-ExtraLight.woff2",
+        "format: fonts/webfonts/Labrada-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/Labrada-Italic.woff2",
+        "format: fonts/webfonts/Labrada-Light.woff2",
+        "format: fonts/webfonts/Labrada-LightItalic.woff2",
+        "format: fonts/webfonts/Labrada-Medium.woff2",
+        "format: fonts/webfonts/Labrada-MediumItalic.woff2",
+        "format: fonts/webfonts/Labrada-Regular.woff2",
+        "format: fonts/webfonts/Labrada-SemiBold.woff2",
+        "format: fonts/webfonts/Labrada-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/Labrada-Thin.woff2",
+        "format: fonts/webfonts/Labrada-ThinItalic.woff2"
+      ],
+      "total_seconds": 1.4,
+      "upstream": "omnibus-type-labrada"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Manuale",
+          "files": 26,
+          "notes": [],
+          "reasons": [],
+          "slug": "manuale",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Manuale-Bold.woff2",
+        "format: fonts/webfonts/Manuale-BoldItalic.woff2",
+        "format: fonts/webfonts/Manuale-ExtraBold.woff2",
+        "format: fonts/webfonts/Manuale-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/Manuale-Italic.woff2",
+        "format: fonts/webfonts/Manuale-Light.woff2",
+        "format: fonts/webfonts/Manuale-LightItalic.woff2",
+        "format: fonts/webfonts/Manuale-Medium.woff2",
+        "format: fonts/webfonts/Manuale-MediumItalic.woff2",
+        "format: fonts/webfonts/Manuale-Regular.woff2",
+        "format: fonts/webfonts/Manuale-SemiBold.woff2",
+        "format: fonts/webfonts/Manuale-SemiBoldItalic.woff2"
+      ],
+      "total_seconds": 1.4,
+      "upstream": "omnibus-type-manuale"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "MuseoModerno",
+          "files": 38,
+          "notes": [],
+          "reasons": [],
+          "slug": "museomoderno",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/MuseoModerno-Black.woff2",
+        "format: fonts/webfonts/MuseoModerno-BlackItalic.woff2",
+        "format: fonts/webfonts/MuseoModerno-Bold.woff2",
+        "format: fonts/webfonts/MuseoModerno-BoldItalic.woff2",
+        "format: fonts/webfonts/MuseoModerno-ExtraBold.woff2",
+        "format: fonts/webfonts/MuseoModerno-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/MuseoModerno-ExtraLight.woff2",
+        "format: fonts/webfonts/MuseoModerno-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/MuseoModerno-Italic.woff2",
+        "format: fonts/webfonts/MuseoModerno-Light.woff2",
+        "format: fonts/webfonts/MuseoModerno-LightItalic.woff2",
+        "format: fonts/webfonts/MuseoModerno-Medium.woff2",
+        "format: fonts/webfonts/MuseoModerno-MediumItalic.woff2",
+        "format: fonts/webfonts/MuseoModerno-Regular.woff2",
+        "format: fonts/webfonts/MuseoModerno-SemiBold.woff2",
+        "format: fonts/webfonts/MuseoModerno-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/MuseoModerno-Thin.woff2",
+        "format: fonts/webfonts/MuseoModerno-ThinItalic.woff2"
+      ],
+      "total_seconds": 1.9,
+      "upstream": "omnibus-type-museomoderno"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Rosario",
+          "files": 22,
+          "notes": [],
+          "reasons": [],
+          "slug": "rosario",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Rosario-Bold.woff2",
+        "format: fonts/webfonts/Rosario-BoldItalic.woff2",
+        "format: fonts/webfonts/Rosario-Italic.woff2",
+        "format: fonts/webfonts/Rosario-Light.woff2",
+        "format: fonts/webfonts/Rosario-LightItalic.woff2",
+        "format: fonts/webfonts/Rosario-Medium.woff2",
+        "format: fonts/webfonts/Rosario-MediumItalic.woff2",
+        "format: fonts/webfonts/Rosario-Regular.woff2",
+        "format: fonts/webfonts/Rosario-SemiBold.woff2",
+        "format: fonts/webfonts/Rosario-SemiBoldItalic.woff2"
+      ],
+      "total_seconds": 1.1,
+      "upstream": "omnibus-type-rosario"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Saira",
+          "files": 38,
+          "notes": [],
+          "reasons": [],
+          "slug": "saira",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Saira Condensed",
+          "files": 36,
+          "notes": [],
+          "reasons": [],
+          "slug": "saira-condensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Saira Expanded",
+          "files": 36,
+          "notes": [],
+          "reasons": [],
+          "slug": "saira-expanded",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Saira ExtraCondensed",
+          "files": 36,
+          "notes": [],
+          "reasons": [],
+          "slug": "saira-extracondensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Saira SemiCondensed",
+          "files": 36,
+          "notes": [],
+          "reasons": [],
+          "slug": "saira-semicondensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Saira SemiExpanded",
+          "files": 36,
+          "notes": [],
+          "reasons": [],
+          "slug": "saira-semiexpanded",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Saira Stencil One",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "saira-stencil-one",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Saira UltraCondensed",
+          "files": 36,
+          "notes": [],
+          "reasons": [],
+          "slug": "saira-ultracondensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Saira/fonts/webfonts/Saira-Black.woff2",
+        "format: Saira/fonts/webfonts/Saira-BlackItalic.woff2",
+        "format: Saira/fonts/webfonts/Saira-Bold.woff2",
+        "format: Saira/fonts/webfonts/Saira-BoldItalic.woff2",
+        "format: Saira/fonts/webfonts/Saira-ExtraBold.woff2",
+        "format: Saira/fonts/webfonts/Saira-ExtraBoldItalic.woff2",
+        "format: Saira/fonts/webfonts/Saira-ExtraLight.woff2",
+        "format: Saira/fonts/webfonts/Saira-ExtraLightItalic.woff2",
+        "format: Saira/fonts/webfonts/Saira-Italic.woff2",
+        "format: Saira/fonts/webfonts/Saira-Light.woff2",
+        "format: Saira/fonts/webfonts/Saira-LightItalic.woff2",
+        "format: Saira/fonts/webfonts/Saira-Medium.woff2",
+        "format: Saira/fonts/webfonts/Saira-MediumItalic.woff2",
+        "format: Saira/fonts/webfonts/Saira-Regular.woff2",
+        "format: Saira/fonts/webfonts/Saira-SemiBold.woff2",
+        "format: Saira/fonts/webfonts/Saira-SemiBoldItalic.woff2",
+        "format: Saira/fonts/webfonts/Saira-Thin.woff2",
+        "format: Saira/fonts/webfonts/Saira-ThinItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-Black.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-BlackItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-Bold.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-BoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-ExtraBold.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-ExtraBoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-ExtraLight.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-ExtraLightItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-Italic.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-Light.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-LightItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-Medium.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-MediumItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-Regular.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-SemiBold.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-SemiBoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-Thin.woff2",
+        "format: Saira/fonts/webfonts/SairaCondensed-ThinItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-Black.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-BlackItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-Bold.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-BoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-ExtraBold.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-ExtraBoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-ExtraLight.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-ExtraLightItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-Italic.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-Light.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-LightItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-Medium.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-MediumItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-Regular.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-SemiBold.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-SemiBoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-Thin.woff2",
+        "format: Saira/fonts/webfonts/SairaExpanded-ThinItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-Black.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-BlackItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-Bold.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-BoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-ExtraBold.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-ExtraBoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-ExtraLight.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-ExtraLightItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-Italic.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-Light.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-LightItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-Medium.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-MediumItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-Regular.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-SemiBold.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-SemiBoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-Thin.woff2",
+        "format: Saira/fonts/webfonts/SairaExtraCondensed-ThinItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-Black.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-BlackItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-Bold.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-BoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-ExtraBold.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-ExtraBoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-ExtraLight.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-ExtraLightItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-Italic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-Light.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-LightItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-Medium.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-MediumItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-Regular.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-SemiBold.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-SemiBoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-Thin.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiCondensed-ThinItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-Black.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-BlackItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-Bold.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-BoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-ExtraBold.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-ExtraBoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-ExtraLight.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-ExtraLightItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-Italic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-Light.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-LightItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-Medium.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-MediumItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-Regular.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-SemiBold.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-SemiBoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-Thin.woff2",
+        "format: Saira/fonts/webfonts/SairaSemiExpanded-ThinItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-Black.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-BlackItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-Bold.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-BoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-ExtraBold.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-ExtraBoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-ExtraLight.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-ExtraLightItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-Italic.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-Light.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-LightItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-Medium.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-MediumItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-Regular.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-SemiBold.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-SemiBoldItalic.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-Thin.woff2",
+        "format: Saira/fonts/webfonts/SairaUltraCondensed-ThinItalic.woff2",
+        "format: SairaStencilOne/fonts/webfonts/woff/SairaStencilOne-Regular.woff",
+        "format: SairaStencilOne/fonts/webfonts/woff2/SairaStencilOne-Regular.woff2"
+      ],
+      "total_seconds": 2.4,
+      "upstream": "omnibus-type-saira"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Saira",
+          "files": 10,
+          "notes": [
+            "fsType differs across the family: {0, 4}",
+            "fonts/Saira-PARAMETRIC.ttf: fsType 4",
+            "old_files/2026.04.27/fonts/Saira-PARAMETRIC-APRIL.ttf: fsType 4",
+            "old_files/2026.05.04/fonts/Saira-PARAMETRIC-APRIL.ttf: fsType 4",
+            "old_files/2026.05.13/fonts/Saira-PARAMETRIC-APRIL copy.ttf: fsType 4",
+            "old_files/2026.0527/fonts/Saira-PARAMETRIC-MAY.ttf: fsType 4",
+            "old_files/2026.0610/fonts/Saira-PARAMETRIC.ttf: fsType 4",
+            "source-OMNIBUS_DS + UFO + TTF/Saira.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "saira",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 5.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 5.8,
+      "upstream": "omnibus-type-saira-parametric"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [
+        {
+          "family": "Saira Stencil",
+          "files": 38,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE names Apache-2.0",
+            "allowlist expects Apache-2.0, found OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "saira-stencil",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/SairaStencil-Black.woff2",
+        "format: fonts/webfonts/SairaStencil-BlackItalic.woff2",
+        "format: fonts/webfonts/SairaStencil-Bold.woff2",
+        "format: fonts/webfonts/SairaStencil-BoldItalic.woff2",
+        "format: fonts/webfonts/SairaStencil-ExtraBold.woff2",
+        "format: fonts/webfonts/SairaStencil-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/SairaStencil-ExtraLight.woff2",
+        "format: fonts/webfonts/SairaStencil-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/SairaStencil-Italic.woff2",
+        "format: fonts/webfonts/SairaStencil-Italic[wdth,wght].woff2",
+        "format: fonts/webfonts/SairaStencil-Light.woff2",
+        "format: fonts/webfonts/SairaStencil-LightItalic.woff2",
+        "format: fonts/webfonts/SairaStencil-Medium.woff2",
+        "format: fonts/webfonts/SairaStencil-MediumItalic.woff2",
+        "format: fonts/webfonts/SairaStencil-Regular.woff2",
+        "format: fonts/webfonts/SairaStencil-SemiBold.woff2",
+        "format: fonts/webfonts/SairaStencil-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/SairaStencil-Thin.woff2",
+        "format: fonts/webfonts/SairaStencil-ThinItalic.woff2",
+        "format: fonts/webfonts/SairaStencil[wdth,wght].woff2"
+      ],
+      "total_seconds": 1.3,
+      "upstream": "omnibus-type-saira-stencil"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Sansita",
+          "files": 24,
+          "notes": [],
+          "reasons": [],
+          "slug": "sansita",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/woff/Sansita-Black.woff",
+        "format: fonts/webfonts/woff/Sansita-BlackItalic.woff",
+        "format: fonts/webfonts/woff/Sansita-Bold.woff",
+        "format: fonts/webfonts/woff/Sansita-BoldItalic.woff",
+        "format: fonts/webfonts/woff/Sansita-ExtraBold.woff",
+        "format: fonts/webfonts/woff/Sansita-ExtraBoldItalic.woff",
+        "format: fonts/webfonts/woff/Sansita-Italic.woff",
+        "format: fonts/webfonts/woff/Sansita-Light.woff",
+        "format: fonts/webfonts/woff/Sansita-LightItalic.woff",
+        "format: fonts/webfonts/woff/Sansita-Medium.woff",
+        "format: fonts/webfonts/woff/Sansita-MediumItalic.woff",
+        "format: fonts/webfonts/woff/Sansita-Regular.woff",
+        "format: fonts/webfonts/woff2/Sansita-Black.woff2",
+        "format: fonts/webfonts/woff2/Sansita-BlackItalic.woff2",
+        "format: fonts/webfonts/woff2/Sansita-Bold.woff2",
+        "format: fonts/webfonts/woff2/Sansita-BoldItalic.woff2",
+        "format: fonts/webfonts/woff2/Sansita-ExtraBold.woff2",
+        "format: fonts/webfonts/woff2/Sansita-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/woff2/Sansita-Italic.woff2",
+        "format: fonts/webfonts/woff2/Sansita-Light.woff2",
+        "format: fonts/webfonts/woff2/Sansita-LightItalic.woff2",
+        "format: fonts/webfonts/woff2/Sansita-Medium.woff2",
+        "format: fonts/webfonts/woff2/Sansita-MediumItalic.woff2",
+        "format: fonts/webfonts/woff2/Sansita-Regular.woff2"
+      ],
+      "total_seconds": 1.3,
+      "upstream": "omnibus-type-sansita"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Sansita Swashed",
+          "files": 15,
+          "notes": [],
+          "reasons": [],
+          "slug": "sansita-swashed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/SansitaSwashed-Black.woff",
+        "format: fonts/webfonts/SansitaSwashed-Black.woff2",
+        "format: fonts/webfonts/SansitaSwashed-Bold.woff",
+        "format: fonts/webfonts/SansitaSwashed-Bold.woff2",
+        "format: fonts/webfonts/SansitaSwashed-ExtraBold.woff",
+        "format: fonts/webfonts/SansitaSwashed-ExtraBold.woff2",
+        "format: fonts/webfonts/SansitaSwashed-Light.woff",
+        "format: fonts/webfonts/SansitaSwashed-Light.woff2",
+        "format: fonts/webfonts/SansitaSwashed-Medium.woff",
+        "format: fonts/webfonts/SansitaSwashed-Medium.woff2",
+        "format: fonts/webfonts/SansitaSwashed-Regular.woff",
+        "format: fonts/webfonts/SansitaSwashed-Regular.woff2",
+        "format: fonts/webfonts/SansitaSwashed-SemiBold.woff",
+        "format: fonts/webfonts/SansitaSwashed-SemiBold.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "omnibus-type-sansita-swashed"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Texturina",
+          "files": 38,
+          "notes": [],
+          "reasons": [],
+          "slug": "texturina",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Texturina 12pt",
+          "files": 36,
+          "notes": [],
+          "reasons": [],
+          "slug": "texturina-12pt",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Texturina 72pt",
+          "files": 36,
+          "notes": [],
+          "reasons": [],
+          "slug": "texturina-72pt",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Texturina-Black.woff2",
+        "format: fonts/webfonts/Texturina-BlackItalic.woff2",
+        "format: fonts/webfonts/Texturina-Bold.woff2",
+        "format: fonts/webfonts/Texturina-BoldItalic.woff2",
+        "format: fonts/webfonts/Texturina-ExtraBold.woff2",
+        "format: fonts/webfonts/Texturina-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/Texturina-ExtraLight.woff2",
+        "format: fonts/webfonts/Texturina-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/Texturina-Italic.woff2",
+        "format: fonts/webfonts/Texturina-Light.woff2",
+        "format: fonts/webfonts/Texturina-LightItalic.woff2",
+        "format: fonts/webfonts/Texturina-Medium.woff2",
+        "format: fonts/webfonts/Texturina-MediumItalic.woff2",
+        "format: fonts/webfonts/Texturina-Regular.woff2",
+        "format: fonts/webfonts/Texturina-SemiBold.woff2",
+        "format: fonts/webfonts/Texturina-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/Texturina-Thin.woff2",
+        "format: fonts/webfonts/Texturina-ThinItalic.woff2",
+        "format: fonts/webfonts/Texturina12pt-Black.woff2",
+        "format: fonts/webfonts/Texturina12pt-BlackItalic.woff2",
+        "format: fonts/webfonts/Texturina12pt-Bold.woff2",
+        "format: fonts/webfonts/Texturina12pt-BoldItalic.woff2",
+        "format: fonts/webfonts/Texturina12pt-ExtraBold.woff2",
+        "format: fonts/webfonts/Texturina12pt-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/Texturina12pt-ExtraLight.woff2",
+        "format: fonts/webfonts/Texturina12pt-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/Texturina12pt-Italic.woff2",
+        "format: fonts/webfonts/Texturina12pt-Light.woff2",
+        "format: fonts/webfonts/Texturina12pt-LightItalic.woff2",
+        "format: fonts/webfonts/Texturina12pt-Medium.woff2",
+        "format: fonts/webfonts/Texturina12pt-MediumItalic.woff2",
+        "format: fonts/webfonts/Texturina12pt-Regular.woff2",
+        "format: fonts/webfonts/Texturina12pt-SemiBold.woff2",
+        "format: fonts/webfonts/Texturina12pt-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/Texturina12pt-Thin.woff2",
+        "format: fonts/webfonts/Texturina12pt-ThinItalic.woff2",
+        "format: fonts/webfonts/Texturina72pt-Black.woff2",
+        "format: fonts/webfonts/Texturina72pt-BlackItalic.woff2",
+        "format: fonts/webfonts/Texturina72pt-Bold.woff2",
+        "format: fonts/webfonts/Texturina72pt-BoldItalic.woff2",
+        "format: fonts/webfonts/Texturina72pt-ExtraBold.woff2",
+        "format: fonts/webfonts/Texturina72pt-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/Texturina72pt-ExtraLight.woff2",
+        "format: fonts/webfonts/Texturina72pt-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/Texturina72pt-Italic.woff2",
+        "format: fonts/webfonts/Texturina72pt-Light.woff2",
+        "format: fonts/webfonts/Texturina72pt-LightItalic.woff2",
+        "format: fonts/webfonts/Texturina72pt-Medium.woff2",
+        "format: fonts/webfonts/Texturina72pt-MediumItalic.woff2",
+        "format: fonts/webfonts/Texturina72pt-Regular.woff2",
+        "format: fonts/webfonts/Texturina72pt-SemiBold.woff2",
+        "format: fonts/webfonts/Texturina72pt-SemiBoldItalic.woff2",
+        "format: fonts/webfonts/Texturina72pt-Thin.woff2",
+        "format: fonts/webfonts/Texturina72pt-ThinItalic.woff2"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "omnibus-type-texturina"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Truculenta",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "truculenta",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Truculenta 12pt",
+          "files": 18,
+          "notes": [],
+          "reasons": [],
+          "slug": "truculenta-12pt",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Truculenta 12pt Condensed",
+          "files": 18,
+          "notes": [],
+          "reasons": [],
+          "slug": "truculenta-12pt-condensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Truculenta 12pt Expanded",
+          "files": 18,
+          "notes": [],
+          "reasons": [],
+          "slug": "truculenta-12pt-expanded",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Truculenta 72pt",
+          "files": 18,
+          "notes": [],
+          "reasons": [],
+          "slug": "truculenta-72pt",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Truculenta 72pt Condensed",
+          "files": 18,
+          "notes": [],
+          "reasons": [],
+          "slug": "truculenta-72pt-condensed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Truculenta 72pt Expanded",
+          "files": 18,
+          "notes": [],
+          "reasons": [],
+          "slug": "truculenta-72pt-expanded",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Truculenta Original",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "truculenta-original",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Truculenta-Original/woff2/TruculentaOriginal-Bold.woff2",
+        "format: Truculenta-Original/woff2/TruculentaOriginal-Dirty.woff2",
+        "format: Truculenta-Original/woff2/TruculentaOriginal-Regular.woff2",
+        "format: Truculenta-Original/woff2/TruculentaOriginal-Thin.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta12pt-Black.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta12pt-Bold.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta12pt-ExtraBold.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta12pt-ExtraLight.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta12pt-Light.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta12pt-Medium.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta12pt-Regular.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta12pt-SemiBold.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta12pt-Thin.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta72pt-Black.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta72pt-Bold.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta72pt-ExtraBold.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta72pt-ExtraLight.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta72pt-Light.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta72pt-Medium.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta72pt-Regular.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta72pt-SemiBold.woff2",
+        "format: fonts/Truculenta/fonts/woff2/Truculenta72pt-Thin.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta12ptCondensed-Black.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta12ptCondensed-Bold.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta12ptCondensed-ExtraBold.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta12ptCondensed-ExtraLight.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta12ptCondensed-Light.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta12ptCondensed-Medium.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta12ptCondensed-Regular.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta12ptCondensed-SemiBold.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta12ptCondensed-Thin.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta72ptCondensed-Black.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta72ptCondensed-Bold.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta72ptCondensed-ExtraBold.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta72ptCondensed-ExtraLight.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta72ptCondensed-Light.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta72ptCondensed-Medium.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta72ptCondensed-Regular.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta72ptCondensed-SemiBold.woff2",
+        "format: fonts/TruculentaCondensed/fonts/woff2/Truculenta72ptCondensed-Thin.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta12ptExpanded-Black.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta12ptExpanded-Bold.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta12ptExpanded-ExtraBold.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta12ptExpanded-ExtraLight.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta12ptExpanded-Light.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta12ptExpanded-Medium.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta12ptExpanded-Regular.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta12ptExpanded-SemiBold.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta12ptExpanded-Thin.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta72ptExpanded-Black.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta72ptExpanded-Bold.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta72ptExpanded-ExtraBold.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta72ptExpanded-ExtraLight.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta72ptExpanded-Light.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta72ptExpanded-Medium.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta72ptExpanded-Regular.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta72ptExpanded-SemiBold.woff2",
+        "format: fonts/TruculentaExpanded/fonts/woff2/Truculenta72ptExpanded-Thin.woff2"
+      ],
+      "total_seconds": 3.7,
+      "upstream": "omnibus-type-truculenta"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 1.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.1,
+      "upstream": "omnibus-type-unna"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "openmaptiles-genfontgl"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Kufam",
+          "files": 13,
+          "notes": [],
+          "reasons": [],
+          "slug": "kufam",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Kufam Arabic Latin Roman",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other"
+          ],
+          "slug": "kufam-arabic-latin-roman",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Test",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "test",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.7,
+      "upstream": "originaltype-kufam"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Jharokha",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "jharokha",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.5,
+      "kind": "git",
+      "notes": "Listed by: fontsource (jharokha).",
+      "skipped": [
+        "format: fonts/Jharokha-Regular.woff"
+      ],
+      "total_seconds": 1.5,
+      "upstream": "orijitghosh-jharokha"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Didact Gothic",
+          "files": 3,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "didact-gothic",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.9,
+      "upstream": "ossobuffo-didact-gothic"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Jura",
+          "files": 16,
+          "notes": [],
+          "reasons": [],
+          "slug": "jura",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github; fedora (ossobuffo-jura-fonts).",
+      "skipped": [
+        "format: fonts/webfonts/Jura-Bold.woff2",
+        "format: fonts/webfonts/Jura-Light.woff2",
+        "format: fonts/webfonts/Jura-Medium.woff2",
+        "format: fonts/webfonts/Jura-Regular.woff2",
+        "format: fonts/webfonts/Jura-SemiBold.woff2"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "ossobuffo-jura"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Outfit",
+          "files": 19,
+          "notes": [],
+          "reasons": [],
+          "slug": "outfit",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github. Repository is archived.",
+      "skipped": [
+        "format: fonts/webfonts/Outfit-Black.woff2",
+        "format: fonts/webfonts/Outfit-Bold.woff2",
+        "format: fonts/webfonts/Outfit-ExtraBold.woff2",
+        "format: fonts/webfonts/Outfit-ExtraLight.woff2",
+        "format: fonts/webfonts/Outfit-Light.woff2",
+        "format: fonts/webfonts/Outfit-Medium.woff2",
+        "format: fonts/webfonts/Outfit-Regular.woff2",
+        "format: fonts/webfonts/Outfit-SemiBold.woff2",
+        "format: fonts/webfonts/Outfit-Thin.woff2"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "outfitio-outfit-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Pandai Junior",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "pandai-junior",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Pandai Junior Dashed",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "pandai-junior-dashed",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Pandai Junior Outline",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "pandai-junior-outline",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 5.6,
+      "kind": "git",
+      "notes": "Listed by: fontsource (pandai-junior).",
+      "skipped": [
+        "format: fonts/PandaiJunior-AllStyles.ttc",
+        "format: web/PandaiJunior-Bold.woff2",
+        "format: web/PandaiJunior-BoldItalic.woff2",
+        "format: web/PandaiJunior-Italic.woff2",
+        "format: web/PandaiJunior-Light.woff2",
+        "format: web/PandaiJunior-LightItalic.woff2",
+        "format: web/PandaiJunior-Medium.woff2",
+        "format: web/PandaiJunior-MediumItalic.woff2",
+        "format: web/PandaiJunior-Regular.woff2",
+        "format: web/PandaiJunior-SemiBold.woff2",
+        "format: web/PandaiJunior-SemiBoldItalic.woff2",
+        "format: web/PandaiJuniorDashed-Regular.woff2",
+        "format: web/PandaiJuniorOutline-Regular.woff2",
+        "format: web/full/PandaiJunior-Bold.woff2",
+        "format: web/full/PandaiJunior-BoldItalic.woff2",
+        "format: web/full/PandaiJunior-Italic.woff2",
+        "format: web/full/PandaiJunior-Light.woff2",
+        "format: web/full/PandaiJunior-LightItalic.woff2",
+        "format: web/full/PandaiJunior-Medium.woff2",
+        "format: web/full/PandaiJunior-MediumItalic.woff2",
+        "format: web/full/PandaiJunior-Regular.woff2",
+        "format: web/full/PandaiJunior-SemiBold.woff2",
+        "format: web/full/PandaiJunior-SemiBoldItalic.woff2",
+        "format: web/full/PandaiJuniorDashed-Regular.woff2",
+        "format: web/full/PandaiJuniorOutline-Regular.woff2"
+      ],
+      "total_seconds": 5.6,
+      "upstream": "p-n-ai-font-pandai-junior"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Joan",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "joan",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Joan-Regular.woff2"
+      ],
+      "total_seconds": 0.9,
+      "upstream": "paolobiagini-joan"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Tracet Lligada",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "tracet-lligada",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Tracet Lligada Dotted",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "tracet-lligada-dotted",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Tracet Pal",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "tracet-pal",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Tracet Pal Dotted",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "tracet-pal-dotted",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.8,
+      "kind": "git",
+      "notes": "Listed by: fontsource (tracet-lligada, tracet-lligada-dotted, tracet-pal, ...).",
+      "skipped": [],
+      "total_seconds": 2.9,
+      "upstream": "paraula-tracet"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [
+        {
+          "family": "Hanzi-Pinyin-Font",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "hanzi-pinyin-font",
+          "spdx": "Apache-2.0",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Hanzi-Pinyin-Font.top.woff2"
+      ],
+      "total_seconds": 1.8,
+      "upstream": "parlr-hanzi-pinyin-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "CEF Fonts CJK",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "cef-fonts-cjk",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "CEF Fonts CJK Mono",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "cef-fonts-cjk-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 6.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 6.9,
+      "upstream": "partyb0ssishere-cef-fonts-cjk"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "Agave",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "agave",
+          "spdx": "MIT",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.7,
+      "upstream": "pavel-agave-code"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Fliege Mono",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "fliege-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: font/WOFF2/FliegeMono-Black.woff2",
+        "format: font/WOFF2/FliegeMono-Bold.woff2",
+        "format: font/WOFF2/FliegeMono-ExtraBold.woff2",
+        "format: font/WOFF2/FliegeMono-ExtraLight.woff2",
+        "format: font/WOFF2/FliegeMono-Light.woff2",
+        "format: font/WOFF2/FliegeMono-Medium.woff2",
+        "format: font/WOFF2/FliegeMono-Regular.woff2",
+        "format: font/WOFF2/FliegeMono-SemiBold.woff2",
+        "format: font/WOFF2/FliegeMono-Thin.woff2",
+        "format: font/variable/FliegeMonoVF.woff2",
+        "format: website-demo/build/_app/immutable/assets/FliegeMonoVF.CGNOsgpi.woff2",
+        "format: website-demo/src/FliegeMonoVF.woff2"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "pavellaptev-fliege-mono"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Kibernetyk Mono",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "kibernetyk-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.3,
+      "kind": "git",
+      "notes": "Listed by: github; fontsource (kibernetyk-mono).",
+      "skipped": [
+        "format: docs/assets/fonts/Geist-Variable.woff2"
+      ],
+      "total_seconds": 2.3,
+      "upstream": "pavlokilko-kibernetykmono"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Pear Sans",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "pear-sans",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: fontsource (pear-sans).",
+      "skipped": [],
+      "total_seconds": 1.6,
+      "upstream": "pearway-pear-sans"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 0.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.6,
+      "upstream": "petabyt-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Sen",
+          "files": 4,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "sen",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Sen-Bold",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "sen-bold",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Sen-Regular",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "sen-regular",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Webfonts/Sen-Bold.woff",
+        "format: Webfonts/Sen-ExtraBold.woff",
+        "format: Webfonts/Sen-Regular.woff"
+      ],
+      "total_seconds": 1.4,
+      "upstream": "philatype-sen"
+    }
+  ],
+  "retrieved": "2026-12-15"
+}

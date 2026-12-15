@@ -1,0 +1,102 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2015 by Kosal Sen, Philatype. All rights reserved.",
+  "designer": "Kosal Sen, Philatype",
+  "family": "Sen",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-a9,ae-b1,b4,b6-b8,bf-107,10c-113,116-11b,122-123,12a-12b,12e-12f,132-133,136-137,139-148,14a-14d,150-15b,15e-167,16a-16b,16e-17e,2c6-2c7,2d8-2dd,326,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,20ac,2122,2212,2248,2260,2264-2265",
+      "fstype": 8,
+      "path": "OTFs/Sen-Bold.otf",
+      "postscript": [
+        "Sen-Bold"
+      ],
+      "sha256": "3b41092bb14a41f3f68c17f062d92f59c4254864f3b94b6ff4c28167f3dc0d0f",
+      "size": 23436,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-a9,ae-b1,b4,b6-b8,bf-107,10c-113,116-11b,122-123,12a-12b,12e-12f,132-133,136-137,139-148,14a-14d,150-15b,15e-167,16a-16b,16e-17e,2c6-2c7,2d8-2dd,326,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,20ac,2122,2212,2248,2260,2264-2265",
+      "fstype": 8,
+      "path": "OTFs/Sen-ExtraBold.otf",
+      "postscript": [
+        "Sen-ExtraBold"
+      ],
+      "sha256": "a8959550377914fcf7b5cdf2a7d9ecd0b1608dffe9e6b2d7d7fa8ee19efb00ec",
+      "size": 23332,
+      "style": "normal",
+      "weight": 800
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-a9,ae-b1,b4,b6-b8,bf-107,10c-113,116-11b,122-123,12a-12b,12e-12f,132-133,136-137,139-148,14a-14d,150-15b,15e-167,16a-16b,16e-17e,2c6-2c7,2d8-2dd,326,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,20ac,2122,2212,2248,2260,2264-2265",
+      "fstype": 8,
+      "path": "OTFs/Sen-Regular.otf",
+      "postscript": [
+        "Sen-Regular"
+      ],
+      "sha256": "99119fa534d5f6f5f1048c8c4f9138d40ca5ebe6e4a8c34fa1b19b1b6c36216f",
+      "size": 22176,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-a9,ae-b1,b4,b6-b8,bf-107,10c-113,116-11b,122-123,12a-12b,12e-12f,132-133,136-137,139-148,14a-14d,150-15b,15e-167,16a-16b,16e-17e,2c6-2c7,2d8-2dd,326,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,20ac,2122,2212,2248,2260,2264-2265",
+      "fstype": 8,
+      "path": "Webfonts/Sen-ExtraBold.ttf",
+      "postscript": [
+        "Sen-ExtraBold"
+      ],
+      "sha256": "5bd7bc1844449da074bae6fbc23e5390e3b6fcaabd2536b47fdbf6680eed9c9f",
+      "size": 59396,
+      "style": "normal",
+      "weight": 800
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL_License.txt",
+      "sha256": "93a92d23c4fefe45c93e8566a885304b56adab740832438e6b3b44d5be0aa5a5",
+      "size": 4493
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "fontlog",
+      "path": "fontlog.txt",
+      "sha256": "76457860e97841fe6cc06f34b89ffbc3af3df4f74b96bc4c4950038c32ae43f0",
+      "size": 536
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [
+    "Sen"
+  ],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "sen",
+  "upstream": {
+    "allowlist": "philatype-sen",
+    "commit": "716464474685ad91a33c1746cfa508430ffd210b",
+    "kind": "git",
+    "tag": "v1.001",
+    "url": "https://github.com/philatype/Sen"
+  },
+  "version": "1.001;PS 001.001;hotconv 1.0.70;makeotf.lib2.5.58329"
+}

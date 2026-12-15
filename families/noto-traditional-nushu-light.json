@@ -1,0 +1,81 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
+  "designer": "LIU Zhao",
+  "family": "Noto Traditional Nushu Light",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a,2002-2003,3000,4e00,4e66,4f20,4f53,5973,7edf,16fe1,1b170-1b2fb",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoTraditionalNushuLight-Light.otf",
+      "postscript": [
+        "NotoTraditionalNushu-Light"
+      ],
+      "sha256": "a62b25ab1a082e116424342c712277b140e962865c809c1fa39211fdb45b272f",
+      "size": 157300,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a,2002-2003,3000,4e00,4e66,4f20,4f53,5973,7edf,16fe1,1b170-1b2fb",
+      "fstype": 0,
+      "path": "fonts/ttf/hinted/instance_ttf/NotoTraditionalNushuLight-Light.ttf",
+      "postscript": [
+        "NotoTraditionalNushu-Light"
+      ],
+      "sha256": "d46815906a0881096d98fbc898bd43d956d06a087dd6b010fa93a524468210b3",
+      "size": 268820,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a,2002-2003,3000,4e00,4e66,4f20,4f53,5973,7edf,16fe1,1b170-1b2fb",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoTraditionalNushuLight-Light.ttf",
+      "postscript": [
+        "NotoTraditionalNushu-Light"
+      ],
+      "sha256": "22833b1d00745923ef105c66dc4a0e0d4c97c8b135dbe8575b9455575615b293",
+      "size": 209172,
+      "style": "normal",
+      "weight": 300
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-traditional-nushu-light",
+  "upstream": {
+    "allowlist": "notofonts-nototraditionalnushu",
+    "commit": "d8380c3afa9bc4def032a999268f3a7e921eef8d",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoTraditionalNushu"
+  },
+  "version": "1.000"
+}

@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "HANDWRITING"
+  ],
+  "copyright": "Copyright 2026 The Scrivi Project Authors (https://github.com/r1zr7/scrivi)",
+  "designer": "Alessandro Resch",
+  "family": "Scrivi",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,1b7,1cd-1ce,1d3-1d4,1e4-1e9,1ee-1ef,1fe-1ff,218-21b,21e-21f,237,292,2bb,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ebc-1ebd,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,25cc",
+      "fstype": 0,
+      "path": "fonts/ttf/Scrivi-Regular.ttf",
+      "postscript": [
+        "Scrivi-Regular"
+      ],
+      "sha256": "a9413aff10e8f6f14ef370c2b7d779223aec3e185636b1020ca7af9c1a7e6983",
+      "size": 104156,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "7ed99a1582b5adde8495e9523136d7db876ae2b6505ecfb0729cf1f4737648d0",
+      "size": 4369
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "81c1d201998b8521773a97931ee5636fb113754a1f644b11c79dd2f58e6a9c5a",
+      "size": 135
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "cf020f7ca19d170010ed654dc250930c7f68f93b717b488c1b6c544e1b5ee962",
+      "size": 4421
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "scrivi",
+  "upstream": {
+    "allowlist": "r1zr7-scrivi",
+    "commit": "28045158b2832f3960720e94a51169686bd9edc8",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/r1zr7/scrivi"
+  },
+  "version": "1.004"
+}

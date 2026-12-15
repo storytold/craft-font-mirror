@@ -1,0 +1,56 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright (c) 2016, romeovs",
+  "designer": "",
+  "family": "creep2",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-100,103,10c-10f,11a-11b,13d-13e,147-148,156-157,160-161,164-165,16e-16f,17d-17e,219,2c7,2da,391-3a9,3b1-3c9,1e9e,2010-2027,2032-203a,203c,203e-2042,204f-2051,20ac,2122,2190-2199,21d0-21d3,2200-2213,2260,229e-229f,2500,2502,250c-254b,256d-2570,25a1-25a2,25aa,25b2-25b4,2600-2602,2661,2665,2713-2716,272e,2744,27c2-27c4,27d6-27d7,27dc-27de,2919-291c,2b60-2b62,2b64,2b80-2b83,e0a0-e0a2,e0b0-e0b3,e0c0-e0c6,e0d1,f031,f033-f03d,f057-f059,f061,f073,f078-f079,f07e,f0cf-f0d1,f0d5-f0dc,f0de-f0e0,f0ed-f0f0",
+      "fstype": 8,
+      "path": "creep2.ttf",
+      "postscript": [
+        "creep2"
+      ],
+      "sha256": "dd72503a135ce759962170e0a4a1234689ebbb6744ed9e86f226788e8b851b73",
+      "size": 13128,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "70d46ec83de739e634fa9629891320ff87390ef92a27b78008233a43d7d906e0",
+      "size": 1082
+    },
+    "name_table": {},
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "creep2",
+  "upstream": {
+    "allowlist": "raymond-w-ko-creep2",
+    "commit": "69dc0de03d89f31b8074981cec0be45d4aceb245",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/raymond-w-ko/creep2"
+  },
+  "version": "001.000"
+}

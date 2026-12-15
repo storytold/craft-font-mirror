@@ -1,0 +1,67 @@
+{
+  "categories": [],
+  "copyright": "Copyright 1993 and 2020 by Peter S. Baker.",
+  "designer": "Peter S. Baker",
+  "family": "Cissanthemos",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,20-7e,a0-101,110-113,12a-12b,131,141-142,14c-14d,152-153,16a-16b,17f,1e2-1e3,1f7,1fc-1fd,232-233,237,2c6,2dc,300-304,308,30a,35e,2010-2015,2018-201f,2024-2026,2039-203a,2e34,a751,a753,a76a-a76b,a783,a785,e270-e271,fb00",
+      "fstype": 0,
+      "path": "font/Cissanthemos.otf",
+      "postscript": [
+        "Cissanthemos"
+      ],
+      "sha256": "3d6b48ff7231adef654c7c276d7f48258d074833c7f2895561632b8c6b9b64f6",
+      "size": 6423112,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "0,20-7e,a0-101,110-113,12a-12b,131,141-142,14c-14d,152-153,16a-16b,17f,1e2-1e3,1f7,1fc-1fd,232-233,237,2c6,2dc,300-304,308,30a,35e,2010-2015,2018-201f,2024-2026,2039-203a,2e34,a751,a753,a76a-a76b,a783,a785,e270-e271,fb00",
+      "fstype": 0,
+      "path": "font/Cissanthemos.ttf",
+      "postscript": [
+        "Cissanthemos"
+      ],
+      "sha256": "ee9b70c583f4a2f01e11af20cdb2e642fda5e0b7f37a698aac6e8e16567eed5e",
+      "size": 1197704,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "21c95c8faaf67862969072ae776508979955915e85acaa219156c7544943204b",
+      "size": 4365
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "cissanthemos",
+  "upstream": {
+    "allowlist": "psb1558-cissanthemos-font",
+    "commit": "41c745eea7665897355225ace43ed675fec57816",
+    "kind": "git",
+    "tag": "v3.000",
+    "url": "https://github.com/psb1558/Cissanthemos-font"
+  },
+  "version": "2.000"
+}

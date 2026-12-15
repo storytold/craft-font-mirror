@@ -1,0 +1,3748 @@
+{
+  "entries": [
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "VT323",
+          "files": 4,
+          "notes": [
+            "fsType differs across the family: {0, 8}"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "vt323",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "VT323_v2",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "vt323-v2",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.6,
+      "upstream": "phoikoi-vt323"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Photonico Code",
+          "files": 21,
+          "notes": [],
+          "reasons": [],
+          "slug": "photonico-code",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 4.5,
+      "upstream": "photonico-photonico-code"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "BoutiqueBitmap7x7 1.71",
+          "files": 1,
+          "notes": [
+            "licence LicenseRef-Personal-Use AND OFL-1.1 is in the DENY class",
+            "allowlist expects MIT, found LicenseRef-Personal-Use AND OFL-1.1"
+          ],
+          "reasons": [
+            "license-class-review",
+            "license-mismatch",
+            "name-table-license-missing"
+          ],
+          "slug": "boutiquebitmap7x7-1-71",
+          "spdx": "LicenseRef-Personal-Use AND OFL-1.1",
+          "state": "rejected"
+        },
+        {
+          "family": "BoutiqueBitmap9x9 1.93",
+          "files": 1,
+          "notes": [
+            "licence LicenseRef-Personal-Use AND OFL-1.1 is in the DENY class",
+            "allowlist expects MIT, found LicenseRef-Personal-Use AND OFL-1.1"
+          ],
+          "reasons": [
+            "license-class-review",
+            "license-mismatch",
+            "name-table-license-missing"
+          ],
+          "slug": "boutiquebitmap9x9-1-93",
+          "spdx": "LicenseRef-Personal-Use AND OFL-1.1",
+          "state": "rejected"
+        },
+        {
+          "family": "Galmuri11",
+          "files": 1,
+          "notes": [
+            "allowlist expects MIT, found OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "galmuri11",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Galmuri7",
+          "files": 1,
+          "notes": [
+            "allowlist expects MIT, found OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "galmuri7",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Galmuri9",
+          "files": 1,
+          "notes": [
+            "allowlist expects MIT, found OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "galmuri9",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "GalmuriMono7",
+          "files": 1,
+          "notes": [
+            "allowlist expects MIT, found OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "galmurimono7",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "MisakiGothic",
+          "files": 1,
+          "notes": [
+            "LICENSE-MIT names MIT but LICENSE-OFL names OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "name-table-license-absent"
+          ],
+          "slug": "misakigothic",
+          "spdx": "MIT",
+          "state": "review"
+        },
+        {
+          "family": "MisekiBitmap",
+          "files": 1,
+          "notes": [
+            "allowlist expects MIT, found OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "name-table-license-missing"
+          ],
+          "slug": "misekibitmap",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 5.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: assets/fonts/cubic-11/Cubic_11.woff2"
+      ],
+      "total_seconds": 5.3,
+      "upstream": "pixel-font-studio-fusion-bold-pixel-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Monostain",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "monostain",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: fontsource (monostain).",
+      "skipped": [
+        "format: fonts/webfonts/Monostain-Bold.woff2",
+        "format: fonts/webfonts/Monostain-BoldItalic.woff2",
+        "format: fonts/webfonts/Monostain-Italic.woff2",
+        "format: fonts/webfonts/Monostain-Regular.woff2"
+      ],
+      "total_seconds": 1.7,
+      "upstream": "planetrenox-monostainfont"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Saddha",
+          "files": 6,
+          "notes": [],
+          "reasons": [],
+          "slug": "saddha",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Seela",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "seela",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Viriya",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "viriya",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 4.3,
+      "kind": "git",
+      "notes": "Listed by: fontsource (saddha, seela, viriya).",
+      "skipped": [
+        "format: fonts/saddha/webfonts/Saddha-Bold.woff2",
+        "format: fonts/saddha/webfonts/Saddha-ExtraBold.woff2",
+        "format: fonts/saddha/webfonts/Saddha-Medium.woff2",
+        "format: fonts/saddha/webfonts/Saddha-Regular.woff2",
+        "format: fonts/saddha/webfonts/Saddha-SemiBold.woff2",
+        "format: fonts/saddha/webfonts/Saddha[wght].woff2",
+        "format: fonts/seela/webfonts/Seela-Regular.woff2",
+        "format: fonts/viriya/webfonts/Viriya-Regular.woff2"
+      ],
+      "total_seconds": 4.4,
+      "upstream": "pnfo-sinhala-unicode-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "PocketGull",
+          "files": 10,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull ASL",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-asl",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Algo",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-algo",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Astrolabe VF",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0",
+            "fonts/foundry/PocketGull-Astrolabe-VF.ttf: fsType 4"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "pocketgull-astrolabe-vf",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Botanica",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-botanica",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Chem",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-chem",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Emoji",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-emoji",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Genome",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-genome",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Halftone",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-halftone",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Inline",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-inline",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Kinpaku",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "name-table-license-absent"
+          ],
+          "slug": "pocketgull-kinpaku",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Kintsugi",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-kintsugi",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Kintsugi Gold",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "name-table-license-absent"
+          ],
+          "slug": "pocketgull-kintsugi-gold",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Kumiko",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0",
+            "fonts/foundry/PocketGull-Kumiko.ttf: fsType 4"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "pocketgull-kumiko",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Kumiko VF",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0",
+            "fonts/foundry/PocketGull-Kumiko-VF.ttf: fsType 4"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "pocketgull-kumiko-vf",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Lab",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-lab",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Learn",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-learn",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Math",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-math",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Mono",
+          "files": 3,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-mono",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Music",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-music",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Numerics",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-numerics",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Outline",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-outline",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Press",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-press",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Secession",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-secession",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Secession VF",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0",
+            "fonts/foundry/PocketGull-Secession-VF.ttf: fsType 4"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "pocketgull-secession-vf",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Serif",
+          "files": 2,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-serif",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Serif VF",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-serif-vf",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Serif Var",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-serif-var",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Sign",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-sign",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Sign VF",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-sign-vf",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Slab",
+          "files": 2,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-slab",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Soft",
+          "files": 2,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-soft",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull Soft Display",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-soft-display",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "PocketGull VF",
+          "files": 1,
+          "notes": [
+            "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "pocketgull-vf",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 30.0,
+      "kind": "git",
+      "notes": "Listed by: fontsource (pocketgull, pocketgull-inline, pocketgull-mono, ...).",
+      "skipped": [
+        "format: distribution/upcycled/PocketGull-Botanica.woff2",
+        "format: distribution/upcycled/PocketGull-Kintsugi.woff2",
+        "format: fonts/foundry/PocketGull-Astrolabe-VF.woff2",
+        "format: fonts/foundry/PocketGull-Kumiko-VF.woff2",
+        "format: fonts/foundry/PocketGull-Kumiko.woff2",
+        "format: fonts/foundry/PocketGull-Secession-VF.woff2",
+        "format: fonts/foundry/PocketGull-Secession.woff2",
+        "format: fonts/woff2/PocketGull-ASL.woff2",
+        "format: fonts/woff2/PocketGull-Algo.woff2",
+        "format: fonts/woff2/PocketGull-Antigravity.woff2",
+        "format: fonts/woff2/PocketGull-Black.woff2",
+        "format: fonts/woff2/PocketGull-Bold-Core.woff2",
+        "format: fonts/woff2/PocketGull-Bold.woff2",
+        "format: fonts/woff2/PocketGull-BoldItalic.woff2",
+        "format: fonts/woff2/PocketGull-Botanica.woff2",
+        "format: fonts/woff2/PocketGull-Chem.woff2",
+        "format: fonts/woff2/PocketGull-Chiseltip.woff2",
+        "format: fonts/woff2/PocketGull-CondensedBold.woff2",
+        "format: fonts/woff2/PocketGull-Emoji.woff2",
+        "format: fonts/woff2/PocketGull-Fineliner-Core.woff2",
+        "format: fonts/woff2/PocketGull-Fineliner.woff2",
+        "format: fonts/woff2/PocketGull-Genome.woff2",
+        "format: fonts/woff2/PocketGull-Halftone.woff2",
+        "format: fonts/woff2/PocketGull-Inline.woff2",
+        "format: fonts/woff2/PocketGull-Italic.woff2",
+        "format: fonts/woff2/PocketGull-Kintsugi.woff2",
+        "format: fonts/woff2/PocketGull-Lab.woff2",
+        "format: fonts/woff2/PocketGull-Learn.woff2",
+        "format: fonts/woff2/PocketGull-MarkerRaw.woff2",
+        "format: fonts/woff2/PocketGull-Math.woff2",
+        "format: fonts/woff2/PocketGull-Micro-Core.woff2",
+        "format: fonts/woff2/PocketGull-Micro.woff2",
+        "format: fonts/woff2/PocketGull-Music.woff2",
+        "format: fonts/woff2/PocketGull-Numerics.woff2",
+        "format: fonts/woff2/PocketGull-Outline.woff2",
+        "format: fonts/woff2/PocketGull-Press.woff2",
+        "format: fonts/woff2/PocketGull-Regular-Core.woff2",
+        "format: fonts/woff2/PocketGull-Regular.woff2",
+        "format: fonts/woff2/PocketGull-Serif-Bold.woff2",
+        "format: fonts/woff2/PocketGull-Serif-Regular.woff2",
+        "format: fonts/woff2/PocketGull-Serif-VF.woff2",
+        "format: fonts/woff2/PocketGull-Sign-VF.woff2",
+        "format: fonts/woff2/PocketGull-Sign.woff2",
+        "format: fonts/woff2/PocketGull-Slab-Bold.woff2",
+        "format: fonts/woff2/PocketGull-Slab-Regular.woff2",
+        "format: fonts/woff2/PocketGull-Soft-Bold.woff2",
+        "format: fonts/woff2/PocketGull-Soft-Regular.woff2",
+        "format: fonts/woff2/PocketGull-Soft.woff2",
+        "format: fonts/woff2/PocketGull-VF.woff2",
+        "format: fonts/woff2/PocketGullMono-Bold.woff2",
+        "format: fonts/woff2/PocketGullMono-Italic.woff2",
+        "format: fonts/woff2/PocketGullMono-Regular.woff2",
+        "format: fonts/woff2/PocketGullSerif[wght].woff2",
+        "format: fonts/woff2/companions/PocketGull-AnatolianHieroglyphs-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Arabic-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Armenian-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Balinese-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Bamum-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-BassaVah-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Bengali-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-CJK-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Chakma-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Coptic-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Deseret-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Devanagari-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-EgyptianHieroglyphs-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Georgian-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Glagolitic-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Gothic-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Gujarati-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Gurmukhi-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-HanifiRohingya-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Hebrew-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Javanese-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Kannada-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Khmer-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Korean-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Lao-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-LinearB-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Lisu-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Malayalam-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-MeeteiMayek-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Miao-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Mongolian-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Myanmar-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-NKo-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Ogham-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-OlChiki-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-OldTurkic-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Oriya-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Osage-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Osmanya-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Phoenician-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Runic-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-SignWriting-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Sinhala-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Sundanese-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Syriac-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Tagalog-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Tamil-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Telugu-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Thaana-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Thai-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Tibetan-Companion.woff2",
+        "format: fonts/woff2/companions/PocketGull-Yi-Companion.woff2"
+      ],
+      "total_seconds": 30.7,
+      "upstream": "pocketgull-app-pocketgull-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Min Sans",
+          "files": 9,
+          "notes": [
+            "fonts/static/MinSans-Black.otf: name table says OFL-1.1 (ID 13/14), licence file says nothing",
+            "fonts/static/MinSans-Bold.otf: name table says OFL-1.1 (ID 13/14), licence file says nothing",
+            "fonts/static/MinSans-ExtraBold.otf: name table says OFL-1.1 (ID 13/14), licence file says nothing",
+            "fonts/static/MinSans-ExtraLight.otf: name table says OFL-1.1 (ID 13/14), licence file says nothing",
+            "fonts/static/MinSans-Light.otf: name table says OFL-1.1 (ID 13/14), licence file says nothing",
+            "fonts/static/MinSans-Medium.otf: name table says OFL-1.1 (ID 13/14), licence file says nothing",
+            "fonts/static/MinSans-Regular.otf: name table says OFL-1.1 (ID 13/14), licence file says nothing",
+            "fonts/static/MinSans-SemiBold.otf: name table says OFL-1.1 (ID 13/14), licence file says nothing",
+            "fonts/static/MinSans-Thin.otf: name table says OFL-1.1 (ID 13/14), licence file says nothing"
+          ],
+          "reasons": [
+            "no-license-file",
+            "license-mismatch"
+          ],
+          "slug": "min-sans",
+          "spdx": null,
+          "state": "rejected"
+        },
+        {
+          "family": "Min Sans VF",
+          "files": 1,
+          "notes": [
+            "fonts/variable/MinSansVF.ttf: name table says OFL-1.1 (ID 13/14), licence file says nothing"
+          ],
+          "reasons": [
+            "no-license-file",
+            "license-mismatch"
+          ],
+          "slug": "min-sans-vf",
+          "spdx": null,
+          "state": "rejected"
+        }
+      ],
+      "fetch_seconds": 16.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: web/fonts/static/MinSans-Black.woff2",
+        "format: web/fonts/static/MinSans-Bold.woff2",
+        "format: web/fonts/static/MinSans-ExtraBold.woff2",
+        "format: web/fonts/static/MinSans-ExtraLight.woff2",
+        "format: web/fonts/static/MinSans-Light.woff2",
+        "format: web/fonts/static/MinSans-Medium.woff2",
+        "format: web/fonts/static/MinSans-Regular.woff2",
+        "format: web/fonts/static/MinSans-SemiBold.woff2",
+        "format: web/fonts/static/MinSans-Thin.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_0.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_1.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_10.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_11.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_12.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_13.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_14.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_15.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_16.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_17.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_18.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_19.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_2.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_20.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_21.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_22.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_23.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_24.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_25.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_26.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_27.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_28.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_29.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_3.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_30.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_31.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_32.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_33.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_34.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_35.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_36.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_37.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_38.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_39.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_4.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_40.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_41.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_42.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_43.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_44.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_45.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_46.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_47.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_48.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_49.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_5.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_50.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_51.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_52.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_53.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_54.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_55.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_56.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_57.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_58.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_59.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_6.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_60.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_61.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_62.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_63.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_64.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_65.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_66.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_67.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_68.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_69.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_7.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_70.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_71.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_72.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_73.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_74.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_75.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_76.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_77.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_78.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_79.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_8.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_80.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_81.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_82.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Black_9.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_0.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_1.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_10.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_11.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_12.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_13.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_14.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_15.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_16.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_17.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_18.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_19.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_2.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_20.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_21.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_22.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_23.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_24.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_25.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_26.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_27.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_28.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_29.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_3.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_30.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_31.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_32.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_33.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_34.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_35.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_36.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_37.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_38.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_39.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_4.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_40.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_41.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_42.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_43.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_44.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_45.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_46.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_47.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_48.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_49.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_5.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_50.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_51.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_52.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_53.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_54.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_55.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_56.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_57.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_58.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_59.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_6.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_60.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_61.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_62.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_63.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_64.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_65.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_66.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_67.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_68.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_69.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_7.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_70.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_71.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_72.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_73.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_74.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_75.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_76.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_77.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_78.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_79.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_8.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_80.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_81.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_82.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Bold_9.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_0.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_1.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_10.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_11.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_12.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_13.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_14.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_15.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_16.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_17.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_18.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_19.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_2.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_20.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_21.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_22.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_23.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_24.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_25.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_26.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_27.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_28.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_29.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_3.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_30.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_31.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_32.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_33.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_34.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_35.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_36.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_37.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_38.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_39.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_4.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_40.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_41.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_42.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_43.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_44.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_45.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_46.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_47.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_48.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_49.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_5.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_50.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_51.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_52.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_53.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_54.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_55.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_56.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_57.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_58.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_59.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_6.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_60.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_61.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_62.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_63.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_64.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_65.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_66.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_67.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_68.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_69.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_7.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_70.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_71.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_72.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_73.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_74.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_75.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_76.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_77.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_78.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_79.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_8.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_80.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_81.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_82.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraBold_9.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_0.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_1.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_10.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_11.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_12.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_13.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_14.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_15.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_16.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_17.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_18.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_19.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_2.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_20.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_21.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_22.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_23.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_24.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_25.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_26.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_27.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_28.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_29.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_3.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_30.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_31.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_32.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_33.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_34.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_35.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_36.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_37.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_38.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_39.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_4.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_40.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_41.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_42.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_43.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_44.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_45.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_46.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_47.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_48.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_49.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_5.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_50.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_51.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_52.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_53.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_54.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_55.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_56.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_57.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_58.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_59.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_6.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_60.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_61.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_62.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_63.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_64.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_65.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_66.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_67.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_68.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_69.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_7.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_70.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_71.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_72.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_73.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_74.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_75.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_76.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_77.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_78.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_79.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_8.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_80.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_81.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_82.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-ExtraLight_9.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_0.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_1.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_10.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_11.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_12.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_13.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_14.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_15.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_16.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_17.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_18.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_19.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_2.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_20.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_21.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_22.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_23.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_24.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_25.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_26.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_27.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_28.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_29.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_3.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_30.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_31.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_32.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_33.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_34.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_35.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_36.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_37.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_38.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_39.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_4.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_40.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_41.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_42.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_43.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_44.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_45.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_46.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_47.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_48.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_49.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_5.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_50.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_51.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_52.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_53.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_54.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_55.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_56.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_57.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_58.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_59.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_6.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_60.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_61.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_62.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_63.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_64.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_65.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_66.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_67.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_68.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_69.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_7.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_70.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_71.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_72.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_73.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_74.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_75.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_76.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_77.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_78.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_79.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_8.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_80.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_81.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_82.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Light_9.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_0.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_1.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_10.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_11.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_12.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_13.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_14.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_15.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_16.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_17.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_18.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_19.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_2.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_20.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_21.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_22.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_23.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_24.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_25.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_26.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_27.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_28.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_29.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_3.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_30.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_31.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_32.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_33.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_34.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_35.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_36.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_37.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_38.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_39.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_4.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_40.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_41.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_42.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_43.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_44.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_45.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_46.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_47.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_48.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_49.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_5.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_50.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_51.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_52.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_53.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_54.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_55.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_56.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_57.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_58.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_59.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_6.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_60.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_61.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_62.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_63.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_64.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_65.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_66.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_67.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_68.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_69.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_7.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_70.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_71.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_72.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_73.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_74.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_75.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_76.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_77.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_78.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_79.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_8.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_80.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_81.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_82.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Medium_9.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_0.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_1.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_10.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_11.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_12.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_13.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_14.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_15.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_16.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_17.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_18.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_19.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_2.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_20.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_21.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_22.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_23.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_24.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_25.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_26.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_27.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_28.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_29.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_3.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_30.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_31.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_32.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_33.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_34.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_35.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_36.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_37.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_38.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_39.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_4.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_40.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_41.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_42.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_43.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_44.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_45.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_46.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_47.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_48.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_49.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_5.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_50.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_51.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_52.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_53.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_54.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_55.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_56.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_57.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_58.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_59.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_6.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_60.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_61.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_62.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_63.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_64.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_65.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_66.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_67.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_68.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_69.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_7.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_70.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_71.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_72.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_73.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_74.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_75.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_76.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_77.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_78.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_79.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_8.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_80.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_81.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_82.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Regular_9.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_0.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_1.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_10.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_11.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_12.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_13.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_14.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_15.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_16.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_17.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_18.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_19.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_2.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_20.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_21.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_22.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_23.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_24.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_25.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_26.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_27.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_28.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_29.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_3.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_30.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_31.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_32.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_33.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_34.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_35.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_36.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_37.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_38.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_39.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_4.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_40.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_41.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_42.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_43.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_44.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_45.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_46.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_47.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_48.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_49.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_5.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_50.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_51.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_52.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_53.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_54.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_55.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_56.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_57.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_58.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_59.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_6.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_60.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_61.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_62.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_63.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_64.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_65.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_66.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_67.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_68.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_69.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_7.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_70.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_71.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_72.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_73.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_74.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_75.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_76.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_77.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_78.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_79.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_8.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_80.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_81.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_82.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-SemiBold_9.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_0.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_1.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_10.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_11.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_12.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_13.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_14.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_15.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_16.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_17.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_18.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_19.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_2.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_20.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_21.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_22.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_23.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_24.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_25.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_26.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_27.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_28.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_29.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_3.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_30.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_31.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_32.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_33.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_34.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_35.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_36.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_37.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_38.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_39.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_4.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_40.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_41.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_42.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_43.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_44.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_45.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_46.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_47.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_48.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_49.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_5.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_50.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_51.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_52.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_53.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_54.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_55.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_56.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_57.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_58.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_59.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_6.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_60.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_61.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_62.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_63.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_64.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_65.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_66.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_67.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_68.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_69.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_7.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_70.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_71.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_72.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_73.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_74.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_75.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_76.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_77.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_78.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_79.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_8.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_80.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_81.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_82.woff2",
+        "format: web/fonts/static/dynamic-subset/MinSans-Thin_9.woff2",
+        "format: web/fonts/variable/MinSansVF.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_0.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_1.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_10.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_11.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_12.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_13.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_14.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_15.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_16.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_17.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_18.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_19.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_2.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_20.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_21.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_22.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_23.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_24.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_25.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_26.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_27.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_28.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_29.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_3.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_30.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_31.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_32.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_33.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_34.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_35.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_36.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_37.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_38.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_39.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_4.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_40.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_41.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_42.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_43.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_44.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_45.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_46.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_47.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_48.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_49.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_5.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_50.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_51.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_52.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_53.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_54.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_55.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_56.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_57.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_58.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_59.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_6.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_60.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_61.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_62.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_63.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_64.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_65.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_66.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_67.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_68.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_69.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_7.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_70.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_71.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_72.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_73.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_74.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_75.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_76.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_77.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_78.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_79.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_8.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_80.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_81.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_82.woff2",
+        "format: web/fonts/variable/dynamic-subset/MinSansVF_9.woff2"
+      ],
+      "total_seconds": 16.6,
+      "upstream": "poposnail61-min-sans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Murecho",
+          "files": 19,
+          "notes": [],
+          "reasons": [],
+          "slug": "murecho",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Murecho-Black.woff2",
+        "format: fonts/webfonts/Murecho-Bold.woff2",
+        "format: fonts/webfonts/Murecho-ExtraBold.woff2",
+        "format: fonts/webfonts/Murecho-ExtraLight.woff2",
+        "format: fonts/webfonts/Murecho-Light.woff2",
+        "format: fonts/webfonts/Murecho-Medium.woff2",
+        "format: fonts/webfonts/Murecho-Regular.woff2",
+        "format: fonts/webfonts/Murecho-SemiBold.woff2",
+        "format: fonts/webfonts/Murecho-Thin.woff2"
+      ],
+      "total_seconds": 3.7,
+      "upstream": "positype-murecho-project"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "PowerlineSymbols",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "powerlinesymbols",
+          "spdx": "MIT",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.5,
+      "kind": "git",
+      "notes": "Listed by: debian (powerline).",
+      "skipped": [],
+      "total_seconds": 1.5,
+      "upstream": "powerline-powerline"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Saguna Mono",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "saguna-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Saguna Mono Variable",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "saguna-mono-variable",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.9,
+      "kind": "git",
+      "notes": "Listed by: fontsource (saguna-mono).",
+      "skipped": [
+        "format: dist/web/static/SagunaMono-Bold.woff2",
+        "format: dist/web/static/SagunaMono-BoldItalic.woff2",
+        "format: dist/web/static/SagunaMono-Italic.woff2",
+        "format: dist/web/static/SagunaMono-Light.woff2",
+        "format: dist/web/static/SagunaMono-LightItalic.woff2",
+        "format: dist/web/static/SagunaMono-Medium.woff2",
+        "format: dist/web/static/SagunaMono-MediumItalic.woff2",
+        "format: dist/web/static/SagunaMono-Regular.woff2",
+        "format: dist/web/variable/SagunaMono-Italic-VF.woff2",
+        "format: dist/web/variable/SagunaMono-VF.woff2",
+        "format: fonts/webfonts/SagunaMono-Italic[wght].woff2",
+        "format: fonts/webfonts/SagunaMono[wght].woff2"
+      ],
+      "total_seconds": 1.9,
+      "upstream": "pravin-font-saguna-mono"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Georama",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "georama",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 5.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 5.7,
+      "upstream": "productiontype-georama"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Newsreader",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "newsreader",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Newsreader 16pt",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "newsreader-16pt",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Newsreader 6pt",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "newsreader-6pt",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Newsreader 72pt",
+          "files": 14,
+          "notes": [],
+          "reasons": [],
+          "slug": "newsreader-72pt",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/static/woff/Newsreader16pt-Bold.woff",
+        "format: fonts/static/woff/Newsreader16pt-BoldItalic.woff",
+        "format: fonts/static/woff/Newsreader16pt-ExtraBold.woff",
+        "format: fonts/static/woff/Newsreader16pt-ExtraBoldItalic.woff",
+        "format: fonts/static/woff/Newsreader16pt-ExtraLight.woff",
+        "format: fonts/static/woff/Newsreader16pt-ExtraLightItalic.woff",
+        "format: fonts/static/woff/Newsreader16pt-Italic.woff",
+        "format: fonts/static/woff/Newsreader16pt-Light.woff",
+        "format: fonts/static/woff/Newsreader16pt-LightItalic.woff",
+        "format: fonts/static/woff/Newsreader16pt-Medium.woff",
+        "format: fonts/static/woff/Newsreader16pt-MediumItalic.woff",
+        "format: fonts/static/woff/Newsreader16pt-Regular.woff",
+        "format: fonts/static/woff/Newsreader16pt-SemiBold.woff",
+        "format: fonts/static/woff/Newsreader16pt-SemiBoldItalic.woff",
+        "format: fonts/static/woff/Newsreader6pt-Bold.woff",
+        "format: fonts/static/woff/Newsreader6pt-BoldItalic.woff",
+        "format: fonts/static/woff/Newsreader6pt-ExtraBold.woff",
+        "format: fonts/static/woff/Newsreader6pt-ExtraBoldItalic.woff",
+        "format: fonts/static/woff/Newsreader6pt-ExtraLight.woff",
+        "format: fonts/static/woff/Newsreader6pt-ExtraLightItalic.woff",
+        "format: fonts/static/woff/Newsreader6pt-Italic.woff",
+        "format: fonts/static/woff/Newsreader6pt-Light.woff",
+        "format: fonts/static/woff/Newsreader6pt-LightItalic.woff",
+        "format: fonts/static/woff/Newsreader6pt-Medium.woff",
+        "format: fonts/static/woff/Newsreader6pt-MediumItalic.woff",
+        "format: fonts/static/woff/Newsreader6pt-Regular.woff",
+        "format: fonts/static/woff/Newsreader6pt-SemiBold.woff",
+        "format: fonts/static/woff/Newsreader6pt-SemiBoldItalic.woff",
+        "format: fonts/static/woff/Newsreader72pt-Bold.woff",
+        "format: fonts/static/woff/Newsreader72pt-BoldItalic.woff",
+        "format: fonts/static/woff/Newsreader72pt-ExtraBold.woff",
+        "format: fonts/static/woff/Newsreader72pt-ExtraBoldItalic.woff",
+        "format: fonts/static/woff/Newsreader72pt-ExtraLight.woff",
+        "format: fonts/static/woff/Newsreader72pt-ExtraLightItalic.woff",
+        "format: fonts/static/woff/Newsreader72pt-Italic.woff",
+        "format: fonts/static/woff/Newsreader72pt-Light.woff",
+        "format: fonts/static/woff/Newsreader72pt-LightItalic.woff",
+        "format: fonts/static/woff/Newsreader72pt-Medium.woff",
+        "format: fonts/static/woff/Newsreader72pt-MediumItalic.woff",
+        "format: fonts/static/woff/Newsreader72pt-Regular.woff",
+        "format: fonts/static/woff/Newsreader72pt-SemiBold.woff",
+        "format: fonts/static/woff/Newsreader72pt-SemiBoldItalic.woff",
+        "format: fonts/static/woff2/Newsreader16pt-Bold.woff2",
+        "format: fonts/static/woff2/Newsreader16pt-BoldItalic.woff2",
+        "format: fonts/static/woff2/Newsreader16pt-ExtraBold.woff2",
+        "format: fonts/static/woff2/Newsreader16pt-ExtraBoldItalic.woff2",
+        "format: fonts/static/woff2/Newsreader16pt-ExtraLight.woff2",
+        "format: fonts/static/woff2/Newsreader16pt-ExtraLightItalic.woff2",
+        "format: fonts/static/woff2/Newsreader16pt-Italic.woff2",
+        "format: fonts/static/woff2/Newsreader16pt-Light.woff2",
+        "format: fonts/static/woff2/Newsreader16pt-LightItalic.woff2",
+        "format: fonts/static/woff2/Newsreader16pt-Medium.woff2",
+        "format: fonts/static/woff2/Newsreader16pt-MediumItalic.woff2",
+        "format: fonts/static/woff2/Newsreader16pt-Regular.woff2",
+        "format: fonts/static/woff2/Newsreader16pt-SemiBold.woff2",
+        "format: fonts/static/woff2/Newsreader16pt-SemiBoldItalic.woff2",
+        "format: fonts/static/woff2/Newsreader6pt-Bold.woff2",
+        "format: fonts/static/woff2/Newsreader6pt-BoldItalic.woff2",
+        "format: fonts/static/woff2/Newsreader6pt-ExtraBold.woff2",
+        "format: fonts/static/woff2/Newsreader6pt-ExtraBoldItalic.woff2",
+        "format: fonts/static/woff2/Newsreader6pt-ExtraLight.woff2",
+        "format: fonts/static/woff2/Newsreader6pt-ExtraLightItalic.woff2",
+        "format: fonts/static/woff2/Newsreader6pt-Italic.woff2",
+        "format: fonts/static/woff2/Newsreader6pt-Light.woff2",
+        "format: fonts/static/woff2/Newsreader6pt-LightItalic.woff2",
+        "format: fonts/static/woff2/Newsreader6pt-Medium.woff2",
+        "format: fonts/static/woff2/Newsreader6pt-MediumItalic.woff2",
+        "format: fonts/static/woff2/Newsreader6pt-Regular.woff2",
+        "format: fonts/static/woff2/Newsreader6pt-SemiBold.woff2",
+        "format: fonts/static/woff2/Newsreader6pt-SemiBoldItalic.woff2",
+        "format: fonts/static/woff2/Newsreader72pt-Bold.woff2",
+        "format: fonts/static/woff2/Newsreader72pt-BoldItalic.woff2",
+        "format: fonts/static/woff2/Newsreader72pt-ExtraBold.woff2",
+        "format: fonts/static/woff2/Newsreader72pt-ExtraBoldItalic.woff2",
+        "format: fonts/static/woff2/Newsreader72pt-ExtraLight.woff2",
+        "format: fonts/static/woff2/Newsreader72pt-ExtraLightItalic.woff2",
+        "format: fonts/static/woff2/Newsreader72pt-Italic.woff2",
+        "format: fonts/static/woff2/Newsreader72pt-Light.woff2",
+        "format: fonts/static/woff2/Newsreader72pt-LightItalic.woff2",
+        "format: fonts/static/woff2/Newsreader72pt-Medium.woff2",
+        "format: fonts/static/woff2/Newsreader72pt-MediumItalic.woff2",
+        "format: fonts/static/woff2/Newsreader72pt-Regular.woff2",
+        "format: fonts/static/woff2/Newsreader72pt-SemiBold.woff2",
+        "format: fonts/static/woff2/Newsreader72pt-SemiBoldItalic.woff2",
+        "format: fonts/variable/woff/Newsreader-Italic[opsz,wght].woff",
+        "format: fonts/variable/woff/Newsreader[opsz,wght].woff",
+        "format: fonts/variable/woff2/Newsreader-Italic[opsz,wght].woff2",
+        "format: fonts/variable/woff2/Newsreader[opsz,wght].woff2"
+      ],
+      "total_seconds": 4.0,
+      "upstream": "productiontype-newsreader"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Spectral",
+          "files": 28,
+          "notes": [],
+          "reasons": [],
+          "slug": "spectral",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Spectral SC",
+          "files": 28,
+          "notes": [],
+          "reasons": [],
+          "slug": "spectral-sc",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.9,
+      "kind": "git",
+      "notes": "Listed by: fedora (production-type-spectral-fonts).",
+      "skipped": [
+        "format: fonts/webfonts/Spectral-Bold.woff2",
+        "format: fonts/webfonts/Spectral-BoldItalic.woff2",
+        "format: fonts/webfonts/Spectral-ExtraBold.woff2",
+        "format: fonts/webfonts/Spectral-ExtraBoldItalic.woff2",
+        "format: fonts/webfonts/Spectral-ExtraLight.woff2",
+        "format: fonts/webfonts/Spectral-ExtraLightItalic.woff2",
+        "format: fonts/webfonts/Spectral-Italic.woff2",
+        "format: fonts/webfonts/Spectral-Light.woff2",
+        "format: fonts/webfonts/Spectral-LightItalic.woff2",
+        "format: fonts/webfonts/Spectral-Medium.woff2",
+        "format: fonts/webfonts/Spectral-MediumItalic.woff2",
+        "format: fonts/webfonts/Spectral-Regular.woff2",
+        "format: fonts/webfonts/Spectral-SemiBold.woff2",
+        "format: fonts/webfonts/Spectral-SemiBoldItalic.woff2"
+      ],
+      "total_seconds": 3.0,
+      "upstream": "productiontype-spectral"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "MockFlowFont1",
+          "files": 2,
+          "notes": [
+            "MockFlowFont1/dist/MockFlowFont1.otf: fsType 4",
+            "MockFlowFont1/src/MockFlowFont1.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "mockflowfont1",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "MockFlowFont2",
+          "files": 2,
+          "notes": [
+            "MockFlowFont2/dist/Mockflow Font2.otf: fsType 4",
+            "MockFlowFont2/src/MockFlowFont2.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "mockflowfont2",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: MockFlowFont1/dist/MockFlowFont1.woff",
+        "format: MockFlowFont2/dist/MockFlowFont2.woff",
+        "format: MockFlowFont2/src/MockflowFont2.woff2"
+      ],
+      "total_seconds": 1.4,
+      "upstream": "produle-mockflowfont"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Codetta",
+          "files": 4,
+          "notes": [
+            "Codetta-Bold.ttf: fsType 4",
+            "Codetta-BoldItalic.ttf: fsType 4",
+            "Codetta-Italic.ttf: fsType 4",
+            "Codetta-Regular.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype"
+          ],
+          "slug": "codetta",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 1.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.0,
+      "upstream": "proeller-codetta"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "BeowulfOT",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "beowulfot",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.1,
+      "upstream": "psb1558-beowulfot-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Cerne",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "cerne",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/Cerne.woff2",
+        "format: webfiles/Cerne.woff2",
+        "format: webfiles/JuniusX-Bold.woff2",
+        "format: webfiles/JuniusX-Regular.woff2"
+      ],
+      "total_seconds": 1.8,
+      "upstream": "psb1558-cerne-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Cissanthemos",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "cissanthemos",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.9,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: font/Cissanthemos.woff2",
+        "format: webfiles/Cissanthemos.woff2",
+        "format: webfiles/Irradiant-Italic.woff2",
+        "format: webfiles/Irradiant-Regular.woff2",
+        "format: webfiles/JuniusX-Bold.woff2",
+        "format: webfiles/JuniusX-Regular.woff2"
+      ],
+      "total_seconds": 2.0,
+      "upstream": "psb1558-cissanthemos-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Eadui",
+          "files": 5,
+          "notes": [],
+          "reasons": [],
+          "slug": "eadui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: webfiles/Eadui.woff2",
+        "format: webfiles/Irradiant-Italic.woff2",
+        "format: webfiles/Irradiant-Regular.woff2"
+      ],
+      "total_seconds": 3.8,
+      "upstream": "psb1558-eadui-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Elstob",
+          "files": 2,
+          "notes": [],
+          "reasons": [],
+          "slug": "elstob",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 7.1,
+      "kind": "git",
+      "notes": "Listed by: github; fontsource (elstob); debian (fonts-elstob).",
+      "skipped": [
+        "format: webfiles/Elstob-Italic.woff2",
+        "format: webfiles/Elstob-Italic[GRAD,opsz,wght].woff2",
+        "format: webfiles/Elstob.woff2",
+        "format: webfiles/ElstobP.woff2",
+        "format: webfiles/Elstob[GRAD,opsz,wght].woff2"
+      ],
+      "total_seconds": 7.1,
+      "upstream": "psb1558-elstob-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [],
+      "fetch_seconds": 6.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 6.4,
+      "upstream": "psb1558-irradiant-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Joscelyn",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "joscelyn",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github; debian (fonts-joscelyn).",
+      "skipped": [
+        "format: font/Joscelyn.woff2",
+        "format: webfiles/Elstob-Italic[GRAD,opsz,wght].woff2",
+        "format: webfiles/Elstob[GRAD,opsz,wght].woff2",
+        "format: webfiles/Joscelyn.woff2"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "psb1558-joscelyn-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Junicode Two Beta",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "junicode-two-beta",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Junicode Two Beta VF",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "junicode-two-beta-vf",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Junicode-Ansund",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "junicode-ansund",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 7.2,
+      "kind": "git",
+      "notes": "Listed by: github; fontsource (junicode-vf); debian (fonts-junicode).",
+      "skipped": [
+        "format: webfiles/JunicodeTwoBetaVF-Roman.woff2",
+        "format: webfiles/JunicodeVF-Italic.woff2",
+        "format: webfiles/JunicodeVF-Roman.woff2",
+        "format: webfiles/JunicodeVFsubset.woff2",
+        "format: webfiles/JuniusVF.woff2",
+        "format: webfiles/JuniusX-Bold.woff2",
+        "format: webfiles/JuniusX-Regular.woff2"
+      ],
+      "total_seconds": 7.2,
+      "upstream": "psb1558-junicode-font"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "unreadable: tests/Fonts/CascadiaCodePL.ttf (no family name)"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "psmodule-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Hibana",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "hibana",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: Hibana-45SubMedium.woff",
+        "format: Hibana-45SubMedium.woff2"
+      ],
+      "total_seconds": 1.7,
+      "upstream": "pygmalion-y-hibana"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Arclight",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "arclight",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: fontsource (arclight).",
+      "skipped": [
+        "format: fonts/webfonts/Arclight-Bold.woff2",
+        "format: fonts/webfonts/Arclight-Light.woff2",
+        "format: fonts/webfonts/Arclight-Regular.woff2"
+      ],
+      "total_seconds": 1.7,
+      "upstream": "q78717-font-arclight"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Fjellrune",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "fjellrune",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.6,
+      "kind": "git",
+      "notes": "Listed by: fontsource (fjellrune).",
+      "skipped": [
+        "format: fonts/webfonts/Fjellrune-Regular.woff2"
+      ],
+      "total_seconds": 1.6,
+      "upstream": "q78717-font-fjellrune"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Rondel",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "rondel",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Rondel Coin",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "rondel-coin",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Rondel Ring",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "rondel-ring",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: fontsource (rondel, rondel-coin, rondel-ring).",
+      "skipped": [
+        "format: fonts/webfonts/Rondel-Regular.woff2",
+        "format: fonts/webfonts/RondelCoin-Regular.woff2",
+        "format: fonts/webfonts/RondelRing-Regular.woff2"
+      ],
+      "total_seconds": 1.7,
+      "upstream": "q78717-font-rondel"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Vektra",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "vektra",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.5,
+      "kind": "git",
+      "notes": "Listed by: fontsource (vektra).",
+      "skipped": [
+        "format: fonts/webfonts/Vektra-Regular.woff2"
+      ],
+      "total_seconds": 1.5,
+      "upstream": "q78717-font-vektra"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Galmuri11",
+          "files": 3,
+          "notes": [],
+          "reasons": [],
+          "slug": "galmuri11",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Galmuri11Bitmap",
+          "files": 3,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "galmuri11bitmap",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Galmuri14",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "galmuri14",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Galmuri14Bitmap",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "galmuri14bitmap",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Galmuri7",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "galmuri7",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Galmuri7Bitmap",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "galmuri7bitmap",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Galmuri9",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "galmuri9",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Galmuri9Bitmap",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "galmuri9bitmap",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "GalmuriMono11",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "galmurimono11",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "GalmuriMono11Bitmap",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "galmurimono11bitmap",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "GalmuriMono7",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "galmurimono7",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "GalmuriMono7Bitmap",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "galmurimono7bitmap",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "GalmuriMono9",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "galmurimono9",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "GalmuriMono9Bitmap",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "galmurimono9bitmap",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 11.1,
+      "kind": "git",
+      "notes": "Listed by: fontsource (galmuri-mono11, galmuri-mono7, galmuri-mono9, ...).",
+      "skipped": [
+        "format: dist/Galmuri.ttc",
+        "format: dist/Galmuri11-Bold.woff2",
+        "format: dist/Galmuri11-Condensed.woff2",
+        "format: dist/Galmuri11.woff2",
+        "format: dist/Galmuri14.woff2",
+        "format: dist/Galmuri7.woff2",
+        "format: dist/Galmuri9.woff2",
+        "format: dist/GalmuriMono.ttc",
+        "format: dist/GalmuriMono11.woff2",
+        "format: dist/GalmuriMono7.woff2",
+        "format: dist/GalmuriMono9.woff2"
+      ],
+      "total_seconds": 11.3,
+      "upstream": "quiple-galmuri"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Courier Prime",
+          "files": 4,
+          "notes": [],
+          "reasons": [],
+          "slug": "courier-prime",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github; debian (fonts-courier-prime).",
+      "skipped": [],
+      "total_seconds": 0.9,
+      "upstream": "quoteunquoteapps-courierprime"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Annotation Mono",
+          "files": 81,
+          "notes": [
+            "fsType differs across the family: {4, 8}",
+            "dist/variable/AnnotationMono-VF.ttf: fsType 4"
+          ],
+          "reasons": [
+            "fstype",
+            "name-table-license-absent"
+          ],
+          "slug": "annotation-mono",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 3.0,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: dist/variable_woff2/AnnotationMono-VF.woff2",
+        "format: dist/woff2/Black.woff2",
+        "format: dist/woff2/Black_Italic.woff2",
+        "format: dist/woff2/Black_Oblique.woff2",
+        "format: dist/woff2/Black_Upright_Italic.woff2",
+        "format: dist/woff2/Bold.woff2",
+        "format: dist/woff2/Bold_Italic.woff2",
+        "format: dist/woff2/Bold_Oblique.woff2",
+        "format: dist/woff2/Bold_Upright_Italic.woff2",
+        "format: dist/woff2/DemiBold.woff2",
+        "format: dist/woff2/DemiBold_Italic.woff2",
+        "format: dist/woff2/DemiBold_Oblique.woff2",
+        "format: dist/woff2/DemiBold_Upright_Italic.woff2",
+        "format: dist/woff2/ExtraBlack.woff2",
+        "format: dist/woff2/ExtraBlack_Italic.woff2",
+        "format: dist/woff2/ExtraBlack_Oblique.woff2",
+        "format: dist/woff2/ExtraBlack_Upright_Italic.woff2",
+        "format: dist/woff2/ExtraBold.woff2",
+        "format: dist/woff2/ExtraBold_Italic.woff2",
+        "format: dist/woff2/ExtraBold_Oblique.woff2",
+        "format: dist/woff2/ExtraBold_Upright_Italic.woff2",
+        "format: dist/woff2/ExtraLight.woff2",
+        "format: dist/woff2/ExtraLight_Italic.woff2",
+        "format: dist/woff2/ExtraLight_Oblique.woff2",
+        "format: dist/woff2/ExtraLight_Upright_Italic.woff2",
+        "format: dist/woff2/Light.woff2",
+        "format: dist/woff2/Light_Italic.woff2",
+        "format: dist/woff2/Light_Oblique.woff2",
+        "format: dist/woff2/Light_Upright_Italic.woff2",
+        "format: dist/woff2/Medium.woff2",
+        "format: dist/woff2/Medium_Italic.woff2",
+        "format: dist/woff2/Medium_Oblique.woff2",
+        "format: dist/woff2/Medium_Upright_Italic.woff2",
+        "format: dist/woff2/Regular.woff2",
+        "format: dist/woff2/Regular_Italic.woff2",
+        "format: dist/woff2/Regular_Oblique.woff2",
+        "format: dist/woff2/Regular_Upright_Italic.woff2",
+        "format: dist/woff2/Thin.woff2",
+        "format: dist/woff2/Thin_Italic.woff2",
+        "format: dist/woff2/Thin_Oblique.woff2",
+        "format: dist/woff2/Thin_Upright_Italic.woff2"
+      ],
+      "total_seconds": 3.1,
+      "upstream": "qwerasd205-annotationmono"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Scrivi",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "scrivi",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.4,
+      "kind": "git",
+      "notes": "Listed by: fontsource (scrivi).",
+      "skipped": [
+        "format: fonts/webfonts/Scrivi-Regular.woff2"
+      ],
+      "total_seconds": 1.4,
+      "upstream": "r1zr7-scrivi"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: app/src/themes/reading-room/fonts/newsreader-latin-ext-italic.woff2",
+        "format: app/src/themes/reading-room/fonts/newsreader-latin-ext-roman.woff2",
+        "format: app/src/themes/reading-room/fonts/newsreader-latin-italic.woff2",
+        "format: app/src/themes/reading-room/fonts/newsreader-latin-roman.woff2",
+        "format: app/src/themes/reading-room/fonts/schibsted-grotesk-latin-ext-italic.woff2",
+        "format: app/src/themes/reading-room/fonts/schibsted-grotesk-latin-ext.woff2",
+        "format: app/src/themes/reading-room/fonts/schibsted-grotesk-latin-italic.woff2",
+        "format: app/src/themes/reading-room/fonts/schibsted-grotesk-latin.woff2",
+        "format: x-post-template/public/fonts/schibsted-grotesk-latin.woff2"
+      ],
+      "total_seconds": 1.7,
+      "upstream": "rafaelcespedes-if-this-finds-you"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 0.6,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.6,
+      "upstream": "rakkarage-pixelinterface"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Overused Grotesk",
+          "files": 34,
+          "notes": [],
+          "reasons": [],
+          "slug": "overused-grotesk",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 5.7,
+      "kind": "git",
+      "notes": "Listed by: github; fontsource (overused-grotesk).",
+      "skipped": [
+        "format: fonts/variable/OverusedGrotesk-VF.woff",
+        "format: fonts/variable/OverusedGrotesk-VF.woff2",
+        "format: fonts/variable/OverusedGroteskRoman-VF.woff",
+        "format: fonts/variable/OverusedGroteskRoman-VF.woff2",
+        "format: fonts/woff/OverusedGrotesk-Black.woff",
+        "format: fonts/woff/OverusedGrotesk-BlackItalic.woff",
+        "format: fonts/woff/OverusedGrotesk-Bold.woff",
+        "format: fonts/woff/OverusedGrotesk-BoldItalic.woff",
+        "format: fonts/woff/OverusedGrotesk-Book.woff",
+        "format: fonts/woff/OverusedGrotesk-BookItalic.woff",
+        "format: fonts/woff/OverusedGrotesk-ExtraBold.woff",
+        "format: fonts/woff/OverusedGrotesk-ExtraBoldItalic.woff",
+        "format: fonts/woff/OverusedGrotesk-Italic.woff",
+        "format: fonts/woff/OverusedGrotesk-Light.woff",
+        "format: fonts/woff/OverusedGrotesk-LightItalic.woff",
+        "format: fonts/woff/OverusedGrotesk-Medium.woff",
+        "format: fonts/woff/OverusedGrotesk-MediumItalic.woff",
+        "format: fonts/woff/OverusedGrotesk-Roman.woff",
+        "format: fonts/woff/OverusedGrotesk-SemiBold.woff",
+        "format: fonts/woff/OverusedGrotesk-SemiBoldItalic.woff",
+        "format: fonts/woff2/OverusedGrotesk-Black.woff2",
+        "format: fonts/woff2/OverusedGrotesk-BlackItalic.woff2",
+        "format: fonts/woff2/OverusedGrotesk-Bold.woff2",
+        "format: fonts/woff2/OverusedGrotesk-BoldItalic.woff2",
+        "format: fonts/woff2/OverusedGrotesk-Book.woff2",
+        "format: fonts/woff2/OverusedGrotesk-BookItalic.woff2",
+        "format: fonts/woff2/OverusedGrotesk-ExtraBold.woff2",
+        "format: fonts/woff2/OverusedGrotesk-ExtraBoldItalic.woff2",
+        "format: fonts/woff2/OverusedGrotesk-Italic.woff2",
+        "format: fonts/woff2/OverusedGrotesk-Light.woff2",
+        "format: fonts/woff2/OverusedGrotesk-LightItalic.woff2",
+        "format: fonts/woff2/OverusedGrotesk-Medium.woff2",
+        "format: fonts/woff2/OverusedGrotesk-MediumItalic.woff2",
+        "format: fonts/woff2/OverusedGrotesk-Roman.woff2",
+        "format: fonts/woff2/OverusedGrotesk-SemiBold.woff2",
+        "format: fonts/woff2/OverusedGrotesk-SemiBoldItalic.woff2"
+      ],
+      "total_seconds": 5.7,
+      "upstream": "randommaerks-overused-grotesk"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Phlatt Grotesk",
+          "files": 2,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "phlatt-grotesk",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/PhlattGrotesk-Regular.woff",
+        "format: fonts/PhlattGrotesk-Regular.woff2"
+      ],
+      "total_seconds": 1.7,
+      "upstream": "randommaerks-phlatt-grotesk"
+    },
+    {
+      "expected_license": "Apache-2.0",
+      "families": [],
+      "fetch_seconds": 1.3,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.3,
+      "upstream": "ranolp-dalmoori-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Sahel",
+          "files": 5,
+          "notes": [
+            "dist/Sahel-Black.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Sahel-Bold.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Sahel-Light.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Sahel-SemiBold.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Sahel.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "allowlist expects OFL-1.1, found OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "license-class-review"
+          ],
+          "slug": "sahel",
+          "spdx": "OFL-1.1 AND Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Sahel FD",
+          "files": 5,
+          "notes": [
+            "dist/Farsi-Digits/Sahel-Black-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Farsi-Digits/Sahel-Bold-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Farsi-Digits/Sahel-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Farsi-Digits/Sahel-Light-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Farsi-Digits/Sahel-SemiBold-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "allowlist expects OFL-1.1, found OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "license-class-review"
+          ],
+          "slug": "sahel-fd",
+          "spdx": "OFL-1.1 AND Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Sahel FD-WOL",
+          "files": 5,
+          "notes": [
+            "dist/Farsi-Digits-Without-Latin/Sahel-Black-FD-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Farsi-Digits-Without-Latin/Sahel-Bold-FD-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Farsi-Digits-Without-Latin/Sahel-FD-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Farsi-Digits-Without-Latin/Sahel-Light-FD-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Farsi-Digits-Without-Latin/Sahel-SemiBold-FD-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "allowlist expects OFL-1.1, found OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "license-class-review"
+          ],
+          "slug": "sahel-fd-wol",
+          "spdx": "OFL-1.1 AND Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Sahel VF",
+          "files": 1,
+          "notes": [
+            "dist/Sahel-VF.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "allowlist expects OFL-1.1, found OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "license-class-review"
+          ],
+          "slug": "sahel-vf",
+          "spdx": "OFL-1.1 AND Apache-2.0",
+          "state": "review"
+        },
+        {
+          "family": "Sahel WOL",
+          "files": 5,
+          "notes": [
+            "dist/Without-Latin/Sahel-Black-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Without-Latin/Sahel-Bold-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Without-Latin/Sahel-Light-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Without-Latin/Sahel-SemiBold-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "dist/Without-Latin/Sahel-WOL.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0",
+            "allowlist expects OFL-1.1, found OFL-1.1 AND Apache-2.0"
+          ],
+          "reasons": [
+            "license-mismatch",
+            "license-class-review"
+          ],
+          "slug": "sahel-wol",
+          "spdx": "OFL-1.1 AND Apache-2.0",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 2.1,
+      "kind": "git",
+      "notes": "Listed by: debian (fonts-sahel).",
+      "skipped": [
+        "format: dist/Farsi-Digits/Sahel-Black-FD.woff",
+        "format: dist/Farsi-Digits/Sahel-Black-FD.woff2",
+        "format: dist/Farsi-Digits/Sahel-Bold-FD.woff",
+        "format: dist/Farsi-Digits/Sahel-Bold-FD.woff2",
+        "format: dist/Farsi-Digits/Sahel-FD.woff",
+        "format: dist/Farsi-Digits/Sahel-FD.woff2",
+        "format: dist/Farsi-Digits/Sahel-Light-FD.woff",
+        "format: dist/Farsi-Digits/Sahel-Light-FD.woff2",
+        "format: dist/Farsi-Digits/Sahel-SemiBold-FD.woff",
+        "format: dist/Farsi-Digits/Sahel-SemiBold-FD.woff2",
+        "format: dist/Farsi-Digits-Without-Latin/Sahel-Black-FD-WOL.woff",
+        "format: dist/Farsi-Digits-Without-Latin/Sahel-Black-FD-WOL.woff2",
+        "format: dist/Farsi-Digits-Without-Latin/Sahel-Bold-FD-WOL.woff",
+        "format: dist/Farsi-Digits-Without-Latin/Sahel-Bold-FD-WOL.woff2",
+        "format: dist/Farsi-Digits-Without-Latin/Sahel-FD-WOL.woff",
+        "format: dist/Farsi-Digits-Without-Latin/Sahel-FD-WOL.woff2",
+        "format: dist/Farsi-Digits-Without-Latin/Sahel-Light-FD-WOL.woff",
+        "format: dist/Farsi-Digits-Without-Latin/Sahel-Light-FD-WOL.woff2",
+        "format: dist/Farsi-Digits-Without-Latin/Sahel-SemiBold-FD-WOL.woff",
+        "format: dist/Farsi-Digits-Without-Latin/Sahel-SemiBold-FD-WOL.woff2",
+        "format: dist/Sahel-Black.woff",
+        "format: dist/Sahel-Black.woff2",
+        "format: dist/Sahel-Bold.woff",
+        "format: dist/Sahel-Bold.woff2",
+        "format: dist/Sahel-Light.woff",
+        "format: dist/Sahel-Light.woff2",
+        "format: dist/Sahel-SemiBold.woff",
+        "format: dist/Sahel-SemiBold.woff2",
+        "format: dist/Sahel-VF.woff2",
+        "format: dist/Sahel.woff",
+        "format: dist/Sahel.woff2",
+        "format: dist/Without-Latin/Sahel-Black-WOL.woff",
+        "format: dist/Without-Latin/Sahel-Black-WOL.woff2",
+        "format: dist/Without-Latin/Sahel-Bold-WOL.woff",
+        "format: dist/Without-Latin/Sahel-Bold-WOL.woff2",
+        "format: dist/Without-Latin/Sahel-Light-WOL.woff",
+        "format: dist/Without-Latin/Sahel-Light-WOL.woff2",
+        "format: dist/Without-Latin/Sahel-SemiBold-WOL.woff",
+        "format: dist/Without-Latin/Sahel-SemiBold-WOL.woff2",
+        "format: dist/Without-Latin/Sahel-WOL.woff",
+        "format: dist/Without-Latin/Sahel-WOL.woff2"
+      ],
+      "total_seconds": 2.2,
+      "upstream": "rastikerdar-sahel-font"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Vazirmatn",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn FD",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-fd",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn FD NL",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-fd-nl",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn NL",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-nl",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn RD",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-rd",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn RD FD",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-rd-fd",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn RD FD NL",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-rd-fd-nl",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn RD NL",
+          "files": 10,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-rd-nl",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn RD UI",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-rd-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn RD UI FD",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-rd-ui-fd",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn RD UI FD NL",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-rd-ui-fd-nl",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn RD UI NL",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-rd-ui-nl",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn UI",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-ui",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn UI FD",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-ui-fd",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn UI FD NL",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-ui-fd-nl",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Vazirmatn UI NL",
+          "files": 9,
+          "notes": [],
+          "reasons": [],
+          "slug": "vazirmatn-ui-nl",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 2.3,
+      "kind": "git",
+      "notes": "Listed by: github; debian (fonts-vazirmatn).",
+      "skipped": [
+        "format: Round-Dots/fonts/webfonts/Vazirmatn-RD-Black.woff2",
+        "format: Round-Dots/fonts/webfonts/Vazirmatn-RD-Bold.woff2",
+        "format: Round-Dots/fonts/webfonts/Vazirmatn-RD-ExtraBold.woff2",
+        "format: Round-Dots/fonts/webfonts/Vazirmatn-RD-ExtraLight.woff2",
+        "format: Round-Dots/fonts/webfonts/Vazirmatn-RD-Light.woff2",
+        "format: Round-Dots/fonts/webfonts/Vazirmatn-RD-Medium.woff2",
+        "format: Round-Dots/fonts/webfonts/Vazirmatn-RD-Regular.woff2",
+        "format: Round-Dots/fonts/webfonts/Vazirmatn-RD-SemiBold.woff2",
+        "format: Round-Dots/fonts/webfonts/Vazirmatn-RD-Thin.woff2",
+        "format: Round-Dots/fonts/webfonts/Vazirmatn-RD[wght].woff2",
+        "format: Round-Dots/misc/Farsi-Digits/fonts/webfonts/Vazirmatn-RD-FD-Black.woff2",
+        "format: Round-Dots/misc/Farsi-Digits/fonts/webfonts/Vazirmatn-RD-FD-Bold.woff2",
+        "format: Round-Dots/misc/Farsi-Digits/fonts/webfonts/Vazirmatn-RD-FD-ExtraBold.woff2",
+        "format: Round-Dots/misc/Farsi-Digits/fonts/webfonts/Vazirmatn-RD-FD-ExtraLight.woff2",
+        "format: Round-Dots/misc/Farsi-Digits/fonts/webfonts/Vazirmatn-RD-FD-Light.woff2",
+        "format: Round-Dots/misc/Farsi-Digits/fonts/webfonts/Vazirmatn-RD-FD-Medium.woff2",
+        "format: Round-Dots/misc/Farsi-Digits/fonts/webfonts/Vazirmatn-RD-FD-Regular.woff2",
+        "format: Round-Dots/misc/Farsi-Digits/fonts/webfonts/Vazirmatn-RD-FD-SemiBold.woff2",
+        "format: Round-Dots/misc/Farsi-Digits/fonts/webfonts/Vazirmatn-RD-FD-Thin.woff2",
+        "format: Round-Dots/misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-FD-NL-Black.woff2",
+        "format: Round-Dots/misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-FD-NL-Bold.woff2",
+        "format: Round-Dots/misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-FD-NL-ExtraBold.woff2",
+        "format: Round-Dots/misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-FD-NL-ExtraLight.woff2",
+        "format: Round-Dots/misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-FD-NL-Light.woff2",
+        "format: Round-Dots/misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-FD-NL-Medium.woff2",
+        "format: Round-Dots/misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-FD-NL-Regular.woff2",
+        "format: Round-Dots/misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-FD-NL-SemiBold.woff2",
+        "format: Round-Dots/misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-FD-NL-Thin.woff2",
+        "format: Round-Dots/misc/Non-Latin/fonts/webfonts/Vazirmatn-RD-NL-Black.woff2",
+        "format: Round-Dots/misc/Non-Latin/fonts/webfonts/Vazirmatn-RD-NL-Bold.woff2",
+        "format: Round-Dots/misc/Non-Latin/fonts/webfonts/Vazirmatn-RD-NL-ExtraBold.woff2",
+        "format: Round-Dots/misc/Non-Latin/fonts/webfonts/Vazirmatn-RD-NL-ExtraLight.woff2",
+        "format: Round-Dots/misc/Non-Latin/fonts/webfonts/Vazirmatn-RD-NL-Light.woff2",
+        "format: Round-Dots/misc/Non-Latin/fonts/webfonts/Vazirmatn-RD-NL-Medium.woff2",
+        "format: Round-Dots/misc/Non-Latin/fonts/webfonts/Vazirmatn-RD-NL-Regular.woff2",
+        "format: Round-Dots/misc/Non-Latin/fonts/webfonts/Vazirmatn-RD-NL-SemiBold.woff2",
+        "format: Round-Dots/misc/Non-Latin/fonts/webfonts/Vazirmatn-RD-NL-Thin.woff2",
+        "format: Round-Dots/misc/Non-Latin/fonts/webfonts/Vazirmatn-RD-NL[wght].woff2",
+        "format: Round-Dots/misc/UI/fonts/webfonts/Vazirmatn-RD-UI-Black.woff2",
+        "format: Round-Dots/misc/UI/fonts/webfonts/Vazirmatn-RD-UI-Bold.woff2",
+        "format: Round-Dots/misc/UI/fonts/webfonts/Vazirmatn-RD-UI-ExtraBold.woff2",
+        "format: Round-Dots/misc/UI/fonts/webfonts/Vazirmatn-RD-UI-ExtraLight.woff2",
+        "format: Round-Dots/misc/UI/fonts/webfonts/Vazirmatn-RD-UI-Light.woff2",
+        "format: Round-Dots/misc/UI/fonts/webfonts/Vazirmatn-RD-UI-Medium.woff2",
+        "format: Round-Dots/misc/UI/fonts/webfonts/Vazirmatn-RD-UI-Regular.woff2",
+        "format: Round-Dots/misc/UI/fonts/webfonts/Vazirmatn-RD-UI-SemiBold.woff2",
+        "format: Round-Dots/misc/UI/fonts/webfonts/Vazirmatn-RD-UI-Thin.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-RD-UI-FD-Black.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-RD-UI-FD-Bold.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-RD-UI-FD-ExtraBold.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-RD-UI-FD-ExtraLight.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-RD-UI-FD-Light.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-RD-UI-FD-Medium.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-RD-UI-FD-Regular.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-RD-UI-FD-SemiBold.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-RD-UI-FD-Thin.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-FD-NL-Black.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-FD-NL-Bold.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-FD-NL-ExtraBold.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-FD-NL-ExtraLight.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-FD-NL-Light.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-FD-NL-Medium.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-FD-NL-Regular.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-FD-NL-SemiBold.woff2",
+        "format: Round-Dots/misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-FD-NL-Thin.woff2",
+        "format: Round-Dots/misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-NL-Black.woff2",
+        "format: Round-Dots/misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-NL-Bold.woff2",
+        "format: Round-Dots/misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-NL-ExtraBold.woff2",
+        "format: Round-Dots/misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-NL-ExtraLight.woff2",
+        "format: Round-Dots/misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-NL-Light.woff2",
+        "format: Round-Dots/misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-NL-Medium.woff2",
+        "format: Round-Dots/misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-NL-Regular.woff2",
+        "format: Round-Dots/misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-NL-SemiBold.woff2",
+        "format: Round-Dots/misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-RD-UI-NL-Thin.woff2",
+        "format: fonts/webfonts/Vazirmatn-Black.woff2",
+        "format: fonts/webfonts/Vazirmatn-Bold.woff2",
+        "format: fonts/webfonts/Vazirmatn-ExtraBold.woff2",
+        "format: fonts/webfonts/Vazirmatn-ExtraLight.woff2",
+        "format: fonts/webfonts/Vazirmatn-Light.woff2",
+        "format: fonts/webfonts/Vazirmatn-Medium.woff2",
+        "format: fonts/webfonts/Vazirmatn-Regular.woff2",
+        "format: fonts/webfonts/Vazirmatn-SemiBold.woff2",
+        "format: fonts/webfonts/Vazirmatn-Thin.woff2",
+        "format: fonts/webfonts/Vazirmatn[wght].woff2",
+        "format: misc/Farsi-Digits/fonts/webfonts/Vazirmatn-FD-Black.woff2",
+        "format: misc/Farsi-Digits/fonts/webfonts/Vazirmatn-FD-Bold.woff2",
+        "format: misc/Farsi-Digits/fonts/webfonts/Vazirmatn-FD-ExtraBold.woff2",
+        "format: misc/Farsi-Digits/fonts/webfonts/Vazirmatn-FD-ExtraLight.woff2",
+        "format: misc/Farsi-Digits/fonts/webfonts/Vazirmatn-FD-Light.woff2",
+        "format: misc/Farsi-Digits/fonts/webfonts/Vazirmatn-FD-Medium.woff2",
+        "format: misc/Farsi-Digits/fonts/webfonts/Vazirmatn-FD-Regular.woff2",
+        "format: misc/Farsi-Digits/fonts/webfonts/Vazirmatn-FD-SemiBold.woff2",
+        "format: misc/Farsi-Digits/fonts/webfonts/Vazirmatn-FD-Thin.woff2",
+        "format: misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-FD-NL-Black.woff2",
+        "format: misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-FD-NL-Bold.woff2",
+        "format: misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-FD-NL-ExtraBold.woff2",
+        "format: misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-FD-NL-ExtraLight.woff2",
+        "format: misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-FD-NL-Light.woff2",
+        "format: misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-FD-NL-Medium.woff2",
+        "format: misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-FD-NL-Regular.woff2",
+        "format: misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-FD-NL-SemiBold.woff2",
+        "format: misc/Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-FD-NL-Thin.woff2",
+        "format: misc/Non-Latin/fonts/webfonts/Vazirmatn-NL-Black.woff2",
+        "format: misc/Non-Latin/fonts/webfonts/Vazirmatn-NL-Bold.woff2",
+        "format: misc/Non-Latin/fonts/webfonts/Vazirmatn-NL-ExtraBold.woff2",
+        "format: misc/Non-Latin/fonts/webfonts/Vazirmatn-NL-ExtraLight.woff2",
+        "format: misc/Non-Latin/fonts/webfonts/Vazirmatn-NL-Light.woff2",
+        "format: misc/Non-Latin/fonts/webfonts/Vazirmatn-NL-Medium.woff2",
+        "format: misc/Non-Latin/fonts/webfonts/Vazirmatn-NL-Regular.woff2",
+        "format: misc/Non-Latin/fonts/webfonts/Vazirmatn-NL-SemiBold.woff2",
+        "format: misc/Non-Latin/fonts/webfonts/Vazirmatn-NL-Thin.woff2",
+        "format: misc/Non-Latin/fonts/webfonts/Vazirmatn-NL[wght].woff2",
+        "format: misc/UI/fonts/webfonts/Vazirmatn-UI-Black.woff2",
+        "format: misc/UI/fonts/webfonts/Vazirmatn-UI-Bold.woff2",
+        "format: misc/UI/fonts/webfonts/Vazirmatn-UI-ExtraBold.woff2",
+        "format: misc/UI/fonts/webfonts/Vazirmatn-UI-ExtraLight.woff2",
+        "format: misc/UI/fonts/webfonts/Vazirmatn-UI-Light.woff2",
+        "format: misc/UI/fonts/webfonts/Vazirmatn-UI-Medium.woff2",
+        "format: misc/UI/fonts/webfonts/Vazirmatn-UI-Regular.woff2",
+        "format: misc/UI/fonts/webfonts/Vazirmatn-UI-SemiBold.woff2",
+        "format: misc/UI/fonts/webfonts/Vazirmatn-UI-Thin.woff2",
+        "format: misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-UI-FD-Black.woff2",
+        "format: misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-UI-FD-Bold.woff2",
+        "format: misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-UI-FD-ExtraBold.woff2",
+        "format: misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-UI-FD-ExtraLight.woff2",
+        "format: misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-UI-FD-Light.woff2",
+        "format: misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-UI-FD-Medium.woff2",
+        "format: misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-UI-FD-Regular.woff2",
+        "format: misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-UI-FD-SemiBold.woff2",
+        "format: misc/UI-Farsi-Digits/fonts/webfonts/Vazirmatn-UI-FD-Thin.woff2",
+        "format: misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-UI-FD-NL-Black.woff2",
+        "format: misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-UI-FD-NL-Bold.woff2",
+        "format: misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-UI-FD-NL-ExtraBold.woff2",
+        "format: misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-UI-FD-NL-ExtraLight.woff2",
+        "format: misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-UI-FD-NL-Light.woff2",
+        "format: misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-UI-FD-NL-Medium.woff2",
+        "format: misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-UI-FD-NL-Regular.woff2",
+        "format: misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-UI-FD-NL-SemiBold.woff2",
+        "format: misc/UI-Farsi-Digits-Non-Latin/fonts/webfonts/Vazirmatn-UI-FD-NL-Thin.woff2",
+        "format: misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-UI-NL-Black.woff2",
+        "format: misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-UI-NL-Bold.woff2",
+        "format: misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-UI-NL-ExtraBold.woff2",
+        "format: misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-UI-NL-ExtraLight.woff2",
+        "format: misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-UI-NL-Light.woff2",
+        "format: misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-UI-NL-Medium.woff2",
+        "format: misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-UI-NL-Regular.woff2",
+        "format: misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-UI-NL-SemiBold.woff2",
+        "format: misc/UI-Non-Latin/fonts/webfonts/Vazirmatn-UI-NL-Thin.woff2"
+      ],
+      "total_seconds": 2.4,
+      "upstream": "rastikerdar-vazirmatn"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [
+        {
+          "family": "creep2",
+          "files": 1,
+          "notes": [],
+          "reasons": [
+            "name-table-license-absent"
+          ],
+          "slug": "creep2",
+          "spdx": "MIT",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.9,
+      "kind": "git",
+      "notes": "Listed by: github; debian (fonts-creep2).",
+      "skipped": [],
+      "total_seconds": 0.9,
+      "upstream": "raymond-w-ko-creep2"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "M+ 1c",
+          "files": 7,
+          "notes": [
+            "fonts/mplus-1c-black.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1c-bold.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1c-heavy.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1c-light.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1c-medium.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1c-regular.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1c-thin.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "m-1c",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "M+ 1m",
+          "files": 5,
+          "notes": [
+            "fonts/mplus-1m-bold.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1m-light.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1m-medium.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1m-regular.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1m-thin.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "m-1m",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "M+ 1mn",
+          "files": 5,
+          "notes": [
+            "fonts/mplus-1mn-bold.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1mn-light.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1mn-medium.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1mn-regular.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1mn-thin.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "m-1mn",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "M+ 1p",
+          "files": 7,
+          "notes": [
+            "fonts/mplus-1p-black.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1p-bold.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1p-heavy.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1p-light.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1p-medium.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1p-regular.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-1p-thin.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "m-1p",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "M+ 2c",
+          "files": 7,
+          "notes": [
+            "fonts/mplus-2c-black.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2c-bold.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2c-heavy.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2c-light.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2c-medium.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2c-regular.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2c-thin.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "m-2c",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "M+ 2m",
+          "files": 5,
+          "notes": [
+            "fonts/mplus-2m-bold.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2m-light.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2m-medium.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2m-regular.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2m-thin.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "m-2m",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "M+ 2p",
+          "files": 7,
+          "notes": [
+            "fonts/mplus-2p-black.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2p-bold.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2p-heavy.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2p-light.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2p-medium.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2p-regular.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1",
+            "fonts/mplus-2p-thin.ttf: name table says LicenseRef-Personal-Use (ID 13/14), licence file says OFL-1.1"
+          ],
+          "reasons": [
+            "license-mismatch"
+          ],
+          "slug": "m-2p",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 7.4,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 7.7,
+      "upstream": "rayshan-mplus-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Because We Build",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "because-we-build",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Because We Connect",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "because-we-connect",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Because We Create",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "because-we-create",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Because We Learn",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "because-we-learn",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Because We Mentor",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "because-we-mentor",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Because We Organize",
+          "files": 1,
+          "notes": [],
+          "reasons": [],
+          "slug": "because-we-organize",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github; debian (fonts-bwht).",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "redhatofficial-bwht-fonts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Overpass",
+          "files": 32,
+          "notes": [],
+          "reasons": [],
+          "slug": "overpass",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        },
+        {
+          "family": "Overpass Mono",
+          "files": 8,
+          "notes": [],
+          "reasons": [],
+          "slug": "overpass-mono",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: webfonts/overpass-mono-webfont/overpass-mono-bold.woff",
+        "format: webfonts/overpass-mono-webfont/overpass-mono-bold.woff2",
+        "format: webfonts/overpass-mono-webfont/overpass-mono-light.woff",
+        "format: webfonts/overpass-mono-webfont/overpass-mono-light.woff2",
+        "format: webfonts/overpass-mono-webfont/overpass-mono-regular.woff",
+        "format: webfonts/overpass-mono-webfont/overpass-mono-regular.woff2",
+        "format: webfonts/overpass-mono-webfont/overpass-mono-semibold.woff",
+        "format: webfonts/overpass-mono-webfont/overpass-mono-semibold.woff2",
+        "format: webfonts/overpass-webfont/overpass-bold-italic.woff",
+        "format: webfonts/overpass-webfont/overpass-bold-italic.woff2",
+        "format: webfonts/overpass-webfont/overpass-bold.woff",
+        "format: webfonts/overpass-webfont/overpass-bold.woff2",
+        "format: webfonts/overpass-webfont/overpass-extrabold-italic.woff",
+        "format: webfonts/overpass-webfont/overpass-extrabold-italic.woff2",
+        "format: webfonts/overpass-webfont/overpass-extrabold.woff",
+        "format: webfonts/overpass-webfont/overpass-extrabold.woff2",
+        "format: webfonts/overpass-webfont/overpass-extralight-italic.woff",
+        "format: webfonts/overpass-webfont/overpass-extralight-italic.woff2",
+        "format: webfonts/overpass-webfont/overpass-extralight.woff",
+        "format: webfonts/overpass-webfont/overpass-extralight.woff2",
+        "format: webfonts/overpass-webfont/overpass-heavy-italic.woff",
+        "format: webfonts/overpass-webfont/overpass-heavy-italic.woff2",
+        "format: webfonts/overpass-webfont/overpass-heavy.woff",
+        "format: webfonts/overpass-webfont/overpass-heavy.woff2",
+        "format: webfonts/overpass-webfont/overpass-italic.woff",
+        "format: webfonts/overpass-webfont/overpass-italic.woff2",
+        "format: webfonts/overpass-webfont/overpass-light-italic.woff",
+        "format: webfonts/overpass-webfont/overpass-light-italic.woff2",
+        "format: webfonts/overpass-webfont/overpass-light.woff",
+        "format: webfonts/overpass-webfont/overpass-light.woff2",
+        "format: webfonts/overpass-webfont/overpass-regular.woff",
+        "format: webfonts/overpass-webfont/overpass-regular.woff2",
+        "format: webfonts/overpass-webfont/overpass-semibold-italic.woff",
+        "format: webfonts/overpass-webfont/overpass-semibold-italic.woff2",
+        "format: webfonts/overpass-webfont/overpass-semibold.woff",
+        "format: webfonts/overpass-webfont/overpass-semibold.woff2",
+        "format: webfonts/overpass-webfont/overpass-thin-italic.woff",
+        "format: webfonts/overpass-webfont/overpass-thin-italic.woff2",
+        "format: webfonts/overpass-webfont/overpass-thin.woff",
+        "format: webfonts/overpass-webfont/overpass-thin.woff2"
+      ],
+      "total_seconds": 3.7,
+      "upstream": "redhatofficial-overpass"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Parkinsans",
+          "files": 7,
+          "notes": [],
+          "reasons": [],
+          "slug": "parkinsans",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 1.1,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/webfonts/Parkinsans-Bold.woff2",
+        "format: fonts/webfonts/Parkinsans-ExtraBold.woff2",
+        "format: fonts/webfonts/Parkinsans-Light.woff2",
+        "format: fonts/webfonts/Parkinsans-Medium.woff2",
+        "format: fonts/webfonts/Parkinsans-Regular.woff2",
+        "format: fonts/webfonts/Parkinsans-SemiBold.woff2",
+        "format: fonts/webfonts/Parkinsans[wght].woff2"
+      ],
+      "total_seconds": 1.1,
+      "upstream": "redstonedesign-parkinsans"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Unageo",
+          "files": 17,
+          "notes": [],
+          "reasons": [],
+          "slug": "unageo",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 3.6,
+      "kind": "git",
+      "notes": "Listed by: github; fontsource (unageo).",
+      "skipped": [],
+      "total_seconds": 3.6,
+      "upstream": "richardsepsi-unageo"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Petrona",
+          "files": 38,
+          "notes": [],
+          "reasons": [],
+          "slug": "petrona",
+          "spdx": "OFL-1.1",
+          "state": "accepted"
+        }
+      ],
+      "fetch_seconds": 12.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 12.5,
+      "upstream": "ringoseeber-petrona"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 0.8,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 0.8,
+      "upstream": "robinreni96-font-recognition-deepfont"
+    },
+    {
+      "expected_license": "MIT",
+      "families": [],
+      "fetch_seconds": 1.5,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [],
+      "total_seconds": 1.5,
+      "upstream": "robotools-fontparts"
+    },
+    {
+      "expected_license": "OFL-1.1",
+      "families": [
+        {
+          "family": "Compyx",
+          "files": 3,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "compyx",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Compyx-Four",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "compyx-four",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Compyx-Solid",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "compyx-solid",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Compyx-Three",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "compyx-three",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        },
+        {
+          "family": "Compyx-Two",
+          "files": 1,
+          "notes": [
+            "empty copyright (name ID 0)"
+          ],
+          "reasons": [
+            "other",
+            "name-table-license-absent"
+          ],
+          "slug": "compyx-two",
+          "spdx": "OFL-1.1",
+          "state": "review"
+        }
+      ],
+      "fetch_seconds": 0.7,
+      "kind": "git",
+      "notes": "Listed by: github.",
+      "skipped": [
+        "format: fonts/Compyx-Regular-COLR.woff",
+        "format: fonts/Compyx-Regular-SBIX.woff",
+        "format: fonts/Compyx-Regular-SVG.woff"
+      ],
+      "total_seconds": 0.7,
+      "upstream": "roeln-compyx"
+    }
+  ],
+  "retrieved": "2026-12-15"
+}

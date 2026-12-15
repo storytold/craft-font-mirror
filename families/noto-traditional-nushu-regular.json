@@ -1,0 +1,137 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2020 Google LLC. All Rights Reserved.",
+  "designer": "LIU Zhao",
+  "family": "Noto Traditional Nushu Regular",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a,2002-2003,3000,4e00,4e66,4f20,4f53,5973,7edf,16fe1,1b170-1b2fb",
+      "fstype": 0,
+      "path": "fonts/otf/unhinted/instance_otf/NotoTraditionalNushuRegular-Regular.otf",
+      "postscript": [
+        "NotoTraditionalNushu-Regular"
+      ],
+      "sha256": "eb94bb60448de643da6e998711a16f5339eb3f3484f74aa1e6b2710c9ba192e5",
+      "size": 152832,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a,2002-2003,3000,4e00,4e66,4f20,4f53,5973,7edf,16fe1,1b170-1b2fb",
+      "fstype": 0,
+      "path": "fonts/ttf/hinted/instance_ttf/NotoTraditionalNushuRegular-Regular.ttf",
+      "postscript": [
+        "NotoTraditionalNushu-Regular"
+      ],
+      "sha256": "078c6f5daf757c2bea91827c49d0f4c11039d8d038b33db3342421858f764d3f",
+      "size": 266584,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a,2002-2003,3000,4e00,4e66,4f20,4f53,5973,7edf,16fe1,1b170-1b2fb",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/hinted/variable_ttf/NotoTraditionalNushu-VF.ttf",
+      "postscript": [
+        "NotoTraditionalNushuRegular-Regular",
+        "NotoTraditionalNushu-Regular"
+      ],
+      "sha256": "1535bedcf488ea3394548f841a105ee43121b0baddccf50a9a1c74fc0400adbc",
+      "size": 279092,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a,2002-2003,3000,4e00,4e66,4f20,4f53,5973,7edf,16fe1,1b170-1b2fb",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoTraditionalNushuRegular-Regular.ttf",
+      "postscript": [
+        "NotoTraditionalNushu-Regular"
+      ],
+      "sha256": "b7040f41f0557d9297b40a3cd64c5dd43e0c61b7d5e60e46e29235d71646e2cb",
+      "size": 205688,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20,2c-2e,30-39,41-5a,61-7a,2002-2003,3000,4e00,4e66,4f20,4f53,5973,7edf,16fe1,1b170-1b2fb",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoTraditionalNushu-VF.ttf",
+      "postscript": [
+        "NotoTraditionalNushuRegular-Regular",
+        "NotoTraditionalNushu-Regular"
+      ],
+      "sha256": "e98a18417ffc02a572b85e50693254b9dde72d3a30c7f42b20f80f8be4bbf897",
+      "size": 215624,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "size": 4301
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "noto-traditional-nushu-regular",
+  "upstream": {
+    "allowlist": "notofonts-nototraditionalnushu",
+    "commit": "d8380c3afa9bc4def032a999268f3a7e921eef8d",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/notofonts/NotoTraditionalNushu"
+  },
+  "version": "1.000"
+}

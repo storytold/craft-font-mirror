@@ -1,0 +1,60 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright © 2018—2019 Cyano Hao. Portions (c) Google Corporation 2006.",
+  "designer": "Steve Matteson",
+  "family": "WFM Sans CJK Compressed",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "1100-1112,1114-1115,111a,111c-111e,1120-1123,1127,1129,112b-112f,1132,1136,1140,1147,114c,1157-1159,115b-115d,1161-1175,1184-1185,1188,1191-1192,1194,119e,11a1,11a8-11c2,11c6-11c8,11cc,11ce,11d3,11d7,11d9,11dc-11dd,11df,11e2,11e6-11e8,11ea-11eb,11ee,11f0-11f2,11f4,11f9,11ff,2014,2018-2019,201c-201d,2026,2160-216b,2170-2179,2190-2199,21b0-21b4,21b8-21b9,21bc,21c0,21c4-21c6,21cd,21cf-21d4,21e0-21e3,21e6-21e9,21f5,2200,2203,2207-2209,220b-220c,2215,221d,221f-2220,2223,2225,2227-222a,222c,222e,2234-2237,223c-223d,2245,224c,2252,2261,2266-2267,226a-226b,226e-226f,2282-2287,2295,2297,2299,22a5,22bf,2312,2460-24b5,24d0-24e9,2500-254b,2550-2574,2581-258f,2592-2595,25a0-25a1,25a3-25a9,25b2-25b3,25b6-25b7,25bc-25bd,25c0-25c1,25c6-25c8,25cb,25ce-25d1,25e2-25e6,25ef,2605-2606,260e-260f,261c,261e,2640,2642,2660-266a,266c-266d,266f,2716,3000-3003,3005-3019,301c-301f,3021-3029,3041-3094,309b-309e,30a1-30f6,30fb-30fe,3105-3129,3131-318e,3200-321c,3220-3229,3231-3232,3239,3260-327b,327f,32a3-32a8,3303,330d,3314,3318,3322-3323,3326-3327,332b,3336,333b,3349-334a,334d,3351,3357,337b-337e,3380-3384,3388-33ca,33cd-33d3,33d5-33d6,33d8,33db-33dd,3447,344a,3473,356e,359e,360e,361a,361d,364d,3658,3666,36c3,36da,36f9,37c3,3807,3813,3918,3944,396e,39cf-39d1,39df,3a73,3af0,3b0a,3b0e,3b1a,3b4e,3b55,3bbe,3c00,3c6e,3cc7,3cd8,3cda,3ce0,3d14,3d4e,3d50,3db2,3e06,3e0c,3e84,3eec,3f4f,3fe0,4056,40ae,40c5,40ce,415f,4337,4339,4383,4396,43ac,43b1,43dd,43e1,43f2,4403,4491,44d6,44db,44e8,44eb-44ec,45d6,45db,45ea,45f4,464c,4661,4723,4729,4759,477c,478d,48ba,48bc,48d8,4947,497a,497d,4982-4983,4985-4986,499b,499f,49b6-49b7,4c77,4c9f-4ca3,4d13-4d19,4dae,4e00-9fa5,ac00-d7a3,f900-fa14,fa16-fa2d,fe10-fe19,fe30-fe31,fe33-fe44,fe49-fe52,fe54-fe57,fe59-fe66,fe68-fe6b,ff01-ff5e,ff61-ff9f,ffe0-ffe6",
+      "fstype": 8,
+      "path": "font/WFM-Sans-CJK-XS-Regular.ttf",
+      "postscript": [
+        "WFM-Sans-CJK-Compressed-Regular"
+      ],
+      "sha256": "3b6ec14172d84df9b719af73371deaa958097bcf6f86489f2c897ad3c9308be9",
+      "size": 3512644,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "e287fda363acb242c9523fcabff8ded59911391b86680e23562366c0e9852100",
+      "size": 1108
+    },
+    "name_table": {
+      "id13": "Licensed under the Apache License, Version 2.0.",
+      "id14": "http://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "spdx": "MIT"
+  },
+  "notice_files": [],
+  "primary_script": "Hani",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "font/WFM-Sans-CJK-XS-Regular.ttf: name table says Apache-2.0 (ID 13/14), licence file says MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "wfm-sans-cjk-compressed",
+  "upstream": {
+    "allowlist": "nowar-fonts-warcraft-font-merger",
+    "commit": "9f0376aae0e2b68bd38bc1a16ec1981e05a1c6c3",
+    "kind": "git",
+    "tag": "v1.1.0",
+    "url": "https://github.com/nowar-fonts/Warcraft-Font-Merger"
+  },
+  "version": "1.1.0"
+}

@@ -1,0 +1,153 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2024-2024 The Doto Project Authors (https://github.com/oliverlalan/Doto)",
+  "designer": "",
+  "family": "Doto",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5,a7-ab,ae-b0,b4,b6-b8,ba-bb,bf-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-131,136-137,139-13e,141-148,150-155,158-15b,15e-161,164-165,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212",
+      "fstype": 0,
+      "path": "fonts/ttf/Doto.ttf",
+      "postscript": [
+        "Doto-Black"
+      ],
+      "sha256": "12aadc8d9b95025d6d135af4ac58ef3fe98c1bdfab306ac762afae912f7b92b2",
+      "size": 174188,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [
+        {
+          "max": 100,
+          "min": 0,
+          "tag": "ROND"
+        },
+        {
+          "max": 900,
+          "min": 100,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-7e,a0-a3,a5,a7-ab,ae-b0,b4,b6-b8,ba-bb,bf-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-131,136-137,139-13e,141-148,150-155,158-15b,15e-161,164-165,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "ROND": 0,
+            "wght": 100
+          },
+          "name": "Thin"
+        },
+        {
+          "coordinates": {
+            "ROND": 0,
+            "wght": 200
+          },
+          "name": "ExtraLight"
+        },
+        {
+          "coordinates": {
+            "ROND": 0,
+            "wght": 300
+          },
+          "name": "Light"
+        },
+        {
+          "coordinates": {
+            "ROND": 0,
+            "wght": 400
+          },
+          "name": "Regular"
+        },
+        {
+          "coordinates": {
+            "ROND": 0,
+            "wght": 500
+          },
+          "name": "Medium"
+        },
+        {
+          "coordinates": {
+            "ROND": 0,
+            "wght": 600
+          },
+          "name": "SemiBold"
+        },
+        {
+          "coordinates": {
+            "ROND": 0,
+            "wght": 700
+          },
+          "name": "Bold"
+        },
+        {
+          "coordinates": {
+            "ROND": 0,
+            "wght": 800
+          },
+          "name": "ExtraBold"
+        },
+        {
+          "coordinates": {
+            "ROND": 0,
+            "wght": 900
+          },
+          "name": "Black"
+        }
+      ],
+      "path": "fonts/variable/Doto[ROND,wght].ttf",
+      "postscript": [
+        "Doto-Black"
+      ],
+      "sha256": "6f4fe7d37853b91df3698daa84cde2dbe1c9695d88c986e6510134910337d426",
+      "size": 456924,
+      "style": "normal",
+      "weight": 900
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "26a7b58bdba6cda8a78ca6e8b3791d8013b8abc6d5e6519f84193893aee02020",
+      "size": 4382
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "30fae4014e249126a40bc01aaaa8aad443d200472de9e897affe7c9a4cefc764",
+      "size": 471
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "doto",
+  "upstream": {
+    "allowlist": "oliverlalan-doto",
+    "commit": "1c587f2eed62cb257055540ac2a15f356070414f",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/oliverlalan/Doto"
+  },
+  "version": "1.000; ttfautohint (v1.8.4.7-5d5b)"
+}

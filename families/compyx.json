@@ -1,0 +1,82 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Compyx",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0-1,20-22,27,2c,2e-39,3f,61-7a",
+      "fstype": 0,
+      "path": "fonts/Compyx-Regular-COLR.ttf",
+      "postscript": [
+        "Compyx-Regular"
+      ],
+      "sha256": "7d4ba0f4ecd09a2f94ccc996c7649bc6289ae94da0fe5ffd2456f47e296548bc",
+      "size": 140676,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0-1,20-22,27,2c,2e-39,3f,61-7a",
+      "fstype": 0,
+      "path": "fonts/Compyx-Regular-SBIX.ttf",
+      "postscript": [
+        "Compyx-Regular"
+      ],
+      "sha256": "9aa291b027b5b75285668fa0224a4a43838a994c3571b92710bbf9d950f123fd",
+      "size": 263188,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0-1,20-22,27,2c,2e-39,3f,61-7a",
+      "fstype": 0,
+      "path": "fonts/Compyx-Regular-SVG.ttf",
+      "postscript": [
+        "Compyx-Regular"
+      ],
+      "sha256": "eff295856bd221ed9fe430e90e8c387d6ae4e5bb7ab6a95510b9ca3c3abfb20d",
+      "size": 346488,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "090e602b85086c655cb3e7d60800a0f8b3eb03e2f4c6118d69dc921eebdeee98",
+      "size": 4453
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "compyx",
+  "upstream": {
+    "allowlist": "roeln-compyx",
+    "commit": "b3846665e6bec9a09b35bae4afee69e485c4f908",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/RoelN/Compyx"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,56 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "",
+  "family": "Compyx-Two",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0-1,20-22,27,2c,2e-39,3f,61-7a",
+      "fstype": 0,
+      "path": "dev-ttf/Compyx-Two.ttf",
+      "postscript": [
+        "Compyx-Two"
+      ],
+      "sha256": "2a776ea8ca52ad07ac170cf15df43a228ec4692356c62069ddd635197cb52b21",
+      "size": 35340,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "090e602b85086c655cb3e7d60800a0f8b3eb03e2f4c6118d69dc921eebdeee98",
+      "size": 4453
+    },
+    "name_table": {},
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0)",
+    "reasons": [
+      "other",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "compyx-two",
+  "upstream": {
+    "allowlist": "roeln-compyx",
+    "commit": "b3846665e6bec9a09b35bae4afee69e485c4f908",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/RoelN/Compyx"
+  },
+  "version": "1.0"
+}

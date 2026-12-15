@@ -1,0 +1,55 @@
+{
+  "categories": [],
+  "copyright": "Copyright (c) 2021 by Peter S. Baker",
+  "designer": "Peter S. Baker",
+  "family": "Cerne",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-101,112-113,119,12a-12b,131,14c-14d,16a-16b,17f,1bf,1e2-1e3,1fc-1fd,232-233,237,2c6,2dc,300-304,308,323,327,1d79,2013-2014,2018-2019,201c-201d,204a,20ac,2212,2215,223b,2e4e,a749,a751,a753,a76b,a76f,a77a,a77c,a783,a785,a787",
+      "fstype": 8,
+      "path": "fonts/Cerne.otf",
+      "postscript": [
+        "Cerne-Regular"
+      ],
+      "sha256": "62fa14be6d73f043e5a0a77f8a7bfb963e54a45ea73cad6df77f32be2e601a7d",
+      "size": 677492,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "21c95c8faaf67862969072ae776508979955915e85acaa219156c7544943204b",
+      "size": 4365
+    },
+    "name_table": {
+      "id13": "Licensed under the SIL Open Font License, version 1.1",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "cerne",
+  "upstream": {
+    "allowlist": "psb1558-cerne-font",
+    "commit": "f616c32b4978f1dd868f8eddf65eead638c4346a",
+    "kind": "git",
+    "tag": "v1.000",
+    "url": "https://github.com/psb1558/Cerne-font"
+  },
+  "version": "1.000;hotconv 1.0.109;makeotfexe 2.5.65596"
+}

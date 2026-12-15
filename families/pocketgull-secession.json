@@ -1,0 +1,73 @@
+{
+  "categories": [
+    "SERIF"
+  ],
+  "copyright": "Copyright 2026 The PocketGull Project Authors (https://github.com/pocketgull-app/pocketgull-font)",
+  "designer": "Phil Gear",
+  "family": "PocketGull Secession",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,b7,2013-2014,2018-2019,2022,2116,211e",
+      "fstype": 0,
+      "path": "fonts/foundry/PocketGull-Secession.ttf",
+      "postscript": [
+        "PocketGullSecession-Regular"
+      ],
+      "sha256": "aa6ac080ad705fa67a2a0ed37331b72b54f976578aead94457aeffc38c2e4118",
+      "size": 35980,
+      "style": "normal",
+      "weight": 700
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "a0593967ce11361fe59c5966ea0f1fb82213bba1e100dc79e4543094d20d4e89",
+      "size": 5734
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "10b901b64bf08cc153d7acb3d1541490d1132169daea3ac63c0dbfb79f9a0341",
+      "size": 261
+    },
+    {
+      "kind": "fontlog",
+      "path": "FONTLOG.txt",
+      "sha256": "e6f487c0c203de5c1bf98a1eaca2f3f8a08528bbcefff9aadd6c622130f1c650",
+      "size": 4532
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "OFL.txt names OFL-1.1 but LICENSE-APACHE-2.0.txt names OFL-1.1 AND Apache-2.0",
+    "reasons": [
+      "license-mismatch"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "pocketgull-secession",
+  "upstream": {
+    "allowlist": "pocketgull-app-pocketgull-font",
+    "commit": "9734c26f603d384313c9b088bb263a40c4de5dcd",
+    "kind": "git",
+    "tag": "v4.0.1",
+    "url": "https://github.com/pocketgull-app/pocketgull-font"
+  },
+  "version": "4.000; The PocketGull Project Authors; OFL 1.1"
+}

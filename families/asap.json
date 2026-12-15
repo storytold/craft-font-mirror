@@ -1,111 +1,50 @@
 {
-  "categories": [],
-  "copyright": "Copyright 2018 The Asap Project Authors (https://github.com/Omnibus-Type/Asap)",
-  "designer": "Pablo Cosgaya",
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright (c) 2014-2015, Omnibus-Type (www.omnibus-type.com omnibus.type@gmail.com)",
+  "designer": "Tania Quindós, Elena González Miranda, Marcela Romero, Pablo Cosgaya",
   "family": "Asap",
   "files": [
     {
-      "axes": [
-        {
-          "max": 900,
-          "min": 100,
-          "tag": "wght"
-        },
-        {
-          "max": 125,
-          "min": 75,
-          "tag": "wdth"
-        }
-      ],
-      "cmap": "0,d,20-7e,a0-17f,18f,192,19d,1a0-1a1,1af-1b0,1c4-1dc,1e6-1e7,1ea-1eb,1f1-1f3,1fa-21b,22a-22d,230-233,237,259,272,2b9-2ba,2bc,2c6-2c7,2c9,2d8-2dd,300-304,306-30c,30f,311-312,31b,323-324,326-328,32e,331,335-336,394,3a9,3bc,3c0,1e0c-1e0d,1e24-1e25,1e44-1e45,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e80-1e85,1e92-1e93,1e9e,1ea0-1ef9,2002-2005,2010,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074-2079,2080-2089,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2113,2116,2122,2126,212e,2153-2154,215b-215e,2190-2193,2202,2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,27e8-27e9,e0ff,effd,f000,fb01-fb02",
+      "axes": [],
+      "cmap": "20-7e,a1-b4,b6-ff,131,141-142,152-153,160-161,178,17d-17e,192,2c6-2c7,2d8-2dd,394,3a9,3bc,3c0,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2202,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
       "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "wdth": 100,
-            "wght": 100
-          },
-          "name": "Thin"
-        },
-        {
-          "coordinates": {
-            "wdth": 100,
-            "wght": 200
-          },
-          "name": "ExtraLight"
-        },
-        {
-          "coordinates": {
-            "wdth": 100,
-            "wght": 300
-          },
-          "name": "Light"
-        },
-        {
-          "coordinates": {
-            "wdth": 100,
-            "wght": 400
-          },
-          "name": "Regular"
-        },
-        {
-          "coordinates": {
-            "wdth": 100,
-            "wght": 500
-          },
-          "name": "Medium"
-        },
-        {
-          "coordinates": {
-            "wdth": 100,
-            "wght": 600
-          },
-          "name": "SemiBold"
-        },
-        {
-          "coordinates": {
-            "wdth": 100,
-            "wght": 700
-          },
-          "name": "Bold"
-        },
-        {
-          "coordinates": {
-            "wdth": 100,
-            "wght": 800
-          },
-          "name": "ExtraBold"
-        },
-        {
-          "coordinates": {
-            "wdth": 100,
-            "wght": 900
-          },
-          "name": "Black"
-        }
-      ],
-      "path": "tests/file/fonts/Asap-VariableFont_wdth,wght.ttf",
+      "path": "Fonts/Asap-Symbol.otf",
       "postscript": [
-        "Asap-Regular"
+        "Asap-Symbol"
       ],
-      "sha256": "421aa851c470d5b36d01eccf14e52f9fae84e35a35be5852a4f8bb04ec644ccd",
-      "size": 445528,
+      "sha256": "1c3bdbb08731e733d68b5092f45914d20f1f16904e94e839d1305c62b0b85ded",
+      "size": 65224,
       "style": "normal",
-      "weight": 400
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-b4,b6-ff,131,141-142,152-153,160-161,178,17d-17e,192,2c6-2c7,2d8-2dd,394,3a9,3bc,3c0,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2122,2202,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb02",
+      "fstype": 0,
+      "path": "Fonts/Asap-Symbol.ttf",
+      "postscript": [
+        "Asap-Symbol"
+      ],
+      "sha256": "9eb9dbe7c2f9566b2b4b50cdbdb3776f00adbb3d8857a5546d5a2fa9a165f36e",
+      "size": 100332,
+      "style": "normal",
+      "weight": 900
     }
   ],
   "license": {
-    "agree": false,
+    "agree": true,
     "file": {
-      "path": "LICENSE",
-      "sha256": "c52909fe68bc2de7fd30fe08a87c2ff1a855556697f62dcad809065e8785aa38",
-      "size": 1065
+      "path": "Fonts/OFL.txt",
+      "sha256": "f4c3e6a5be213fa6482ffee073ded395392c03ff985c9ce95bec25ec12a26d73",
+      "size": 4386
     },
     "name_table": {
-      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-      "id14": "https://scripts.sil.org/OFL"
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+      "id14": "http://scripts.sil.org/OFL"
     },
-    "spdx": "MIT"
+    "spdx": "OFL-1.1"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -114,21 +53,18 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "tests/file/fonts/Asap-VariableFont_wdth,wght.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
-    "reasons": [
-      "license-mismatch"
-    ],
+    "reasons": [],
     "rules": 2,
-    "state": "review"
+    "state": "accepted"
   },
   "schema": 1,
   "slug": "asap",
   "upstream": {
-    "allowlist": "moi15moi-fontcollector",
-    "commit": "54e515a0c6210803466ace8c9ad70ef5cb34e8f5",
+    "allowlist": "omnibus-type-asap-symbol",
+    "commit": "1111826a792ef6ebf1548c195939f9ec691c08dc",
     "kind": "git",
-    "tag": "4.0.4",
-    "url": "https://github.com/moi15moi/FontCollector"
+    "tag": null,
+    "url": "https://github.com/Omnibus-Type/Asap-Symbol"
   },
-  "version": "3.001"
+  "version": "1.000;PS 001.000;hotconv 1.0.70;makeotf.lib2.5.58329"
 }

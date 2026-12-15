@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,1b00-1b4b,1b50-1b7c,200b-200d,25cc",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSerifBalinese/NotoSerifBalinese-Regular.otf",
+      "path": "fonts/otf/unhinted/instance_otf/NotoSerifBalinese-Regular.otf",
       "postscript": [
         "NotoSerifBalinese-Regular"
       ],
-      "sha256": "0a254d5140354f5e769d33f47884bec178baf0d325f897c61710a68de79a97dd",
-      "size": 32620,
+      "sha256": "4078d4e6b47bf7f14d64a940de9a5d7051150afd88d65ded62ece67592daee25",
+      "size": 32416,
       "style": "normal",
       "weight": 400
     },
@@ -23,12 +23,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,1b00-1b4b,1b50-1b7c,200b-200d,25cc",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/serif/NotoSerifBalinese/NotoSerifBalinese-Regular.ttf",
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSerifBalinese-Regular.ttf",
       "postscript": [
         "NotoSerifBalinese-Regular"
       ],
-      "sha256": "d7991921878fd4feff0eebe02d6ff35a9eb05cb7bfffdd3eab9784272cc128ac",
-      "size": 51196,
+      "sha256": "fbf80e48a83f355d77d34d2357f018945342fd423d3d3799678445555735fed8",
+      "size": 51176,
       "style": "normal",
       "weight": 400
     },
@@ -38,16 +38,6 @@
           "max": 400,
           "min": 400,
           "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
         }
       ],
       "cmap": "0,d,20,a0,1b00-1b4b,1b50-1b7c,200b-200d,25cc",
@@ -55,19 +45,17 @@
       "instances": [
         {
           "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
             "wght": 400
           },
           "name": "Regular"
         }
       ],
-      "path": "from-pipeline/unhinted/variable-ttf/serif/NotoSerifBalinese-Regular-VF.ttf",
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSerifBalinese-VF.ttf",
       "postscript": [
         "NotoSerifBalinese-Regular"
       ],
-      "sha256": "4559575d59e3974eba9255d2d6a767af7cf61575d8d0dc05b865d3fe62fd3e81",
-      "size": 52168,
+      "sha256": "67b2adeee59b77df40a0c8c663a132a706fe3b48eb2d6b9c9d7be16eefc66134",
+      "size": 51884,
       "style": "normal",
       "weight": 400
     }
@@ -99,11 +87,11 @@
   "schema": 1,
   "slug": "noto-serif-balinese",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "notofonts-notoserifbalinese",
+    "commit": "f288e7941b2e24167996e24b8411505e539c97b5",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "url": "https://github.com/notofonts/NotoSerifBalinese"
   },
   "version": "2.000"
 }

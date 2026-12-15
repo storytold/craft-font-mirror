@@ -1,0 +1,75 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2021 The Joan Project Authors (https://github.com/PaoloBiagini/Joan)",
+  "designer": "Paolo Biagini",
+  "family": "Joan",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-17f,18f,192,19d,1a6,1e6-1e7,1ea-1eb,1f4-1f5,1fa-1ff,218-21b,21e-21f,232-233,237,259,262,26a,272,274,280,28f,299,29c,29f,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,323,326-328,1d00,1d04-1d05,1d07,1d0a-1d0b,1d0d,1d0f,1d18,1d1b-1d1c,1d20-1d22,1e6c-1e6d,1e80-1e85,1e90-1e91,1e9e,1ea0-1ea1,1eb8-1eb9,1ebc-1ebd,1eca-1ecd,1ee4-1ee5,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2024-2026,2028-2029,2030-2031,2039-203a,203d,2042,2044,2074,20a1,20a3,20ac,20bf,2116,2122,212e,2202,2205,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25a0-25a1,25c6-25c8,25ca,25e6,2720,2756,27d0,29eb,2e18,2e2a-2e2b,a730-a731,a7ae,e000-e03c,e132-e134",
+      "fstype": 0,
+      "path": "fonts/otf/Joan-Regular.otf",
+      "postscript": [
+        "Joan-Regular"
+      ],
+      "sha256": "ad0ae6f7e67112dd13de2c65b8c66f19c8f2efe1417c35f28c153f516d739b08",
+      "size": 357472,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-ac,ae-17f,18f,192,19d,1a6,1e6-1e7,1ea-1eb,1f4-1f5,1fa-1ff,218-21b,21e-21f,232-233,237,259,262,26a,272,274,280,28f,299,29c,29f,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,323,326-328,1d00,1d04-1d05,1d07,1d0a-1d0b,1d0d,1d0f,1d18,1d1b-1d1c,1d20-1d22,1e6c-1e6d,1e80-1e85,1e90-1e91,1e9e,1ea0-1ea1,1eb8-1eb9,1ebc-1ebd,1eca-1ecd,1ee4-1ee5,1ef2-1ef3,1ef8-1ef9,2013-2014,2018-201a,201c-201e,2020-2022,2024-2026,2028-2029,2030-2031,2039-203a,203d,2042,2044,2074,20a1,20a3,20ac,20bf,2116,2122,212e,2202,2205,220f,2211-2212,2215,221a,221e,222b,2248,2260,2264-2265,25a0-25a1,25c6-25c8,25ca,25e6,2720,2756,27d0,29eb,2e18,2e2a-2e2b,a730-a731,a7ae,e000-e03c,e132-e134",
+      "fstype": 0,
+      "path": "fonts/ttf/Joan-Regular.ttf",
+      "postscript": [
+        "Joan-Regular"
+      ],
+      "sha256": "a87d9f2c1a1465c9c811b50089a9f5738631d0320f0f8a232c56862a8170d886",
+      "size": 512792,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "1a7bee2a10dc98def83076f719360f7db6a7760e0f5401046877a415ffc1abfa",
+      "size": 4476
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "1c3c16139e10bbc52e2abdd9b1c8b5aaa78302a79a7a327defff352e87666c6a",
+      "size": 550
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "joan",
+  "upstream": {
+    "allowlist": "paolobiagini-joan",
+    "commit": "2c92b4b3e324c6581a477de0d3b60b8a2f0b56db",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/PaoloBiagini/Joan"
+  },
+  "version": "1.010"
+}

@@ -8,14 +8,54 @@
   "files": [
     {
       "axes": [],
-      "cmap": "0,d,20,a0,25cc,11700-11719,1171d-1172b,11730-1173f",
+      "cmap": "0,d,20,a0,25cc,11700-1171a,1171d-1172b,11730-1173f",
       "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSerifAhom/NotoSerifAhom-Regular.otf",
+      "path": "fonts/otf/unhinted/instance_otf/NotoSerifAhom-Regular.otf",
       "postscript": [
         "NotoSerifAhom-Regular"
       ],
-      "sha256": "73196eaa9a194b7da3439c186b51549635b5306c7beaade54396cd7b51990f1f",
-      "size": 13864,
+      "sha256": "b7e08f0930e450f83d4449d09e262fc654ed35a8f882339c5fe2f4f339e2ddf2",
+      "size": 14516,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20,a0,25cc,11700-1171a,1171d-1172b,11730-1173f",
+      "fstype": 0,
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSerifAhom-Regular.ttf",
+      "postscript": [
+        "NotoSerifAhom-Regular"
+      ],
+      "sha256": "c3083fec2a64a9c048aab94cc7e834cbc2ee428e484a7c537c7ceafbd25d4325",
+      "size": 19512,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [
+        {
+          "max": 400,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "0,d,20,a0,25cc,11700-1171a,1171d-1172b,11730-1173f",
+      "fstype": 0,
+      "instances": [
+        {
+          "coordinates": {
+            "wght": 400
+          },
+          "name": "Regular"
+        }
+      ],
+      "path": "fonts/ttf/unhinted/variable_ttf/NotoSerifAhom-VF.ttf",
+      "postscript": [
+        "NotoSerifAhom-Regular"
+      ],
+      "sha256": "c023eaea578ccebefc1907beb6bbba3b902566305f24b4dc4d325ab371ff3b3f",
+      "size": 20028,
       "style": "normal",
       "weight": 400
     }
@@ -47,11 +87,11 @@
   "schema": 1,
   "slug": "noto-serif-ahom",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "notofonts-notoserifahom",
+    "commit": "d3bef895bf20bdec4b5679f6449889e78ee36777",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "url": "https://github.com/notofonts/NotoSerifAhom"
   },
-  "version": "2.001"
+  "version": "2.003"
 }

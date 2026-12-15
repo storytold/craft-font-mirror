@@ -1,0 +1,55 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2020-2025 by Peter S. Baker",
+  "designer": "Peter S. Baker",
+  "family": "Joscelyn",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-101,112-113,118-119,127,12a-12b,131,141-142,14c-14d,153,16a-16b,17f,1e2-1e3,232-233,237,2b3,300-305,308,30a,327-328,363-366,36b-36c,2000-200d,2010-2015,2018-201f,2024-2026,a751,a759,a75d,a76b,fb00,fb02",
+      "fstype": 8,
+      "path": "font/Joscelyn.otf",
+      "postscript": [
+        "Joscelyn"
+      ],
+      "sha256": "06434087fc40d5bdf5254b92548e05873c50d23582c83772ada9ab722f0c5762",
+      "size": 107264,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "21c95c8faaf67862969072ae776508979955915e85acaa219156c7544943204b",
+      "size": 4365
+    },
+    "name_table": {
+      "id13": "SIL OPEN FONT LICENSE Version 1.1",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "joscelyn",
+  "upstream": {
+    "allowlist": "psb1558-joscelyn-font",
+    "commit": "e0a12662f66db248583ca98cd2f3a17c5a634d82",
+    "kind": "git",
+    "tag": "v1.020",
+    "url": "https://github.com/psb1558/Joscelyn-font"
+  },
+  "version": "1.020;Glyphs 3.3 (3337)"
+}

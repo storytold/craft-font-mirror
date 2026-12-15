@@ -1,0 +1,55 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2019 by Red Hat. All rights reserved.",
+  "designer": "Liz Wetzel, Aaron Williamson, Russ McMullin",
+  "family": "Because We Build",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-3b,3d,3f-5d,5f,61-7a,2013-2014,2018-2019,201c-201d,2022",
+      "fstype": 8,
+      "path": "opentype/BecauseWeBuild.otf",
+      "postscript": [
+        "BecauseWeBuild"
+      ],
+      "sha256": "59dee2af1e4833f17d31d782028972971da9e2baee764b023804a7557bdc22b0",
+      "size": 18168,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "bbf375cba724c0d6d9fd0c13cb365eb85eca6fda33f04150474bf61825efd19b",
+      "size": 4332
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+      "id14": "http://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "because-we-build",
+  "upstream": {
+    "allowlist": "redhatofficial-bwht-fonts",
+    "commit": "9ddaba1922a7e3cecaea336efbdfb060fd2d6e38",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/RedHatOfficial/bwht-fonts"
+  },
+  "version": "1.000;hotconv 1.0.109;makeotfexe 2.5.65596"
+}

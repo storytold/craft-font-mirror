@@ -8,43 +8,30 @@
   "files": [
     {
       "axes": [],
-      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-219,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb04,feff,fffc-fffd",
+      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-21b,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb04,feff,fffc-fffd",
       "fstype": 8,
-      "path": "Droid/Droid Sans/TTF/DroidSans-Bold.ttf",
-      "postscript": [
-        "DroidSans-Bold"
-      ],
-      "sha256": "b631b677af5aa7316297a8b56a1fe3bb1da706737f8c9785d5a5fc94faae1ea9",
-      "size": 191032,
-      "style": "normal",
-      "weight": 700
-    },
-    {
-      "axes": [],
-      "cmap": "20-7e,a0-17f,192,1a0-1a1,1af-1b0,1f0,1fa-1ff,218-219,2bc,2c6-2c7,2c9,2d8-2dd,2f3,300-301,303,309,30f,323,384-38a,38c,38e-3a1,3a3-3ce,3d1-3d2,3d6,400-486,488-513,1e00-1e01,1e3e-1e3f,1e80-1e85,1ea0-1ef9,1f4d,2000-200b,2013-2015,2017-201e,2020-2022,2026,2030,2032-2033,2039-203a,203c,2044,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,fb01-fb04,feff,fffc-fffd",
-      "fstype": 8,
-      "path": "Droid/Droid Sans/TTF/DroidSans.ttf",
+      "path": "font-builder/src/DroidSans.ttf",
       "postscript": [
         "DroidSans"
       ],
-      "sha256": "f542e056fcd118dbb16c0a3b3ae8bb19e6e16ce0a22caddf772f5d79353cbd5d",
-      "size": 190044,
+      "sha256": "f51b88945f4c1b236f44b8d55a2d304316869127e95248c435c23f1e4142a7db",
+      "size": 190776,
       "style": "normal",
       "weight": 400
     }
   ],
   "license": {
-    "agree": true,
+    "agree": false,
     "file": {
-      "path": "LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "path": "LICENSE",
+      "sha256": "e287fda363acb242c9523fcabff8ded59911391b86680e23562366c0e9852100",
+      "size": 1108
     },
     "name_table": {
       "id13": "Licensed under the Apache License, Version 2.0",
       "id14": "http://www.apache.org/licenses/LICENSE-2.0"
     },
-    "spdx": "Apache-2.0"
+    "spdx": "MIT"
   },
   "notice_files": [],
   "primary_script": "Latn",
@@ -53,18 +40,21 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "reasons": [],
+    "note": "font-builder/src/DroidSans.ttf: name table says Apache-2.0 (ID 13/14), licence file says MIT",
+    "reasons": [
+      "license-mismatch"
+    ],
     "rules": 2,
-    "state": "accepted"
+    "state": "review"
   },
   "schema": 1,
   "slug": "droid-sans",
   "upstream": {
-    "allowlist": "jenskutilek-free-fonts",
-    "commit": "d237bdc2d0a170a5cab9251558b52a85be7bab57",
+    "allowlist": "nowar-fonts-warcraft-font-merger",
+    "commit": "9f0376aae0e2b68bd38bc1a16ec1981e05a1c6c3",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/jenskutilek/free-fonts"
+    "tag": "v1.1.0",
+    "url": "https://github.com/nowar-fonts/Warcraft-Font-Merger"
   },
-  "version": "1.00 build 112"
+  "version": "1.00 build 114"
 }

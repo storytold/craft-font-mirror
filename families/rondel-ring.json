@@ -1,0 +1,64 @@
+{
+  "categories": [
+    "MONOSPACE"
+  ],
+  "copyright": "Copyright 2026 The Rondel Project Authors (https://github.com/q78717/font-rondel)",
+  "designer": "RV",
+  "family": "Rondel Ring",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-a3,a5,a7-ab,ae-b0,b4,b6-b8,ba-bb,bf-107,10a-113,116-11b,11e-123,126-127,12a-12b,12e-131,136-137,139-13e,141-148,150-155,158-15b,15e-161,164-165,16a-16b,16e-17e,218-21b,237,2c6-2c7,2d8-2dd,300-304,306-308,30a-30c,312,326-328,1e80-1e85,1e9e,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122,2212,25cc",
+      "fstype": 0,
+      "path": "fonts/ttf/RondelRing-Regular.ttf",
+      "postscript": [
+        "RondelRing-Regular"
+      ],
+      "sha256": "4cf62e74593eb306a38cc15677f3f5f5446cf286c751b6f16b81dd75c4c94e2f",
+      "size": 136232,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "OFL.txt",
+      "sha256": "7bb83ecdc00895d74f3106cea9c287c1fccd8cbeae015f3bd526d33b35eb607c",
+      "size": 4384
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+      "id14": "https://openfontlicense.org"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "48fdd328f584999a200d59c79a11c197c7aef53029d4779004ad97dc7a4a8b6d",
+      "size": 475
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "rondel-ring",
+  "upstream": {
+    "allowlist": "q78717-font-rondel",
+    "commit": "2f612f1568f583a571ce36a15646773af60c7cdf",
+    "kind": "git",
+    "tag": "v1.600",
+    "url": "https://github.com/q78717/font-rondel"
+  },
+  "version": "1.600; ttfautohint (v1.8.4.16-eb64)"
+}

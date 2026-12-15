@@ -1,0 +1,71 @@
+{
+  "categories": [],
+  "copyright": "Produle",
+  "designer": "Mockflow",
+  "family": "MockFlowFont2",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-ac,ae-b4,b6-ff,131,2c6-2c7,2d8-2dd,3bc,2018-2019,2212",
+      "fstype": 4,
+      "path": "MockFlowFont2/dist/Mockflow Font2.otf",
+      "postscript": [
+        "MockFlowFont2-"
+      ],
+      "sha256": "bedbb2fcbdceac3e6e6247af7ca76e3dcc9892a8f515d32c450d4bc848f20834",
+      "size": 13888,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a1-ac,ae-b4,b6-ff,131,2c6-2c7,2d8-2dd,3bc,2018-2019,2212",
+      "fstype": 4,
+      "path": "MockFlowFont2/src/MockFlowFont2.ttf",
+      "postscript": [
+        "MockFlowFont2-"
+      ],
+      "sha256": "fa48f3d3315f59729e46d9766d7019b1d6a086ffd963b7d75a317d461756b302",
+      "size": 18796,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "c4cc5ad38c6bd5967b9b835c048eb9c9639a8070fd2de259d570f70d0284629a",
+      "size": 4373
+    },
+    "name_table": {
+      "id13": "OpenSource"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "MockFlowFont2/dist/Mockflow Font2.otf: fsType 4; MockFlowFont2/src/MockFlowFont2.ttf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-absent"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "mockflowfont2",
+  "upstream": {
+    "allowlist": "produle-mockflowfont",
+    "commit": "4adbeed17b686af6ec56014f5416a7daf3537a21",
+    "kind": "git",
+    "tag": "1.0",
+    "url": "https://github.com/produle/MockFlowFont"
+  },
+  "version": "1.001;PS 1.1;hotconv 1.0.88;makeotf.lib2.5.647800 DEVELOPMENT"
+}

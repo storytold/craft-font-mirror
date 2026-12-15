@@ -10,12 +10,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/otf/sans/NotoSansYi-Regular.otf",
+      "path": "fonts/otf/unhinted/instance_otf/NotoSansYi-Regular.otf",
       "postscript": [
         "NotoSansYi-Regular"
       ],
-      "sha256": "afa6661ade83db0b569e374337ed227bf503ca00cc8e4ef3c9b5ef3f702eaf60",
-      "size": 99692,
+      "sha256": "0e8042e3632ff0a97860a19c717f4ac33ab1d9899b53fe20190ff3ff8f50f672",
+      "size": 92164,
       "style": "normal",
       "weight": 400
     },
@@ -23,96 +23,12 @@
       "axes": [],
       "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
       "fstype": 0,
-      "path": "from-glyphsapp/unhinted/ttf/sans/NotoSansYi-Regular.ttf",
+      "path": "fonts/ttf/unhinted/instance_ttf/NotoSansYi-Regular.ttf",
       "postscript": [
         "NotoSansYi-Regular"
       ],
-      "sha256": "efb1422afb186501abebeba25524c235653b404601e6a2679bfb960217732ee7",
-      "size": 177444,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {},
-          "name": "Regular"
-        }
-      ],
-      "path": "from-glyphsapp/unhinted/variable-ttf/sans/NotoSansYiGX.ttf",
-      "postscript": [
-        "NotoSansYi-Regular"
-      ],
-      "sha256": "ac932a83506647493a7b77b928623683f395572dcf8d1d7ebf7607ec671854bb",
-      "size": 180808,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
-      "fstype": 0,
-      "path": "from-pipeline/unhinted/otf/NotoSansYi/NotoSansYi-Regular.otf",
-      "postscript": [
-        "NotoSansYi-Regular"
-      ],
-      "sha256": "935bf962eade252c9d83a0fc953c3412e829349d51139175c4e040ffc3ec463e",
-      "size": 93272,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [],
-      "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
-      "fstype": 0,
-      "path": "from-pipeline/unhinted/ttf/sans/NotoSansYi/NotoSansYi-Regular.ttf",
-      "postscript": [
-        "NotoSansYi-Regular"
-      ],
-      "sha256": "d96f05fc4f92614a1421a4600e57b07939805819bdb28b99c6a610e87ba3fbd4",
-      "size": 133992,
-      "style": "normal",
-      "weight": 400
-    },
-    {
-      "axes": [
-        {
-          "max": 400,
-          "min": 400,
-          "tag": "wght"
-        },
-        {
-          "max": 100,
-          "min": 100,
-          "tag": "wdth"
-        },
-        {
-          "max": 0,
-          "min": 0,
-          "tag": "XXXX"
-        }
-      ],
-      "cmap": "0,d,20,a0,3001-3002,3008-3011,3014-301b,30fb,a000-a48c,a490-a4c6,ff61-ff65",
-      "fstype": 0,
-      "instances": [
-        {
-          "coordinates": {
-            "XXXX": 0,
-            "wdth": 100,
-            "wght": 400
-          },
-          "name": "Regular"
-        }
-      ],
-      "path": "from-pipeline/unhinted/variable-ttf/sans/NotoSansYi-Regular-VF.ttf",
-      "postscript": [
-        "NotoSansYi-Regular"
-      ],
-      "sha256": "536e30fabe6d4fd6a2032ef2081b1f91e48d9d7fcb495bb0e4c6ac9169fb6bd1",
-      "size": 136920,
+      "sha256": "c051ac8ee0e37b5170af5e5f68b94fc8d0c39ef210b48e6363021cbabfc9e194",
+      "size": 182784,
       "style": "normal",
       "weight": 400
     }
@@ -144,11 +60,11 @@
   "schema": 1,
   "slug": "noto-sans-yi",
   "upstream": {
-    "allowlist": "notofonts-noto-fonts-alpha",
-    "commit": "89026a63b36a38ab1584b98319cd2273369249b6",
+    "allowlist": "notofonts-notosansyi",
+    "commit": "811aae2a943ef0cf7facda172ecce856bb7b55e0",
     "kind": "git",
     "tag": null,
-    "url": "https://github.com/notofonts/noto-fonts-alpha"
+    "url": "https://github.com/notofonts/NotoSansYi"
   },
-  "version": "1.900"
+  "version": "2.000"
 }

@@ -1,0 +1,67 @@
+{
+  "categories": [
+    "SANS_SERIF"
+  ],
+  "copyright": "Copyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nBased on DejaVu font.\nNon-Arabic(Latin) glyphs and data are imported from Open Sans font under the Apache License, Version 2.0.",
+  "designer": "",
+  "family": "Sahel VF",
+  "files": [
+    {
+      "axes": [
+        {
+          "max": 900,
+          "min": 400,
+          "tag": "wght"
+        }
+      ],
+      "cmap": "20-21,2e,3a,a0,ab,bb,60c-60d,615,61b,61f,621-63a,640-655,657,65a,660-670,674,67e,686,695,698,6a1,6a4,6a9,6af,6b5,6ba,6be,6c0,6c6,6ca,6cc,6ce,6d5,6f0-6f9,200b-200d,202f,fb56-fb59,fb6b-fb6d,fb7a-fb7d,fb8a-fb8b,fb8e-fb95,fb9e-fb9f,fba5,fbac-fbad,fbda,fbe8-fbe9,fbfc-fbff,fd3e-fd3f,fdf2,fdfc,fe70-fe74,fe76-fefc",
+      "fstype": 0,
+      "path": "dist/Sahel-VF.ttf",
+      "postscript": [
+        "Sahel-VF"
+      ],
+      "sha256": "37ad08efc75d8deff045ff595b1a26e80899b3531212e1f36e554aa232ddff28",
+      "size": 78368,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "4de56cc5fc458113a5704ec4d850191e640396008a6e45ff2a70d67ea6c5c74f",
+      "size": 4518
+    },
+    "name_table": {
+      "id13": "SIL Open Font License 1.1\nCopyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.",
+      "id14": "http://scripts.sil.org/OFL_web"
+    },
+    "spdx": "OFL-1.1 AND Apache-2.0"
+  },
+  "notice_files": [],
+  "primary_script": "Arab",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "dist/Sahel-VF.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0; allowlist expects OFL-1.1, found OFL-1.1 AND Apache-2.0",
+    "reasons": [
+      "license-mismatch",
+      "license-class-review"
+    ],
+    "rules": 2,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "sahel-vf",
+  "upstream": {
+    "allowlist": "rastikerdar-sahel-font",
+    "commit": "52ffbf9a00d395fdeab9fbd0dd446f31dcbef9c8",
+    "kind": "git",
+    "tag": "v3.4.0",
+    "url": "https://github.com/rastikerdar/sahel-font"
+  },
+  "version": "3.4.0"
+}

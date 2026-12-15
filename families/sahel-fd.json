@@ -2,50 +2,88 @@
   "categories": [
     "SANS_SERIF"
   ],
-  "copyright": "Copyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nBased on DejaVu font.\nNon-Arabic(latin) glyphs and data are imported from Open Sans font under the Apache License, Version 2.0.",
+  "copyright": "Copyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nBased on DejaVu font.\nNon-Arabic(Latin) glyphs and data are imported from Open Sans font under the Apache License, Version 2.0.",
   "designer": "",
   "family": "Sahel FD",
   "files": [
     {
       "axes": [],
-      "cmap": "d,20-7e,a0-bf,2bc,2c6-2c7,2c9,2d8-2dd,2f3,309,30f,323,384,60c,615,61b,61f,621-63a,640-655,657,65a,660-670,674,67e,686,698,6a1,6a9,6af,6ba,6be,6c0-6c1,6ca,6cc,6d5,6f0-6f9,2000-200d,2013-2015,2017-201e,2020-2022,2026,202f-2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2400,25ca,fb00-fb04,fb56-fb59,fb7a-fb7d,fb8a-fb8b,fb8e-fb95,fb9e-fb9f,fba5,fbaa-fbad,fbe8-fbe9,fbfc-fbff,fd3e-fd3f,fdf2,fdfc,fe70-fe74,fe76-fefc,feff,fffc-fffd",
+      "cmap": "d,20-7e,a0-bf,2bc,2c6-2c7,2c9,2d8-2dd,2f3,309,30f,323,384,60c-60d,615,61b,61f,621-63a,640-655,657,65a,660-670,674,67e,686,695,698,6a1,6a4,6a9,6af,6b5,6ba,6be,6c0,6c6,6ca,6cc,6ce,6d5,6f0-6f9,2000-200d,2013-2015,2017-201e,2020-2022,2026,202f-2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2400,25ca,fb00-fb04,fb56-fb59,fb6b-fb6d,fb7a-fb7d,fb8a-fb8b,fb8e-fb95,fb9e-fb9f,fba5,fbac-fbad,fbda,fbe8-fbe9,fbfc-fbff,fd3e-fd3f,fdf2,fdfc,fe70-fe74,fe76-fefc,feff,fffc-fffd",
       "fstype": 0,
-      "path": "dist/fonts/SahelFonts/Sahel-Bold-FD.ttf",
+      "path": "dist/Farsi-Digits/Sahel-Black-FD.ttf",
+      "postscript": [
+        "Sahel-Black-FD"
+      ],
+      "sha256": "656a233114bef5ff8a81580866cee4bb57a40c60bb53df43a41b276d14642ab6",
+      "size": 75344,
+      "style": "normal",
+      "weight": 900
+    },
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-bf,2bc,2c6-2c7,2c9,2d8-2dd,2f3,309,30f,323,384,60c-60d,615,61b,61f,621-63a,640-655,657,65a,660-670,674,67e,686,695,698,6a1,6a4,6a9,6af,6b5,6ba,6be,6c0,6c6,6ca,6cc,6ce,6d5,6f0-6f9,2000-200d,2013-2015,2017-201e,2020-2022,2026,202f-2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2400,25ca,fb00-fb04,fb56-fb59,fb6b-fb6d,fb7a-fb7d,fb8a-fb8b,fb8e-fb95,fb9e-fb9f,fba5,fbac-fbad,fbda,fbe8-fbe9,fbfc-fbff,fd3e-fd3f,fdf2,fdfc,fe70-fe74,fe76-fefc,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "dist/Farsi-Digits/Sahel-Bold-FD.ttf",
       "postscript": [
         "Sahel-Bold-FD"
       ],
-      "sha256": "77996b38a5ebc0a03cbad7b9de9af059b9919dadd009cd14c18851b1f5a6f701",
-      "size": 73028,
+      "sha256": "e19ba6cd8d034a4a2ebab4415172a12d566beea84000245077ceedab65737c8a",
+      "size": 74792,
       "style": "normal",
       "weight": 700
     },
     {
       "axes": [],
-      "cmap": "d,20-7e,a0-bf,2bc,2c6-2c7,2c9,2d8-2dd,2f3,309,30f,323,384,60c,615,61b,61f,621-63a,640-655,657,65a,660-670,674,67e,686,698,6a1,6a9,6af,6ba,6be,6c0-6c1,6ca,6cc,6d5,6f0-6f9,2000-200d,2013-2015,2017-201e,2020-2022,2026,202f-2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2400,25ca,fb00-fb04,fb56-fb59,fb7a-fb7d,fb8a-fb8b,fb8e-fb95,fb9e-fb9f,fba5,fbaa-fbad,fbe8-fbe9,fbfc-fbff,fd3e-fd3f,fdf2,fdfc,fe70-fe74,fe76-fefc,feff,fffc-fffd",
-      "copyright": "Copyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nBased on DejaVu font.\nNon-Arabic(Latin) glyphs and data are imported from Open Sans font under the Apache License, Version 2.0.",
+      "cmap": "d,20-7e,a0-bf,2bc,2c6-2c7,2c9,2d8-2dd,2f3,309,30f,323,384,60c-60d,615,61b,61f,621-63a,640-655,657,65a,660-670,674,67e,686,695,698,6a1,6a4,6a9,6af,6b5,6ba,6be,6c0,6c6,6ca,6cc,6ce,6d5,6f0-6f9,2000-200d,2013-2015,2017-201e,2020-2022,2026,202f-2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2400,25ca,fb00-fb04,fb56-fb59,fb6b-fb6d,fb7a-fb7d,fb8a-fb8b,fb8e-fb95,fb9e-fb9f,fba5,fbac-fbad,fbda,fbe8-fbe9,fbfc-fbff,fd3e-fd3f,fdf2,fdfc,fe70-fe74,fe76-fefc,feff,fffc-fffd",
       "fstype": 0,
-      "path": "dist/fonts/SahelFonts/Sahel-FD.ttf",
+      "path": "dist/Farsi-Digits/Sahel-FD.ttf",
       "postscript": [
         "Sahel-FD"
       ],
-      "sha256": "7ee7d254a4ebb45462d5fa95230d361a0694840805547f73e773beb4c0abe347",
-      "size": 72572,
+      "sha256": "f05221aef81e13f432d37fbd2bf6ada66ff9d8ed111e4f1418c82917604f9ec0",
+      "size": 73744,
       "style": "normal",
       "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-bf,2bc,2c6-2c7,2c9,2d8-2dd,2f3,309,30f,323,384,60c-60d,615,61b,61f,621-63a,640-655,657,65a,660-670,674,67e,686,695,698,6a1,6a4,6a9,6af,6b5,6ba,6be,6c0,6c6,6ca,6cc,6ce,6d5,6f0-6f9,2000-200d,2013-2015,2017-201e,2020-2022,2026,202f-2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2400,25ca,fb00-fb04,fb56-fb59,fb6b-fb6d,fb7a-fb7d,fb8a-fb8b,fb8e-fb95,fb9e-fb9f,fba5,fbac-fbad,fbda,fbe8-fbe9,fbfc-fbff,fd3e-fd3f,fdf2,fdfc,fe70-fe74,fe76-fefc,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "dist/Farsi-Digits/Sahel-Light-FD.ttf",
+      "postscript": [
+        "Sahel-Light-FD"
+      ],
+      "sha256": "9824946f010e165215456364049bb8d601cf176a977a96fc0c27aec36af97db0",
+      "size": 83420,
+      "style": "normal",
+      "weight": 300
+    },
+    {
+      "axes": [],
+      "cmap": "d,20-7e,a0-bf,2bc,2c6-2c7,2c9,2d8-2dd,2f3,309,30f,323,384,60c-60d,615,61b,61f,621-63a,640-655,657,65a,660-670,674,67e,686,695,698,6a1,6a4,6a9,6af,6b5,6ba,6be,6c0,6c6,6ca,6cc,6ce,6d5,6f0-6f9,2000-200d,2013-2015,2017-201e,2020-2022,2026,202f-2030,2032-2033,2039-203a,203c,2044,2070,2074-2079,207f,20a3-20a4,20a7,20ab-20ac,2105,2113,2116,2120,2122,2126,212e,215b-215e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,2400,25ca,fb00-fb04,fb56-fb59,fb6b-fb6d,fb7a-fb7d,fb8a-fb8b,fb8e-fb95,fb9e-fb9f,fba5,fbac-fbad,fbda,fbe8-fbe9,fbfc-fbff,fd3e-fd3f,fdf2,fdfc,fe70-fe74,fe76-fefc,feff,fffc-fffd",
+      "fstype": 0,
+      "path": "dist/Farsi-Digits/Sahel-SemiBold-FD.ttf",
+      "postscript": [
+        "Sahel-SemiBold-FD"
+      ],
+      "sha256": "4fc1ed04436737d92431c00bbaecb3151a592d475893491ac1c35f7bc6a8a3bf",
+      "size": 74804,
+      "style": "normal",
+      "weight": 600
     }
   ],
   "license": {
     "agree": false,
     "file": {
       "path": "LICENSE",
-      "sha256": "e0ecae2966459246ae5909c445d558ba4d5a8918856a56d77446803700862e77",
-      "size": 1073
+      "sha256": "4de56cc5fc458113a5704ec4d850191e640396008a6e45ff2a70d67ea6c5c74f",
+      "size": 4518
     },
     "name_table": {
-      "id13": "Copyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.",
+      "id13": "SIL Open Font License 1.1\nCopyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.",
       "id14": "http://scripts.sil.org/OFL_web"
     },
-    "spdx": "MIT"
+    "spdx": "OFL-1.1 AND Apache-2.0"
   },
   "notice_files": [],
   "primary_script": "Arab",
@@ -54,9 +92,10 @@
   "review": {
     "by": "auto",
     "date": "2026-12-15",
-    "note": "dist/fonts/SahelFonts/Sahel-Bold-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT; dist/fonts/SahelFonts/Sahel-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says MIT",
+    "note": "dist/Farsi-Digits/Sahel-Black-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0; dist/Farsi-Digits/Sahel-Bold-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0; dist/Farsi-Digits/Sahel-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0; dist/Farsi-Digits/Sahel-Light-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0; dist/Farsi-Digits/Sahel-SemiBold-FD.ttf: name table says OFL-1.1 (ID 13/14), licence file says OFL-1.1 AND Apache-2.0; allowlist expects OFL-1.1, found OFL-1.1 AND Apache-2.0",
     "reasons": [
-      "license-mismatch"
+      "license-mismatch",
+      "license-class-review"
     ],
     "rules": 2,
     "state": "review"
@@ -64,11 +103,11 @@
   "schema": 1,
   "slug": "sahel-fd",
   "upstream": {
-    "allowlist": "msavarian-microlib-persian-fonts",
-    "commit": "c2243f74f28f57151ddb0acf146b6a92a3bcc243",
+    "allowlist": "rastikerdar-sahel-font",
+    "commit": "52ffbf9a00d395fdeab9fbd0dd446f31dcbef9c8",
     "kind": "git",
-    "tag": null,
-    "url": "https://github.com/msavarian/microlib-persian-fonts"
+    "tag": "v3.4.0",
+    "url": "https://github.com/rastikerdar/sahel-font"
   },
-  "version": "1.0.0-alpha12"
+  "version": "3.4.0"
 }

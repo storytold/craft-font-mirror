@@ -1,0 +1,81 @@
+{
+  "categories": [],
+  "copyright": "Copyright 2019 The Chivo Project Authors (https://github.com/Omnibus-Type/Chivo)",
+  "designer": "Hector Gatti",
+  "family": "Chivo Variable",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,18f,191-192,197,19d,1a0-1a1,1af-1b0,1c4-1dc,1e4-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,244,259,268,26a,272,289,2b9-2ba,2bc,2c6-2c7,2c9,2cd,2d8-2dd,300-304,306-30c,30f,311-313,31b,323-324,326-328,32e,330-331,335-338,394,3a9,3b4,3bc,3c0,3c9,1e24-1e25,1e62-1e63,1e6c-1e6d,1e80-1e85,1e9e,1ea0-1ef9,2009,2010-2011,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074-2079,207f-2089,2099,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2113,2116-2117,2122,2126,212e,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,27e8-27e9,fb01-fb02,feff",
+      "fstype": 0,
+      "path": "old files/sept22/Chivo/fonts/otf/Chivo-Variable.otf",
+      "postscript": [
+        "ChivoVariable-Thin"
+      ],
+      "sha256": "53e48e76e046fa83b8cb5679e25e2c5c96e7b3be001099e25b48a60c7c53a72f",
+      "size": 71804,
+      "style": "normal",
+      "weight": 100
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0-17f,18f,191-192,197,19d,1a0-1a1,1af-1b0,1c4-1dc,1e4-1e7,1ea-1eb,1fa-21b,22a-22d,230-233,237,244,259,268,26a,272,289,2b9-2ba,2bc,2c6-2c7,2c9,2cd,2d8-2dd,300-304,306-30c,30f,311-313,31b,323-324,326-328,32e,330-331,335-338,394,3a9,3b4,3bc,3c0,3c9,1e24-1e25,1e62-1e63,1e6c-1e6d,1e80-1e85,1e9e,1ea0-1ef9,2009,2010-2011,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2032-2033,2039-203a,2044,2052,2070,2074-2079,207f-2089,2099,20a1,20a3-20a4,20a6-20a7,20a9,20ab-20ad,20b1-20b2,20b5,20b9-20ba,20bc-20bd,2113,2116-2117,2122,2126,212e,2202,2205-2206,220f,2211-2212,2215,2219-221a,221e,222b,2248,2260,2264-2265,25ca,27e8-27e9,fb01-fb02,feff",
+      "fstype": 0,
+      "path": "old files/sept22/Chivo/fonts/ttf/Chivo-Variable.ttf",
+      "postscript": [
+        "ChivoVariable-Thin"
+      ],
+      "sha256": "d2443bc98134af3e16adf9f179f3bb6fd0cd7cc8f847740aa6ab3d6fdaef571f",
+      "size": 112868,
+      "style": "normal",
+      "weight": 100
+    }
+  ],
+  "license": {
+    "agree": true,
+    "file": {
+      "path": "old files/LICENSE.md",
+      "sha256": "ca9541566d29d4597da08fb677a5245c2a6aeff6ca69cc1f9a4ba9408a55f8dc",
+      "size": 4295
+    },
+    "name_table": {
+      "id13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+      "id14": "https://scripts.sil.org/OFL"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [
+    {
+      "kind": "authors",
+      "path": "CONTRIBUTORS.txt",
+      "sha256": "64db725596186bbee7a5f107b30414c772537373ba85e9ebdb61502af9ece016",
+      "size": 758
+    },
+    {
+      "kind": "fontlog",
+      "path": "Fontlog.txt",
+      "sha256": "e451229fb5ad23ca00e34480e7185bc4e6383fb4d74cd514e5c2d06ab2e138be",
+      "size": 2858
+    }
+  ],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "reasons": [],
+    "rules": 2,
+    "state": "accepted"
+  },
+  "schema": 1,
+  "slug": "chivo-variable",
+  "upstream": {
+    "allowlist": "omnibus-type-chivo",
+    "commit": "384c6d3ad00f76be6f76f998a310335e3eb460a2",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/Omnibus-Type/Chivo"
+  },
+  "version": "2.001"
+}
