@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "Ners",
+  "family": "Dungeon Drop Case",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "a,d,20,41-5a,61-7a,a0,c0-c5,c7-cf,d1-d6,d8-dd,df-e5,e7-ef,f1-f6,f8-fd,ff",
+      "fstype": 0,
+      "path": "Dungeon Drop Case/Dungeon Drop Case.otf",
+      "postscript": [
+        "DungeonDropCaseRegular"
+      ],
+      "sha256": "9d1a85b3b521496c09b3ecc4d8074cbac495a7a9bbe4f1c263dfef5098bdbaa1",
+      "size": 84004,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "9348ddfd44da5a127c59141981954746a860ec8e03e0412cf3af7134af0f97e2",
+      "size": 20133
+    },
+    "name_table": {
+      "id13": "CC BY 4.0",
+      "id14": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "spdx": "CC-BY-SA-4.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "Dungeon Drop Case/Dungeon Drop Case.otf: name table says CC-BY-4.0 (ID 13/14), licence file says CC-BY-SA-4.0; empty copyright (name ID 0); licence CC-BY-SA-4.0 is in the DENY class; allowlist expects OFL-1.1, found CC-BY-SA-4.0",
+    "reasons": [
+      "license-mismatch",
+      "other",
+      "license-class-review"
+    ],
+    "rules": 1,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "dungeon-drop-case",
+  "upstream": {
+    "allowlist": "jonathonf-solbera-dnd-fonts",
+    "commit": "17223764241a35f4a9b4c8cbaaca875ded306aa4",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jonathonf/solbera-dnd-fonts"
+  },
+  "version": "1.003;Fontself Maker 2.0.4"
+}

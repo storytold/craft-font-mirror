@@ -1,0 +1,72 @@
+{
+  "categories": [],
+  "copyright": "(c) Jean-Baptiste Morizot. OFL licence",
+  "designer": "Jean-Baptiste Morizot",
+  "family": "Trickster",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-b1,b4-b8,ba-bb,bf-137,139-148,14c-17e,192,218-21b,237,2c6-2c7,2d8-2dd,394,3a9,3c0,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2113,2122,2126,212e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,f6c3,fb01-fb02,1f4a3",
+      "fstype": 4,
+      "path": "fonts/Trickster-Reg.otf",
+      "postscript": [
+        "Trickster-Regular"
+      ],
+      "sha256": "c28b8fbf3b5fa2d587526be3ac20899ee404de51544d1cd58c8986f7d2f75a7b",
+      "size": 58524,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-7e,a0-b1,b4-b8,ba-bb,bf-137,139-148,14c-17e,192,218-21b,237,2c6-2c7,2d8-2dd,394,3a9,3c0,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,2044,20ac,2113,2122,2126,212e,2202,2206,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca,f6c3,fb01-fb02,1f4a3",
+      "fstype": 4,
+      "path": "fonts/Trickster-Reg.ttf",
+      "postscript": [
+        "Trickster-Regular"
+      ],
+      "sha256": "39f93ce2b34de5b800daeab0e6460cdd7340d0636e8474a0a3d79e803287105b",
+      "size": 76968,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE.txt",
+      "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+      "size": 4385
+    },
+    "name_table": {
+      "id13": "OFL licence",
+      "id14": "www.velvetyne.fr"
+    },
+    "spdx": "OFL-1.1"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "fonts/Trickster-Reg.otf: fsType 4; fonts/Trickster-Reg.ttf: fsType 4",
+    "reasons": [
+      "fstype",
+      "name-table-license-missing"
+    ],
+    "rules": 1,
+    "state": "review"
+  },
+  "schema": 1,
+  "slug": "trickster",
+  "upstream": {
+    "allowlist": "velvetyne-trickster",
+    "commit": "751b1fa5fd5293614d0eb4df4962ec195fa243ab",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/velvetyne/Trickster"
+  },
+  "version": "2.000;PS 2.0;hotconv 1.0.88;makeotf.lib2.5.647800"
+}

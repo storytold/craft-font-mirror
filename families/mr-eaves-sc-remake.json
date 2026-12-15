@@ -1,0 +1,60 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "Solbera and Ners",
+  "family": "Mr Eaves SC Remake",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "a,d,20-7e,a0,a5,a8-a9,ab,ae,b4-b5,bb,c0-d6,d8-ff,153,178,2014,2018-2019,201c-201e,2026",
+      "fstype": 0,
+      "path": "Mr Eaves/Mr Eaves Small Caps.otf",
+      "postscript": [
+        "MrEavesSCRemakeMedium"
+      ],
+      "sha256": "3be5527ea2463975af67b7e4526e4aa9cbd42e017f82f28f966d1af96c0b27ea",
+      "size": 101672,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "9348ddfd44da5a127c59141981954746a860ec8e03e0412cf3af7134af0f97e2",
+      "size": 20133
+    },
+    "name_table": {
+      "id13": "CC BY-SA 4.0",
+      "id14": "https://creativecommons.org/licenses/by-sa/4.0/legalcode"
+    },
+    "spdx": "CC-BY-SA-4.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0); licence CC-BY-SA-4.0 is in the DENY class; allowlist expects OFL-1.1, found CC-BY-SA-4.0",
+    "reasons": [
+      "other",
+      "license-class-review",
+      "license-mismatch"
+    ],
+    "rules": 1,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "mr-eaves-sc-remake",
+  "upstream": {
+    "allowlist": "jonathonf-solbera-dnd-fonts",
+    "commit": "17223764241a35f4a9b4c8cbaaca875ded306aa4",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jonathonf/solbera-dnd-fonts"
+  },
+  "version": "1.009;Fontself Maker 2.0.4"
+}

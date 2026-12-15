@@ -2,7 +2,7 @@
 
 The records behind the Craft font mirror: open-licence fonts hosted at fonts.artcraft.build. This repository holds the upstream allowlist, one manifest per font family and the tombstone list. [docs/SPEC.md](docs/SPEC.md) defines the formats, the acceptance and provenance rules, and how the font index and the mirror service use them.
 
-Status: specification. The fetch and verify scripts are not written yet.
+Status: specification and the fetch and verify tool (`craft-font-mirror run --work <new dir> --report <file>`). The pilot allowlist and manifests are in `allowlist.toml` and `families/`.
 
 ## No font files here
 

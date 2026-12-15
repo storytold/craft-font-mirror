@@ -1,0 +1,99 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "Solbera and Ners",
+  "family": "Bookinsanity Remake",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "a,d,20-7e,a0,a2-a5,a8-a9,ab,ae,b0,b4-b5,bb,c0-ff,153,178,2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122",
+      "fstype": 0,
+      "path": "Bookinsanity/Bookinsanity Bold Italic.otf",
+      "postscript": [
+        "BookinsanityRemakeSmbldItlc"
+      ],
+      "sha256": "06534d6c05eed605286521092a5d6f2b4574744139ff020a3e134135152c89c3",
+      "size": 69304,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "a,d,20-7e,a0,a2-a5,a8-a9,ab,ae,b0,b4-b5,bb,c0-ff,153,178,2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122",
+      "fstype": 0,
+      "path": "Bookinsanity/Bookinsanity Bold.otf",
+      "postscript": [
+        "BookinsanityRemakeBold"
+      ],
+      "sha256": "61192cdecf9266fa53a50a7754b835cbdcca2e64ef8dd22d24d9fff031f28d18",
+      "size": 67692,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "a,d,20-7e,a0,a2-a5,a8-a9,ab,ae,b0,b4-b5,bb,c0-ff,153,178,2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122",
+      "fstype": 0,
+      "path": "Bookinsanity/Bookinsanity Italic.otf",
+      "postscript": [
+        "BookinsanityRemakeItalic"
+      ],
+      "sha256": "07525dfc5e0bd0aca9e6d707702418963b12686952a10db2e3fa75868f677936",
+      "size": 71700,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "a,d,20-7e,a0,a2-a5,a8-a9,ab,ae,b0,b4-b5,bb,c0-ff,153,178,2014,2018-201e,2022,2026,2039-203a,20ac,2122",
+      "fstype": 0,
+      "path": "Bookinsanity/Bookinsanity.otf",
+      "postscript": [
+        "BookinsanityRemakeRegular"
+      ],
+      "sha256": "864165b6ef3228854911089070db8dd143e7030fdef19d62a1d2f44c3730276d",
+      "size": 77388,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "9348ddfd44da5a127c59141981954746a860ec8e03e0412cf3af7134af0f97e2",
+      "size": 20133
+    },
+    "name_table": {
+      "id13": "CC BY-SA 4.0",
+      "id14": "https://creativecommons.org/licenses/by-sa/4.0/legalcode"
+    },
+    "spdx": "CC-BY-SA-4.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0); licence CC-BY-SA-4.0 is in the DENY class; allowlist expects OFL-1.1, found CC-BY-SA-4.0",
+    "reasons": [
+      "other",
+      "license-class-review",
+      "license-mismatch"
+    ],
+    "rules": 1,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "bookinsanity-remake",
+  "upstream": {
+    "allowlist": "jonathonf-solbera-dnd-fonts",
+    "commit": "17223764241a35f4a9b4c8cbaaca875ded306aa4",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jonathonf/solbera-dnd-fonts"
+  },
+  "version": "1.002;Fontself Maker 2.0.4"
+}

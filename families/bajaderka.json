@@ -1,0 +1,66 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2016 by Beata Kurek. All rights reserved.",
+  "designer": "Beata Kurek",
+  "family": "Bajaderka",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-21,23-5a,5c,5f,61-7a,7c,7e,a2,a7,a9,ab,ae,b0,b5,bb,d3,d7,f3,f7,104-107,118-119,141-144,15a-15b,179-17c,2013-2014,2018-2019,201c-201d,2020,2039-203a,20a3,20ac,2117,2120,2122,2212",
+      "fstype": 8,
+      "path": "Bajaderka-Regular/Bajaderka-Regular.otf",
+      "postscript": [
+        "Bajaderka-Regular"
+      ],
+      "sha256": "2c9d40bfa8ea3a602279335cd1f861cf025d298ee12969a3042c898f13856294",
+      "size": 19980,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-21,23-5a,5c,5f,61-7a,7c,7e,a2,a7,a9,ab,ae,b0,b5,bb,d3,d7,f3,f7,104-107,118-119,141-144,15a-15b,179-17c,2013-2014,2018-2019,201c-201d,2020,2039-203a,20a3,20ac,2117,2120,2122,2212",
+      "fstype": 8,
+      "path": "Bajaderka-Regular/Bajaderka-Regular.ttf",
+      "postscript": [
+        "Bajaderka-Regular"
+      ],
+      "sha256": "4bdc534de1fbe729c45ea8db22da1396ac5321199d0ca5269bad311bc82fcac5",
+      "size": 82848,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": null,
+    "name_table": {},
+    "spdx": null
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "Bajaderka-Regular/Bajaderka-Regular.otf: fsType 8; Bajaderka-Regular/Bajaderka-Regular.ttf: fsType 8",
+    "reasons": [
+      "no-license-file",
+      "fstype",
+      "name-table-license-missing"
+    ],
+    "rules": 1,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "bajaderka",
+  "upstream": {
+    "allowlist": "warszawskie-kroje-bajaderka",
+    "commit": "dec61220711c42fffe4f60f5abc41560159952c9",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/warszawskie-kroje/bajaderka"
+  },
+  "version": "1.001;PS 001.001;hotconv 1.0.56;makeotf.lib2.0.21325"
+}

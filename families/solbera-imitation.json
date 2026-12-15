@@ -1,0 +1,59 @@
+{
+  "categories": [],
+  "copyright": "Attribution-ShareAlike 4.0 International",
+  "designer": "Solbera",
+  "family": "Solbera Imitation",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "0,1d,20,41-5a,61-7a,a0",
+      "fstype": 0,
+      "path": "Solbera Imitation/Solbera Imitation.otf",
+      "postscript": [
+        "SolberaImitation"
+      ],
+      "sha256": "a15ea8e8b51042d2bbb039bd31f291f411265d9265cbda122d94afa4e0ef8207",
+      "size": 41820,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "9348ddfd44da5a127c59141981954746a860ec8e03e0412cf3af7134af0f97e2",
+      "size": 20133
+    },
+    "name_table": {
+      "id13": "Attribution-ShareAlike 4.0 International",
+      "id14": "https://creativecommons.org/licenses/by-sa/4.0/legalcode"
+    },
+    "spdx": "CC-BY-SA-4.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "licence CC-BY-SA-4.0 is in the DENY class; allowlist expects OFL-1.1, found CC-BY-SA-4.0",
+    "reasons": [
+      "license-class-review",
+      "license-mismatch"
+    ],
+    "rules": 1,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "solbera-imitation",
+  "upstream": {
+    "allowlist": "jonathonf-solbera-dnd-fonts",
+    "commit": "17223764241a35f4a9b4c8cbaaca875ded306aa4",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jonathonf/solbera-dnd-fonts"
+  },
+  "version": "1.60 December 12, 2015"
+}

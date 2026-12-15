@@ -1,0 +1,98 @@
+{
+  "categories": [],
+  "copyright": "Attribution-ShareAlike 4.0 International",
+  "designer": "Solbera",
+  "family": "Nodesto Caps Condensed",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,a6,c6,c8-c9,d7,e8-e9,f7,2dc,2000,2018-201a,201c-201e,2022,2026",
+      "fstype": 0,
+      "path": "Nodesto Caps Condensed/Nodesto Caps Condensed.otf",
+      "postscript": [
+        "NodestoCapsCondensedRegular"
+      ],
+      "sha256": "a6e0d26f51bce60191d91298d4d89d2bab5712b2adb3bb1813adcf27871121c7",
+      "size": 38468,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,a6,c6,c8-c9,d7,e8-e9,f7,2dc,2018-201a,201c-201e,2022,2026",
+      "fstype": 0,
+      "path": "Nodesto Caps Condensed/NodestoCapsCondensed-Bold Italic.otf",
+      "postscript": [
+        "NodestoCapsCondensedBoldItalic"
+      ],
+      "sha256": "9639080d8a93ff1b71951342d0a53662a1fcb1f4d2c474b9b6365e42f901cad0",
+      "size": 38504,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,a6,c6,c8-c9,d7,e8-e9,f7,2dc,2018-201a,201c-201e,2022,2026",
+      "fstype": 0,
+      "path": "Nodesto Caps Condensed/NodestoCapsCondensed-Bold.otf",
+      "postscript": [
+        "NodestoCapsCondensedBold"
+      ],
+      "sha256": "f15ddca481e87677e2162c365fe4f3b7629482d7881f3dadf17c3248928fb70f",
+      "size": 38080,
+      "style": "normal",
+      "weight": 500
+    },
+    {
+      "axes": [],
+      "cmap": "20-7e,a0,a6,c6,c8-c9,d7,e8-e9,f7,2dc,2018-201a,201c-201e,2022,2026",
+      "fstype": 0,
+      "path": "Nodesto Caps Condensed/NodestoCapsCondensed-Italic.otf",
+      "postscript": [
+        "NodestoCapsCondensedItalic"
+      ],
+      "sha256": "6a024295bc0030a9d3ef05530594355b1ed6bb1e34139271d88814fe3fea56a8",
+      "size": 38240,
+      "style": "normal",
+      "weight": 500
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "9348ddfd44da5a127c59141981954746a860ec8e03e0412cf3af7134af0f97e2",
+      "size": 20133
+    },
+    "name_table": {
+      "id13": "Attribution-ShareAlike 4.0 International",
+      "id14": "https://creativecommons.org/licenses/by-sa/4.0/legalcode"
+    },
+    "spdx": "CC-BY-SA-4.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "licence CC-BY-SA-4.0 is in the DENY class; allowlist expects OFL-1.1, found CC-BY-SA-4.0",
+    "reasons": [
+      "license-class-review",
+      "license-mismatch"
+    ],
+    "rules": 1,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "nodesto-caps-condensed",
+  "upstream": {
+    "allowlist": "jonathonf-solbera-dnd-fonts",
+    "commit": "17223764241a35f4a9b4c8cbaaca875ded306aa4",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jonathonf/solbera-dnd-fonts"
+  },
+  "version": "\"\""
+}

@@ -1,0 +1,99 @@
+{
+  "categories": [],
+  "copyright": "",
+  "designer": "Solbera and Ners",
+  "family": "Scaly Sans Remake",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "a,d,20-7e,a0,a2-a5,a8-a9,ab,ae,b0,b4-b5,bb,c0-ff,153,178,2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122",
+      "fstype": 0,
+      "path": "Scaly Sans/Scaly Sans Bold Italic.otf",
+      "postscript": [
+        "ScalySansRemakeBoldItalic"
+      ],
+      "sha256": "8c802774606e91493589ce7b84e16a3337305425e5d398da432a8266f56d2d21",
+      "size": 56412,
+      "style": "italic",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "a,d,20-7e,a0,a2-a5,a8-a9,ab,ae,b0,b4-b5,bb,c0-ff,153,178,2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122",
+      "fstype": 0,
+      "path": "Scaly Sans/Scaly Sans Bold.otf",
+      "postscript": [
+        "ScalySansRemakeBold"
+      ],
+      "sha256": "e7592fe478d3b9818fc8a055551c7c206b3b4835b60df9f25a8ac397582680a6",
+      "size": 53732,
+      "style": "normal",
+      "weight": 700
+    },
+    {
+      "axes": [],
+      "cmap": "a,d,20-7e,a0,a2-a5,a8-a9,ab,ae,b0,b4-b5,bb,c0-ff,153,178,2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122",
+      "fstype": 0,
+      "path": "Scaly Sans/Scaly Sans Italic.otf",
+      "postscript": [
+        "ScalySansRemakeItalic"
+      ],
+      "sha256": "5ee3c17f44c5827e98e8e34742cb6a3ac4e391acf92aed0f9014c8b04af4076c",
+      "size": 107992,
+      "style": "italic",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "a,d,20-7e,a0,a2-a5,a8-a9,ab,ae,b0,b4-b5,bb,c0-ff,153,178,2014,2018-201a,201c-201e,2022,2026,2039-203a,20ac,2122",
+      "fstype": 0,
+      "path": "Scaly Sans/Scaly Sans.otf",
+      "postscript": [
+        "ScalySansRemakeRegular"
+      ],
+      "sha256": "cd1b4063029f607ee6b39d13be6f549e6767d31e0bff5e71348ed5739c3906b2",
+      "size": 107316,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": {
+      "path": "LICENSE",
+      "sha256": "9348ddfd44da5a127c59141981954746a860ec8e03e0412cf3af7134af0f97e2",
+      "size": 20133
+    },
+    "name_table": {
+      "id13": "CC BY-SA 4.0",
+      "id14": "https://creativecommons.org/licenses/by-sa/4.0/legalcode"
+    },
+    "spdx": "CC-BY-SA-4.0"
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "empty copyright (name ID 0); licence CC-BY-SA-4.0 is in the DENY class; allowlist expects OFL-1.1, found CC-BY-SA-4.0",
+    "reasons": [
+      "other",
+      "license-class-review",
+      "license-mismatch"
+    ],
+    "rules": 1,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "scaly-sans-remake",
+  "upstream": {
+    "allowlist": "jonathonf-solbera-dnd-fonts",
+    "commit": "17223764241a35f4a9b4c8cbaaca875ded306aa4",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/jonathonf/solbera-dnd-fonts"
+  },
+  "version": "1.004;Fontself Maker 2.0.4"
+}

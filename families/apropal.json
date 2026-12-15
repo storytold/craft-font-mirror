@@ -1,0 +1,66 @@
+{
+  "categories": [],
+  "copyright": "Copyright © 2016 by Rafał Buchner. All rights reserved.",
+  "designer": "Rafał Buchner",
+  "family": "Apropal",
+  "files": [
+    {
+      "axes": [],
+      "cmap": "20-5f,61-7e,a1-a7,a9,ab-ae,b0-b1,b5-b7,bb,bf-c6,c8-cb,cd-d7,d9-e6,e8-f7,f9-101,104-107,10a-10e,112-113,116-11b,120-121,12a-12b,12e-12f,131,13f-144,147-148,14c-14d,158-15b,160-161,164,16a-16b,16e-16f,172-17e,192,300-304,307-308,30a,30c,328,1e02-1e03,1e0a-1e0b,1e1e-1e1f,1e22-1e23,1e40-1e41,1e56-1e57,1e60-1e61,1e6a-1e6b,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,20a3,20ac,2117,2120,2122,2202,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca",
+      "fstype": 8,
+      "path": "Apropal-Bold/Apropal-Bold.otf",
+      "postscript": [
+        "Apropal-Bold"
+      ],
+      "sha256": "5ef6fc4399ef546c93ce5072a7615e6dfd66fee0ecdc7f9189f47489879353fb",
+      "size": 39912,
+      "style": "normal",
+      "weight": 400
+    },
+    {
+      "axes": [],
+      "cmap": "0,d,20-5f,61-7e,a1-a7,a9,ab-ae,b0-b1,b5-b7,bb,bf-c6,c8-cb,cd-d7,d9-e6,e8-f7,f9-101,104-107,10a-10e,112-113,116-11b,120-121,12a-12b,12e-12f,131,13f-144,147-148,14c-14d,158-15b,160-161,164,16a-16b,16e-16f,172-17e,192,300-304,307-308,30a,30c,328,1e02-1e03,1e0a-1e0b,1e1e-1e1f,1e22-1e23,1e40-1e41,1e56-1e57,1e60-1e61,1e6a-1e6b,1e80-1e85,1ef2-1ef3,2013-2014,2018-201a,201c-201e,2020-2022,2026,2030,2039-203a,20a3,20ac,2117,2120,2122,2202,220f,2211-2212,221a,221e,222b,2248,2260,2264-2265,25ca",
+      "fstype": 8,
+      "path": "Apropal-Bold/Apropal-Bold.ttf",
+      "postscript": [
+        "Apropal-Bold"
+      ],
+      "sha256": "eb1ba7686b1353ecedc25e33a4b1c09a085412e1520e78d6fc9e677d72d34e6c",
+      "size": 110184,
+      "style": "normal",
+      "weight": 400
+    }
+  ],
+  "license": {
+    "agree": false,
+    "file": null,
+    "name_table": {},
+    "spdx": null
+  },
+  "notice_files": [],
+  "primary_script": "Latn",
+  "reserved_names": [],
+  "retrieved": "2026-12-15",
+  "review": {
+    "by": "auto",
+    "date": "2026-12-15",
+    "note": "Apropal-Bold/Apropal-Bold.otf: fsType 8; Apropal-Bold/Apropal-Bold.ttf: fsType 8",
+    "reasons": [
+      "no-license-file",
+      "fstype",
+      "name-table-license-missing"
+    ],
+    "rules": 1,
+    "state": "rejected"
+  },
+  "schema": 1,
+  "slug": "apropal",
+  "upstream": {
+    "allowlist": "warszawskie-kroje-apropal",
+    "commit": "c174a9c5066d126299cba6adf7f8d3ee0362d629",
+    "kind": "git",
+    "tag": null,
+    "url": "https://github.com/warszawskie-kroje/apropal"
+  },
+  "version": "1.000;PS 001.000;hotconv 1.0.88;makeotf.lib2.5.64775"
+}
