@@ -284,7 +284,13 @@ Inside the mirror, a font's identity is its upstream, its version and its file h
 
 - The same `sha256` in two manifests is one file. The earlier allowlist entry (`id` order) keeps it, and the second occurrence is left out and noted in the pipeline report.
 - A new pin of an upstream replaces the family's manifest in place: same slug, new `version`, `retrieved` and file hashes. Old files stay in the service's store for clients that pinned an older index.
-- Two upstreams offering the same family name are two candidates. Only one is accepted; the other stays in `review` until a reviewer picks, and the pipeline does not choose by name.
+- Two manifests with the same family name are two candidates. Names are compared without case, spaces and punctuation. Only one is `accepted`; the others are set to `review` with the reason `duplicate-family-name`, and a reviewer may pick another. The pipeline does not choose by name; the clean-up that follows a run chooses by this rule, which uses the first difference in this order:
+  1. The upstream is the family's own repository: its repository name equals the family name (tier 0), then contains it or is contained in it (tier 1), then neither (tier 2). Lower is better.
+  2. The newer `version`, compared as a dotted number from its start (`2.001` is newer than `2.000`; a version with no leading number is oldest).
+  3. The earlier entry in `allowlist.toml` (its `id` order); an upstream no longer in the allowlist comes last.
+  4. A slug without `--` before one with it, then the slug in alphabetical order.
+
+  `reports/duplicate-names.tsv` lists each moved family with the manifest kept.
 
 ## 8. The index generator
 

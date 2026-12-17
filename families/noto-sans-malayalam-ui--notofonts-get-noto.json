@@ -1438,11 +1438,13 @@
   "reserved_names": [],
   "retrieved": "2026-12-15",
   "review": {
-    "by": "auto",
-    "date": "2026-12-15",
-    "reasons": [],
+    "by": "cleanup",
+    "date": "2026-12-17",
+    "reasons": [
+      "duplicate-family-name"
+    ],
     "rules": 2,
-    "state": "accepted"
+    "state": "review"
   },
   "schema": 1,
   "slug": "noto-sans-malayalam-ui--notofonts-get-noto",
