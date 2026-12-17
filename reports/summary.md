@@ -1,5 +1,17 @@
 # Full allowlist run
 
+Counts after the clean-up (the clean-up; the run itself is described below)
+
+- Manifests in families/: 4890: accepted 2953, review 1756, rejected 181
+- Distinct accepted family names (case, space and punctuation ignored): 2953
+- Accepted font bytes: 16.44 GB in 23404 files
+- Unique accepted bytes by sha256: 16.44 GB in 23404 files
+- All manifests' font bytes: 26.27 GB in 52777 files
+
+Clean-up steps: 26 accepted families whose name table contradicts the licence file went to review (`license-name-table-conflict`, `license-combination`); 707 same-named manifests went to review (`duplicate-family-name`, SPEC section 7, `duplicate-names.tsv`); no accepted file shared a sha256 with another (`duplicate-files.tsv` is empty).
+
+## Original run
+
 Upstreams in allowlist: 1678; processed: 1677; not processed: 1 ['fontrevival-font-revival']
 
 Families seen in reports: 4872 (accepted 3676, review 1023, rejected 173)
@@ -16,25 +28,29 @@ Manifests in families/: 4890; font bytes they name: 26.27 GB (accepted only: 21.
 ## Upstream errors (no manifests)
 
 
-## Review and rejection reasons (families)
+## Review and rejection reasons (manifests, after the clean-up)
 
-- accepted / name-table-license-absent: 1327
-- review / name-table-license-absent: 523
+- accepted / none: 1662
+- accepted / name-table-license-absent: 1291
+- review / duplicate-family-name: 707
+- review / name-table-license-absent: 558
 - review / license-mismatch: 499
 - review / fstype: 431
 - review / other: 370
-- rejected / license-mismatch: 95
+- rejected / license-mismatch: 103
 - rejected / name-table-license-absent: 86
+- rejected / license-class-review: 64
 - rejected / fstype: 63
-- rejected / license-class-review: 56
 - review / name-table-license-missing: 40
-- rejected / name-table-license-missing: 33
 - rejected / provenance: 33
+- rejected / name-table-license-missing: 33
+- rejected / other: 32
 - rejected / no-license-file: 29
-- rejected / other: 28
+- review / license-name-table-conflict: 24
 - review / license-class-review: 8
+- review / license-combination: 2
 
-## Largest families by bytes
+## Largest manifests by bytes
 
 - Chiron Sung HK Text (chiron-sung-hk-text, accepted): 839.2 MB in 32 files
 - Chiron Sung HK (chiron-sung-hk, accepted): 825.7 MB in 32 files
@@ -58,9 +74,9 @@ Manifests in families/: 4890; font bytes they name: 26.27 GB (accepted only: 21.
 - Noto Sans CJK HK (noto-sans-cjk-hk, accepted): 182.2 MB in 9 files
 - JidouKaisatsuC (jidoukaisatsuc, accepted): 173.3 MB in 3 files
 - 內海字體 (family-92bf5a33, accepted): 171.4 MB in 5 files
-- Noto Serif (noto-serif--googlei18n-noto-fonts, accepted): 165.9 MB in 364 files
+- Noto Serif (noto-serif--googlei18n-noto-fonts, review): 165.9 MB in 364 files
 - 內海字體JP (jp, accepted): 164.0 MB in 5 files
-- Noto Serif CJK JP (noto-serif-cjk-jp, accepted): 163.8 MB in 7 files
+- Noto Serif CJK JP (noto-serif-cjk-jp, review): 163.8 MB in 7 files
 
 ## Licence mismatches
 184 families whose licence found by the checks differs from the allowlist's expected licence; list in license-mismatches.tsv.
@@ -83,7 +99,8 @@ Manifests in families/: 4890; font bytes they name: 26.27 GB (accepted only: 21.
 
 ## Not processed
 
-- fontrevival-font-revival: the fetch and check timed out twice (7 and 25 minutes). It is the upstream that stalled batch 007. No manifests; needs a look at the repository's size.
+- fontrevival-font-revival: timed out a third time (1200 s limit, the clean-up retry, run alone). No manifests; the repository needs a look at its size or a shallow fetch.
+- Retried on 17 Dec, one at a time, because the run had recorded no families: gitlab-rit-fonts-{ezhuthu, meeranew, panmana, rit-keraleeyam, rit-rachana, sundar, tnjoy}, gitlab-smc-fonts-chilanka and gitlab-gnome-cantarell-fonts returned no 429 and fetched in 2 to 4 s, but their repositories hold no font files at the pin (the fonts are built or released separately). gitlab-gnome-adwaita-fonts fetched and gave the same 2 accepted families as before.
 
 ## Run notes
 
