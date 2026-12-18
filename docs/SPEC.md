@@ -158,7 +158,7 @@ Keys are sorted, indentation is two spaces, and `files` is sorted by `path`.
 | `by` | A reviewer's GitHub login, or `auto` when the pipeline accepted the family because every rule of section 4 passed |
 | `date` | `YYYY-MM-DD` |
 | `rules` | The version of the section 4 rules the decision used |
-| `reasons` | Short codes for why the state isn't a plain `accepted`: `license-class-review`, `license-mismatch`, `name-table-license-missing`, `fstype`, `no-license-file`, `format`, `provenance`, and `other` with a `note`. Empty for an auto-accepted family, except `name-table-license-absent`, which is recorded on an accepted family (section 4). |
+| `reasons` | Short codes for why the state isn't a plain `accepted`: `license-class-review`, `license-mismatch`, `name-table-license-missing`, `fstype`, `no-license-file`, `format`, `provenance`, `ots-rejected`, and `other` with a `note`. Empty for an auto-accepted family, except `name-table-license-absent`, which is recorded on an accepted family (section 4). |
 
 Only the pipeline sets `auto`. A family in `review` or `rejected` stays in `families/` so the decision is on record and a later run doesn't fetch it again; only `accepted` families reach the index. A `rejected` decision that is a removal also needs a tombstone (section 6).
 
@@ -230,6 +230,10 @@ Further checks, any failure sending the family to review:
 - The name table's copyright (ID 0) is not empty.
 - A Reserved Font Name the licence declares is recorded in `reserved_names`.
 - The licence file exists at the pin beside the font files, or above them in the same upstream tree. For a `release-zip` upstream whose archive has none, it is the repository's file at the entry's `tag`, at the repository root; when the repository can't be fetched at that tag, the family goes to review with `provenance` instead of being rejected for a missing file. A font whose licence text is only in its name table has no licence file and is not accepted.
+
+### Font validity
+
+Every listed file passes the OpenType Sanitizer (OTS), the validator browsers use. A file OTS refuses is left out of its manifest and recorded in `reports/ots-rejected.tsv` (sha256, family, path, OTS error, OTS version), and a later run keeps it out. A family left with no font file goes to `review` with the reason `ots-rejected`. OTS warnings that still sanitize the file do not exclude it.
 
 ### Unmodified files
 
