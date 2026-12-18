@@ -5,21 +5,7 @@
   "copyright": "MIT © Ryan L McIntyre",
   "designer": "",
   "family": "Powerline Extra Symbols",
-  "files": [
-    {
-      "axes": [],
-      "cmap": "25ca,2630,e0a0-e0a3,e0b0-e0c8,e0ca,e0cc-e0d2,e0d4,e0d6-e0d7,fb01-fb04,feff,fffc-fffd",
-      "fstype": 8,
-      "path": "FontPatcher/src/glyphs/powerline-extra/PowerlineExtraSymbols.otf",
-      "postscript": [
-        "PowerlineExtraSymbols"
-      ],
-      "sha256": "f9c74aa14a079c21d1399868ef6bafb8237883fe146be05d79a596ecb683d420",
-      "size": 51028,
-      "style": "normal",
-      "weight": 400
-    }
-  ],
+  "files": [],
   "license": {
     "agree": true,
     "file": {
@@ -39,10 +25,12 @@
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
-    "date": "2026-12-15",
-    "reasons": [],
+    "date": "2026-12-18",
+    "reasons": [
+      "ots-rejected"
+    ],
     "rules": 2,
-    "state": "accepted"
+    "state": "review"
   },
   "schema": 1,
   "slug": "powerline-extra-symbols--iolo-6x2x1-fonts",

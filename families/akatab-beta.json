@@ -3,21 +3,7 @@
   "copyright": "Copyright (c) 2014 by Andrew Savage. All rights reserved.",
   "designer": "Andrew Savage",
   "family": "Akatab Beta",
-  "files": [
-    {
-      "axes": [],
-      "cmap": "20-7f,a0-ff,102-103,114-115,12c-12d,131,14a-14b,14e-14f,152-153,160-161,16c-16d,178,17d-17e,18e,192,194,1dd,263,2c6-2c7,2d0,2d8-2dc,300-308,30a,30c,323,327,34f,3c0,1e04-1e05,1e0c-1e0d,1e24-1e25,1e32-1e33,1e36-1e37,1e42-1e43,1e46-1e47,1e5a-1e5b,1e62-1e63,1e6c-1e6d,1e88-1e89,1e92-1e93,1ef4-1ef5,2000-2015,2018-201a,201c-201e,2020-2022,2026-2030,2039-203a,2044,2060,20ac,2122,2126,2202,2206,220f,2211,2219-221a,221e,222b,2248,2260,2264-2265,25ca,25cc,2d30-2d31,2d34,2d36-2d39,2d3c,2d3e,2d40,2d42,2d46,2d48-2d49,2d4b-2d51,2d53-2d54,2d57,2d59,2d5b-2d5c,2d5f,2d62-2d63,2d70,2d7f,fe00-fe0f,feff,fffc-fffd",
-      "fstype": 0,
-      "path": "source/archive/pre-ufo/AkatabBeta-Regular_source.ttf",
-      "postscript": [
-        "AkatabBeta"
-      ],
-      "sha256": "f70554451fd3aa4d0c7a86a6a1e3bc3b935a118861444dc998be4b0a477bfbb9",
-      "size": 101424,
-      "style": "normal",
-      "weight": 400
-    }
-  ],
+  "files": [],
   "license": {
     "agree": true,
     "file": {
@@ -48,10 +34,12 @@
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
-    "date": "2026-12-15",
-    "reasons": [],
+    "date": "2026-12-18",
+    "reasons": [
+      "ots-rejected"
+    ],
     "rules": 2,
-    "state": "accepted"
+    "state": "review"
   },
   "schema": 1,
   "slug": "akatab-beta",

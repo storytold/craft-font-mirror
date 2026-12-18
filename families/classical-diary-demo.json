@@ -3,21 +3,7 @@
   "copyright": "Copyright (c) 2022 by Letterhend Studio. All rights reserved.",
   "designer": "Sahrul Hidayat",
   "family": "Classical Diary Demo",
-  "files": [
-    {
-      "axes": [],
-      "cmap": "0,d,20-7e",
-      "fstype": 0,
-      "path": "tests/file/fonts/Same font, but ttf vs ttc/ClassicalDiary-Regular Demo.ttf",
-      "postscript": [
-        "ClassicalDiaryDemo"
-      ],
-      "sha256": "269c086bff005ac823b90a53f194ab2d8202db28314a15247068c88d5d1660fa",
-      "size": 55056,
-      "style": "normal",
-      "weight": 400
-    }
-  ],
+  "files": [],
   "license": {
     "agree": false,
     "file": {
@@ -34,12 +20,13 @@
   "retrieved": "2026-12-15",
   "review": {
     "by": "auto",
-    "date": "2026-12-15",
+    "date": "2026-12-18",
     "reasons": [
-      "name-table-license-absent"
+      "name-table-license-absent",
+      "ots-rejected"
     ],
     "rules": 2,
-    "state": "accepted"
+    "state": "review"
   },
   "schema": 1,
   "slug": "classical-diary-demo",
