@@ -296,14 +296,14 @@ Inside the mirror, a font's identity is its upstream, its version and its file h
 
 `craft-font-index` gains a `mirror` command: `craft-font-index mirror --manifests <dir> --out indexes/artcraft-fonts.json`. It reads `families/` only, fetches nothing, and writes an index in the format of the [craft-font-index README](https://github.com/storytold/craft-font-index) (schema 1.2, with the additions below as 1.3). Only `accepted` families, and none that a tombstone matches, are listed.
 
-The source is **`artcraft-fonts`**, shown as **ArtCraft Fonts**. (Existing ids name a repository, `google/fonts`, or an organisation, `notofonts`; the mirror has no single repository, so it gets a plain id.)
+The source is **`artcraft-fonts`**, shown as **Craft Fonts**. (Existing ids name a repository, `google/fonts`, or an organisation, `notofonts`; the mirror has no single repository, so it gets a plain id.)
 
 ### Top level
 
 | Index field | Value |
 |---|---|
 | `source`, `source_info.id` | `artcraft-fonts` |
-| `source_info.name` | `ArtCraft Fonts` |
+| `source_info.name` | `Craft Fonts` |
 | `source_info.homepage` | `https://fonts.artcraft.build` |
 | `source_info.curated` | `true` |
 | `commit` | The commit of this repository the index was generated from |
