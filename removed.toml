@@ -25,6 +25,12 @@ date = "2026-12-19"
 note = "Every glyph is drawn rotated 90 degrees on purpose; the upright family stays."
 
 [[removed]]
+id = "family:888song"
+reason = "other"
+date = "2026-12-19"
+note = "Its file name (888宋体-LT_TC.ttf) has characters the font store does not write, so it cannot be installed; its licence is also unverified (the font says All rights reserved, and the OFL comes from a repository that repackages other fonts)."
+
+[[removed]]
 id = "family:888zen-rotated90ccw"
 reason = "quality"
 date = "2026-12-19"
