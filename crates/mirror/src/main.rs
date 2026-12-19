@@ -145,7 +145,9 @@ fn run(
                     let slug = pipeline::manifest_slug(families_dir, &f.slug, &up.id);
                     let path = families_dir.join(format!("{slug}.json"));
                     let mut manifest = f.manifest.clone();
-                    manifest["slug"] = json!(slug);
+                    if let Some(map) = manifest.as_object_mut() {
+                        map.insert("slug".to_string(), json!(slug));
+                    }
                     let text = pipeline::manifest_text(&manifest)?;
                     std::fs::write(&path, text).map_err(|e| format!("{}: {e}", path.display()))?;
                     fams.push(json!({
