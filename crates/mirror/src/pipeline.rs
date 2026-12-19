@@ -34,6 +34,31 @@ fn fstype_passes(v: u16) -> bool {
     v == 0 || v == 8
 }
 
+/// A path whose file name the font store can write. A port of craft-libs' `check_path`, with
+/// `is_relative_path` and `safe_file_name`, in `crates/font-store/src/source.rs` (rev 4c6975c):
+/// the store leaves out a file whose name has other characters, and refuses the whole index for
+/// a hidden, over-long or dot-ended name. Folder names are not checked.
+fn store_can_write(path: &str) -> bool {
+    const MAX_STR: usize = 1024;
+    const MAX_FILE_NAME: usize = 200;
+    let relative = !(path.is_empty()
+        || path.len() > MAX_STR
+        || path.contains('\\')
+        || path.chars().any(char::is_control)
+        || path
+            .split('/')
+            .any(|s| s.is_empty() || s == "." || s == ".."));
+    let name = path.rsplit('/').next().unwrap_or(path);
+    relative
+        && !name.is_empty()
+        && name.len() <= MAX_FILE_NAME
+        && !name.starts_with(['.', ' '])
+        && !name.ends_with(['.', ' '])
+        && name
+            .bytes()
+            .all(|b| b.is_ascii_alphanumeric() || b"_-[],.+()&#~ ".contains(&b))
+}
+
 pub struct Family {
     pub slug: String,
     pub name: String,
@@ -367,6 +392,13 @@ fn build_family(
             notes.push(format!("{}: fsType {}", f.path, f.info.fstype));
             fstypes_ok = false;
         }
+        if !store_can_write(&f.path) {
+            reason("file-name", &mut reasons);
+            notes.push(format!(
+                "{}: the font store cannot write this file name",
+                f.path
+            ));
+        }
         if f.info.family.contains("Nerd Font") || f.info.copyright.contains("Nerd Fonts") {
             deny = true;
             reason("provenance", &mut reasons);
@@ -597,6 +629,8 @@ mod tests {
         fonts: Vec<Spec<'a>>,
         tree_licence: Option<&'a str>,
         repo_licence: Option<&'a str>,
+        /// Paths of the fonts in the tree; `fonts/Test-<i>.ttf` when empty.
+        paths: &'a [&'a str],
     }
 
     impl<'a> Case<'a> {
@@ -606,6 +640,7 @@ mod tests {
                 fonts,
                 tree_licence: licence,
                 repo_licence: None,
+                paths: &[],
             }
         }
     }
@@ -617,11 +652,17 @@ mod tests {
         ));
         let _ = fs::remove_dir_all(&dir);
         let (tree, repo) = (dir.join("tree"), dir.join("repo"));
-        fs::create_dir_all(tree.join("fonts")).map_err(|e| e.to_string())?;
+        fs::create_dir_all(&tree).map_err(|e| e.to_string())?;
         fs::create_dir_all(&repo).map_err(|e| e.to_string())?;
         for (i, spec) in case.fonts.iter().enumerate() {
-            fs::write(tree.join(format!("fonts/Test-{i}.ttf")), build(spec))
-                .map_err(|e| e.to_string())?;
+            let path = match case.paths.get(i) {
+                Some(p) => tree.join(p),
+                None => tree.join(format!("fonts/Test-{i}.ttf")),
+            };
+            if let Some(dir) = path.parent() {
+                fs::create_dir_all(dir).map_err(|e| e.to_string())?;
+            }
+            fs::write(path, build(spec)).map_err(|e| e.to_string())?;
         }
         if let Some(text) = case.tree_licence {
             fs::write(tree.join("OFL.txt"), text).map_err(|e| e.to_string())?;
@@ -690,6 +731,20 @@ mod tests {
         assert!(has(&disagree, "license-mismatch"));
 
         assert_eq!(one("nofile", GOOD, None)?.state, "rejected");
+        Ok(())
+    }
+
+    #[test]
+    fn a_file_name_the_font_store_cannot_write_needs_review() -> Result<(), String> {
+        let at = |path| Case {
+            paths: std::slice::from_ref(path),
+            ..Case::git(vec![GOOD], Some(OFL_TEXT))
+        };
+        let folder = run("cjk-folder", &at(&"888song宋體/Song-LT_TC.ttf"))?;
+        assert_eq!(folder.state, "accepted", "{:?}", folder.notes);
+        let file = run("cjk-file", &at(&"888song宋體/888宋体-LT_TC.ttf"))?;
+        assert_eq!(file.state, "review");
+        assert!(has(&file, "file-name"));
         Ok(())
     }
 
@@ -770,6 +825,7 @@ mod tests {
             fonts: vec![GOOD],
             tree_licence,
             repo_licence,
+            paths: &[],
         };
         let source = |f: &Family| {
             f.manifest

@@ -158,7 +158,7 @@ Keys are sorted, indentation is two spaces, and `files` is sorted by `path`.
 | `by` | A reviewer's GitHub login, or `auto` when the pipeline accepted the family because every rule of section 4 passed |
 | `date` | `YYYY-MM-DD` |
 | `rules` | The version of the section 4 rules the decision used |
-| `reasons` | Short codes for why the state isn't a plain `accepted`: `license-class-review`, `license-mismatch`, `name-table-license-missing`, `fstype`, `no-license-file`, `format`, `provenance`, `ots-rejected`, and `other` with a `note`. Empty for an auto-accepted family, except `name-table-license-absent`, which is recorded on an accepted family (section 4). |
+| `reasons` | Short codes for why the state isn't a plain `accepted`: `license-class-review`, `license-mismatch`, `name-table-license-missing`, `fstype`, `no-license-file`, `format`, `file-name`, `provenance`, `ots-rejected`, and `other` with a `note`. Empty for an auto-accepted family, except `name-table-license-absent`, which is recorded on an accepted family (section 4). |
 
 Only the pipeline sets `auto`. A family in `review` or `rejected` stays in `families/` so the decision is on record and a later run doesn't fetch it again; only `accepted` families reach the index. A `rejected` decision that is a removal also needs a tombstone (section 6).
 
@@ -229,6 +229,7 @@ Further checks, any failure sending the family to review:
 
 - The name table's copyright (ID 0) is not empty.
 - A Reserved Font Name the licence declares is recorded in `reserved_names`.
+- Every font file's own name is one the suite's font store can write (craft-libs' `safe_file_name`): ASCII letters, digits, `_-[],.+()&#~` and spaces inside the name, at most 200 bytes, not starting or ending with `.` or a space. Folder names in the path are not checked. A file that fails sends its family to review with `file-name`; the store would leave the file out, and the reviewer can exclude it with the entry's `exclude`.
 - The licence file exists at the pin beside the font files, or above them in the same upstream tree. For a `release-zip` upstream whose archive has none, it is the repository's file at the entry's `tag`, at the repository root; when the repository can't be fetched at that tag, the family goes to review with `provenance` instead of being rejected for a missing file. A font whose licence text is only in its name table has no licence file and is not accepted.
 
 ### Font validity
