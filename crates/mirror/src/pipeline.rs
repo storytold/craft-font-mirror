@@ -94,6 +94,26 @@ pub fn slug_of(name: &str) -> String {
     out
 }
 
+/// The slug a family's manifest is written under. Two upstreams can ship the same family name, and
+/// one must never overwrite the other's manifest: when `<slug>.json` already belongs to a different
+/// upstream, the later one is stored as `<slug>--<upstream id>` for a reviewer.
+pub fn manifest_slug(families_dir: &Path, slug: &str, upstream_id: &str) -> String {
+    let owner = fs::read_to_string(families_dir.join(format!("{slug}.json")))
+        .ok()
+        .map(|prev| {
+            serde_json::from_str::<Value>(&prev).ok().and_then(|v| {
+                v.get("upstream")?
+                    .get("allowlist")?
+                    .as_str()
+                    .map(String::from)
+            })
+        });
+    match owner {
+        Some(o) if o.as_deref() != Some(upstream_id) => format!("{slug}--{upstream_id}"),
+        _ => slug.to_string(),
+    }
+}
+
 fn num(v: f64) -> Value {
     if v.fract() == 0.0 && v.abs() < 1e15 {
         Value::Number(Number::from(v as i64))
@@ -852,6 +872,51 @@ mod tests {
 
         // A git entry has no `source`.
         assert_eq!(source(&one("git-nosource", GOOD, Some(OFL_TEXT))?), None);
+        Ok(())
+    }
+
+    fn scratch_dir(tag: &str) -> Result<PathBuf, String> {
+        let dir = std::env::temp_dir().join(format!("mirror-{tag}-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&dir);
+        fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
+        Ok(dir)
+    }
+
+    fn write_manifest(dir: &Path, slug: &str, upstream: &str) -> Result<String, String> {
+        let text = json!({"slug": slug, "upstream": {"allowlist": upstream}}).to_string();
+        fs::write(dir.join(format!("{slug}.json")), &text).map_err(|e| e.to_string())?;
+        Ok(text)
+    }
+
+    #[test]
+    fn a_second_upstream_with_the_same_slug_gets_its_own_file() -> Result<(), String> {
+        let dir = scratch_dir("collide")?;
+        let first = write_manifest(&dir, "test-sans", "alpha")?;
+        assert_eq!(manifest_slug(&dir, "test-sans", "beta"), "test-sans--beta");
+        let after = fs::read_to_string(dir.join("test-sans.json")).map_err(|e| e.to_string())?;
+        assert_eq!(after, first);
+        let _ = fs::remove_dir_all(&dir);
+        Ok(())
+    }
+
+    #[test]
+    fn the_same_upstream_overwrites_its_own_manifest() -> Result<(), String> {
+        let dir = scratch_dir("same")?;
+        write_manifest(&dir, "test-sans", "alpha")?;
+        assert_eq!(manifest_slug(&dir, "test-sans", "alpha"), "test-sans");
+        assert_eq!(manifest_slug(&dir, "other-family", "beta"), "other-family");
+        let _ = fs::remove_dir_all(&dir);
+        Ok(())
+    }
+
+    #[test]
+    fn a_non_latin_name_gets_a_stable_distinct_hashed_slug() -> Result<(), String> {
+        let a = slug_of("宋體");
+        let hex = a.strip_prefix("family-").ok_or("missing family- prefix")?;
+        assert_eq!(hex.len(), 8);
+        assert!(hex.bytes().all(|b| b.is_ascii_hexdigit()));
+        assert_eq!(a, slug_of("宋體"));
+        assert_ne!(a, slug_of("黑體"));
         Ok(())
     }
 }
