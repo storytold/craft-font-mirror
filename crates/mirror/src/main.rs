@@ -142,19 +142,12 @@ fn run(
                     }
                     // Two upstreams can ship the same family name. Never overwrite another upstream's
                     // manifest: the later one is stored as <slug>--<upstream id> for a reviewer.
-                    let mut path = families_dir.join(format!("{}.json", f.slug));
-                    let mut slug = f.slug.clone();
-                    if let Ok(prev) = std::fs::read_to_string(&path) {
-                        let owner = serde_json::from_str::<serde_json::Value>(&prev)
-                            .ok()
-                            .and_then(|v| v["upstream"]["allowlist"].as_str().map(String::from));
-                        if owner.as_deref() != Some(up.id.as_str()) {
-                            slug = format!("{}--{}", f.slug, up.id);
-                            path = families_dir.join(format!("{slug}.json"));
-                        }
-                    }
+                    let slug = pipeline::manifest_slug(families_dir, &f.slug, &up.id);
+                    let path = families_dir.join(format!("{slug}.json"));
                     let mut manifest = f.manifest.clone();
-                    manifest["slug"] = json!(slug);
+                    if let Some(map) = manifest.as_object_mut() {
+                        map.insert("slug".to_string(), json!(slug));
+                    }
                     let text = pipeline::manifest_text(&manifest)?;
                     std::fs::write(&path, text).map_err(|e| format!("{}: {e}", path.display()))?;
                     fams.push(json!({
