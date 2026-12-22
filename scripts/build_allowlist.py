@@ -361,11 +361,12 @@ def write_toml(path, header, tables):
 
 
 def checked_dir(value, flag):
-    """The directory `value`, resolved; it must lie under the working directory or the temp dir."""
+    """The directory `value`, resolved; it must lie under the working directory, the temp dir or this checkout."""
     path = Path(value).resolve()
-    bases = (Path.cwd().resolve(), Path(tempfile.gettempdir()).resolve())
+    # The checkout is a base too: --out-dir defaults to it, whatever the working directory.
+    bases = (Path.cwd().resolve(), Path(tempfile.gettempdir()).resolve(), Path(__file__).resolve().parent.parent)
     if not any(path.is_relative_to(b) for b in bases):
-        sys.exit("%s %s: give a directory under the working directory or %s" % (flag, value, bases[1]))
+        sys.exit("%s %s: give a directory under the working directory, %s or %s" % (flag, value, bases[1], bases[2]))
     return path
 
 
