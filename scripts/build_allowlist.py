@@ -20,6 +20,7 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
@@ -359,6 +360,15 @@ def write_toml(path, header, tables):
     Path(path).write_text("\n".join(lines).rstrip("\n") + "\n", encoding="utf-8")
 
 
+def checked_dir(value, flag):
+    """The directory `value`, resolved; it must lie under the working directory or the temp dir."""
+    path = Path(value).resolve()
+    bases = (Path.cwd().resolve(), Path(tempfile.gettempdir()).resolve())
+    if not any(path.is_relative_to(b) for b in bases):
+        sys.exit("%s %s: give a directory under the working directory or %s" % (flag, value, bases[1]))
+    return path
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--input-dir", required=True)
@@ -366,8 +376,11 @@ def main():
     ap.add_argument("--out-dir", default=str(Path(__file__).resolve().parent.parent))
     ap.add_argument("--no-pin", action="store_true", help="skip the API calls (counts only)")
     args = ap.parse_args()
+    input_dir = checked_dir(args.input_dir, "--input-dir")
+    cache_dir = checked_dir(args.cache_dir, "--cache-dir")
+    out = checked_dir(args.out_dir, "--out-dir")
 
-    rows = load_rows(args.input_dir)
+    rows = load_rows(input_dir)
     by_src = Counter((r["source"], r["cls"]) for r in rows)
     groups, dropped = merge_rows(rows)
     assign_ids(groups)
@@ -378,7 +391,7 @@ def main():
         g["license"], g["reasons"] = lic, reasons
         (allow if state == "allow" else review).append(g)
 
-    cache_path = Path(args.cache_dir) / "pins.json"
+    cache_path = cache_dir / "pins.json"
     cache_path.parent.mkdir(parents=True, exist_ok=True)
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
 
@@ -420,7 +433,6 @@ def main():
         t["license"] = g["license"]
         t["notes"] = notes
         tables.append(t)
-    out = Path(args.out_dir)
     out.mkdir(parents=True, exist_ok=True)
     write_toml(out / "allowlist.toml",
                ["schema = %d" % SCHEMA], tables)
